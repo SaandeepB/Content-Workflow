@@ -1,0 +1,288 @@
+{
+  "flags": [
+    {
+      "line": "beat 7",
+      "problem": "changed: Rama passes the vessels set ready for his crowning.. The passage says he saw and paced round the vases for the glorious day, not that he walked past them."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "On the day he should be crowned, Rama is told to go and live in the forest. He agrees.",
+      "passage_ids": [
+        "RM-02-018-004b",
+        "RM-02-018-004c",
+        "RM-02-018-004d",
+        "RM-02-019-002e",
+        "RM-02-019-005b"
+      ],
+      "claims": [
+        {
+          "claim": "It is the day Rama should be crowned.",
+          "evidence": "With all the royal pomp for thee Made ready by the king’s decree.",
+          "verdict": "supported",
+          "reason": "The passage states that royal pomp is made ready for him by the king’s decree, indicating the day of his crowning."
+        },
+        {
+          "claim": "Rama is told to go to the forest.",
+          "evidence": "And thou, O Ráma, go this day To Daṇḍak forest far away.",
+          "verdict": "supported",
+          "reason": "The passage directly commands Rama to go to Daṇḍak forest this day."
+        },
+        {
+          "claim": "Rama is told to live in the forest.",
+          "evidence": "Thy life in Daṇḍak forest spend",
+          "verdict": "supported",
+          "reason": "The passage says his life is to be spent in Daṇḍak forest."
+        },
+        {
+          "claim": "Rama agrees.",
+          "evidence": "My father’s words I will not stay To question, but this very day To Daṇḍak’s pathless wild will fare,",
+          "verdict": "supported",
+          "reason": "Rama states he will go to the forest this very day without questioning his father’s words, showing agreement."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Rama finds his father, the king, in tears. The king says his name, and cannot say another word.",
+      "passage_ids": [
+        "RM-02-018-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Rama finds his father, the king.",
+          "evidence": "His father’s feet with reverence due He clasped",
+          "verdict": "supported",
+          "reason": "The passage describes Rama clasping his father's feet, which follows directly from him finding the king."
+        },
+        {
+          "claim": "The king is in tears.",
+          "evidence": "The king, with eyes still brimming o'er",
+          "verdict": "supported",
+          "reason": "The king's eyes are described as brimming over, indicating tears."
+        },
+        {
+          "claim": "The king says his name.",
+          "evidence": "Cried Ráma! and could do no more",
+          "verdict": "supported",
+          "reason": "The king cries out Rama's name."
+        },
+        {
+          "claim": "The king cannot say another word.",
+          "evidence": "He could not speak or look on him",
+          "verdict": "supported",
+          "reason": "The passage states the king could not speak."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Queen Kaikeyi will explain, but only if Rama first swears to keep his father's promise. He gives his word.",
+      "passage_ids": [
+        "RM-02-018-002d",
+        "RM-02-018-003a",
+        "RM-02-018-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Queen Kaikeyi will explain the matter to Rama.",
+          "evidence": "And I will tell thee all the tale.",
+          "verdict": "supported",
+          "reason": "The passage records Kaikeyi stating she will tell the tale to Rama."
+        },
+        {
+          "claim": "She will do so only if Rama first swears to keep his father's promise.",
+          "evidence": "Swear that his promise shall not fail, And I will tell thee all the tale.",
+          "verdict": "supported",
+          "reason": "The passage shows Kaikeyi making her explanation conditional on Rama swearing that his father's promise shall not fail, and that she will not speak until he has bound himself by his father's vow."
+        },
+        {
+          "claim": "Rama gives his word.",
+          "evidence": "It shall be done: let this suffice; Ráma ne’er makes a promise twice.",
+          "verdict": "supported",
+          "reason": "The passage records Rama saying it shall be done and that he never makes a promise twice, indicating he gives his word."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Years ago she saved the king's life, and he promised her two wishes. Now she names them. Her son Bharat will be king. Rama will spend fourteen years in the forest.",
+      "passage_ids": [
+        "RM-02-018-004a",
+        "RM-02-018-004b",
+        "RM-02-018-004c",
+        "RM-02-018-004d"
+      ],
+      "claims": [
+        {
+          "claim": "She saved the king's life.",
+          "evidence": "For the dear life ’twas mine to save.",
+          "verdict": "supported",
+          "reason": "The passage states she saved the king's life."
+        },
+        {
+          "claim": "This happened years ago.",
+          "evidence": "When Gods and Titans fought of yore,",
+          "verdict": "supported",
+          "reason": "The passage places the event in the distant past."
+        },
+        {
+          "claim": "The king promised her two wishes.",
+          "evidence": "Two boons to me thy father gave",
+          "verdict": "supported",
+          "reason": "The passage states the father gave two boons."
+        },
+        {
+          "claim": "She names the two wishes now.",
+          "evidence": "That Bharat on the throne be set, And thou, O Ráma, go this day To Daṇḍak forest far away.",
+          "verdict": "supported",
+          "reason": "The passage records her stating the two demands."
+        },
+        {
+          "claim": "Her son Bharat will be king.",
+          "evidence": "Then in thy stead let Bharat reign",
+          "verdict": "supported",
+          "reason": "The passage says Bharat will reign in Rama's place."
+        },
+        {
+          "claim": "Rama will spend fourteen years in the forest.",
+          "evidence": "Thy life in Daṇḍak forest spend Till nine long years and five shall end.",
+          "verdict": "supported",
+          "reason": "The passage states the duration as nine long years and five in Daṇḍak forest, which equals fourteen years."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Only one thing hurts Rama. His father did not tell him himself.",
+      "passage_ids": [
+        "RM-02-019-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Only one thing hurts Rama.",
+          "evidence": "One only pang consumes my breast",
+          "verdict": "supported",
+          "reason": "The passage states that one only pang consumes the speaker's breast, which corresponds to only one thing hurting Rama."
+        },
+        {
+          "claim": "His father did not tell him himself.",
+          "evidence": "That his own lips have not expressed His will, nor made his longing known",
+          "verdict": "supported",
+          "reason": "The passage states that his own lips have not expressed his will or made his longing known, meaning the father did not tell him himself."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "I would have given Bharat everything without being asked, he says. I will leave today.",
+      "passage_ids": [
+        "RM-02-019-002c",
+        "RM-02-019-002e",
+        "RM-02-019-004d"
+      ],
+      "claims": [
+        {
+          "claim": "Rama says he would have given Bharat his wife, realm, wealth, and life without being asked.",
+          "evidence": "To Bharat I would yield my wife, My realm and wealth, mine own dear life, Unasked I fain would yield them all",
+          "verdict": "supported",
+          "reason": "The source passage is a first-person statement in the script context identifying Rama as the speaker, stating he would yield these to Bharat unasked."
+        },
+        {
+          "claim": "Rama will leave today.",
+          "evidence": "this very day To Daṇḍak’s pathless wild will fare",
+          "verdict": "supported",
+          "reason": "The source passage states he will go to the forest this very day, matching the claim that he will leave today."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "The king cries out and faints. Rama lifts him up. A son's first duty, he says, is to keep his father's word.",
+      "passage_ids": [
+        "RM-02-019-004a",
+        "RM-02-019-004b"
+      ],
+      "claims": [
+        {
+          "claim": "The king cries out.",
+          "evidence": "“Woe! woe!” from the sad monarch burst,",
+          "verdict": "supported",
+          "reason": "The passage records the sad monarch bursting out with Woe! woe!."
+        },
+        {
+          "claim": "The king faints.",
+          "evidence": "Then swooning, with his wits astray,",
+          "verdict": "supported",
+          "reason": "The passage states the king is swooning with his wits astray."
+        },
+        {
+          "claim": "Rama lifts him up.",
+          "evidence": "And Ráma raised the aged king:",
+          "verdict": "supported",
+          "reason": "The passage states that Rama raised the aged king."
+        },
+        {
+          "claim": "A son's first duty is to keep his father's word (as said by him).",
+          "evidence": "This duty first and paramount, That sons, obedient, aye fulfil Their honoured fathers’ word and will.",
+          "verdict": "supported",
+          "reason": "The passage has Rama stating this duty is first and paramount and that sons fulfil their fathers' word and will."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Then he walks out, past the vessels set ready for his crowning. Nobody can tell from his face that anything has changed.",
+      "passage_ids": [
+        "RM-02-019-005a",
+        "RM-02-019-005b",
+        "RM-02-019-005d",
+        "RM-02-019-005e"
+      ],
+      "claims": [
+        {
+          "claim": "Rama walks out from the bower.",
+          "evidence": "Then from the bower the hero went.",
+          "verdict": "supported",
+          "reason": "The passage states the hero went from the bower."
+        },
+        {
+          "claim": "Rama passes the vessels set ready for his crowning.",
+          "evidence": "Then saw he all that rich array Of vases for the glorious day.",
+          "verdict": "changed",
+          "reason": "The passage says he saw and paced round the vases for the glorious day, not that he walked past them."
+        },
+        {
+          "claim": "Nobody can tell from Rama's face that anything has changed.",
+          "evidence": "Nor could the gay-clad people there Who flocked round Ráma true and fair, One sign of altered fortune trace Upon the splendid hero’s face.",
+          "verdict": "supported",
+          "reason": "The passage states that no one could trace a sign of altered fortune on his face."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Rama shoots Vali from hiding.",
+      "passage_ids": [
+        "RM-04-016-004e",
+        "RM-04-016-004f",
+        "RM-04-017-004p"
+      ],
+      "claims": [
+        {
+          "claim": "Rama shoots Vali",
+          "evidence": "Then burned to slay the conquering foe, And laid his arrow on the bow.",
+          "verdict": "supported",
+          "reason": "The passage describes Rama burning to slay the conquering foe and laying his arrow on the bow, which is the act of shooting Vali."
+        },
+        {
+          "claim": "The shooting is from hiding",
+          "evidence": "Fell by a hand I could not see.",
+          "verdict": "supported",
+          "reason": "Bali states he was struck by a hand he could not see, indicating the shooter was hidden."
+        }
+      ]
+    }
+  ]
+}

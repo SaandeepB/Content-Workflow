@@ -199,7 +199,10 @@
   {
     "id": "rama-accepts-exile",
     "pillar": "grey_dharma",
-    "series": null,
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 8
+    },
     "title": "Rama accepts exile",
     "question": "Is obeying an unfair order a virtue?",
     "source_refs": [
@@ -216,15 +219,19 @@
         "url": "https://sacred-texts.com/hin/rama/ry096.htm"
       }
     ],
-    "canon_notes": "",
+    "canon_notes": "Must include, in this order: Rama finds the king weeping and unable to speak (RM-02-018-001a). Kaikeyi will only explain once Rama swears to keep his father's promise, and he does (018-002d, 003a, 003b). She saved the king's life long ago and was promised two wishes; she asks that Bharat be made king and Rama live fourteen years in Dandak forest (018-004a to 004d). Rama's one sorrow is that his father did not say it himself (019-002b). He would have given Bharat everything unasked, and leaves that same day (019-002c, 002e). The king cries out and faints, and Rama raises him; he calls obeying a father the first duty (019-004a, 004b). He walks past the things prepared for his crowning and shows no sorrow (019-005b, 005e). Do not say the king gave the order himself. Do not say Rama feels nothing: the text says he hides his grief (019-005d, 005g). Leave out Sita, Lakshman and Kausalya, whose part comes later.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered",
+    "status_hi": "rendered"
   },
   {
     "id": "rama-shoots-vali",
     "pillar": "grey_dharma",
-    "series": null,
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 9
+    },
     "title": "Rama shoots Vali from hiding",
     "question": "Is an arrow from cover ever dharma?",
     "source_refs": [
@@ -255,7 +262,10 @@
   {
     "id": "vibhishana-leaves",
     "pillar": "grey_dharma",
-    "series": null,
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 10
+    },
     "title": "Vibhishana leaves Ravana",
     "question": "Traitor, or the only honest brother?",
     "source_refs": [

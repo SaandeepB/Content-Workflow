@@ -8,7 +8,7 @@ export const SHADE = "#0b1536";
 
 export type P = { index: number; frame: number; length: number };
 
-type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama";
+type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva";
 type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
@@ -38,6 +38,11 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   indra: { robe: "#f3ecd9", torso: "#e9c46a", skin: "#e9c46a", hair: INK, edge: LIGHT, crown: LIGHT },
   dharma: { robe: "#fdf6df", torso: "#fbe9b7", skin: "#fbe9b7", hair: INK, edge: "#b98a3c", crown: GOLD }, // the god of righteousness
   rama: { robe: "#e8893a", torso: "#2f7f9e", skin: "#2f7f9e", hair: INK, edge: LIGHT, crown: GOLD },
+  dasaratha: { robe: "#8a2f3d", torso: "#6d2431", skin: INK, hair: "#fbf7ea", edge: GOLD, crown: GOLD },
+  kaikeyi: { robe: "#2f8f6b", torso: "#23704f", skin: INK, hair: INK, edge: LIGHT, veil: "#2f8f6b" },
+  bharat: { robe: "#d9b13a", torso: "#3f8fa3", skin: "#3f8fa3", hair: INK, edge: LIGHT, crown: GOLD },
+  vali: { robe: "#9c2f2a", torso: "#8a5a2c", skin: "#8a5a2c", hair: "#8a5a2c", edge: LIGHT, crown: GOLD },
+  sugriva: { robe: "#3a6a4a", torso: "#a9763c", skin: "#a9763c", hair: "#a9763c", edge: GOLD },
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };
@@ -50,7 +55,7 @@ const LOCKS = ["M-4 -95 C-10 -90 -9 -80 -13 -66", "M-5 -93 C-8 -86 -7 -76 -9 -62
 
 export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?: Pose; draw?: number; bend?: number; flip?: boolean; o?: number; bare?: boolean }> = ({ x, y, h, who, pose = "stand", draw = 0, bend = 0, flip, o = 1, bare }) => {
   // Drawn 100 units tall with the feet at the origin, facing right. `draw` pulls the bowstring from 0 to 1.
-  const c = LOOK[who], old = who === "drona" || who === "clay" || who === "bhishma", grip = 22 - 13 * draw, royal = !!c.crown;
+  const c = LOOK[who], old = who === "drona" || who === "dasaratha" || who === "clay" || who === "bhishma", grip = 22 - 13 * draw, royal = !!c.crown;
   const limb = (d: string) => <g fill="none" strokeLinecap="round"><path d={d} strokeWidth={4.2} /><path d={d} strokeWidth={2.8} stroke={old || c.veil ? c.torso : c.skin} /></g>;
   return (
     <g transform={`translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})`} stroke={c.edge} strokeWidth={0.7} strokeLinejoin="round" opacity={o}>
@@ -72,11 +77,12 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
         <ellipse cx={0} cy={-90} rx={5.6} ry={7} fill={c.skin} />
         {old ? (
           <g fill={c.hair} strokeWidth={0.5}>
-            <circle cx={0} cy={-100} r={2.7} />
+            {royal ? null : <circle cx={0} cy={-100} r={2.7} />}
             <path d="M-6 -87 C-7.4 -100 7.4 -100 6 -87 C5.6 -92 4 -95 0 -95.2 C-4 -95 -5.6 -92 -6 -87 Z" />
             <path d="M-5.9 -87 C-5 -84.5 -3 -85.4 0 -85.4 C3 -85.4 5 -84.5 5.9 -87 C6.6 -79 3.6 -72 0 -66 C-3.6 -72 -6.6 -79 -5.9 -87 Z" />
           </g>
         ) : null}
+        {who === "rama" || who === "bharat" ? <g fill={INK} strokeWidth={0.6}>{bare ? <circle cx={0} cy={-99.5} r={3.3} /> : null}<path d="M-5.4 -84 C-8.5 -88 -8 -99 0 -99 C8 -99 8.5 -88 5.4 -84 C6 -90 4.4 -94 0 -94.4 C-4.4 -94 -6 -90 -5.4 -84 Z" /></g> : null}
         {who === "ekalavya" ? (
           <g fill="none" strokeLinecap="round">
             <path d="M-5.8 -89 C-6.5 -100 6.5 -100 5.8 -89 C4 -94 -4 -94 -5.8 -89 Z" fill={c.hair} strokeWidth={0.5} />

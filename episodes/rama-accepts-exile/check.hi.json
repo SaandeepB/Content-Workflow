@@ -1,0 +1,89 @@
+[
+  {
+    "line": "hook",
+    "english": "On the day he should be crowned, Rama is told to go and live in the forest. He agrees.",
+    "hindi": "जिस दिन राम का राजतिलक होना है, उसी दिन उन्हें वन में रहने को कहा जाता है। वे मान जाते हैं।",
+    "back": "On the day Ram's coronation is to happen, on the same day he is told to live in the forest. He agrees.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Rama finds his father, the king, in tears. The king says his name, and cannot say another word.",
+    "hindi": "राम अपने पिता, राजा को, रोते हुए पाते हैं। राजा उनका नाम लेते हैं, और आगे एक शब्द भी नहीं बोल पाते।",
+    "back": "Ram finds his father, the king, crying. The king mentions his name, and cannot speak even one more word.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Queen Kaikeyi will explain, but only if Rama first swears to keep his father's promise. He gives his word.",
+    "hindi": "रानी कैकेयी सब बताएँगी, लेकिन पहले राम को पिता का वचन निभाने की क़सम खानी होगी। राम वचन दे देते हैं।",
+    "back": "Queen Kaikeyi will tell everything, but first Ram will have to take an oath to keep the father's promise. Ram gives his word.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Years ago she saved the king's life, and he promised her two wishes. Now she names them. Her son Bharat will be king. Rama will spend fourteen years in the forest.",
+    "hindi": "बरसों पहले कैकेयी ने राजा की जान बचाई थी, और राजा ने उन्हें दो वर दिए थे। अब वे उन्हें माँगती हैं। उनका बेटा भरत राजा बनेगा। राम चौदह साल वन में रहेंगे।",
+    "back": "Years ago Kaikeyi saved the king's life, and the king gave her two boons. Now she asks for them. Her son Bharat will become king. Ram will spend fourteen years in the forest.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "राजा ने उन्हें दो वर दिए थे",
+        "issue": "in English"
+      },
+      {
+        "kind": "meaning",
+        "hindi": "अब वे उन्हें माँगती हैं",
+        "issue": "in English"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Only one thing hurts Rama. His father did not tell him himself.",
+    "hindi": "राम को बस एक बात का दुख है। पिता ने यह ख़ुद नहीं कहा।",
+    "back": "Ram has sorrow for just one thing. The father did not say this himself.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "I would have given Bharat everything without being asked, he says. I will leave today.",
+    "hindi": "मैं भरत को बिना माँगे ही सब कुछ दे देता, वे कहते हैं। मैं आज ही चला जाऊँगा।",
+    "back": "I would have given Bharat everything without asking, he says. I will leave today itself.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "मैं भरत को बिना माँगे ही सब कुछ दे देता",
+        "issue": "in English"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "The king cries out and faints. Rama lifts him up. A son's first duty, he says, is to keep his father's word.",
+    "hindi": "राजा चीख़कर बेहोश हो जाते हैं। राम उन्हें उठाते हैं। बेटे का पहला धर्म, वे कहते हैं, पिता का वचन निभाना है।",
+    "back": "The king screams and becomes unconscious. Ram lifts them up. Son's first duty, he says, is to keep the father's word.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then he walks out, past the vessels set ready for his crowning. Nobody can tell from his face that anything has changed.",
+    "hindi": "फिर वे राजतिलक के लिए सजे कलशों के पास से होकर बाहर चले जाते हैं। उनके चेहरे से किसी को पता नहीं चलता कि कुछ बदल गया है।",
+    "back": "Then he goes out passing by the vessels set for the coronation. From his face no one can know that something has changed.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is obeying an unfair order a virtue?",
+    "hindi": "क्या अन्याय भरी आज्ञा मानना गुण है?",
+    "back": "Is obeying an unfair order a virtue?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Rama shoots Vali from hiding.",
+    "hindi": "अगली कहानी: राम छिपकर बाली पर बाण चलाते हैं।",
+    "back": "Next story: Ram shoots Vali from hiding with arrows.",
+    "problems": []
+  }
+]

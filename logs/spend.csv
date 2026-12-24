@@ -69,3 +69,9 @@ date,step,what,inr_before_gst,basis
 2026-12-24,voice,karna-refuses-krishna Hindi (10 calls),2.00,computed from API usage
 2026-12-24,voice,ashwatthama-is-dead Hindi (10 calls),1.96,computed from API usage
 2026-12-24,voice,karnas-wheel Hindi (10 calls),2.00,computed from API usage
+2026-12-24,check,rama-accepts-exile (9 calls),1.81,computed from API usage
+2026-12-24,check,rama-accepts-exile (2 calls),0.39,computed from API usage
+2026-12-24,check,rama-accepts-exile Hindi (1 calls),0.25,computed from API usage
+2026-12-24,check,rama-accepts-exile Hindi (1 calls),0.16,computed from API usage
+2026-12-24,voice,rama-accepts-exile (10 calls),1.80,computed from API usage
+2026-12-24,voice,rama-accepts-exile Hindi (10 calls),1.75,computed from API usage

@@ -20,7 +20,7 @@ Short videos (45-75 s, 9:16) that retell Mahabharata and Ramayana dilemmas in En
 - Python for ingest, search and scripts. SQLite FTS5 for search.
 - Script: Claude writes it (changed by SB on 2026-12-24; Sarvam ran long and dropped key points). Check: Sarvam 105B.
 - Voice: Sarvam Bulbul V4 Flash. Names are respelled for the voice only, in `SAY` in engine/voice.py (SB chose "Yudhishtira" for Yudhishthira on 2026-12-24). Captions keep the normal spelling. Use this for every episode.
-- Hindi versions (asked for by SB on 2026-12-24): `script.hi.json` translates the approved English line by line, with the same number of sentences, so it keeps the same passages. Sarvam 105B compares it with the English. Voice: Bulbul V4 Flash `anand_hi_documentary` at pace 1.1 (picked by Claude, SB has not chosen it by ear). At most 1000 characters. Status is `status_hi`. The art is re-timed from the English recording.
+- Hindi versions (asked for by SB on 2026-12-24): `script.hi.json` translates the approved English line by line, with the same number of sentences, so it keeps the same passages. Sarvam 105B compares it with the English. Voice: Bulbul V4 Flash `anand_hi_documentary` at pace 1.1 (SB heard it and approved it on 2026-12-24). At most 1000 characters. Status is `status_hi`. The art is re-timed from the English recording.
 - Video: Remotion. Audio mix: ffmpeg, -14 LUFS.
 - Read the current Sarvam and Remotion docs before coding against them.
 
@@ -58,7 +58,7 @@ Status order: backlog, script_review, approved, rendered, published.
 10. Vibhishana leaves Ravana | Traitor, or the only honest brother? | Ramayana VI.17, index at https://www.sacred-texts.com/hin/rama/
 
 ## Series: The Price of Dharma (agreed with SB on 2026-12-24)
-- Release in story order: 1 Ekalavya, 2 Draupadi's question, 3 Yaksha, 4 Karna turns down Krishna, 5 "Ashwatthama is dead", 6 Karna's stuck wheel, 7 Yudhishthira and the dog. The Ramayana three follow as season 2: exile, Vali, Vibhishana.
+- Release in story order: 1 Ekalavya, 2 Draupadi's question, 3 Yaksha, 4 Karna turns down Krishna, 5 "Ashwatthama is dead", 6 Karna's stuck wheel, 7 Yudhishthira and the dog. The Ramayana three follow as season 2: exile, Vali, Vibhishana. They keep the series name and count on as 8, 9 and 10.
 - Show "The Price of Dharma · N" under the epic's name. Never "Part N of 7".
 - Every video must make sense alone. After the closing question, one short "Next:" line points to the next episode. It cites passages and is checked like any other line.
 
