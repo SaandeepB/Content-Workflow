@@ -56,7 +56,7 @@ def join(clips, gaps=None):
     return buf.getvalue(), times
 
 
-def record(run, lines, speaker, pace, folder):
+def record(run, lines, speaker, pace, folder, language="en-IN"):
     """Record each line, reusing a clip only if its text, voice and pace are unchanged."""
     folder.mkdir(parents=True, exist_ok=True)
     done_file = folder / "clips.json"
@@ -66,7 +66,7 @@ def record(run, lines, speaker, pace, folder):
         name, say = "%02d.wav" % i, spoken(text)
         key = [say, speaker, pace]
         if done.get(name) != key or not (folder / name).exists():
-            (folder / name).write_bytes(run.speak(say, speaker, pace))
+            (folder / name).write_bytes(run.speak(say, speaker, pace, language))
             done[name] = key
             done_file.write_text(json.dumps(done, indent=2))
         clips.append((folder / name).read_bytes())

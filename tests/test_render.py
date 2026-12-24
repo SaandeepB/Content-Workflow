@@ -40,5 +40,12 @@ class Captions(unittest.TestCase):
         self.assertEqual([image_name(i, l) for i, l in enumerate(("hook", "beat 1", "closing question", "teaser"))], ["0-hook", "1-beat", "2-question", "3-teaser"])
 
 
+class Retime(unittest.TestCase):
+    def test_sentences_start_after_the_pause_in_either_language(self):
+        from engine.render import sentence_starts
+        self.assertEqual(sentence_starts("One two. Three four.", 4.0, [(0.5, 1.5, 2.0)]), [0.0, 2.0, 4.0])
+        self.assertEqual(sentence_starts("\u0915\u0915 \u0915\u0915\u0964 \u0915\u0915 \u0915\u0915\u0964", 4.0, [(0.5, 1.5, 2.0)]), [0.0, 2.0, 4.0])
+
+
 if __name__ == "__main__":
     unittest.main()

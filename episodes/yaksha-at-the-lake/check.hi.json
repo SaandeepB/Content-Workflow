@@ -1,0 +1,72 @@
+[
+  {
+    "line": "hook",
+    "english": "Four brothers lie dead beside a lake. The fifth may bring back only one.",
+    "hindi": "चार भाई झील के किनारे मरे पड़े हैं। पाँचवाँ उनमें से सिर्फ़ एक को वापस ला सकता है।",
+    "back": "Four brothers lie dead beside a lake. The fifth can bring back only one of them.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The Pandavas are thirsty in the forest. Nakula finds a lake. A voice warns him: answer my questions first, then drink. He drinks, and drops dead.",
+    "hindi": "पांडव जंगल में प्यासे हैं। नकुल को एक झील मिलती है। एक आवाज़ चेतावनी देती है: पहले मेरे सवालों के जवाब दो, फिर पानी पियो। वह पानी पीता है, और गिरकर मर जाता है।",
+    "back": "The Pandavas are thirsty in the forest. Nakula finds a lake. A voice gives a warning: first answer my questions, then drink water. He drinks water, and dies falling.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Sahadeva does the same. Arjuna shoots at the invisible voice, then drinks. Bhima drinks too. All of them die.",
+    "hindi": "सहदेव भी यही करता है। अर्जुन उस अदृश्य आवाज़ पर बाण चलाता है, फिर पानी पीता है। भीम भी पीता है। सब मर जाते हैं।",
+    "back": "Sahadeva does the same. Arjuna shoots an arrow at that invisible voice, then drinks water. Bhima also drinks. All of them die.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Yudhishthira comes last. He wants water too. But he stops, and agrees to answer the Yaksha.",
+    "hindi": "युधिष्ठिर आख़िर में आते हैं। उन्हें भी पानी चाहिए। लेकिन वे रुकते हैं, और यक्ष को जवाब देने के लिए मान जाते हैं।",
+    "back": "Yudhishthira comes last. He also wants water. But he stops, and agrees to answer the Yaksha.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "What is faster than the wind? The mind. What makes you happy once you give it up? Greed.",
+    "hindi": "हवा से तेज़ क्या है? मन। क्या छोड़ देने से इंसान सुखी होता है? लालच।",
+    "back": "What is faster than the wind? The mind. What makes a person happy by giving it up? Greed.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "What is most wonderful? Every day people die, and those left behind believe they will live forever.",
+    "hindi": "सबसे बड़ा आश्चर्य क्या है? हर दिन लोग मरते हैं, और पीछे रह गए लोग मानते हैं कि वे हमेशा जिएँगे।",
+    "back": "What is the biggest wonder? Every day people die, and the people left behind believe that they will live forever.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Now choose one brother, says the Yaksha. Yudhishthira passes over mighty Bhima and Arjuna. He picks Nakula, his stepbrother.",
+    "hindi": "अब एक भाई चुनो, यक्ष कहता है। युधिष्ठिर बलवान भीम और अर्जुन को नहीं चुनते। वे अपने सौतेले भाई नकुल को चुनते हैं।",
+    "back": "Now choose one brother, the Yaksha says. Yudhishthira does not choose the mighty Bhima and Arjuna. He chooses his stepbrother Nakula.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Why? My father had two wives, he says. Let each mother have a living son. So the Yaksha gives back all four.",
+    "hindi": "क्यों? मेरे पिता की दो पत्नियाँ थीं, वे कहते हैं। हर माँ का एक बेटा जीवित रहे। तब यक्ष चारों को लौटा देता है।",
+    "back": "Why? My father had two wives, he says. Let each mother have one son living. Then the Yaksha returns all four.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Which brother would you bring back?",
+    "hindi": "आप किस भाई को वापस लाते?",
+    "back": "Which brother do you bring back?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna is offered the whole earth, and refuses.",
+    "hindi": "अगली कहानी: कर्ण को पूरी धरती की पेशकश की जाती है, और वह मना कर देता है।",
+    "back": "Next story: Karna is offered the whole earth, and he refuses.",
+    "problems": []
+  }
+]

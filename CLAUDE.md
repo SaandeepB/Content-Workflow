@@ -20,6 +20,7 @@ Short videos (45-75 s, 9:16) that retell Mahabharata and Ramayana dilemmas in En
 - Python for ingest, search and scripts. SQLite FTS5 for search.
 - Script: Claude writes it (changed by SB on 2026-12-24; Sarvam ran long and dropped key points). Check: Sarvam 105B.
 - Voice: Sarvam Bulbul V4 Flash. Names are respelled for the voice only, in `SAY` in engine/voice.py (SB chose "Yudhishtira" for Yudhishthira on 2026-12-24). Captions keep the normal spelling. Use this for every episode.
+- Hindi versions (asked for by SB on 2026-12-24): `script.hi.json` translates the approved English line by line, with the same number of sentences, so it keeps the same passages. Sarvam 105B compares it with the English. Voice: Bulbul V4 Flash `anand_hi_documentary` at pace 1.1 (picked by Claude, SB has not chosen it by ear). At most 1000 characters. Status is `status_hi`. The art is re-timed from the English recording.
 - Video: Remotion. Audio mix: ffmpeg, -14 LUFS.
 - Read the current Sarvam and Remotion docs before coding against them.
 

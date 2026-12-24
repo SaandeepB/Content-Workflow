@@ -19,7 +19,8 @@
     "canon_notes": "Must include, in this order: Drona promises Arjuna that no archer will equal him (MB-01-134-003b). Ekalavya, son of the Nishada king, comes to learn; Drona refuses because he is a Nishada who might excel the high-born pupils (004a). He trains alone before a clay image of Drona (004b). The princes see his skill when he puts seven arrows in a dog's mouth to show his speed (006). Arjuna reminds Drona of the promise (007). Drona asks for the right thumb as his fee (008a, 008b). Ekalavya cuts it off with a cheerful face, loses his former speed, and Arjuna's jealousy leaves him (009). Stop there. Leave out the water vessels, the cook and the bird test.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "rendered"
+    "status": "rendered",
+    "status_hi": "rendered"
   },
   {
     "id": "draupadis-question",
@@ -42,7 +43,7 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review"
+    "status_hi": "rendered"
   },
   {
     "id": "yaksha-at-the-lake",
@@ -71,7 +72,7 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review"
+    "status_hi": "rendered"
   },
   {
     "id": "karna-refuses-krishna",
@@ -99,7 +100,8 @@
     "canon_notes": "Must include, in this order: Krishna takes Karna out in his chariot (MB-05-140-001), tells him he is Kunti's son born before Yudhishthira (140-003a, 003b) and offers him the whole earth, with Yudhishthira as heir and Arjuna as driver (140-003c). Karna already knows; Kunti abandoned him, Adhiratha and Radha raised him (141-001a, 001b). He will not betray Duryodhana (141-001c). He asks for secrecy, because Yudhishthira would refuse the kingdom and he himself would give it to Duryodhana (141-001d). He calls Yudhishthira fit to rule (001d), repents his harsh words and foresees his death by Arjuna (001h). He asks for Arjuna to be brought to battle (141-002). Leave out the offer of Draupadi (140-003b), the long sacrifice metaphor, and Karna's birth from Surya.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "rendered"
+    "status": "rendered",
+    "status_hi": "rendered"
   },
   {
     "id": "ashwatthama-is-dead",
@@ -128,7 +130,7 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review"
+    "status_hi": "rendered"
   },
   {
     "id": "karnas-wheel",
@@ -157,7 +159,7 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review"
+    "status_hi": "rendered"
   },
   {
     "id": "yudhishthira-dog",
@@ -192,7 +194,7 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review"
+    "status_hi": "rendered"
   },
   {
     "id": "rama-accepts-exile",

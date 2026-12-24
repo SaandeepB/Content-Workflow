@@ -83,11 +83,11 @@ class Run:
                 self.spent += cost
                 self.calls += 1
 
-    def speak(self, text, speaker, pace=1.0):
-        """Return one line of English narration as WAV bytes."""
-        if not text.isascii():
-            raise ValueError("Only plain English may be sent to text-to-speech: %r" % text)
-        body = {"text": text, "language_code": "en-IN", "speaker": speaker, "model": VOICE_MODEL, "pace": pace,
+    def speak(self, text, speaker, pace=1.0, language="en-IN"):
+        """Return one line of narration as WAV bytes. English unless Hindi is asked for; never a verse."""
+        if (language == "en-IN" and not text.isascii()) or "\u0965" in text:
+            raise ValueError("This text may not be sent to text-to-speech: %r" % text)
+        body = {"text": text, "language_code": language, "speaker": speaker, "model": VOICE_MODEL, "pace": pace,
                 "speech_sample_rate": 48000, "output_audio_codec": "wav"}
         cost = len(text) * PRICE_CHAR
         return base64.b64decode(self.pay(cost, lambda: self.post(body, VOICE_URL), lambda r: cost)["audios"][0])

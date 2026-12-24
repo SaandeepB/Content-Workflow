@@ -1,0 +1,84 @@
+[
+  {
+    "line": "hook",
+    "english": "Yudhishthira is offered heaven, on one condition: he must leave a dog behind.",
+    "hindi": "युधिष्ठिर को स्वर्ग मिल रहा है, पर एक शर्त पर: उन्हें एक कुत्ते को छोड़ना होगा।",
+    "back": "Yudhishthira is being offered heaven, but on one condition: he must leave a dog behind.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The five Pandava brothers and Draupadi give up their kingdom and leave the world behind. A dog follows them.",
+    "hindi": "पाँचों पांडव भाई और द्रौपदी अपना राज्य और संसार छोड़कर निकल पड़ते हैं। एक कुत्ता उनके पीछे चलता है।",
+    "back": "All five Pandava brothers and Draupadi leave their kingdom and the world behind and set out. A dog follows them.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Beyond the Himalayas, they fall one by one. Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Only Yudhishthira and the dog walk on.",
+    "hindi": "हिमालय के पार, वे एक-एक करके गिरते हैं। द्रौपदी, सहदेव, नकुल, अर्जुन, भीम। सिर्फ़ युधिष्ठिर और कुत्ता आगे बढ़ते हैं।",
+    "back": "Beyond the Himalayas, they fall one by one. Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Only Yudhishthira and the dog move forward.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Then Indra, lord of the gods, comes with a chariot to take him to heaven, alive.",
+    "hindi": "तब देवताओं के स्वामी इंद्र रथ लेकर आते हैं, उन्हें जीते-जी स्वर्ग ले जाने।",
+    "back": "Then Indra, lord of the gods, comes with a chariot to take him to heaven alive.",
+    "problems": [
+      {
+        "kind": "language",
+        "hindi": "उन्हें जीते-जी स्वर्ग ले जाने",
+        "issue": "The Hindi phrase is grammatically incomplete; a native speaker would expect a postposition such as 'के लिए' after the infinitive."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "This dog is devoted to me, says Yudhishthira. He should come too.",
+    "hindi": "यह कुत्ता मेरा वफ़ादार साथी है, युधिष्ठिर कहते हैं। इसे भी साथ चलना चाहिए।",
+    "back": "This dog is my loyal companion, Yudhishthira says. It should also go along.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "मेरा वफ़ादार साथी है",
+        "issue": "The Hindi says the dog is a 'loyal companion' rather than 'devoted to me', adding the concept of companionship and changing the relationship from devotion to the speaker."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Indra refuses. Heaven has no place for people with dogs. You left your brothers behind. Why not a dog?",
+    "hindi": "इंद्र मना कर देते हैं। कुत्ता साथ रखने वालों के लिए स्वर्ग में जगह नहीं है। तुमने अपने भाइयों को पीछे छोड़ दिया। फिर एक कुत्ते को क्यों नहीं?",
+    "back": "Indra refuses. There is no place in heaven for those who keep a dog. You left your brothers behind. Then why not a dog?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "They were dead, he answers. I could not bring them back. But I never left them while they lived. I will not abandon this dog for my own happiness.",
+    "hindi": "वे मर चुके थे, युधिष्ठिर जवाब देते हैं। मैं उन्हें वापस नहीं ला सकता था। लेकिन जीते-जी मैंने उन्हें कभी नहीं छोड़ा। अपने सुख के लिए मैं इस कुत्ते को नहीं छोड़ूँगा।",
+    "back": "They were dead, Yudhishthira answers. I could not bring them back. But while they were alive I never left them. For my own happiness I will not abandon this dog.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then the dog changes. He is Dharma, the god of righteousness. He tells Yudhishthira: no one in heaven is your equal.",
+    "hindi": "तभी कुत्ते का रूप बदल जाता है। वे स्वयं धर्म हैं, धर्म के देवता। वे युधिष्ठिर से कहते हैं: स्वर्ग में तुम्हारे बराबर कोई नहीं।",
+    "back": "Then the dog's form changes. He himself is Dharma, the god of righteousness. He says to Yudhishthira: in heaven there is no one equal to you.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Would you refuse heaven for a dog?",
+    "hindi": "क्या आप एक कुत्ते के लिए स्वर्ग ठुकरा देते?",
+    "back": "Would you reject heaven for a dog?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next, from the Ramayana: Rama is told to give up his throne for fourteen years in the forest.",
+    "hindi": "अगली कहानी, रामायण से: राम से राजगद्दी छोड़कर चौदह साल वन में रहने को कहा जाता है।",
+    "back": "Next story, from the Ramayana: Ram is told to leave the throne and live in the forest for fourteen years.",
+    "problems": []
+  }
+]

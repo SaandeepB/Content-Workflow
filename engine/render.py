@@ -2,6 +2,7 @@
 
     python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary            full video
     python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary --stills   one picture per scene
+    python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary --hindi anand_hi_documentary   Hindi video, art re-timed from the English
 
 Images: put 0-hook.jpg, 1-beat.jpg ... 8-question.jpg (or .png, .webp) in episodes/<id>/images/.
 A scene without an image uses the placeholder art. The final audio is set to -14 LUFS.
@@ -22,6 +23,7 @@ VIDEO = ROOT / "video"
 TAIL = 2.0  # seconds the last line stays up after the voice ends
 TAIL_TEASER = 1.5  # the same, when the last line is a teaser
 MAX_CAPTION = 34  # characters
+SENTENCE = r"[^.?!\u0964]+[.?!\u0964]+"  # the last mark is the Hindi full stop
 
 
 def pauses(path):
@@ -62,7 +64,7 @@ def phrases(sentence, limit=MAX_CAPTION):
 
 def breaks(text):
     """Places a speaker may pause: (where the next word starts, 1 for a sentence end or 0.5 for a comma)."""
-    return [(m.end() + 1, 1.0 if m.group()[0] in ".?!" else 0.5) for m in re.finditer(r"[.?!,:;]+(?=\s)", text)]
+    return [(m.end() + 1, 1.0 if m.group()[0] in ".?!\u0964" else 0.5) for m in re.finditer(r"[.?!,:;\u0964]+(?=\s)", text)]
 
 
 def anchor(text, length, gaps):
@@ -96,7 +98,7 @@ def captions(text, start, end, gaps):
                 return start + t0 + (t1 - t0) * (chars - c0) / (c1 - c0)
 
     out, pos = [], 0
-    for sentence in re.findall(r"[^.?!]+[.?!]+", text):
+    for sentence in re.findall(SENTENCE, text):
         for p in phrases(sentence.strip()):
             pos = text.index(p, pos)
             out.append({"text": p, "start": round(clock(pos), 3)})
@@ -104,6 +106,25 @@ def captions(text, start, end, gaps):
     for c, following in zip(out, out[1:] + [{"start": round(end, 3)}]):
         c["end"] = following["start"]
     return out
+
+
+def sentence_starts(text, length, gaps):
+    """Seconds into the clip at which each sentence begins, then where the clip ends."""
+    points, out, pos = [(0, 0.0)] + anchor(text, length, gaps) + [(len(text), length)], [], 0
+    for s in re.findall(SENTENCE, text):
+        pos = text.index(s.strip(), pos)
+        out.append(next(t0 + (t1 - t0) * (pos - c0) / (c1 - c0) for (c0, t0), (c1, t1) in zip(points, points[1:]) if pos <= c1))
+        pos += len(s.strip())
+    return out + [length]
+
+
+def retime(props, voice, english):
+    """Give every scene a clock from Hindi seconds to the English seconds its art was drawn for."""
+    starts = lambda folder: [sentence_starts(l["text"], l["end"] - l["start"], pauses(folder / ("%02d.wav" % i))) for i, l in enumerate(json.loads((folder / "timings.json").read_text()))]
+    for scene, here, there in zip(props["scenes"], starts(voice), starts(english)):
+        if len(here) != len(there):
+            raise ValueError("%s does not have the same number of sentences in both languages" % scene["line"])
+        scene["clock"] = [[round(a, 3), round(b, 3)] for a, b in zip(here, there)]
 
 
 def image_name(i, line):
@@ -151,13 +172,22 @@ def main():
     ap.add_argument("topic")
     ap.add_argument("--speaker", required=True)
     ap.add_argument("--stills", action="store_true")
+    ap.add_argument("--hindi", metavar="SPEAKER")
     a = ap.parse_args()
     topic = load_topics()[a.topic]
-    if topic["status"] not in ("approved", "rendered"):
-        raise SystemExit("%s is '%s'. Only approved scripts are rendered." % (topic["id"], topic["status"]))
-    script = json.loads((ROOT / "episodes" / topic["id"] / "script.json").read_text(encoding="utf-8"))
-    folder, out = ROOT / "data" / "render" / topic["id"], ROOT / "out" / topic["id"]
-    props = prepare(topic, script, ROOT / "audio" / topic["id"] / a.speaker, folder)
+    key = "status_hi" if a.hindi else "status"
+    if topic.get(key) not in ("approved", "rendered"):
+        raise SystemExit("%s is '%s'. Only approved scripts are rendered." % (topic["id"], topic.get(key)))
+    name, audio = topic["id"] + ("-hi" if a.hindi else ""), ROOT / "audio" / topic["id"]
+    script = json.loads((ROOT / "episodes" / topic["id"] / ("script.hi.json" if a.hindi else "script.json")).read_text(encoding="utf-8"))
+    folder, out = ROOT / "data" / "render" / name, ROOT / "out" / topic["id"]
+    if a.hindi and topic.get("series"):
+        topic["series"]["name"] = script["series"]
+    props = prepare(topic, script, audio / (a.hindi or a.speaker), folder)
+    if a.hindi:
+        retime(props, audio / a.hindi, audio / a.speaker)
+        props["hindi"] = True
+        (folder / "props.json").write_text(json.dumps(props, indent=2))
     out.mkdir(parents=True, exist_ok=True)
     common = ["--props=%s" % (folder / "props.json"), "--public-dir=%s" % folder, "--gl=angle"]  # the Mac graphics chip: 7x faster
     if a.stills:
@@ -165,7 +195,7 @@ def main():
             remotion("still", "src/index.ts", "Episode", out / ("still-%d.png" % i), "--frame=%d" % (30 * (s["start"] + 0.8 * (s["end"] - s["start"]))), "--scale=0.5", *common)
         print("Stills in %s" % out.relative_to(ROOT))
         return
-    raw, final = out / "raw.mp4", out / (topic["id"] + ".mp4")
+    raw, final = out / (name + "-raw.mp4"), out / (name + ".mp4")
     remotion("render", "src/index.ts", "Episode", raw, "--codec=h264", "--crf=18", "--pixel-format=yuv420p", *common)
     m = loudness(raw)
     level = "loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true" % (
@@ -175,7 +205,7 @@ def main():
     topics = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))
     for t in topics:
         if t["id"] == topic["id"]:
-            t["status"] = "rendered"
+            t[key] = "rendered"
     (ROOT / "topics.json").write_text(json.dumps(topics, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print("%s, %s LUFS" % (final.relative_to(ROOT), loudness(final)["input_i"]))
 
