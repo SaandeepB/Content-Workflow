@@ -1,0 +1,59 @@
+{
+  "hook": {
+    "text": "A prince cheerfully cuts off his own thumb, because a teacher asks for it.",
+    "passage_ids": [
+      "MB-01-134-008b",
+      "MB-01-134-009"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Drona trains the Kuru princes. He tells his favorite, Arjuna, that no archer in the world will be his equal.",
+      "passage_ids": [
+        "MB-01-134-001",
+        "MB-01-134-003a",
+        "MB-01-134-003b"
+      ]
+    },
+    {
+      "text": "Then Ekalavya comes to learn. He is the Nishada king's son. Drona turns him away: he is a Nishada who might one day outshine the high-born students.",
+      "passage_ids": [
+        "MB-01-134-004a"
+      ]
+    },
+    {
+      "text": "So Ekalavya shapes a Drona out of clay in the forest, and trains before it until shooting comes easily.",
+      "passage_ids": [
+        "MB-01-134-004b"
+      ]
+    },
+    {
+      "text": "One day a dog barks at him. He puts seven arrows in its mouth before it can close it. The princes are amazed.",
+      "passage_ids": [
+        "MB-01-134-005",
+        "MB-01-134-006"
+      ]
+    },
+    {
+      "text": "Arjuna goes to Drona alone. You said no student would be my equal. Why is this one better?",
+      "passage_ids": [
+        "MB-01-134-007"
+      ]
+    },
+    {
+      "text": "Drona finds Ekalavya. If you are really my student, pay my fee. Ekalavya offers anything. Drona names his right thumb.",
+      "passage_ids": [
+        "MB-01-134-008a",
+        "MB-01-134-008b"
+      ]
+    },
+    {
+      "text": "Ekalavya cuts it off at once. When he shoots again, his old speed is gone. So is Arjuna's jealousy.",
+      "passage_ids": [
+        "MB-01-134-009"
+      ]
+    }
+  ],
+  "closing_question": "Was Drona's fee ever fair?",
+  "telling": "Vyasa's Mahabharata"
+}

@@ -1,0 +1,99 @@
+"""Step 6. Record an approved script with Sarvam, one clip per line so captions can be timed exactly.
+
+    python3 -m engine.voice ekalavya-thumb --samples girish_en_documentary aditi_en_stories shubh_en_audiobook
+    python3 -m engine.voice ekalavya-thumb --speaker aditi_en_stories
+
+Samples go to audio/<id>/samples/. The full recording goes to audio/<id>/<speaker>/ with timings.json and narration.wav.
+"""
+import argparse
+import io
+import json
+import wave
+
+from .check import lines_of
+from .ingest import ROOT
+from .sarvam import Run
+from .search import load_topics
+
+GAP = 0.35  # seconds of silence between lines
+SAMPLE_LINES = ("hook", "beat 2", "closing question")
+
+
+def read(data):
+    with wave.open(io.BytesIO(data)) as w:
+        return w.getparams()[:3], w.readframes(w.getnframes())
+
+
+def join(clips, gap=GAP):
+    """Join WAV clips with silence between them. Returns (wav bytes, [(start, end) in seconds])."""
+    out, times, shape = b"", [], None
+    for clip in clips:
+        this, frames = read(clip)
+        shape = shape or this
+        if this != shape:
+            raise ValueError("Clips have different audio formats")
+        rate = shape[2] * shape[0] * shape[1]  # bytes per second
+        if out:
+            out += b"\0" * (int(gap * shape[2]) * shape[0] * shape[1])
+        times.append((round(len(out) / rate, 3), round((len(out) + len(frames)) / rate, 3)))
+        out += frames
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(shape[0])
+        w.setsampwidth(shape[1])
+        w.setframerate(shape[2])
+        w.writeframes(out)
+    return buf.getvalue(), times
+
+
+def record(run, lines, speaker, pace, folder):
+    """Record each line, reusing a clip only if its text, voice and pace are unchanged."""
+    folder.mkdir(parents=True, exist_ok=True)
+    done_file = folder / "clips.json"
+    done = json.loads(done_file.read_text()) if done_file.exists() else {}
+    clips = []
+    for i, (label, text, _) in enumerate(lines):
+        name, key = "%02d.wav" % i, [text, speaker, pace]
+        if done.get(name) != key or not (folder / name).exists():
+            (folder / name).write_bytes(run.speak(text, speaker, pace))
+            done[name] = key
+            done_file.write_text(json.dumps(done, indent=2))
+        clips.append((folder / name).read_bytes())
+    wav, times = join(clips)
+    (folder / "narration.wav").write_bytes(wav)
+    (folder / "timings.json").write_text(json.dumps([{"line": l, "text": t, "start": a, "end": b} for (l, t, _), (a, b) in zip(lines, times)], indent=2) + "\n")
+    return times[-1][1]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("topic")
+    ap.add_argument("--samples", nargs="+", metavar="SPEAKER")
+    ap.add_argument("--speaker")
+    ap.add_argument("--pace", type=float, default=1.0)
+    ap.add_argument("--cap", type=float, default=2.5, help="most this run may spend, in rupees")
+    a = ap.parse_args()
+    topic = load_topics()[a.topic]
+    if topic["status"] != "approved":
+        raise SystemExit("%s is '%s'. Only approved scripts are recorded." % (topic["id"], topic["status"]))
+    if bool(a.samples) == bool(a.speaker):
+        raise SystemExit("Give either --samples or --speaker")
+    lines = lines_of(json.loads((ROOT / "episodes" / topic["id"] / "script.json").read_text(encoding="utf-8")))
+    folder = ROOT / "audio" / topic["id"]
+    run = Run("voice", topic["id"] + (" samples" if a.samples else ""), a.cap)
+    try:
+        if a.samples:
+            (folder / "samples").mkdir(parents=True, exist_ok=True)
+            for speaker in a.samples:
+                wav, times = join([run.speak(t, speaker, a.pace) for l, t, _ in lines if l in SAMPLE_LINES])
+                (folder / "samples" / (speaker + ".wav")).write_bytes(wav)
+                print("%s: %.1f s" % (speaker, times[-1][1]))
+        else:
+            print("%s: %.1f s" % (a.speaker, record(run, lines, a.speaker, a.pace, folder / a.speaker)))
+    finally:
+        run.log()
+        print("Rs %.2f" % run.spent)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,82 @@
+import json
+import unittest
+from engine.check import check, claim_flags, longest_copy, review_page, rule_flags
+from engine.sarvam import BadReply, OverBudget, Run
+
+P = [{"id": "X-1", "text": "The king fell on the ground, wounded by the arrow of his foe."}, {"id": "X-2", "text": "Then he spoke to his son."}]
+TOPIC = {"id": "t", "title": "T", "question": "Was it fair?", "canon_notes": "Keep the son.", "source_refs": [{"work": "Mahabharata"}]}
+
+
+def reply(obj, finish="stop", out=100):
+    return {"choices": [{"finish_reason": finish, "message": {"content": obj if isinstance(obj, str) else "ok " + json.dumps(obj)}}], "usage": {"prompt_tokens": 100, "completion_tokens": out}}
+
+
+def script(text="A wounded ruler drops.", ids=("X-1",), n=1):
+    return {"hook": {"text": text, "passage_ids": list(ids)}, "beats": [{"text": "word " * 60, "passage_ids": ["X-2"]}] * 2 * n, "closing_question": "Was it fair?", "telling": "Vyasa's Mahabharata"}
+
+
+class Rules(unittest.TestCase):
+    def test_a_good_script_has_no_rule_flags(self):
+        self.assertEqual(rule_flags(script(), P), [])
+
+    def test_problems_are_flagged(self):
+        text = lambda s: " | ".join(p for _, p in rule_flags(s, P))
+        self.assertIn("no passage ID", text(script(ids=())))
+        self.assertIn("do not exist", text(script(ids=("X-9",))))
+        self.assertIn("Copies 8 words", text(script("The king fell on the ground, wounded by")))
+        self.assertIn("non-English", text(script("\u0927\u0930\u094d\u092e")))
+        self.assertIn("must be 110 to 180", text(script(n=2)))
+        self.assertEqual(longest_copy("he spoke to his son", P)[:2], (5, "X-2"))
+
+    def test_supported_needs_a_real_quote(self):
+        c = lambda e, v="supported": [{"claim": "c", "evidence": e, "verdict": v, "reason": ""}]
+        self.assertEqual(claim_flags("hook", c("fell on the ground"), P), [])
+        self.assertIn("unproven", claim_flags("hook", c("fell dead"), P)[0][1])
+        self.assertIn("unproven", claim_flags("hook", c(""), P)[0][1])
+        self.assertIn("changed", claim_flags("hook", c("fell on the ground", "changed"), P)[0][1])
+        self.assertTrue(claim_flags("hook", [], P))
+
+
+class Money(unittest.TestCase):
+    def test_the_cap_stops_a_call_before_it_is_sent(self):
+        sent = []
+        run = Run("s", "w", 0.3, post=lambda b: sent.append(b) or reply({"a": 1}, out=10000))
+        run.ask("s", "u", 10000)
+        with self.assertRaises(OverBudget):
+            run.ask("s", "u", 10000)
+        self.assertEqual(len(sent), 1)
+        self.assertAlmostEqual(run.spent, 0.251, places=3)
+        with self.assertRaises(ValueError):
+            Run("s", "w", 11)
+
+    def test_cut_off_replies_are_paid_for_and_refused(self):
+        run = Run("s", "w", 1, post=lambda b: reply("{", "length"))
+        with self.assertRaises(BadReply):
+            run.ask("s", "u", 100)
+        self.assertGreater(run.spent, 0)
+
+
+class Flow(unittest.TestCase):
+    def test_running_out_of_money_marks_lines_unchecked(self):
+        flags, _ = check(Run("s", "w", 0.001, post=None), script(), P)
+        self.assertTrue(all("unchecked" in p for _, p in flags) and len(flags) == 3)
+
+    def test_passed_lines_are_not_paid_for_again(self):
+        sent = []
+        post = lambda b: sent.append(b) or reply({"claims": [{"claim": "c", "evidence": "spoke to his son", "verdict": "supported", "reason": ""}]})
+        cache, s = {}, script()
+        s["beats"] = [dict(s["beats"][0]), {"text": "other " * 60, "passage_ids": ["X-2"]}]
+        self.assertEqual(check(Run("s", "w", 5, post=post), s, P, cache)[0], [])
+        s["beats"][1]["text"] = "new " * 60
+        check(Run("s", "w", 5, post=post), s, P, cache)
+        self.assertEqual(len(sent), 4)
+
+    def test_the_review_page_shows_flags_and_passages(self):
+        rows = [dict(p, book_name="Adi Parva", section=1, source_line=9, source_file="f.txt") for p in P]
+        page = review_page(TOPIC, script(), rows, [("hook", "made up")], {"hook": []})
+        self.assertIn("> FLAG: made up", page)
+        self.assertIn("> The king fell on the ground", page)
+
+
+if __name__ == "__main__":
+    unittest.main()

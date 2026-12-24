@@ -1,0 +1,57 @@
+import unittest
+from engine.ingest import DB
+from engine.search import connect, load_topics, search, terms, top_sections, topic_passages
+
+# Passages each script cannot do without, chosen by reading the scenes.
+KEY = {
+    "ekalavya-thumb": ["MB-01-134-008b", "MB-01-134-009"], "karna-refuses-krishna": ["MB-05-140-003c", "MB-05-141-001c"],
+    "draupadis-question": ["MB-02-066-005"], "ashwatthama-is-dead": ["MB-07-191-002b"], "karnas-wheel": ["MB-08-090-002l", "MB-08-091-001b"],
+    "yaksha-at-the-lake": ["MB-03-310-002d", "MB-03-311-002r"], "yudhishthira-dog": ["MB-17-003-008", "MB-17-003-010"],
+    "rama-shoots-vali": ["RM-04-016-004f", "RM-04-017-004a", "RM-04-018-001i"], "rama-accepts-exile": ["RM-02-018-004d", "RM-02-019-004c"],
+    "vibhishana-leaves": ["RM-06-016-003", "RM-06-017-005b"],
+}
+# Plain questions, worded the way a person would, and a section that must be in the top five.
+ASK = [
+    ("Drona asks Ekalavya for his thumb", ("Mahabharata", 1, 134)), ("Krishna offers Karna the kingdom as Kunti's son", ("Mahabharata", 5, 140)),
+    ("Draupadi asks whether Yudhishthira lost himself first", ("Mahabharata", 2, 66)), ("Ashwatthama elephant slain Yudhishthira lies to Drona", ("Mahabharata", 7, 191)),
+    ("Karna's chariot wheel stuck in the earth", ("Mahabharata", 8, 90)), ("Yaksha questions Yudhishthira at the lake about Nakula", ("Mahabharata", 3, 311)),
+    ("Yudhishthira refuses heaven without his dog", ("Mahabharata", 17, 3)), ("Vali accuses Rama of shooting him in secret", ("Ramayana", 4, 17)),
+    ("Kaikeyi tells Rama of fourteen years exile and Bharata's throne", ("Ramayana", 2, 18)), ("Vibhishana seeks refuge with Rama", ("Ramayana", 6, 17)),
+]
+
+
+class Terms(unittest.TestCase):
+    def test_spellings_and_stop_words(self):
+        self.assertEqual(terms("Why did Vali's brother"), [["vali", "bali"], ["brother"]])
+        self.assertIn(["bharata", "bharat"], terms("Bharata"))
+        self.assertEqual(terms("Bharata", "Mahabharata"), [["bharata"]])
+        self.assertEqual(terms("why did he"), [])
+
+
+@unittest.skipUnless(DB.exists(), "needs data/passages.db")
+class Search(unittest.TestCase):
+    def setUp(self):
+        self.con, self.topics = connect(), load_topics()
+
+    def tearDown(self):
+        self.con.close()
+
+    def test_each_episode_has_its_key_passages(self):
+        self.assertEqual(set(KEY), set(self.topics))
+        for tid, need in KEY.items():
+            with self.subTest(tid):
+                self.assertLessEqual(set(need), {r["id"] for r in topic_passages(self.con, self.topics[tid])})
+
+    def test_plain_questions_find_the_section(self):
+        # Keyword search misses two of these (Krishna's offer, Kaikeyi's demand). Do not let it get worse.
+        found = [want in [(k[0], k[1], k[3]) for _, k in top_sections(self.con, q)] for q, want in ASK]
+        self.assertGreaterEqual(sum(found), 8, [q for (q, _), ok in zip(ASK, found) if not ok])
+
+    def test_filters_and_odd_input(self):
+        self.assertTrue(all(r["work"] == "Ramayana" for r in search(self.con, "Indra", "Ramayana")))
+        self.assertEqual(search(self.con, 'the "of" -- *'), [])
+        search(self.con, 'dog" OR (NEAR')  # must not break the query syntax
+
+
+if __name__ == "__main__":
+    unittest.main()

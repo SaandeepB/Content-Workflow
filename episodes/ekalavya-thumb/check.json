@@ -1,0 +1,244 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "A prince cheerfully cuts off his own thumb, because a teacher asks for it.",
+      "passage_ids": [
+        "MB-01-134-008b",
+        "MB-01-134-009"
+      ],
+      "claims": [
+        {
+          "claim": "A prince cuts off his thumb",
+          "evidence": "cut off without ado his thumb",
+          "verdict": "supported",
+          "reason": "The passage states that Ekalavya cut off his thumb."
+        },
+        {
+          "claim": "The prince acts cheerfully",
+          "evidence": "with a cheerful face and an unafflicted heart",
+          "verdict": "supported",
+          "reason": "The passage describes Ekalavya acting with a cheerful face and an unafflicted heart."
+        },
+        {
+          "claim": "A teacher asks for the thumb",
+          "evidence": "who had asked of him his thumb as tuition-fee",
+          "verdict": "supported",
+          "reason": "The passage states that Drona had asked of him his thumb as tuition-fee."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Drona trains the Kuru princes. He tells his favorite, Arjuna, that no archer in the world will be his equal.",
+      "passage_ids": [
+        "MB-01-134-001",
+        "MB-01-134-003a",
+        "MB-01-134-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Drona trains the Kuru princes.",
+          "evidence": "Then Drona endued with great prowess taught the sons of Pandu (the use of) many weapons both celestial and human.",
+          "verdict": "supported",
+          "reason": "The passage states that Drona taught the sons of Pandu many weapons."
+        },
+        {
+          "claim": "Drona tells his favorite Arjuna that no archer in the world will be his equal.",
+          "evidence": "there shall not be an archer equal to thee in this world.",
+          "verdict": "supported",
+          "reason": "The passage records Drona speaking to Arjuna and promising that no archer equal to him will exist in this world."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Then Ekalavya comes to learn. He is the Nishada king's son. Drona turns him away: he is a Nishada who might one day outshine the high-born students.",
+      "passage_ids": [
+        "MB-01-134-004a"
+      ],
+      "claims": [
+        {
+          "claim": "Ekalavya comes to learn",
+          "evidence": "desirous of learning the science of arms, flocked to Drona by thousands. Amongst those that came there, O monarch, was a prince named Ekalavya",
+          "verdict": "supported",
+          "reason": "The passage states that Ekalavya came there amongst those that flocked to Drona to learn the science of arms."
+        },
+        {
+          "claim": "Ekalavya is the son of the Nishada king",
+          "evidence": "who was the son of Hiranyadhanus, king of the Nishadas",
+          "verdict": "supported",
+          "reason": "The passage explicitly identifies Ekalavya as the son of Hiranyadhanus, king of the Nishadas."
+        },
+        {
+          "claim": "Drona turns Ekalavya away",
+          "evidence": "accepted not the prince as his pupil in archery",
+          "verdict": "supported",
+          "reason": "The passage says Drona did not accept the prince as his pupil in archery, which constitutes turning him away."
+        },
+        {
+          "claim": "Drona turns him away because he is a Nishada who might outshine the high-born students",
+          "evidence": "seeing that he was a Nishada who might (in time) excel all his high-born pupils",
+          "verdict": "supported",
+          "reason": "The passage gives the reason for Drona's refusal: Ekalavya was a Nishada who might excel all his high-born pupils."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "So Ekalavya shapes a Drona out of clay in the forest, and trains before it until shooting comes easily.",
+      "passage_ids": [
+        "MB-01-134-004b"
+      ],
+      "claims": [
+        {
+          "claim": "Ekalavya shapes a Drona out of clay",
+          "evidence": "there he made a clay-image of Drona",
+          "verdict": "supported",
+          "reason": "The passage states the Nishada prince made a clay-image of Drona."
+        },
+        {
+          "claim": "The shaping happens in the forest",
+          "evidence": "wended his way into the forest",
+          "verdict": "supported",
+          "reason": "The passage places the action in the forest."
+        },
+        {
+          "claim": "Ekalavya trains before the clay Drona",
+          "evidence": "practised weapons before it with the most rigid regularity",
+          "verdict": "supported",
+          "reason": "The passage says he practised weapons before it."
+        },
+        {
+          "claim": "Shooting comes easily to him",
+          "evidence": "all the three processes of fixing arrows on the bowstring, aiming, and letting off became very easy for him",
+          "verdict": "supported",
+          "reason": "The passage says the three processes of shooting became very easy for him."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "One day a dog barks at him. He puts seven arrows in its mouth before it can close it. The princes are amazed.",
+      "passage_ids": [
+        "MB-01-134-005",
+        "MB-01-134-006"
+      ],
+      "claims": [
+        {
+          "claim": "One day a dog barks at Ekalavya",
+          "evidence": "the dog began to bark aloud",
+          "verdict": "supported",
+          "reason": "The passage states the dog came upon the Nishada prince and began to bark aloud."
+        },
+        {
+          "claim": "Ekalavya puts seven arrows in the dog's mouth before it can close it",
+          "evidence": "sent seven arrows into its mouth (before it could shut it)",
+          "verdict": "supported",
+          "reason": "The passage explicitly records the Nishada prince sent seven arrows into the dog's mouth before it could shut it."
+        },
+        {
+          "claim": "The princes are amazed",
+          "evidence": "Those heroes, who beheld that sight, were filled with wonder",
+          "verdict": "supported",
+          "reason": "The passage says the heroes who witnessed the event were filled with wonder, referring to the Kuru and Pandava princes."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Arjuna goes to Drona alone. You said no student would be my equal. Why is this one better?",
+      "passage_ids": [
+        "MB-01-134-007"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna goes to Drona alone.",
+          "evidence": "Arjuna, in particular, thinking all the while, O king, Ekalavya, saw Drona in private",
+          "verdict": "supported",
+          "reason": "The passage states that Arjuna saw Drona in private, which means he went to him alone."
+        },
+        {
+          "claim": "Drona had told Arjuna that no pupil of his should be equal to him.",
+          "evidence": "no pupil of thine should be equal to me",
+          "verdict": "supported",
+          "reason": "The quoted words in the passage record Drona telling Arjuna that no pupil of his should be equal to him."
+        },
+        {
+          "claim": "Arjuna asks why the son of the Nishada king is superior to him.",
+          "evidence": "Why then is there a pupil of thine, the mighty son of the Nishada king, superior to me?",
+          "verdict": "supported",
+          "reason": "The passage records Arjuna asking why the son of the Nishada king is superior to him."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Drona finds Ekalavya. If you are really my student, pay my fee. Ekalavya offers anything. Drona names his right thumb.",
+      "passage_ids": [
+        "MB-01-134-008a",
+        "MB-01-134-008b"
+      ],
+      "claims": [
+        {
+          "claim": "Drona goes to the Nishada prince and beholds Ekalavya.",
+          "evidence": "took Arjuna with him and went unto the Nishada prince. And he beheld Ekalavya",
+          "verdict": "supported",
+          "reason": "The passage states Drona took Arjuna and went unto the Nishada prince and beheld Ekalavya."
+        },
+        {
+          "claim": "Drona tells Ekalavya to give his fees if he is really his pupil.",
+          "evidence": "If, O hero, thou art really my pupil, give me then my fees.",
+          "verdict": "supported",
+          "reason": "The passage records Drona addressing Ekalavya with these words."
+        },
+        {
+          "claim": "Ekalavya says he will give anything commanded.",
+          "evidence": "what shall I give? Command me;",
+          "verdict": "supported",
+          "reason": "The passage shows Ekalavya offering to give whatever is commanded."
+        },
+        {
+          "claim": "Drona names the thumb of Ekalavya's right hand as the fee.",
+          "evidence": "I should like then to have the thumb of thy right hand.",
+          "verdict": "supported",
+          "reason": "The passage records Drona asking for the thumb of Ekalavya's right hand."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Ekalavya cuts it off at once. When he shoots again, his old speed is gone. So is Arjuna's jealousy.",
+      "passage_ids": [
+        "MB-01-134-009"
+      ],
+      "claims": [
+        {
+          "claim": "Ekalavya cuts off his thumb without delay.",
+          "evidence": "cut off without ado his thumb",
+          "verdict": "supported",
+          "reason": "The passage states Ekalavya cut off his thumb without ado."
+        },
+        {
+          "claim": "Ekalavya shoots again with the help of his remaining fingers.",
+          "evidence": "when the Nishada prince began once more to shoot with the help of his remaining fingers",
+          "verdict": "supported",
+          "reason": "The passage says the Nishada prince began once more to shoot with his remaining fingers."
+        },
+        {
+          "claim": "Ekalavya has lost his former lightness of hand.",
+          "evidence": "he had lost his former lightness of hand",
+          "verdict": "supported",
+          "reason": "The passage says he had lost his former lightness of hand."
+        },
+        {
+          "claim": "Arjuna becomes happy as the fever of jealousy leaves him.",
+          "evidence": "Arjuna became happy, the fever (of jealousy) having left him",
+          "verdict": "supported",
+          "reason": "The passage says Arjuna became happy and the fever of jealousy left him."
+        }
+      ]
+    }
+  ]
+}

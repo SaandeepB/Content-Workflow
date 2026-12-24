@@ -1,0 +1,15 @@
+date,step,what,inr_before_gst,basis
+2026-12-24,prototype,Retired prototype: logged script and check calls,18.58,computed from API token counts
+2026-12-24,prototype,Retired prototype: failed and debug runs that were not logged,10.00,rough estimate; confirm on the Sarvam dashboard
+2026-12-24,script+check,ekalavya-thumb (1 calls),0.24,computed from API token counts
+2026-12-24,script+check,ekalavya-thumb (19 calls),3.11,computed from API token counts
+2026-12-24,script+check,ekalavya-thumb (12 calls),1.56,computed from API token counts
+2026-12-24,script+check,ekalavya-thumb (16 calls),2.20,computed from API token counts
+2026-12-24,script+check,ekalavya-thumb (20 calls),1.91,computed from API token counts
+2026-12-24,check,ekalavya-thumb (8 calls),1.43,computed from API token counts
+2026-12-24,check,ekalavya-thumb (2 calls),0.28,computed from API token counts
+2026-12-24,voice,ekalavya-thumb samples (9 calls),1.49,computed from API usage
+2026-12-24,voice,ekalavya-thumb (9 calls),1.75,computed from API usage
+2026-12-24,check,karna-refuses-krishna (10 calls),2.33,computed from API usage
+2026-12-24,check,karna-refuses-krishna (3 calls),0.73,computed from API usage
+2026-12-24,voice,karna-refuses-krishna (9 calls),1.90,computed from API usage

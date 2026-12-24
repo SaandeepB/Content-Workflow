@@ -1,0 +1,284 @@
+{
+  "flags": [
+    {
+      "line": "hook",
+      "problem": "missing: He thinks the war is already lost.. The passages state the kingdom is already won by Yudhishthira but do not attribute this thought to Karna."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Karna is offered the whole earth. He thinks the war is already lost. He still says no.",
+      "passage_ids": [
+        "MB-05-140-003c",
+        "MB-05-141-001b",
+        "MB-05-141-001c",
+        "MB-05-141-001e",
+        "MB-05-141-001h"
+      ],
+      "claims": [
+        {
+          "claim": "Karna is offered the whole earth.",
+          "evidence": "install thee as the lord of the whole earth",
+          "verdict": "supported",
+          "reason": "The passage records Krishna offering to install Karna as lord of the whole earth."
+        },
+        {
+          "claim": "He thinks the war is already lost.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages state the kingdom is already won by Yudhishthira but do not attribute this thought to Karna."
+        },
+        {
+          "claim": "He still says no.",
+          "evidence": "I cannot venture to destroy those bonds even for the sake of the whole earth or heaps of gold",
+          "verdict": "supported",
+          "reason": "Karna explicitly refuses to break his bonds for the whole earth, declining the offer."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "War is coming. Krishna takes Karna out in his chariot. You are Kunti's son, he says, born before Yudhishthira. The Pandavas are your brothers.",
+      "passage_ids": [
+        "MB-05-140-001",
+        "MB-05-140-003a",
+        "MB-05-140-003b",
+        "MB-05-141-001c"
+      ],
+      "claims": [
+        {
+          "claim": "War is coming.",
+          "evidence": "in the battle (that will ensue)",
+          "verdict": "supported",
+          "reason": "The passage states a battle will ensue, which means war is coming."
+        },
+        {
+          "claim": "Krishna takes Karna out in his chariot.",
+          "evidence": "the slayer of Madhu took Karna upon his car and went out (of our city)",
+          "verdict": "supported",
+          "reason": "The passage describes Krishna taking Karna upon his car and going out."
+        },
+        {
+          "claim": "Krishna tells Karna that he is Kunti's son.",
+          "evidence": "let the Pandavas know thee as a son of Kunti",
+          "verdict": "supported",
+          "reason": "The passage has Krishna saying to let the Pandavas know Karna as a son of Kunti."
+        },
+        {
+          "claim": "Krishna tells Karna that he is born before Yudhishthira.",
+          "evidence": "as a son of Kunti born before Yudhishthira",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Karna is born before Yudhishthira."
+        },
+        {
+          "claim": "The Pandavas are Karna's brothers.",
+          "evidence": "The brothers, the five Pandavas, the son of Draupadi, and the invincible son of Subhadra, will all embrace thy feet.",
+          "verdict": "supported",
+          "reason": "The passage refers to the five Pandavas as brothers who will embrace Karna's feet."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Come with me today. Yudhishthira will be your heir. Arjuna will drive your chariot. You will rule the whole earth.",
+      "passage_ids": [
+        "MB-05-140-003b",
+        "MB-05-140-003c"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna invites Karna to proceed with him that day",
+          "evidence": "Proceeding this very day with me hence, O sire,",
+          "verdict": "supported",
+          "reason": "The source contains Krishna's invitation to proceed with him that day."
+        },
+        {
+          "claim": "Yudhishthira will be Karna's heir presumptive",
+          "evidence": "Let Dharma's son Yudhishthira, of righteous soul and rigid vows, be thy heir presumptive, ruling the kingdom under thee.",
+          "verdict": "supported",
+          "reason": "The source states Yudhishthira will be the heir presumptive."
+        },
+        {
+          "claim": "Arjuna will drive Karna's chariot",
+          "evidence": "Indeed, Arjuna then will drive thy car furnished with a hundred tinkling bells,",
+          "verdict": "supported",
+          "reason": "The source says Arjuna will drive the car."
+        },
+        {
+          "claim": "Karna will be installed as lord of the whole earth",
+          "evidence": "install thee as the lord of the whole earth",
+          "verdict": "supported",
+          "reason": "The source says he will be installed as lord of the whole earth."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Karna already knows. But Kunti abandoned him at birth. Adhiratha and Radha raised him with love. He will not break those bonds for the whole earth.",
+      "passage_ids": [
+        "MB-05-141-001a",
+        "MB-05-141-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Karna already knows what Krishna said",
+          "evidence": "I know all that thou hast said unto me.",
+          "verdict": "supported",
+          "reason": "The passage records Karna stating he knows what Krishna said."
+        },
+        {
+          "claim": "Kunti abandoned him at birth",
+          "evidence": "she abandoned me as soon as I was born.",
+          "verdict": "supported",
+          "reason": "The passage states Kunti abandoned him as soon as he was born."
+        },
+        {
+          "claim": "Adhiratha took him to his home",
+          "evidence": "The Suta, Adhiratha, as soon as he beheld me, took me to his home",
+          "verdict": "supported",
+          "reason": "The passage says Adhiratha took him to his home as soon as he beheld him."
+        },
+        {
+          "claim": "Radha raised him with love and affection",
+          "evidence": "from her affection for me, Radha's breasts were filled with milk that very day, and she, O Madhava, cleansed my urine and evacuations.",
+          "verdict": "supported",
+          "reason": "The passage describes Radha acting with affection and caring for him."
+        },
+        {
+          "claim": "He will not break those bonds for the whole earth",
+          "evidence": "I cannot venture to destroy those bonds even for the sake of the whole earth or heaps of gold.",
+          "verdict": "supported",
+          "reason": "The passage states he cannot destroy those bonds even for the whole earth."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "And Duryodhana is counting on him to fight Arjuna. Karna will not betray him.",
+      "passage_ids": [
+        "MB-05-141-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana is counting on him",
+          "evidence": "Duryodhana hath, O thou of Vrishni's race, made this preparations for an armed encounter",
+          "verdict": "supported",
+          "reason": "The passage states that Duryodhana made preparations for an armed encounter after obtaining Karna, which directly supports that he is counting on him."
+        },
+        {
+          "claim": "Karna is to fight Arjuna",
+          "evidence": "I, O Krishna, have been chosen as the great antagonist of Arjuna to advance against him in a single combat",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Karna has been chosen as the great antagonist of Arjuna to advance against him in a single combat."
+        },
+        {
+          "claim": "Karna will not betray him",
+          "evidence": "I cannot venture, O Janardana, to behave falsely towards the intelligent son of Dhritarashtra",
+          "verdict": "supported",
+          "reason": "The passage says Karna cannot behave falsely towards the intelligent son of Dhritarashtra, meaning he will not betray him."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Keep this secret, he says. If Yudhishthira learns the truth, he will refuse the throne. And if the empire comes to me, I will give it to Duryodhana.",
+      "passage_ids": [
+        "MB-05-141-001d"
+      ],
+      "claims": [
+        {
+          "claim": "Karna tells Krishna to keep their discourse secret",
+          "evidence": "Thou must, however, conceal this our discourse for the present, O slayer of Madhu.",
+          "verdict": "supported",
+          "reason": "The passage records Karna instructing Krishna to conceal the discourse."
+        },
+        {
+          "claim": "Yudhishthira will refuse the throne if he learns the truth about Karna being Kunti's firstborn son",
+          "evidence": "If king Yudhishthira, of virtuous soul and well-controlled senses, cometh to know me as the firstborn son of Kunti, he will never accept the kingdom.",
+          "verdict": "supported",
+          "reason": "The passage states Yudhishthira will never accept the kingdom upon learning the truth."
+        },
+        {
+          "claim": "If the empire comes to Karna, he will give it to Duryodhana",
+          "evidence": "this mighty and swelling empire becometh mine. I shall, O repressor of foes, certainly make it over to Duryodhana only.",
+          "verdict": "supported",
+          "reason": "The passage states Karna will make the empire over to Duryodhana if it becomes his."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Yet Karna calls Yudhishthira fit to rule. He regrets his harsh words to the Pandavas. He even foresees Arjuna killing him.",
+      "passage_ids": [
+        "MB-05-141-001d",
+        "MB-05-141-001h"
+      ],
+      "claims": [
+        {
+          "claim": "Karna calls Yudhishthira fit to rule.",
+          "evidence": "is fit, O Madhava, to rule over the whole earth.",
+          "verdict": "supported",
+          "reason": "The passage records Karna stating that Yudhishthira is fit to rule over the whole earth."
+        },
+        {
+          "claim": "Karna said harsh words to the Pandavas.",
+          "evidence": "For those harsh words, O Krishna, that I said before unto the sons of Pandu",
+          "verdict": "supported",
+          "reason": "The passage explicitly mentions harsh words spoken to the sons of Pandu."
+        },
+        {
+          "claim": "Karna regrets those harsh words.",
+          "evidence": "I am consumed with repentance.",
+          "verdict": "supported",
+          "reason": "The passage states Karna is consumed with repentance for his past conduct."
+        },
+        {
+          "claim": "Karna foresees Arjuna killing him.",
+          "evidence": "thou wilt behold me slain by Arjuna",
+          "verdict": "supported",
+          "reason": "The passage has Karna foretelling that he will be slain by Arjuna."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Still, he asks Krishna for one thing. Bring Arjuna to me for battle.",
+      "passage_ids": [
+        "MB-05-141-002"
+      ],
+      "claims": [
+        {
+          "claim": "The speaker wants Kesava to bring Kunti's son (Arjuna) before him for battle.",
+          "evidence": "O Kesava, bring Kunti's son (Arjuna) before me for battle",
+          "verdict": "supported",
+          "reason": "The passage records a direct request to Kesava to bring Kunti's son (Arjuna) before the speaker for battle."
+        },
+        {
+          "claim": "The person to be brought is Arjuna, identified as Kunti's son.",
+          "evidence": "Kunti's son (Arjuna) before me",
+          "verdict": "supported",
+          "reason": "The passage names the person as Kunti's son (Arjuna)."
+        },
+        {
+          "claim": "The one who brings is Krishna, called Kesava.",
+          "evidence": "O Kesava, bring Kunti's son",
+          "verdict": "supported",
+          "reason": "The passage addresses Kesava, an epithet for Krishna."
+        },
+        {
+          "claim": "The number of things asked is one.",
+          "evidence": "O Kesava, bring Kunti's son (Arjuna) before me for battle",
+          "verdict": "supported",
+          "reason": "The passage contains a single imperative request, implying one thing is asked."
+        },
+        {
+          "claim": "The context of the request is battle.",
+          "evidence": "before me for battle",
+          "verdict": "supported",
+          "reason": "The passage includes the phrase 'for battle'."
+        }
+      ]
+    }
+  ]
+}

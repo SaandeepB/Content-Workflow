@@ -1,0 +1,62 @@
+# SlokaSteps Daily: content engine
+
+Follow these rules in every session. Work one step at a time. Show me each result and wait for my OK.
+
+## Goal
+Short videos (45-75 s, 9:16) that retell Mahabharata and Ramayana dilemmas in English, for TikTok, Instagram Reels and YouTube Shorts. The aim is audience growth. No app links, waitlists or funnels yet. Long videos come later.
+
+## Hard rules
+1. Work only in this repo. Never modify the SlokaSteps app repo.
+2. Story sources: only Ganguli's Mahabharata and Griffith's Ramayana.
+3. Write only from passages retrieved from those files. Every factual line carries a passage ID. A line without one is cut.
+4. Retell in plain modern English. Do not copy long passages.
+5. Never generate or correct Sanskrit. Use a verse only if I give you the text and its reference. Never send Sanskrit to text-to-speech.
+6. Name the epic on screen: "Vyasa's Mahabharata" or "Valmiki's Ramayana".
+7. I approve twice: the script, then the final video. Nothing publishes by itself.
+8. Read SARVAM_API_KEY from .env. Keep .env in .gitignore. Never print or commit the key.
+9. Show me the estimated cost before your first Sarvam run. Stop if a run would pass Rs 10. Log the spend.
+
+## Tools
+- Python for ingest, search and scripts. SQLite FTS5 for search.
+- Script: Claude writes it (changed by SB on 2026-12-24; Sarvam ran long and dropped key points). Check: Sarvam 105B.
+- Voice: Sarvam Bulbul V4 Flash.
+- Video: Remotion. Audio mix: ffmpeg, -14 LUFS.
+- Read the current Sarvam and Remotion docs before coding against them.
+
+## Source files (ask before downloading)
+- Mahabharata (text zip, 3.4 MB): https://sacred-texts.com/hin/maha/mahatxt.zip
+- Ramayana (plain text, 2.3 MB): https://www.gutenberg.org/ebooks/24869.txt.utf-8
+- Uttara Kanda is not covered as a book. Do not script stories from it.
+
+## Steps (in order)
+1. Ingest: split both texts into passages with IDs like MB-05-141-003 (book, section, paragraph) and RM-04-016-002 (book, canto, stanza). Keep the source URL for each. Then confirm that each of the 10 references below lands on the right story.
+2. Search: given a topic, return the matching passages.
+3. Script: Claude writes from those passages only, as JSON: hook, beats [text, passage_ids], closing_question, telling. 110-180 words.
+4. Check: Sarvam sees only the script and the cited passages, one call per line, and flags any claim a passage does not support.
+5. Review: one Markdown file per episode with each line beside its passage. I set the status to approved.
+6. Voice: approved scripts only.
+7. Render: 1080x1920, captions on screen, deep navy and gold painterly look. Placeholder art until I supply images. Show a sloka card only if I gave a verse. Add a low tanpura bed only if I supply a licensed file.
+8. I approve the video and upload it by hand. n8n and auto-publishing come later.
+
+## topics.json (one entry per episode)
+    {"id": "", "pillar": "grey_dharma", "title": "", "question": "",
+     "source_refs": [{"work": "", "book": 0, "section": 0, "url": ""}],
+     "canon_notes": "", "sloka": null, "cta_keyword": null, "status": "backlog"}
+Status order: backlog, script_review, approved, rendered, published.
+
+## First 10 episodes (title | closing question | passage)
+1. Ekalavya's thumb | Was Drona's fee ever fair? | Adi Parva 134, https://sacred-texts.com/hin/m01/m01135.htm
+2. Karna turns down Krishna | Is loyalty a virtue when your side is wrong? | Udyoga Parva 141, https://sacred-texts.com/hin/m05/m05141.htm
+3. Draupadi's question | Can a man who lost himself stake anyone else? | Sabha Parva 66, https://sacred-texts.com/book/the-mahabharata-book-2-sabha-parva/section-lxvi
+4. "Ashwatthama is dead" | Is a half-truth a lie? | Drona Parva 191, https://sacred-texts.com/hin/m07/m07187.htm
+5. Karna's stuck wheel | Do the rules protect someone who broke them? | Karna Parva 90-91, https://sacred-texts.com/hin/m08/m08090.htm
+6. The Yaksha at the lake | Can patience do what strength could not? | Vana Parva 310-311, https://sacred-texts.com/hin/m03/m03310.htm
+7. Yudhishthira and the dog | Would you refuse heaven for a dog? | Mahaprasthanika Parva 3, https://sacred-texts.com/hin/m17/m17003.htm
+8. Rama shoots Vali from hiding | Is an arrow from cover ever dharma? | Ramayana IV.16-18, https://www.sacred-texts.com/hin/rama/ry290.htm
+9. Rama accepts exile | Is obeying an unfair order a virtue? | Ramayana II.18-19, https://sacred-texts.com/hin/rama/ry096.htm
+10. Vibhishana leaves Ravana | Traitor, or the only honest brother? | Ramayana VI.17, index at https://www.sacred-texts.com/hin/rama/
+
+## Done means
+- Episode 1 goes from topics.json to an MP4. Build and test with it before touching the other nine.
+- Every line in its script opens to a real passage.
+- No key and no model-written Sanskrit anywhere in the repo.

@@ -1,0 +1,27 @@
+// The painted sheet every drawn scene sits on. Each episode has its own file in scenes/.
+import { ekalavyaThumb } from "./scenes/ekalavya-thumb";
+import { karnaRefusesKrishna } from "./scenes/karna-refuses-krishna";
+import type { P } from "./scenes/parts";
+
+const art: Record<string, ((p: P) => React.ReactNode)[]> = {
+  "ekalavya-thumb": ekalavyaThumb,
+  "karna-refuses-krishna": karnaRefusesKrishna,
+};
+
+export const Placeholder: React.FC<P & { id: string }> = ({ id, ...p }) => (
+  <svg viewBox="0 0 1080 1920" width="100%" height="100%">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0a1338" /><stop offset=".35" stopColor="#1b2f6b" /><stop offset=".58" stopColor="#24386f" /><stop offset="1" stopColor="#060b1f" /></linearGradient>
+      <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#101c47" /><stop offset=".3" stopColor="#070d24" /></linearGradient>
+      <linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f3d58c" stopOpacity=".85" /><stop offset="1" stopColor="#b98a3c" stopOpacity=".35" /></linearGradient>
+      <radialGradient id="moon"><stop offset="0" stopColor="#fbe9b7" /><stop offset=".7" stopColor="#e3bd6d" /><stop offset="1" stopColor="#b98a3c" /></radialGradient>
+      <radialGradient id="halo"><stop offset="0" stopColor="#e3bd6d" stopOpacity=".55" /><stop offset="1" stopColor="#e3bd6d" stopOpacity="0" /></radialGradient>
+      <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+      <filter id="brush" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves={3} seed={p.index} /><feDisplacementMap in="SourceGraphic" scale={13} xChannelSelector="R" yChannelSelector="G" /></filter>
+      <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9 .35" numOctaves={2} seed={3} /><feColorMatrix values="0 0 0 0 .95  0 0 0 0 .85  0 0 0 0 .6  .55 0 0 0 -.2" /></filter>
+    </defs>
+    <rect width={1080} height={1920} fill="url(#sky)" />
+    <g filter="url(#brush)"><g transform="translate(0 150)">{art[id]?.[p.index]?.(p)}</g></g>
+    <rect width={1080} height={1920} filter="url(#grain)" opacity={0.3} />
+  </svg>
+);

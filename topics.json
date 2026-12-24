@@ -1,0 +1,224 @@
+[
+  {
+    "id": "ekalavya-thumb",
+    "pillar": "grey_dharma",
+    "title": "Ekalavya's thumb",
+    "question": "Was Drona's fee ever fair?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 134,
+        "url": "https://sacred-texts.com/hin/m01/m01135.htm"
+      }
+    ],
+    "canon_notes": "Must include, in this order: Drona promises Arjuna that no archer will equal him (MB-01-134-003b). Ekalavya, son of the Nishada king, comes to learn; Drona refuses because he is a Nishada who might excel the high-born pupils (004a). He trains alone before a clay image of Drona (004b). The princes see his skill when he puts seven arrows in a dog's mouth to show his speed (006). Arjuna reminds Drona of the promise (007). Drona asks for the right thumb as his fee (008a, 008b). Ekalavya cuts it off with a cheerful face, loses his former speed, and Arjuna's jealousy leaves him (009). Stop there. Leave out the water vessels, the cook and the bird test.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "rendered"
+  },
+  {
+    "id": "karna-refuses-krishna",
+    "pillar": "grey_dharma",
+    "title": "Karna turns down Krishna",
+    "question": "Is loyalty a virtue when your side is wrong?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 140,
+        "url": "https://sacred-texts.com/hin/m05/m05140.htm"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 141,
+        "url": "https://sacred-texts.com/hin/m05/m05141.htm"
+      }
+    ],
+    "canon_notes": "Must include, in this order: Krishna takes Karna out in his chariot (MB-05-140-001), tells him he is Kunti's son born before Yudhishthira (140-003a, 003b) and offers him the whole earth, with Yudhishthira as heir and Arjuna as driver (140-003c). Karna already knows; Kunti abandoned him, Adhiratha and Radha raised him (141-001a, 001b). He will not betray Duryodhana (141-001c). He asks for secrecy, because Yudhishthira would refuse the kingdom and he himself would give it to Duryodhana (141-001d). He calls Yudhishthira fit to rule (001d), repents his harsh words and foresees his death by Arjuna (001h). He asks for Arjuna to be brought to battle (141-002). Leave out the offer of Draupadi (140-003b), the long sacrifice metaphor, and Karna's birth from Surya.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "rendered"
+  },
+  {
+    "id": "draupadis-question",
+    "pillar": "grey_dharma",
+    "title": "Draupadi's question",
+    "question": "Can a man who lost himself stake anyone else?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 2,
+        "section": 66,
+        "url": "https://sacred-texts.com/book/the-mahabharata-book-2-sabha-parva/section-lxvi"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
+    "id": "ashwatthama-is-dead",
+    "pillar": "grey_dharma",
+    "title": "\"Ashwatthama is dead\"",
+    "question": "Is a half-truth a lie?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 191,
+        "url": "https://sacred-texts.com/hin/m07/m07187.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
+    "id": "karnas-wheel",
+    "pillar": "grey_dharma",
+    "title": "Karna's stuck wheel",
+    "question": "Do the rules protect someone who broke them?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 8,
+        "section": 90,
+        "url": "https://sacred-texts.com/hin/m08/m08090.htm"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 8,
+        "section": 91,
+        "url": "https://sacred-texts.com/hin/m08/m08090.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
+    "id": "yaksha-at-the-lake",
+    "pillar": "grey_dharma",
+    "title": "The Yaksha at the lake",
+    "question": "Can patience do what strength could not?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 310,
+        "url": "https://sacred-texts.com/hin/m03/m03310.htm"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 311,
+        "url": "https://sacred-texts.com/hin/m03/m03310.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
+    "id": "yudhishthira-dog",
+    "pillar": "grey_dharma",
+    "title": "Yudhishthira and the dog",
+    "question": "Would you refuse heaven for a dog?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 17,
+        "section": 3,
+        "url": "https://sacred-texts.com/hin/m17/m17003.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
+    "id": "rama-shoots-vali",
+    "pillar": "grey_dharma",
+    "title": "Rama shoots Vali from hiding",
+    "question": "Is an arrow from cover ever dharma?",
+    "source_refs": [
+      {
+        "work": "Ramayana",
+        "book": 4,
+        "section": 16,
+        "url": "https://www.sacred-texts.com/hin/rama/ry290.htm"
+      },
+      {
+        "work": "Ramayana",
+        "book": 4,
+        "section": 17,
+        "url": "https://www.sacred-texts.com/hin/rama/ry290.htm"
+      },
+      {
+        "work": "Ramayana",
+        "book": 4,
+        "section": 18,
+        "url": "https://www.sacred-texts.com/hin/rama/ry290.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
+    "id": "rama-accepts-exile",
+    "pillar": "grey_dharma",
+    "title": "Rama accepts exile",
+    "question": "Is obeying an unfair order a virtue?",
+    "source_refs": [
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 18,
+        "url": "https://sacred-texts.com/hin/rama/ry096.htm"
+      },
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 19,
+        "url": "https://sacred-texts.com/hin/rama/ry096.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
+    "id": "vibhishana-leaves",
+    "pillar": "grey_dharma",
+    "title": "Vibhishana leaves Ravana",
+    "question": "Traitor, or the only honest brother?",
+    "source_refs": [
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 16,
+        "url": "https://www.sacred-texts.com/hin/rama/"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 17,
+        "url": "https://www.sacred-texts.com/hin/rama/"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  }
+]

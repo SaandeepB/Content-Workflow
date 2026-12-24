@@ -1,0 +1,180 @@
+"""Step 7. Render an approved, recorded episode to a 1080x1920 MP4.
+
+    python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary            full video
+    python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary --stills   one picture per scene
+
+Images: put 0-hook.jpg, 1-beat.jpg ... 8-question.jpg (or .png, .webp) in episodes/<id>/images/.
+A scene without an image uses the placeholder art. The final audio is set to -14 LUFS.
+"""
+import argparse
+import array
+import json
+import re
+import shutil
+import subprocess
+import wave
+from itertools import combinations
+
+from .ingest import ROOT
+from .search import load_topics
+
+VIDEO = ROOT / "video"
+TAIL = 2.0  # seconds the closing question stays up after the voice ends
+MAX_CAPTION = 34  # characters
+
+
+def pauses(path):
+    """Silences inside a clip as (length, start, end) in seconds."""
+    with wave.open(str(path)) as w:
+        rate, data = w.getframerate(), array.array("h", w.readframes(w.getnframes()))
+    step = rate // 100
+    quiet = [max(map(abs, data[i:i + step])) < 500 for i in range(0, len(data) - step, step)]
+    out, start = [], None
+    for i, q in enumerate(quiet + [False]):
+        if q and start is None:
+            start = i
+        elif not q and start is not None:
+            if start > 0 and i < len(quiet) and i - start >= 12:
+                out.append(((i - start) / 100, start / 100, i / 100))
+            start = None
+    return out
+
+
+def split_evenly(words, n, limit):
+    """The most even way to cut words into n captions; one more caption if that is still too long."""
+    ways = [[" ".join(words[a:b]) for a, b in zip((0,) + cut, cut + (len(words),))] for cut in combinations(range(1, len(words)), n - 1)]
+    best = min(ways, key=lambda w: sum(len(x) ** 2 for x in w))
+    return best if max(map(len, best)) <= limit + 4 or n >= len(words) else split_evenly(words, n + 1, limit)
+
+
+def phrases(sentence, limit=MAX_CAPTION):
+    """Cut a sentence into short captions, at commas and colons first, then evenly between words."""
+    out = []
+    for part in re.findall(r"[^,:;]+[,:;]?", sentence):
+        part = part.strip()
+        if out and len(out[-1]) + 1 + len(part) <= limit:
+            out[-1] += " " + part
+            continue
+        out += split_evenly(part.split(), -(-len(part) // limit), limit)
+    return out
+
+
+def breaks(text):
+    """Places a speaker may pause: (where the next word starts, 1 for a sentence end or 0.5 for a comma)."""
+    return [(m.end() + 1, 1.0 if m.group()[0] in ".?!" else 0.5) for m in re.finditer(r"[.?!,:;]+(?=\s)", text)]
+
+
+def anchor(text, length, gaps):
+    """Match pauses to punctuation, in order. Returns [(characters, seconds)] fixed points for the caption clock.
+
+    Dynamic programming: a match earns the pause's length and loses for being far from where steady speech would put it.
+    """
+    marks, speech = breaks(text), length - sum(g[0] for g in gaps)
+
+    def value(m, g):
+        chars, weight = marks[m]
+        before = sum(x[0] for x in gaps[:g])  # silence already used up by this point
+        expected = before + speech * chars / len(text)
+        return weight * (0.6 + min(gaps[g][0], 0.8)) - abs(gaps[g][1] - expected)
+
+    best = {(m, g): (0, []) for m in range(len(marks) + 1) for g in range(len(gaps) + 1) if m == 0 or g == 0}
+    for m in range(1, len(marks) + 1):
+        for g in range(1, len(gaps) + 1):
+            took, path = best[m - 1, g - 1]
+            best[m, g] = max((best[m - 1, g], best[m, g - 1], (took + value(m - 1, g - 1), path + [(m - 1, g - 1)])), key=lambda x: x[0])
+    return [(marks[m][0], gaps[g][2]) for m, g in best[len(marks), len(gaps)][1]]
+
+
+def captions(text, start, end, gaps):
+    """Time captions against the real pauses; between two pauses, words are spread by length."""
+    points = [(0, 0.0)] + anchor(text, end - start, gaps) + [(len(text), end - start)]
+
+    def clock(chars):
+        for (c0, t0), (c1, t1) in zip(points, points[1:]):
+            if chars <= c1:
+                return start + t0 + (t1 - t0) * (chars - c0) / (c1 - c0)
+
+    out, pos = [], 0
+    for sentence in re.findall(r"[^.?!]+[.?!]+", text):
+        for p in phrases(sentence.strip()):
+            pos = text.index(p, pos)
+            out.append({"text": p, "start": round(clock(pos), 3)})
+            pos += len(p)
+    for c, following in zip(out, out[1:] + [{"start": round(end, 3)}]):
+        c["end"] = following["start"]
+    return out
+
+
+def image_name(i, count):
+    return "%d-%s" % (i, "hook" if i == 0 else "question" if i == count - 1 else "beat")
+
+
+def prepare(topic, script, voice, folder):
+    """Collect everything one render needs in `folder`."""
+    if folder.exists():
+        shutil.rmtree(folder)
+    folder.mkdir(parents=True)
+    shutil.copy(voice / "narration.wav", folder)
+    lines, scenes = json.loads((voice / "timings.json").read_text()), []
+    for i, l in enumerate(lines):
+        stem = image_name(i, len(lines))
+        found = [p for ext in ("jpg", "jpeg", "png", "webp") for p in [ROOT / "episodes" / topic["id"] / "images" / (stem + "." + ext)] if p.exists()]
+        if found:
+            shutil.copy(found[0], folder)
+        scenes.append({"line": l["line"], "start": l["start"], "end": l["end"], "image": found[0].name if found else None,
+                       "captions": captions(l["text"], l["start"], l["end"], pauses(voice / ("%02d.wav" % i)))})
+    last = scenes[-1]  # the closing question stays whole
+    last["captions"] = [{"text": lines[-1]["text"], "start": round(last["start"], 3), "end": round(last["end"], 3)}]
+    props = {"id": topic["id"], "telling": script["telling"], "tail": TAIL, "audio": "narration.wav", "scenes": scenes}
+    (folder / "props.json").write_text(json.dumps(props, indent=2))
+    return props
+
+
+def remotion(*args):
+    r = subprocess.run(["npx", "remotion", *map(str, args)], cwd=VIDEO, capture_output=True, text=True)
+    if r.returncode:
+        raise SystemExit("remotion %s failed:\n%s" % (args[0], (r.stdout + r.stderr)[-3000:]))
+    return r.stdout + r.stderr
+
+
+def loudness(path, target=-14):
+    out = remotion("ffmpeg", "-hide_banner", "-i", path, "-vn", "-af", "loudnorm=I=%s:TP=-1.5:LRA=11:print_format=json" % target, "-f", "null", "-")
+    return json.loads(out[out.rindex("{"):out.rindex("}") + 1])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("topic")
+    ap.add_argument("--speaker", required=True)
+    ap.add_argument("--stills", action="store_true")
+    a = ap.parse_args()
+    topic = load_topics()[a.topic]
+    if topic["status"] not in ("approved", "rendered"):
+        raise SystemExit("%s is '%s'. Only approved scripts are rendered." % (topic["id"], topic["status"]))
+    script = json.loads((ROOT / "episodes" / topic["id"] / "script.json").read_text(encoding="utf-8"))
+    folder, out = ROOT / "data" / "render" / topic["id"], ROOT / "out" / topic["id"]
+    props = prepare(topic, script, ROOT / "audio" / topic["id"] / a.speaker, folder)
+    out.mkdir(parents=True, exist_ok=True)
+    common = ["--props=%s" % (folder / "props.json"), "--public-dir=%s" % folder, "--gl=angle"]  # the Mac graphics chip: 7x faster
+    if a.stills:
+        for i, s in enumerate(props["scenes"]):
+            remotion("still", "src/index.ts", "Episode", out / ("still-%d.png" % i), "--frame=%d" % (30 * (s["start"] + 0.8 * (s["end"] - s["start"]))), "--scale=0.5", *common)
+        print("Stills in %s" % out.relative_to(ROOT))
+        return
+    raw, final = out / "raw.mp4", out / (topic["id"] + ".mp4")
+    remotion("render", "src/index.ts", "Episode", raw, "--codec=h264", "--crf=18", "--pixel-format=yuv420p", *common)
+    m = loudness(raw)
+    level = "loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true" % (
+        m["input_i"], m["input_tp"], m["input_lra"], m["input_thresh"], m["target_offset"])
+    remotion("ffmpeg", "-y", "-hide_banner", "-i", raw, "-c:v", "copy", "-af", level + ",aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final)
+    raw.unlink()
+    topics = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))
+    for t in topics:
+        if t["id"] == topic["id"]:
+            t["status"] = "rendered"
+    (ROOT / "topics.json").write_text(json.dumps(topics, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print("%s, %s LUFS" % (final.relative_to(ROOT), loudness(final)["input_i"]))
+
+
+if __name__ == "__main__":
+    main()
