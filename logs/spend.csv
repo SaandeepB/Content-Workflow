@@ -26,3 +26,11 @@ date,step,what,inr_before_gst,basis
 2026-12-24,voice,yaksha-at-the-lake (10 calls),1.91,computed from API usage
 2026-12-24,check,yaksha-at-the-lake (5 calls),1.28,computed from API usage
 2026-12-24,voice,yaksha-at-the-lake (1 calls),0.25,computed from API usage
+2026-12-24,check,ashwatthama-is-dead (9 calls),1.92,computed from API usage
+2026-12-24,voice,ashwatthama-is-dead (1 calls),0.16,computed from API usage
+2026-12-24,voice,ashwatthama-is-dead (10 calls),1.87,computed from API usage
+2026-12-24,voice,name samples (6 calls),0.50,computed from API usage
+2026-12-24,voice,draupadis-question (2 calls),0.49,computed from API usage
+2026-12-24,voice,yaksha-at-the-lake (2 calls),0.43,computed from API usage
+2026-12-24,voice,karna-refuses-krishna (4 calls),1.04,computed from API usage
+2026-12-24,voice,ashwatthama-is-dead (4 calls),0.73,computed from API usage

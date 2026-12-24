@@ -8,7 +8,7 @@ export const SHADE = "#0b1536";
 
 export type P = { index: number; frame: number; length: number };
 
-type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha";
+type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna";
 type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
@@ -32,6 +32,8 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   nakula: { robe: "#9a78e0", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD },
   madri: { robe: "#e2a9bd", torso: "#c4849c", skin: INK, hair: INK, edge: GOLD, veil: "#e2a9bd" },
   yaksha: { robe: "#a8401a", torso: "#d9772a", skin: "#d9772a", hair: INK, edge: LIGHT, crown: "#f0a03c" }, // "looking like fire or the Sun" (MB-03-311-002a)
+  ashwatthama: { robe: "#7f9c3c", torso: INK, skin: INK, hair: INK, edge: LIGHT },
+  dhrishtadyumna: { robe: "#40507e", torso: INK, skin: INK, hair: INK, edge: GOLD, crown: "#8d99bd" },
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };

@@ -26,17 +26,17 @@ export const karnaRefusesKrishna: ((p: P) => React.ReactNode)[] = [
   // The chariot leaves the city; the truth appears in the moon
   (p) => <><Sky {...p} moon={[560, 385, 225]} />
     <g transform={`translate(${interpolate(p.frame, [0, 120], [0, -620], held)} 0)`}><Gate /></g>
-    <Person x={560} y={545} h={320} who="kunti" o={ramp(p.frame, 128, 146) * (1 - ramp(p.frame, 244, 256))} />
-    {FIVE.map((w, i) => <Person key={i} x={410 + i * 75} y={515 + (i % 2) * 14} h={255} who={w} o={ramp(p.frame, 252 + i * 5, 264 + i * 5)} />)}
+    <Person x={560} y={545} h={320} who="kunti" o={ramp(p.frame, 128, 146) * (1 - ramp(p.frame, 250, 262))} />
+    {FIVE.map((w, i) => <Person key={i} x={410 + i * 75} y={515 + (i % 2) * 14} h={255} who={w} o={ramp(p.frame, 258 + i * 5, 270 + i * 5)} />)}
     <Ground y={1085} />
     <Chariot x={interpolate(p.frame, [0, 90], [180, 390], held)} y={1100} frame={p.frame}><Person x={-90} y={-108} h={385} who="karna" /><Person x={55} y={-108} h={385} who="krishna" pose="ask" /></Chariot></>,
   // Krishna's offer, built up piece by piece
-  (p) => <><Sky {...p} moon={[540, 470, 200]} /><City y={1000} lit={ramp(p.frame, 172, 205)} /><Ground y={1040} />
-    <Umbrella x={605} y={1000} h={760} o={ramp(p.frame, 172, 186)} />
+  (p) => <><Sky {...p} moon={[540, 470, 200]} /><City y={1000} lit={ramp(p.frame, 163, 196)} /><Ground y={1040} />
+    <Umbrella x={605} y={1000} h={760} o={ramp(p.frame, 163, 177)} />
     <path d="M370 1100 L395 1030 H685 L710 1100 Z" fill={SHADE} stroke={GOLD} strokeWidth={4} />
     <Person x={540} y={1032} h={560} who="karna" />
     <Person x={190} y={1115} h={560} who="krishna" pose="ask" />
-    <g opacity={ramp(p.frame, 108, 122)}><Wheel x={1000} y={1010} r={95} turn={p.frame} /><Person x={965} y={1110} h={450} who="arjuna" flip pose="ask" /></g>
+    <g opacity={ramp(p.frame, 99, 113)}><Wheel x={1000} y={1010} r={95} turn={p.frame} /><Person x={965} y={1110} h={450} who="arjuna" flip pose="ask" /></g>
     <Person x={750} y={1125} h={450} who="yudhishthira" pose="kneel" flip bend={8} o={ramp(p.frame, 46, 60)} /></>,
   // The basket on the river at night (MB-03-306), and the couple who raised him
   (p) => <><Sky {...p} moon={[540, 430, 170]} /><River frame={p.frame} />
@@ -59,13 +59,13 @@ export const karnaRefusesKrishna: ((p: P) => React.ReactNode)[] = [
   // The secret, then the crown that passes from hand to hand
   (p) => {
     const vision = ramp(p.frame, 62, 76), f = p.frame;
-    const x = interpolate(f, [136, 172, 184, 204, 240, 262], [215, 380, 380, 540, 540, 865], held), hop = Math.sin(Math.PI * ramp(f, 136, 172)) + Math.sin(Math.PI * ramp(f, 184, 204)) + Math.sin(Math.PI * ramp(f, 240, 262));
+    const x = interpolate(f, [136, 172, 184, 204, 248, 270], [215, 380, 380, 540, 540, 865], held), hop = Math.sin(Math.PI * ramp(f, 136, 172)) + Math.sin(Math.PI * ramp(f, 184, 204)) + Math.sin(Math.PI * ramp(f, 248, 270));
     return <><Sky {...p} moon={[540, 330, 135]} /><Ground y={1085} />
       <g opacity={1 - vision}><Person x={390} y={1105} h={620} who="karna" pose="ask" /><Person x={720} y={1105} h={620} who="krishna" /></g>
       <g opacity={vision}>
         <Person x={215} y={1105} h={560} who="yudhishthira" bare pose={f > 133 ? "refuse" : "stand"} flip={f > 133} />
-        <Person x={540} y={1105} h={560} who="karna" bare pose={f > 236 ? "ask" : "stand"} />
-        <Person x={865} y={1105} h={560} who="duryodhana" bare flip pose={f > 236 && f < 262 ? "ask" : "stand"} />
+        <Person x={540} y={1105} h={560} who="karna" bare pose={f > 244 ? "ask" : "stand"} />
+        <Person x={865} y={1105} h={560} who="duryodhana" bare flip pose={f > 244 && f < 270 ? "ask" : "stand"} />
         <g transform={`translate(${x} ${580 - 70 * hop}) scale(5.6)`}><g filter="url(#glow)"><Crown fill={LIGHT} /></g></g>
       </g></>;
   },
@@ -75,7 +75,7 @@ export const karnaRefusesKrishna: ((p: P) => React.ReactNode)[] = [
     return <><Sun x={600} y={interpolate(p.frame, [200, 280], [470, 640], held)} r={210} frame={p.frame} red={0.75 * doom} /><Ground y={1085} />
       <Umbrella x={775} y={1040} h={700} o={king} />
       <g opacity={king}><path d="M560 1100 L585 1040 H835 L860 1100 Z" fill={SHADE} stroke={GOLD} strokeWidth={4} /><Person x={710} y={1042} h={520} who="yudhishthira" /></g>
-      <Person x={270} y={1105} h={600} who="karna" bend={interpolate(p.frame, [106, 132, 200, 216], [0, 15, 15, 0], held)} />
+      <Person x={270} y={1105} h={600} who="karna" bend={interpolate(p.frame, [112, 138, 200, 216], [0, 15, 15, 0], held)} />
       <Person x={850} y={1105} h={560} who="arjuna" pose="draw" flip draw={ramp(p.frame, 206, 236) * (p.frame < 239 ? 1 : 0)} o={doom} />
       {p.frame >= 239 ? <Arrow x={interpolate(t, [0, 1], [700, 390])} y={722} len={190} angle={180} trail={1 - t} /> : null}</>;
   },

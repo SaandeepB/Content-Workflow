@@ -1,0 +1,69 @@
+{
+  "hook": {
+    "text": "Yudhishthira is famous for telling the truth. Today, one lie could save his army.",
+    "passage_ids": [
+      "MB-07-191-001g",
+      "MB-07-191-002a",
+      "MB-07-191-002b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Drona is destroying the Pandava army, and nobody can beat him while he is armed. Krishna sees one way. Tell him his son, Ashwatthama, is dead.",
+      "passage_ids": [
+        "MB-07-191-001a",
+        "MB-07-191-001b",
+        "MB-07-191-001c"
+      ]
+    },
+    {
+      "text": "Arjuna does not approve. But Bhima kills an elephant that is also named Ashwatthama. Then he shouts it: Ashwatthama is dead!",
+      "passage_ids": [
+        "MB-07-191-001c"
+      ]
+    },
+    {
+      "text": "Drona goes weak. Then he remembers how strong his son is, and doubts it. So he asks the one man he trusts to be honest: Yudhishthira.",
+      "passage_ids": [
+        "MB-07-191-001c",
+        "MB-07-191-001d",
+        "MB-07-191-001g"
+      ]
+    },
+    {
+      "text": "Krishna tells Yudhishthira that a lie to save a life is no sin.",
+      "passage_ids": [
+        "MB-07-191-002a"
+      ]
+    },
+    {
+      "text": "So Yudhishthira says it clearly. Ashwatthama is dead. Then he mumbles one more word: elephant.",
+      "passage_ids": [
+        "MB-07-191-002b"
+      ]
+    },
+    {
+      "text": "Until that moment, his chariot had floated four fingers above the ground. Now it touches the earth.",
+      "passage_ids": [
+        "MB-07-191-002b"
+      ]
+    },
+    {
+      "text": "Drona is broken by grief. In the end he lays down his weapons, sits in his chariot, and closes his eyes. That is how he is killed.",
+      "passage_ids": [
+        "MB-07-191-002c",
+        "MB-07-193-001g",
+        "MB-07-193-001h",
+        "MB-07-193-001j"
+      ]
+    }
+  ],
+  "closing_question": "Is a half-truth a lie?",
+  "teaser": {
+    "text": "Next: the earth swallows Karna's chariot wheel.",
+    "passage_ids": [
+      "MB-08-090-002k"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

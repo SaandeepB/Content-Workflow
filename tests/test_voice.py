@@ -20,6 +20,10 @@ def tone(seconds, rate=1000):
 
 
 class Voice(unittest.TestCase):
+    def test_names_are_respelled_for_the_voice_only(self):
+        from engine.voice import spoken
+        self.assertEqual(spoken("So Yudhishthira's chariot"), "So Yudhishtira's chariot")
+
     def test_join_times_each_line(self):
         wav, times = join([tone(1), tone(2)], gaps=[0, 0.5])
         self.assertEqual(times, [(0.0, 1.0), (1.5, 3.5)])

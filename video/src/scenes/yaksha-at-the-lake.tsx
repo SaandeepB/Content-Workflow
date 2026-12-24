@@ -76,10 +76,10 @@ export const yakshaAtTheLake: ((p: P) => React.ReactNode)[] = [
     {[0, 1, 2, 3].map((i) => { const t = ramp(p.frame, 72 + i * 14, 98 + i * 14); return t > 0 && t < 1 ? <Arrow key={i} x={690 + 620 * t} y={640 - 190 * t - i * 28} len={170} angle={-16} trail={0.6} /> : null; })}
     <Drinker i={3} frame={p.frame} come={158} kneel={172} fall={200} /></>,
   // Yudhishthira stops, and the voice takes shape
-  (p) => <><Sky {...p} moon={[800, 470, 220 + 60 * ramp(p.frame, 122, 145)]} /><Tree x={60} y={1010} h={800} o={0.9} /><Bank frame={p.frame} />
-    <Person x={840} y={1075} h={860} who="yaksha" o={ramp(p.frame, 122, 146)} /><Crane x={880} y={1062} s={2.5} flip o={1 - ramp(p.frame, 118, 134)} />
+  (p) => <><Sky {...p} moon={[800, 470, 220 + 60 * ramp(p.frame, 134, 157)]} /><Tree x={60} y={1010} h={800} o={0.9} /><Bank frame={p.frame} />
+    <Person x={840} y={1075} h={860} who="yaksha" o={ramp(p.frame, 134, 158)} /><Crane x={880} y={1062} s={2.5} flip o={1 - ramp(p.frame, 130, 146)} />
     {[0, 1, 2, 3].map((i) => <Body key={i} i={i} />)}
-    <Person x={interpolate(p.frame, [0, 60], [180, 470], held)} y={1012} h={520} who="yudhishthira" pose={p.frame > 127 ? "pray" : p.frame > 57 && p.frame < 97 ? "ask" : "stand"} /></>,
+    <Person x={interpolate(p.frame, [0, 60], [180, 470], held)} y={1012} h={520} who="yudhishthira" pose={p.frame > 139 ? "pray" : p.frame > 57 && p.frame < 107 ? "ask" : "stand"} /></>,
   // Two riddles: the wind and the mind; greed let go
   (p) => {
     const second = ramp(p.frame, 74, 84), drop = ramp(p.frame, 148, 170), mind = ramp(p.frame, 56, 62) * (1 - second);
@@ -104,8 +104,8 @@ export const yakshaAtTheLake: ((p: P) => React.ReactNode)[] = [
   (p) => {
     const f = p.frame, lit = (a: number, b: number) => ramp(f, a, a + 10) * (1 - ramp(f, b, b + 10));
     return <><Sky {...p} moon={[640, 450, 240]} /><Person x={640} y={690} h={470} who="yaksha" /><Ground y={1070} />
-      <Spirit x={910} y={1095} h={440} i={1} lit={0} /><Spirit x={400} y={1095} h={470} i={3} lit={lit(140, 164)} /><Spirit x={570} y={1095} h={450} i={2} lit={lit(170, 194)} /><Spirit x={740} y={1095} h={440} i={0} lit={ramp(f, 212, 226)} />
-      <Person x={165} y={1105} h={560} who="yudhishthira" pose={f > 208 ? "ask" : "stand"} bend={7 * lit(60, 200)} /></>;
+      <Spirit x={910} y={1095} h={440} i={1} lit={0} /><Spirit x={400} y={1095} h={470} i={3} lit={lit(136, 158)} /><Spirit x={570} y={1095} h={450} i={2} lit={lit(162, 182)} /><Spirit x={740} y={1095} h={440} i={0} lit={ramp(f, 196, 210)} />
+      <Person x={165} y={1105} h={560} who="yudhishthira" pose={f > 192 ? "ask" : "stand"} bend={7 * lit(60, 186)} /></>;
   },
   // Two mothers, then all four return
   (p) => {

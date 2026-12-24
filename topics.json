@@ -114,12 +114,18 @@
         "book": 7,
         "section": 191,
         "url": "https://sacred-texts.com/hin/m07/m07187.htm"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 193,
+        "url": ""
       }
     ],
-    "canon_notes": "",
+    "canon_notes": "Must include, in this order: Drona is destroying the army and cannot be beaten while armed (MB-07-191-001a, 001b). Krishna proposes telling him his son is dead; Arjuna does not approve; Bhima kills an elephant named Ashwatthama and shouts the news (001c). Drona doubts it (001c, 001d) and asks Yudhishthira, whom he trusts (001g). Krishna says such a lie is no sin (002a). Yudhishthira says it clearly and adds 'elephant' indistinctly; his chariot, which had stayed four fingers above the ground, touches the earth (002b). Drona despairs (002c), lays down his weapons and closes his eyes (193-001g, 001h) and is killed by Dhrishtadyumna (001j). Leave out the sages' rebuke, the list of permitted lies, and the beheading details. Section 193's web page is not linked because its address was not verified.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered"
   },
   {
     "id": "karnas-wheel",

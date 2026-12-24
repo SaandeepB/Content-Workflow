@@ -1,4 +1,5 @@
 // The painted sheet every drawn scene sits on. Each episode has its own file in scenes/.
+import { ashwatthamaIsDead } from "./scenes/ashwatthama-is-dead";
 import { draupadisQuestion } from "./scenes/draupadis-question";
 import { ekalavyaThumb } from "./scenes/ekalavya-thumb";
 import { karnaRefusesKrishna } from "./scenes/karna-refuses-krishna";
@@ -7,6 +8,7 @@ import type { P } from "./scenes/parts";
 
 const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "ekalavya-thumb": ekalavyaThumb,
+  "ashwatthama-is-dead": ashwatthamaIsDead,
   "draupadis-question": draupadisQuestion,
   "yaksha-at-the-lake": yakshaAtTheLake,
   "karna-refuses-krishna": karnaRefusesKrishna,

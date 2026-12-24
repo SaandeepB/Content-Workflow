@@ -17,7 +17,15 @@ from .search import load_topics
 
 GAP = 0.35  # seconds of silence between lines
 BEFORE_TEASER = 1.0  # the closing question gets a moment to land
+# How to spell a name for the voice only; captions keep the script's spelling. Chosen by ear by SB.
+SAY = {"Yudhishthira": "Yudhishtira"}
 SAMPLE_LINES = ("hook", "beat 2", "closing question")
+
+
+def spoken(text):
+    for name, sound in SAY.items():
+        text = text.replace(name, sound)
+    return text
 
 
 def read(data):
@@ -55,9 +63,10 @@ def record(run, lines, speaker, pace, folder):
     done = json.loads(done_file.read_text()) if done_file.exists() else {}
     clips = []
     for i, (label, text, _) in enumerate(lines):
-        name, key = "%02d.wav" % i, [text, speaker, pace]
+        name, say = "%02d.wav" % i, spoken(text)
+        key = [say, speaker, pace]
         if done.get(name) != key or not (folder / name).exists():
-            (folder / name).write_bytes(run.speak(text, speaker, pace))
+            (folder / name).write_bytes(run.speak(say, speaker, pace))
             done[name] = key
             done_file.write_text(json.dumps(done, indent=2))
         clips.append((folder / name).read_bytes())
@@ -76,7 +85,7 @@ def main():
     ap.add_argument("--cap", type=float, default=2.5, help="most this run may spend, in rupees")
     a = ap.parse_args()
     topic = load_topics()[a.topic]
-    if topic["status"] != "approved":
+    if topic["status"] not in ("approved", "rendered"):
         raise SystemExit("%s is '%s'. Only approved scripts are recorded." % (topic["id"], topic["status"]))
     if bool(a.samples) == bool(a.speaker):
         raise SystemExit("Give either --samples or --speaker")
@@ -87,7 +96,7 @@ def main():
         if a.samples:
             (folder / "samples").mkdir(parents=True, exist_ok=True)
             for speaker in a.samples:
-                wav, times = join([run.speak(t, speaker, a.pace) for l, t, _ in lines if l in SAMPLE_LINES])
+                wav, times = join([run.speak(spoken(t), speaker, a.pace) for l, t, _ in lines if l in SAMPLE_LINES])
                 (folder / "samples" / (speaker + ".wav")).write_bytes(wav)
                 print("%s: %.1f s" % (speaker, times[-1][1]))
         else:

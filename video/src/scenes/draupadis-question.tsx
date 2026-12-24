@@ -59,13 +59,13 @@ export const draupadisQuestion: ((p: P) => React.ReactNode)[] = [
     return <><Sky {...p} moon={[560, 440, 225]} />
       <g opacity={1 - b}><Pillars /><Ground y={1085} /><path d="M190 1100 L215 1035 H505 L530 1100 Z" fill={SHADE} stroke={GOLD} strokeWidth={4} /><Person x={360} y={1037} h={600} who="duryodhana" pose={p.frame > 50 ? "ask" : "stand"} /><Person x={interpolate(p.frame, [56, 104], [640, 900], held)} y={1100} h={440} who="prince" /></g>
       <g opacity={b}><Ground y={1085} /><Person x={250} y={1105} h={640} who="draupadi" pose="ask" /><Person x={900} y={1105} h={440} who="prince" flip />
-        <Person x={490} y={600} h={330} who="yudhishthira" o={ramp(p.frame, 161, 178) * (1 - 0.6 * ramp(p.frame, 256, 266))} /><Person x={640} y={600} h={315} who="draupadi" o={ramp(p.frame, 256, 268)} /></g></>;
+        <Person x={490} y={600} h={330} who="yudhishthira" o={ramp(p.frame, 168, 185) * (1 - 0.6 * ramp(p.frame, 264, 274))} /><Person x={640} y={600} h={315} who="draupadi" o={ramp(p.frame, 264, 276)} /></g></>;
   },
   // The tie between them snaps; he is silent; the hall looks down
   (p) => {
     const snap = ramp(p.frame, 84, 112);
-    return <><Sky {...p} moon={[540, 440, 200]} /><Pillars /><Ground y={1070} /><Court down={ramp(p.frame, 201, 228)} />
-      <Person x={285} y={1110} h={620} who="yudhishthira" bare={p.frame > 40} bend={interpolate(p.frame, [139, 170], [0, 13], held)} /><Person x={800} y={1110} h={590} who="draupadi" />
+    return <><Sky {...p} moon={[540, 440, 200]} /><Pillars /><Ground y={1070} /><Court down={ramp(p.frame, 215, 242)} />
+      <Person x={285} y={1110} h={620} who="yudhishthira" bare={p.frame > 40} bend={interpolate(p.frame, [153, 184], [0, 13], held)} /><Person x={800} y={1110} h={590} who="draupadi" />
       <g fill="none" stroke={LIGHT} strokeWidth={8} strokeLinecap="round" filter="url(#glow)" opacity={ramp(p.frame, 4, 20) * (1 - ramp(p.frame, 118, 138))}>
         <path d={`M350 800 Q${450 - 40 * snap} ${830 + 120 * snap} ${540 - 120 * snap} ${828 + 150 * snap}`} /><path d={`M735 800 Q${640 + 40 * snap} ${830 + 120 * snap} ${540 + 120 * snap} ${828 + 150 * snap}`} />
       </g></>;
