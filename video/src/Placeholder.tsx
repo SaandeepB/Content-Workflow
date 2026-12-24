@@ -2,11 +2,13 @@
 import { draupadisQuestion } from "./scenes/draupadis-question";
 import { ekalavyaThumb } from "./scenes/ekalavya-thumb";
 import { karnaRefusesKrishna } from "./scenes/karna-refuses-krishna";
+import { yakshaAtTheLake } from "./scenes/yaksha-at-the-lake";
 import type { P } from "./scenes/parts";
 
 const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "ekalavya-thumb": ekalavyaThumb,
   "draupadis-question": draupadisQuestion,
+  "yaksha-at-the-lake": yakshaAtTheLake,
   "karna-refuses-krishna": karnaRefusesKrishna,
 };
 

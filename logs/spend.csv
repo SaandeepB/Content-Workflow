@@ -21,3 +21,8 @@ date,step,what,inr_before_gst,basis
 2026-12-24,voice,draupadis-question (10 calls),1.80,computed from API usage
 2026-12-24,voice,ekalavya-thumb (1 calls),0.07,computed from API usage
 2026-12-24,voice,karna-refuses-krishna (1 calls),0.07,computed from API usage
+2026-12-24,check,yaksha-at-the-lake (9 calls),1.68,computed from API usage
+2026-12-24,check,yaksha-at-the-lake (3 calls),0.65,computed from API usage
+2026-12-24,voice,yaksha-at-the-lake (10 calls),1.91,computed from API usage
+2026-12-24,check,yaksha-at-the-lake (5 calls),1.28,computed from API usage
+2026-12-24,voice,yaksha-at-the-lake (1 calls),0.25,computed from API usage

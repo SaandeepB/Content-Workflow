@@ -101,9 +101,9 @@ def cited_with_neighbours(ids, passages):
 
 
 def script_passages(con, topic, script):
-    """The topic's own passages, plus the sections the teaser quotes from the next episode."""
+    """The topic's own passages, plus the sections of any other episode a line cites (teasers and callbacks)."""
     out = topic_passages(con, topic)
-    for pid in (script.get("teaser") or {}).get("passage_ids", []):
+    for pid in [i for _, _, ids in lines_of(script) for i in ids]:
         if pid not in {p["id"] for p in out}:
             row = con.execute("SELECT work, book, section FROM passages WHERE id = ?", (pid,)).fetchone()
             if row:

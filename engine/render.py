@@ -68,22 +68,22 @@ def breaks(text):
 def anchor(text, length, gaps):
     """Match pauses to punctuation, in order. Returns [(characters, seconds)] fixed points for the caption clock.
 
-    Dynamic programming: a match earns the pause's length and loses for being far from where steady speech would put it.
+    Dynamic programming: a match earns the pause's length, and every stretch of speech between two matches loses for
+    being faster or slower than the clip's average pace.
     """
-    marks, speech = breaks(text), length - sum(g[0] for g in gaps)
+    marks, pace = breaks(text), (length - sum(g[0] for g in gaps)) / len(text)  # seconds per character
 
-    def value(m, g):
-        chars, weight = marks[m]
-        before = sum(x[0] for x in gaps[:g])  # silence already used up by this point
-        expected = before + speech * chars / len(text)
-        return weight * (0.6 + min(gaps[g][0], 0.8)) - abs(gaps[g][1] - expected)
+    def stretch(c0, t0, g0, c1, t1, g1):
+        """How far the speech between two fixed points is from the average pace, not counting pauses inside it."""
+        return abs(t1 - t0 - sum(g[0] for g in gaps[g0 + 1:g1]) - (c1 - c0) * pace)
 
-    best = {(m, g): (0, []) for m in range(len(marks) + 1) for g in range(len(gaps) + 1) if m == 0 or g == 0}
-    for m in range(1, len(marks) + 1):
-        for g in range(1, len(gaps) + 1):
-            took, path = best[m - 1, g - 1]
-            best[m, g] = max((best[m - 1, g], best[m, g - 1], (took + value(m - 1, g - 1), path + [(m - 1, g - 1)])), key=lambda x: x[0])
-    return [(marks[m][0], gaps[g][2]) for m, g in best[len(marks), len(gaps)][1]]
+    best = {(-1, -1): (0, 0, 0.0, [])}  # (mark, gap) -> score, characters, seconds, path
+    for m, (chars, weight) in enumerate(marks):
+        for g, (size, quiet, resume) in enumerate(gaps):
+            ways = [(score + weight * (1.2 + min(size, 0.8)) - stretch(c, t, g0, chars, quiet, g), chars, resume, path + [(chars, resume)])
+                    for (m0, g0), (score, c, t, path) in best.items() if m0 < m and g0 < g]
+            best[m, g] = max(ways, key=lambda w: w[0])
+    return max(best.items(), key=lambda b: b[1][0] - stretch(b[1][1], b[1][2], b[0][1], len(text), length, len(gaps)))[1][3]
 
 
 def captions(text, start, end, gaps):

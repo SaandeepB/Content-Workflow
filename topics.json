@@ -51,7 +51,7 @@
       "number": 3
     },
     "title": "The Yaksha at the lake",
-    "question": "Can patience do what strength could not?",
+    "question": "Which brother would you bring back?",
     "source_refs": [
       {
         "work": "Mahabharata",
@@ -66,10 +66,10 @@
         "url": "https://sacred-texts.com/hin/m03/m03310.htm"
       }
     ],
-    "canon_notes": "",
+    "canon_notes": "Must include, in this order: the thirsty brothers; Nakula hears the warning, drinks and dies (MB-03-310-002a, 002b); Sahadeva, Arjuna (who shoots at the invisible voice) and Bhima die the same way (002c to 003a). Yudhishthira comes last and agrees to answer (311-002a, 002b). Two or three riddles: wind and mind (002e), avarice (002h), the greatest wonder (002p). Allowed one brother, he picks Nakula over Bhima and Arjuna (002q) so that both mothers have a living son (002r). All four revive (002s). Do not retell the dice game; episode 2 covers it (SB). Leave out the riddles about Brahmanas, caste, sacrifice and wives. The Yaksha's true identity is in a later section and is not used.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered"
   },
   {
     "id": "karna-refuses-krishna",

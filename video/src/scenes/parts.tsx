@@ -8,7 +8,7 @@ export const SHADE = "#0b1536";
 
 export type P = { index: number; frame: number; length: number };
 
-type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna";
+type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha";
 type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
@@ -29,6 +29,9 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   dussasana: { robe: "#5e2230", torso: INK, skin: INK, hair: INK, edge: GOLD, crown: "#94602f" },
   bhishma: { robe: "#aeb9d4", torso: "#8f9cbd", skin: INK, hair: "#fbf7ea", edge: GOLD },
   vikarna: { robe: "#3c9c86", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD },
+  nakula: { robe: "#9a78e0", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD },
+  madri: { robe: "#e2a9bd", torso: "#c4849c", skin: INK, hair: INK, edge: GOLD, veil: "#e2a9bd" },
+  yaksha: { robe: "#a8401a", torso: "#d9772a", skin: "#d9772a", hair: INK, edge: LIGHT, crown: "#f0a03c" }, // "looking like fire or the Sun" (MB-03-311-002a)
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };
@@ -76,6 +79,7 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
         ) : null}
         {royal && !bare ? <g transform="translate(0 -92.5)"><Crown fill={c.crown} /></g> : null}
         {who === "krishna" ? <g transform="translate(3 -103) rotate(16)"><path d="M0 0 C-5 -6 -4 -14 0 -18 C4 -14 5 -6 0 0 Z" fill="#1f8a7a" strokeWidth={0.5} /><ellipse cx={0} cy={-11} rx={2} ry={2.8} fill="#1b2f8f" stroke={LIGHT} strokeWidth={0.5} /></g> : null}
+        {who === "yaksha" ? <g stroke="none"><ellipse cx={-2.3} cy={-90.5} rx={1.7} ry={1.2} fill="#fffbe0" /><ellipse cx={2.3} cy={-90.5} rx={1.7} ry={1.2} fill="#fffbe0" /><circle cx={-2.3} cy={-90.5} r={0.6} fill="#8c1c0c" /><circle cx={2.3} cy={-90.5} r={0.6} fill="#8c1c0c" /></g> : null}
         {c.veil ? <path d="M-6.2 -84 C-9 -102 9 -102 6.2 -84 C9 -72 13 -62 13 -46 L8 -46 C8.5 -60 7 -72 5 -84 C4.5 -95 -4.5 -95 -5 -84 C-7 -72 -8.5 -60 -8 -46 L-13 -46 C-13 -62 -9 -72 -6.2 -84 Z" fill={c.veil} strokeWidth={0.6} /> : null}
         {pose === "draw" ? (
           <>
@@ -288,5 +292,15 @@ export const Elephant: React.FC<{ x: number; y: number; s: number; o?: number }>
     <path d="M30 -94 C12 -94 6 -70 15 -54 C25 -47 39 -61 41 -78 C41 -88 37 -94 30 -94 Z" fill={SHADE} />
     <path d="M55 -54 C61 -44 70 -41 80 -46 C71 -47 64 -52 60 -60 Z" fill="#f3e6c4" />
     <circle cx={51} cy={-83} r={1.8} fill={LIGHT} stroke="none" />
+  </g>
+);
+
+export const Crane: React.FC<{ x: number; y: number; s: number; flip?: boolean; o?: number }> = ({ x, y, s, flip, o = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`} fill="#eef0f6" stroke={GOLD} strokeWidth={1.2} strokeLinejoin="round" strokeLinecap="round" opacity={o}>
+    <path d="M-2 0 L-3 -38 M7 0 L5 -22 L4 -38" fill="none" strokeWidth={2} />
+    <path d="M-34 -40 C-26 -58 -6 -66 12 -60 C22 -66 24 -78 18 -88 C14 -98 22 -108 32 -104 L58 -97 L34 -96 C28 -96 26 -92 29 -84 C33 -70 28 -54 16 -46 C4 -36 -16 -34 -34 -40 Z" />
+    <path d="M-34 -40 C-24 -50 -8 -54 6 -50" fill="none" />
+    <path d="M22 -105 C26 -109 33 -108 36 -103" fill="none" stroke="#c0392b" strokeWidth={3} />
+    <circle cx={29} cy={-100} r={1.5} fill={INK} stroke="none" />
   </g>
 );

@@ -1,0 +1,296 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: The location is a forest.. The passages do not mention a forest."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Four brothers lie dead beside a lake. The fifth may bring back only one.",
+      "passage_ids": [
+        "MB-03-310-002c",
+        "MB-03-310-003b",
+        "MB-03-311-001a",
+        "MB-03-311-002q"
+      ],
+      "claims": [
+        {
+          "claim": "Four brothers are dead.",
+          "evidence": "And beholding Arjuna lying dead, with his bow and arrows dropped on the ground, and also Bhimasena and the twins motionless and deprived of life",
+          "verdict": "supported",
+          "reason": "The passage names four brothers and describes them as dead or deprived of life."
+        },
+        {
+          "claim": "The four dead brothers are beside a lake.",
+          "evidence": "Yudhishthira saw that tank and was struck with wonder. Yudhishthira saw his brothers, each possessed of the glory of Indra himself, lying dead",
+          "verdict": "supported",
+          "reason": "The passage mentions a tank and the brothers lying dead in the same context."
+        },
+        {
+          "claim": "The fifth may bring back only one.",
+          "evidence": "Therefore, let one only amongst thy brothers, whom thou mayst wish, get up with life!",
+          "verdict": "supported",
+          "reason": "The Yaksha states that only one brother may be revived, addressed to Yudhishthira."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "The Pandavas are thirsty in the forest. Nakula finds a lake. A voice warns him: answer my questions first, then drink. He drinks, and drops dead.",
+      "passage_ids": [
+        "MB-03-310-002a",
+        "MB-03-310-002b",
+        "MB-03-310-002c"
+      ],
+      "claims": [
+        {
+          "claim": "The Pandavas are thirsty.",
+          "evidence": "these thy brothers are all fatigued and thirsty",
+          "verdict": "supported",
+          "reason": "The passage states the brothers are fatigued and thirsty."
+        },
+        {
+          "claim": "The location is a forest.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not mention a forest."
+        },
+        {
+          "claim": "Nakula finds a lake.",
+          "evidence": "soon came upon it. And beholding a crystal lake inhabited by cranes",
+          "verdict": "supported",
+          "reason": "The passage describes Nakula coming upon a crystal lake."
+        },
+        {
+          "claim": "A voice warns him to answer questions first, then drink.",
+          "evidence": "first answer my questions and then drink of this water and take away (as much as thou requirest)",
+          "verdict": "supported",
+          "reason": "The voice from the sky says this."
+        },
+        {
+          "claim": "He drinks.",
+          "evidence": "drank of the cool water",
+          "verdict": "supported",
+          "reason": "The passage says he drank the water."
+        },
+        {
+          "claim": "He drops dead.",
+          "evidence": "having drunk of it, dropped down dead",
+          "verdict": "supported",
+          "reason": "The passage says he dropped down dead after drinking."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Sahadeva does the same. Arjuna shoots at the invisible voice, then drinks. Bhima drinks too. All of them die.",
+      "passage_ids": [
+        "MB-03-310-002c",
+        "MB-03-310-002d",
+        "MB-03-310-002e",
+        "MB-03-310-002f",
+        "MB-03-310-003a"
+      ],
+      "claims": [
+        {
+          "claim": "Sahadeva does the same (drinks without answering and dies)",
+          "evidence": "Sahadeva, however, who was extremely thirsty, disregarding these words, drank of the water, and having drunk of it, dropped down dead.",
+          "verdict": "supported",
+          "reason": "The passage states Sahadeva drank and dropped down dead after disregarding the warning, matching the script."
+        },
+        {
+          "claim": "Arjuna shoots at the invisible voice",
+          "evidence": "he also displayed his skill in shooting at an invisible mark by sound alone.",
+          "verdict": "supported",
+          "reason": "The passage describes Partha (Arjuna) shooting at an invisible mark by sound alone, corresponding to the invisible voice."
+        },
+        {
+          "claim": "Arjuna drinks after shooting",
+          "evidence": "disregarding those words, drank of the water, and immediately after dropped down dead.",
+          "verdict": "supported",
+          "reason": "The passage says Pritha's son Dhananjaya (Arjuna) drank of the water after disregarding the Yaksha's words."
+        },
+        {
+          "claim": "Bhima drinks too",
+          "evidence": "Bhima, without answering his questions, drank of the water.",
+          "verdict": "supported",
+          "reason": "The passage states Bhima drank of the water without answering the Yaksha's questions."
+        },
+        {
+          "claim": "All of them die",
+          "evidence": "and immediately after dropped down dead.",
+          "verdict": "supported",
+          "reason": "The passages state Sahadeva dropped down dead, Arjuna dropped down dead immediately after drinking, and Bhima fell down dead on the spot."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Yudhishthira comes last. He wants water too. But he stops, and agrees to answer the Yaksha.",
+      "passage_ids": [
+        "MB-03-310-003b",
+        "MB-03-311-001d",
+        "MB-03-311-001e",
+        "MB-03-311-002a",
+        "MB-03-311-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira comes last.",
+          "evidence": "Then thinking that his brothers had left him long since, Yudhishthira waited for some time.",
+          "verdict": "supported",
+          "reason": "The passage shows he arrived after Bhima and found his brothers already dead, indicating he was the last to come."
+        },
+        {
+          "claim": "He wants water too.",
+          "evidence": "let me first drink of the water, and then know all.",
+          "verdict": "supported",
+          "reason": "Yudhishthira explicitly states his desire to drink the water."
+        },
+        {
+          "claim": "He stops (from drinking).",
+          "evidence": "Do not, O child, act rashly! This lake hath already been in my possession.",
+          "verdict": "supported",
+          "reason": "The Yaksha warns him not to act rashly and to answer questions first before drinking, so he stops."
+        },
+        {
+          "claim": "He agrees to answer the Yaksha.",
+          "evidence": "Do thou ask me!",
+          "verdict": "supported",
+          "reason": "Yudhishthira directly tells the Yaksha to ask his questions, agreeing to answer."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "What is faster than the wind? The mind. What makes you happy once you give it up? Greed.",
+      "passage_ids": [
+        "MB-03-311-002e",
+        "MB-03-311-002h"
+      ],
+      "claims": [
+        {
+          "claim": "The mind is faster than the wind.",
+          "evidence": "the mind is fleeter than the wind",
+          "verdict": "supported",
+          "reason": "The passage states the mind is fleeter than the wind, which means it is faster than the wind."
+        },
+        {
+          "claim": "Greed makes you happy once you give it up.",
+          "evidence": "and avarice, if renounced, maketh one happy",
+          "verdict": "supported",
+          "reason": "The passage states that avarice, if renounced, makes one happy, which corresponds to greed being given up."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "What is most wonderful? Every day people die, and those left behind believe they will live forever.",
+      "passage_ids": [
+        "MB-03-311-002o",
+        "MB-03-311-002p"
+      ],
+      "claims": [
+        {
+          "claim": "Every day people die",
+          "evidence": "Day after day countless creatures are going to the abode of Yama",
+          "verdict": "supported",
+          "reason": "The passage states that day after day countless creatures are going to the abode of Yama, which corresponds to people dying every day."
+        },
+        {
+          "claim": "Those left behind believe they will live forever",
+          "evidence": "yet those that remain behind believe themselves to be immortal",
+          "verdict": "supported",
+          "reason": "The passage states that those that remain behind believe themselves to be immortal, which corresponds to believing they will live forever."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Now choose one brother, says the Yaksha. Yudhishthira passes over mighty Bhima and Arjuna. He picks Nakula, his stepbrother.",
+      "passage_ids": [
+        "MB-03-311-002q",
+        "MB-03-311-002r"
+      ],
+      "claims": [
+        {
+          "claim": "The Yaksha tells Yudhishthira to let one of his brothers get up with life.",
+          "evidence": "Therefore, let one only amongst thy brothers, whom thou mayst wish, get up with life!",
+          "verdict": "supported",
+          "reason": "The passage records the Yaksha giving this command to Yudhishthira after he answers the questions."
+        },
+        {
+          "claim": "Yudhishthira passes over mighty Bhima and Arjuna.",
+          "evidence": "How canst thou, forsaking Bhima whose strength is equal to that of ten thousand elephants, wish Nakula to live?",
+          "verdict": "supported",
+          "reason": "The Yaksha questions Yudhishthira for forsaking Bhima and Arjuna when he wishes Nakula to live."
+        },
+        {
+          "claim": "Yudhishthira picks Nakula to get up with life.",
+          "evidence": "let this Nakula, O Yaksha, get up with life!",
+          "verdict": "supported",
+          "reason": "Yudhishthira explicitly names Nakula to get up with life in his answer."
+        },
+        {
+          "claim": "Nakula is Yudhishthira's stepbrother.",
+          "evidence": "Why, then, O king dost thou, wish a step-brother to get up with his life!",
+          "verdict": "supported",
+          "reason": "The passage refers to Nakula as a step-brother in the Yaksha's challenge."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Why? My father had two wives, he says. Let each mother have a living son. So the Yaksha gives back all four.",
+      "passage_ids": [
+        "MB-03-311-002r",
+        "MB-03-311-002s"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira says his father had two wives",
+          "evidence": "My father had two wives, Kunti and Madri.",
+          "verdict": "supported",
+          "reason": "The passage records Yudhishthira making this exact statement."
+        },
+        {
+          "claim": "Yudhishthira says he wants each mother to have a living son",
+          "evidence": "Let both of them have children.",
+          "verdict": "supported",
+          "reason": "The passage records Yudhishthira saying this, which corresponds to the claim."
+        },
+        {
+          "claim": "The Yaksha gives back all four brothers",
+          "evidence": "let all thy brothers live,",
+          "verdict": "supported",
+          "reason": "The passage records the Yaksha saying to let all brothers live, which matches the claim."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Karna is offered the whole earth, and refuses.",
+      "passage_ids": [
+        "MB-05-140-003c",
+        "MB-05-141-001b",
+        "MB-05-141-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Karna is offered the whole earth",
+          "evidence": "install thee as the lord of the whole earth",
+          "verdict": "supported",
+          "reason": "The passage offers the whole earth to 'thee', and the script context identifies the recipient as Karna."
+        },
+        {
+          "claim": "Karna refuses",
+          "evidence": "I cannot venture to destroy those bonds even for the sake of the whole earth or heaps of gold",
+          "verdict": "supported",
+          "reason": "Karna states he will not give up his bonds for the whole earth, indicating refusal of the offer."
+        }
+      ]
+    }
+  ]
+}

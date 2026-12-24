@@ -10,6 +10,17 @@ class Captions(unittest.TestCase):
         start = {x["text"]: x["start"] for x in c}
         self.assertAlmostEqual(next(v for k, v in start.items() if k.startswith("Eeee")), 11.85, places=1)
 
+    def test_a_pause_inside_a_sentence_is_not_taken_for_its_start(self):
+        # Real timings: the longest pause comes after "Yudhishthira", not after "Yaksha."
+        text = "Now choose one brother, says the Yaksha. Yudhishthira passes over mighty Bhima and Arjuna. He picks Nakula, his stepbrother."
+        c = captions(text, 0.0, 9.2, [(0.21, 1.34, 1.55), (0.2, 2.47, 2.67), (0.4, 3.58, 3.98), (0.2, 6.49, 6.69), (0.25, 7.98, 8.23)])
+        self.assertAlmostEqual(next(x["start"] for x in c if x["text"].startswith("Yudhishthira")), 2.67, places=2)
+
+    def test_a_clear_pause_at_a_sentence_end_is_used(self):
+        text = "One day a dog barks at him. He puts seven arrows in its mouth before it can close it. The princes are amazed."
+        c = captions(text, 0.0, 7.76, [(0.26, 1.77, 2.03), (0.22, 5.38, 5.6)])
+        self.assertAlmostEqual(c[-1]["start"], 5.6, places=2)
+
     def test_captions_cover_the_line_without_gaps_or_lost_words(self):
         text = "Drona finds Ekalavya. If you are really my student, pay my fee. Ekalavya offers anything."
         c = captions(text, 5.0, 12.0, [])

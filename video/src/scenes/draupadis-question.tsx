@@ -81,13 +81,13 @@ export const draupadisQuestion: ((p: P) => React.ReactNode)[] = [
   },
   // Bhishma weighs it, and cannot decide
   (p) => {
-    const tilt = interpolate(p.frame, [20, 60, 205, 245, 268, 285, 300, 315], [0, -9, -9, 9, 3, -3, 1.5, 0], held), r = (tilt * Math.PI) / 180;
+    const tilt = interpolate(p.frame, [20, 60, 185, 225, 268, 285, 300, 315], [0, -9, -9, 9, 3, -3, 1.5, 0], held), r = (tilt * Math.PI) / 180;
     const pan = (side: number, child: React.ReactNode) => { const x = 540 + side * 330 * Math.cos(r), y = 430 + side * 330 * Math.sin(r); return <g transform={`translate(${x} ${y})`} stroke={GOLD} strokeWidth={4}><path d="M0 0 L-105 330 M0 0 L105 330" fill="none" />{child}<path d="M-125 330 C-90 392 90 392 125 330 Z" fill={SHADE} /></g>; };
     return <><Sky {...p} moon={[540, 520, 235]} /><Ground y={1085} />
       <path d="M540 430 V1085" stroke={GOLD} strokeWidth={12} />
       <line x1={540 - 330 * Math.cos(r)} y1={430 - 330 * Math.sin(r)} x2={540 + 330 * Math.cos(r)} y2={430 + 330 * Math.sin(r)} stroke={GOLD} strokeWidth={13} strokeLinecap="round" /><circle cx={540} cy={430} r={20} fill={GOLD} />
       {pan(-1, <Person x={0} y={334} h={235} who="yudhishthira" bare />)}
-      {pan(1, <g opacity={ramp(p.frame, 178, 194)}><Person x={-38} y={334} h={235} who="yudhishthira" /><Person x={42} y={334} h={220} who="draupadi" /></g>)}
+      {pan(1, <g opacity={ramp(p.frame, 148, 164)}><Person x={-38} y={334} h={235} who="yudhishthira" /><Person x={42} y={334} h={220} who="draupadi" /></g>)}
       <Person x={540} y={1105} h={600} who="bhishma" bend={interpolate(p.frame, [265, 295], [0, 7], held)} /></>;
   },
   // Vikarna stands up alone

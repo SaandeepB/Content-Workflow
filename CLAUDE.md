@@ -50,7 +50,7 @@ Status order: backlog, script_review, approved, rendered, published.
 3. Draupadi's question | Can a man who lost himself stake anyone else? | Sabha Parva 66, https://sacred-texts.com/book/the-mahabharata-book-2-sabha-parva/section-lxvi
 4. "Ashwatthama is dead" | Is a half-truth a lie? | Drona Parva 191, https://sacred-texts.com/hin/m07/m07187.htm
 5. Karna's stuck wheel | Do the rules protect someone who broke them? | Karna Parva 90-91, https://sacred-texts.com/hin/m08/m08090.htm
-6. The Yaksha at the lake | Can patience do what strength could not? | Vana Parva 310-311, https://sacred-texts.com/hin/m03/m03310.htm
+6. The Yaksha at the lake | Which brother would you bring back? | Vana Parva 310-311, https://sacred-texts.com/hin/m03/m03310.htm
 7. Yudhishthira and the dog | Would you refuse heaven for a dog? | Mahaprasthanika Parva 3, https://sacred-texts.com/hin/m17/m17003.htm
 8. Rama shoots Vali from hiding | Is an arrow from cover ever dharma? | Ramayana IV.16-18, https://www.sacred-texts.com/hin/rama/ry290.htm
 9. Rama accepts exile | Is obeying an unfair order a virtue? | Ramayana II.18-19, https://sacred-texts.com/hin/rama/ry096.htm

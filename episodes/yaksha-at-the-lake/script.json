@@ -1,0 +1,79 @@
+{
+  "hook": {
+    "text": "Four brothers lie dead beside a lake. The fifth may bring back only one.",
+    "passage_ids": [
+      "MB-03-310-002c",
+      "MB-03-310-003b",
+      "MB-03-311-001a",
+      "MB-03-311-002q"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The Pandavas are thirsty in the forest. Nakula finds a lake. A voice warns him: answer my questions first, then drink. He drinks, and drops dead.",
+      "passage_ids": [
+        "MB-03-310-002a",
+        "MB-03-310-002b",
+        "MB-03-310-002c"
+      ]
+    },
+    {
+      "text": "Sahadeva does the same. Arjuna shoots at the invisible voice, then drinks. Bhima drinks too. All of them die.",
+      "passage_ids": [
+        "MB-03-310-002c",
+        "MB-03-310-002d",
+        "MB-03-310-002e",
+        "MB-03-310-002f",
+        "MB-03-310-003a"
+      ]
+    },
+    {
+      "text": "Yudhishthira comes last. He wants water too. But he stops, and agrees to answer the Yaksha.",
+      "passage_ids": [
+        "MB-03-310-003b",
+        "MB-03-311-001d",
+        "MB-03-311-001e",
+        "MB-03-311-002a",
+        "MB-03-311-002b"
+      ]
+    },
+    {
+      "text": "What is faster than the wind? The mind. What makes you happy once you give it up? Greed.",
+      "passage_ids": [
+        "MB-03-311-002e",
+        "MB-03-311-002h"
+      ]
+    },
+    {
+      "text": "What is most wonderful? Every day people die, and those left behind believe they will live forever.",
+      "passage_ids": [
+        "MB-03-311-002o",
+        "MB-03-311-002p"
+      ]
+    },
+    {
+      "text": "Now choose one brother, says the Yaksha. Yudhishthira passes over mighty Bhima and Arjuna. He picks Nakula, his stepbrother.",
+      "passage_ids": [
+        "MB-03-311-002q",
+        "MB-03-311-002r"
+      ]
+    },
+    {
+      "text": "Why? My father had two wives, he says. Let each mother have a living son. So the Yaksha gives back all four.",
+      "passage_ids": [
+        "MB-03-311-002r",
+        "MB-03-311-002s"
+      ]
+    }
+  ],
+  "closing_question": "Which brother would you bring back?",
+  "teaser": {
+    "text": "Next: Karna is offered the whole earth, and refuses.",
+    "passage_ids": [
+      "MB-05-140-003c",
+      "MB-05-141-001b",
+      "MB-05-141-001c"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}
