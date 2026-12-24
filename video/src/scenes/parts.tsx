@@ -8,7 +8,7 @@ export const SHADE = "#0b1536";
 
 export type P = { index: number; frame: number; length: number };
 
-type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna";
+type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra";
 type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
@@ -34,6 +34,8 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   yaksha: { robe: "#a8401a", torso: "#d9772a", skin: "#d9772a", hair: INK, edge: LIGHT, crown: "#f0a03c" }, // "looking like fire or the Sun" (MB-03-311-002a)
   ashwatthama: { robe: "#7f9c3c", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   dhrishtadyumna: { robe: "#40507e", torso: INK, skin: INK, hair: INK, edge: GOLD, crown: "#8d99bd" },
+  abhimanyu: { robe: "#6fa3e8", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD }, // Arjuna's son, in a lighter blue
+  indra: { robe: "#f3ecd9", torso: "#e9c46a", skin: "#e9c46a", hair: INK, edge: LIGHT, crown: LIGHT },
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };
@@ -232,10 +234,10 @@ export const Horse: React.FC<{ x: number; y: number; s: number; frame: number; f
 );
 
 // A chariot facing right with its wheel on the ground at the origin. Riders are drawn as children, behind the rail.
-export const Chariot: React.FC<{ x: number; y: number; frame: number; moving?: boolean; children?: React.ReactNode }> = ({ x, y, frame, moving = true, children }) => (
+export const Chariot: React.FC<{ x: number; y: number; frame: number; moving?: boolean; flag?: string; children?: React.ReactNode }> = ({ x, y, frame, moving = true, flag = "#e8893a", children }) => (
   <g transform={`translate(${x} ${y})`} stroke={GOLD} strokeWidth={3} strokeLinejoin="round">
     <line x1={-150} y1={-120} x2={-150} y2={-560} strokeWidth={7} />
-    <path d={`M-150 -560 C-200 ${-575 + Math.sin(frame / 7) * 10} -240 ${-535 + Math.sin(frame / 7 + 1) * 12} -300 ${-555 + Math.sin(frame / 7 + 2) * 14} L-285 -500 C-240 -485 -200 -520 -150 -500 Z`} fill="#e8893a" />
+    <path d={`M-150 -560 C-200 ${-575 + Math.sin(frame / 7) * 10} -240 ${-535 + Math.sin(frame / 7 + 1) * 12} -300 ${-555 + Math.sin(frame / 7 + 2) * 14} L-285 -500 C-240 -485 -200 -520 -150 -500 Z`} fill={flag} />
     <path d="M120 -110 C200 -120 260 -150 330 -160" fill="none" strokeWidth={9} />
     <Horse x={415} y={-8} s={2.15} frame={frame + 5} fill="#aab0c8" moving={moving} />
     <Horse x={345} y={12} s={2.25} frame={frame} moving={moving} />

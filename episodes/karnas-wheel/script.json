@@ -1,0 +1,74 @@
+{
+  "hook": {
+    "text": "Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?",
+    "passage_ids": [
+      "MB-08-090-002l",
+      "MB-08-090-002m",
+      "MB-08-091-001a",
+      "MB-08-091-001c"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Karna and Arjuna are in their final duel. Then the earth swallows a wheel of Karna's chariot.",
+      "passage_ids": [
+        "MB-08-090-002f",
+        "MB-08-090-002k"
+      ]
+    },
+    {
+      "text": "He jumps down and pulls so hard that the earth itself rises. But the wheel is still stuck, and he weeps with rage.",
+      "passage_ids": [
+        "MB-08-090-002k",
+        "MB-08-091-002a",
+        "MB-08-091-002d"
+      ]
+    },
+    {
+      "text": "Wait a moment, he calls to Arjuna. Good warriors never shoot a man who has put away his weapon.",
+      "passage_ids": [
+        "MB-08-090-002k",
+        "MB-08-090-002l"
+      ]
+    },
+    {
+      "text": "Krishna answers. How lucky that you remember virtue now! Where was it when Draupadi stood in the hall, and you laughed at her?",
+      "passage_ids": [
+        "MB-08-091-001a",
+        "MB-08-091-001b"
+      ]
+    },
+    {
+      "text": "Where was it when many warriors surrounded the boy Abhimanyu, and killed him?",
+      "passage_ids": [
+        "MB-08-091-001c"
+      ]
+    },
+    {
+      "text": "Karna hangs his head in shame, but fights on. One arrow makes Arjuna drop his bow, and Karna jumps down to try the wheel again.",
+      "passage_ids": [
+        "MB-08-091-002a",
+        "MB-08-091-002c"
+      ]
+    },
+    {
+      "text": "It will not move. Shoot before he climbs back, says Krishna. Arjuna does. Karna falls. A light leaves his body and enters the sun.",
+      "passage_ids": [
+        "MB-08-091-002c",
+        "MB-08-091-002d",
+        "MB-08-091-002h",
+        "MB-08-091-002i"
+      ]
+    }
+  ],
+  "closing_question": "Do the rules protect someone who broke them?",
+  "teaser": {
+    "text": "Next: Yudhishthira is offered heaven, if he will abandon a dog.",
+    "passage_ids": [
+      "MB-17-003-003",
+      "MB-17-003-004",
+      "MB-17-003-006"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

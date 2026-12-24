@@ -1,0 +1,273 @@
+{
+  "flags": [
+    {
+      "line": "beat 3",
+      "problem": "unproven: He states that good warriors never shoot a man who has put away his weapon.. The quote given is not in the source: \"never shoot their weapons at one who has put up his weapon\""
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?",
+      "passage_ids": [
+        "MB-08-090-002l",
+        "MB-08-090-002m",
+        "MB-08-091-001a",
+        "MB-08-091-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Karna asks his enemy to fight by the rules.",
+          "evidence": "For these reasons, excuse me for a moment, that is, till I extricate my wheel, O Dhananjaya, from the earth.",
+          "verdict": "supported",
+          "reason": "The passage records Karna requesting Arjuna to wait while he extricates his wheel, invoking the practices of righteous warriors and the rules of battle."
+        },
+        {
+          "claim": "Krishna asks him where were yours.",
+          "evidence": "whither had this virtue of thine gone?",
+          "verdict": "supported",
+          "reason": "The passage records Vasudeva (Krishna) questioning Karna about where his virtue was during past misdeeds, directly corresponding to the claim."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Karna and Arjuna are in their final duel. Then the earth swallows a wheel of Karna's chariot.",
+      "passage_ids": [
+        "MB-08-090-002f",
+        "MB-08-090-002k"
+      ],
+      "claims": [
+        {
+          "claim": "Karna and Arjuna are fighting each other.",
+          "evidence": "once more quickly pierced Karna with many excellent arrows like the ruler of heaven",
+          "verdict": "supported",
+          "reason": "The passage describes Arjuna piercing Karna with arrows, indicating they are in combat."
+        },
+        {
+          "claim": "The fight is their final duel.",
+          "evidence": "when the hour of Karna's death had come",
+          "verdict": "supported",
+          "reason": "The passage states the hour of Karna's death had come, implying this is the final confrontation."
+        },
+        {
+          "claim": "The earth swallows a wheel of Karna's chariot.",
+          "evidence": "the earth also began to devour the left wheel of his car",
+          "verdict": "supported",
+          "reason": "The passage states the earth began to devour the left wheel of Karna's car."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "He jumps down and pulls so hard that the earth itself rises. But the wheel is still stuck, and he weeps with rage.",
+      "passage_ids": [
+        "MB-08-090-002k",
+        "MB-08-091-002a",
+        "MB-08-091-002d"
+      ],
+      "claims": [
+        {
+          "claim": "He alights from his vehicle",
+          "evidence": "Quickly alighting then from his vehicle",
+          "verdict": "supported",
+          "reason": "The passage states he alights from his vehicle."
+        },
+        {
+          "claim": "He pulls so hard that the earth rises",
+          "evidence": "Drawn up with force by Karna, the earth, which had swallowed up his wheel, rose up to a height of four fingers' breadth",
+          "verdict": "supported",
+          "reason": "The passage describes the earth rising when Karna pulls with force."
+        },
+        {
+          "claim": "The wheel remains stuck and he fails to lift it",
+          "evidence": "he failed in his efforts, as destiny would have it",
+          "verdict": "supported",
+          "reason": "The passage states he failed in his efforts to drag the wheel up."
+        },
+        {
+          "claim": "He weeps with rage",
+          "evidence": "the son of Radha shed tears from wrath",
+          "verdict": "supported",
+          "reason": "The passage says he shed tears from wrath."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Wait a moment, he calls to Arjuna. Good warriors never shoot a man who has put away his weapon.",
+      "passage_ids": [
+        "MB-08-090-002k",
+        "MB-08-090-002l"
+      ],
+      "claims": [
+        {
+          "claim": "He calls to Arjuna.",
+          "evidence": "beholding Arjuna, filled with rage he said these words",
+          "verdict": "supported",
+          "reason": "The passage states he said these words while beholding Arjuna."
+        },
+        {
+          "claim": "The call includes the words Wait a moment.",
+          "evidence": "wait for a moment",
+          "verdict": "supported",
+          "reason": "The passage contains the exact phrase wait for a moment."
+        },
+        {
+          "claim": "He states that good warriors never shoot a man who has put away his weapon.",
+          "evidence": "never shoot their weapons at one who has put up his weapon",
+          "verdict": "supported",
+          "reason": "The passage lists this as a rule of righteous warriors, paraphrased as put away."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Krishna answers. How lucky that you remember virtue now! Where was it when Draupadi stood in the hall, and you laughed at her?",
+      "passage_ids": [
+        "MB-08-091-001a",
+        "MB-08-091-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna says that it is by good luck that Karna now remembers virtue",
+          "evidence": "By good luck it is, O son of Radha, that thou rememberest virtue!",
+          "verdict": "supported",
+          "reason": "The passage contains this exact statement."
+        },
+        {
+          "claim": "Krishna asks where the virtue had gone on the occasion when Draupadi was in the assembly",
+          "evidence": "whither, then, O Karna, had this virtue of thine gone?",
+          "verdict": "supported",
+          "reason": "The passage asks this question in the context of the assembly where Draupadi was brought."
+        },
+        {
+          "claim": "Krishna says that Karna laughed at Draupadi while she stood in the assembly",
+          "evidence": "Thou laughedest at Krishna while she stood in the midst of the assembly, scantily dressed because in her season and obedient to Duhshasana's will",
+          "verdict": "supported",
+          "reason": "The passage states that Karna laughed at Krishna (Draupadi) while she stood in the assembly."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Where was it when many warriors surrounded the boy Abhimanyu, and killed him?",
+      "passage_ids": [
+        "MB-08-091-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Many warriors surrounded the boy Abhimanyu.",
+          "evidence": "When many mighty car-warriors, encompassing the boy Abhimanyu in battle, slew him",
+          "verdict": "supported",
+          "reason": "The passage states that many mighty car-warriors encompassed the boy Abhimanyu in battle."
+        },
+        {
+          "claim": "The boy Abhimanyu was killed.",
+          "evidence": "encompassing the boy Abhimanyu in battle, slew him",
+          "verdict": "supported",
+          "reason": "The passage states the car-warriors slew him."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Karna hangs his head in shame, but fights on. One arrow makes Arjuna drop his bow, and Karna jumps down to try the wheel again.",
+      "passage_ids": [
+        "MB-08-091-002a",
+        "MB-08-091-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Karna hangs his head in shame",
+          "evidence": "Karna hung down his head in shame",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Karna hung down his head in shame."
+        },
+        {
+          "claim": "Karna fights on",
+          "evidence": "he continued to fight with Partha",
+          "verdict": "supported",
+          "reason": "The passage states that after hanging his head he continued to fight with Partha."
+        },
+        {
+          "claim": "One arrow makes Arjuna drop his bow",
+          "evidence": "His grasp became loosened, at which his bow Gandiva dropped from his hand",
+          "verdict": "supported",
+          "reason": "The passage describes the arrow piercing Arjuna and his bow dropping from his hand."
+        },
+        {
+          "claim": "Karna jumps down to try the wheel again",
+          "evidence": "the mighty car-warrior Vrisha, desirous of extricating his car-wheel that had been swallowed up by the earth, jumped down from his vehicle",
+          "verdict": "supported",
+          "reason": "The passage states that the car-warrior jumped down to extricate his car-wheel that had been swallowed up by the earth."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "It will not move. Shoot before he climbs back, says Krishna. Arjuna does. Karna falls. A light leaves his body and enters the sun.",
+      "passage_ids": [
+        "MB-08-091-002c",
+        "MB-08-091-002d",
+        "MB-08-091-002h",
+        "MB-08-091-002i"
+      ],
+      "claims": [
+        {
+          "claim": "The wheel will not move.",
+          "evidence": "Seizing the wheel with his two arms he endeavoured to drag it up, but though possessed of great strength, he failed in his efforts",
+          "verdict": "supported",
+          "reason": "The passage states Karna tried to drag the wheel up but failed, so it will not move."
+        },
+        {
+          "claim": "Krishna says to shoot before the enemy climbs back onto his car.",
+          "evidence": "Cut off with thy arrow the head of this enemy of thine, viz., Vrisha, before he succeeds in getting upon his car",
+          "verdict": "supported",
+          "reason": "The passage records Krishna telling Arjuna to cut off the head before the enemy gets upon his car."
+        },
+        {
+          "claim": "Arjuna shoots.",
+          "evidence": "the mighty car-warrior Arjuna took up a razor-headed arrow of blazing effulgence and struck the standard (of Karna)",
+          "verdict": "supported",
+          "reason": "The passage describes Arjuna taking up an arrow and striking the standard after Krishna's words."
+        },
+        {
+          "claim": "Karna falls.",
+          "evidence": "the trunk of Karna fell down on the earth",
+          "verdict": "supported",
+          "reason": "The passage states the trunk of Karna fell down on the earth after being cut off."
+        },
+        {
+          "claim": "A light leaves Karna's body and enters the sun.",
+          "evidence": "Then from that body of the fallen Karna a light passing through the welkin penetrated the sun",
+          "verdict": "supported",
+          "reason": "The passage states a light from Karna's body passed through the welkin and penetrated the sun."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Yudhishthira is offered heaven, if he will abandon a dog.",
+      "passage_ids": [
+        "MB-17-003-003",
+        "MB-17-003-004",
+        "MB-17-003-006"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira is offered heaven.",
+          "evidence": "As regards thee, it is ordained that thou shalt go thither in this very body of thine.",
+          "verdict": "supported",
+          "reason": "The passage states that Yudhishthira is ordained to go to heaven in his body, which supports the claim that he is offered heaven."
+        },
+        {
+          "claim": "The offer is conditional on him abandoning a dog.",
+          "evidence": "Do thou cast off this dog. In this there will be no cruelty.",
+          "verdict": "supported",
+          "reason": "The passage commands Yudhishthira to cast off the dog, directly supporting the condition that he must abandon the dog."
+        }
+      ]
+    }
+  ]
+}
