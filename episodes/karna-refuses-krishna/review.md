@@ -1,14 +1,12 @@
 # Karna turns down Krishna
 
-Vyasa's Mahabharata | 172 words, about 72 seconds | 32 claims checked | 1 flags to look at
+Vyasa's Mahabharata | 179 words, about 75 seconds | 36 claims checked | 1 flags to look at
 
 To approve: set `status` to `approved` for `karna-refuses-krishna` in topics.json.
 
 ## Hook
 
 **Karna is offered the whole earth. He thinks the war is already lost. He still says no.**
-
-> FLAG: missing: He thinks the war is already lost.. The passages state the kingdom is already won by Yudhishthira but do not attribute this thought to Karna.
 
 `MB-05-140-003c` (Udyoga Parva, section 140, line 12191 of maha05.txt)
 
@@ -113,3 +111,17 @@ To approve: set `status` to `approved` for `karna-refuses-krishna` in topics.jso
 ## Closing question
 
 **Is loyalty a virtue when your side is wrong?**
+
+## Teaser
+
+**Next: one lie breaks the great Drona.**
+
+> FLAG: missing: The event is the next one in the story.. The passages describe the lie and Drona's reaction but do not indicate it is the next event.
+
+`MB-07-191-002b` (Drona Parva, section 191, line 20023 of maha07.txt)
+
+> Cease, then, to fight. Verily, O bull among men, the preceptor did not believe in the truth of words. Desirous of victory as thou art, accept the advice of Govinda. Tell Drona, O King, that the son of Saradwat's daughter is no more. Told by thee, that bull among Brahmanas will never fight. Thou, O ruler of men, art reputed to be truthful in the three worlds.' Hearing those words of Bhima and induced by the counsels of Krishna, and owing also to the inevitability of destiny, O monarch, Yudhishthira made up his mind to say what he desired. Fearing to utter an untruth, but earnestly desirous of victory, Yudhishthira distinctly said that Aswatthaman was dead, adding indistinctly the world elephant (after the name), Before this, Yudhishthira's car had stayed at a height of four fingers' breadth from the surface of the earth; after, however, he had said that untruth, his (vehicle and) animals touched the earth.
+
+`MB-07-191-002c` (Drona Parva, section 191, line 20023 of maha07.txt)
+
+> Hearing those words from Yudhishthira, the mighty car-warrior Drona, afflicted with grief, for the (supposed) death of his son, yielded to the influence of despair. By the words, again, of the Rishis, he regarded himself a great offender against the high-souled Pandavas. Hearing now about the death of his son, he became perfectly cheerless and filled with anxiety; upon beholding Dhrishtadyumna, O king, that chastiser of foes could not fight as before.'"

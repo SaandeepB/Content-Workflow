@@ -78,5 +78,14 @@ class Flow(unittest.TestCase):
         self.assertIn("> The king fell on the ground", page)
 
 
+class Teaser(unittest.TestCase):
+    def test_teaser_is_the_last_line_and_needs_a_source(self):
+        from engine.check import lines_of, rule_flags
+        s = {"hook": {"text": "word " * 60, "passage_ids": ["X-1"]}, "beats": [{"text": "word " * 60, "passage_ids": ["X-1"]}],
+             "closing_question": "Was it fair?", "teaser": {"text": "Next: a lie.", "passage_ids": []}, "telling": "Vyasa's Mahabharata"}
+        self.assertEqual([l[0] for l in lines_of(s)][-2:], ["closing question", "teaser"])
+        self.assertIn("teaser", [label for label, _ in rule_flags(s, [{"id": "X-1", "text": "other"}])])
+
+
 if __name__ == "__main__":
     unittest.main()

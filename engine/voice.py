@@ -16,6 +16,7 @@ from .sarvam import Run
 from .search import load_topics
 
 GAP = 0.35  # seconds of silence between lines
+BEFORE_TEASER = 1.0  # the closing question gets a moment to land
 SAMPLE_LINES = ("hook", "beat 2", "closing question")
 
 
@@ -24,10 +25,11 @@ def read(data):
         return w.getparams()[:3], w.readframes(w.getnframes())
 
 
-def join(clips, gap=GAP):
-    """Join WAV clips with silence between them. Returns (wav bytes, [(start, end) in seconds])."""
+def join(clips, gaps=None):
+    """Join WAV clips with silence before each one after the first (GAP unless `gaps` says otherwise). Returns (wav bytes, [(start, end) in seconds])."""
     out, times, shape = b"", [], None
-    for clip in clips:
+    for i, clip in enumerate(clips):
+        gap = gaps[i] if gaps else GAP
         this, frames = read(clip)
         shape = shape or this
         if this != shape:
@@ -59,7 +61,7 @@ def record(run, lines, speaker, pace, folder):
             done[name] = key
             done_file.write_text(json.dumps(done, indent=2))
         clips.append((folder / name).read_bytes())
-    wav, times = join(clips)
+    wav, times = join(clips, [BEFORE_TEASER if l == "teaser" else GAP for l, _, _ in lines])
     (folder / "narration.wav").write_bytes(wav)
     (folder / "timings.json").write_text(json.dumps([{"line": l, "text": t, "start": a, "end": b} for (l, t, _), (a, b) in zip(lines, times)], indent=2) + "\n")
     return times[-1][1]

@@ -8,8 +8,8 @@ export const SHADE = "#0b1536";
 
 export type P = { index: number; frame: number; length: number };
 
-type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child";
-type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel";
+type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna";
+type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
   drona: { robe: "#e6dfcc", torso: "#d3cab3", skin: INK, hair: "#fbf7ea", edge: GOLD }, // white robes, white hair and beard
@@ -25,6 +25,10 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   kunti: { robe: "#c9d3ea", torso: "#9fb0d6", skin: INK, hair: INK, edge: GOLD, veil: "#c9d3ea" },
   adhiratha: { robe: "#8f7350", torso: INK, skin: INK, hair: INK, edge: GOLD },
   radha: { robe: "#b5673c", torso: "#99532f", skin: INK, hair: INK, edge: GOLD, veil: "#b5673c" },
+  draupadi: { robe: "#c8387a", torso: "#a92b66", skin: INK, hair: INK, edge: LIGHT, veil: "#150d1c" }, // always fully robed; long loose hair
+  dussasana: { robe: "#5e2230", torso: INK, skin: INK, hair: INK, edge: GOLD, crown: "#94602f" },
+  bhishma: { robe: "#aeb9d4", torso: "#8f9cbd", skin: INK, hair: "#fbf7ea", edge: GOLD },
+  vikarna: { robe: "#3c9c86", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD },
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };
@@ -37,7 +41,7 @@ const LOCKS = ["M-4 -95 C-10 -90 -9 -80 -13 -66", "M-5 -93 C-8 -86 -7 -76 -9 -62
 
 export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?: Pose; draw?: number; bend?: number; flip?: boolean; o?: number; bare?: boolean }> = ({ x, y, h, who, pose = "stand", draw = 0, bend = 0, flip, o = 1, bare }) => {
   // Drawn 100 units tall with the feet at the origin, facing right. `draw` pulls the bowstring from 0 to 1.
-  const c = LOOK[who], old = who === "drona" || who === "clay", grip = 22 - 13 * draw, royal = !!c.crown;
+  const c = LOOK[who], old = who === "drona" || who === "clay" || who === "bhishma", grip = 22 - 13 * draw, royal = !!c.crown;
   const limb = (d: string) => <g fill="none" strokeLinecap="round"><path d={d} strokeWidth={4.2} /><path d={d} strokeWidth={2.8} stroke={old || c.veil ? c.torso : c.skin} /></g>;
   return (
     <g transform={`translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})`} stroke={c.edge} strokeWidth={0.7} strokeLinejoin="round" opacity={o}>
@@ -88,7 +92,7 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
           <>{limb("M-8 -72 C-14 -62 -12 -54 -9 -48")}{limb("M8 -73 L16 -62 L20 -77")}<ellipse cx={20.5} cy={-81} rx={2.2} ry={3.6} fill={c.skin} /></>
         ) : pose === "ask" ? (
           <>{limb("M-8 -72 C-14 -62 -12 -54 -9 -48")}{limb("M8 -73 L14 -60 L25 -64")}{who === "arjuna" ? <path d="M9.5 -66 L13.5 -68" strokeWidth={1.6} /> : null}</>
-        ) : pose === "kneel" ? (
+        ) : pose === "kneel" || pose === "pray" ? (
           <>{limb("M-7 -73 L-3 -59 L11 -65")}{limb("M8 -73 L10 -59 L13 -65")}<path d="M11 -64 C11 -70 13 -73 14.5 -74 C16 -71 16 -67 14.5 -63 Z" fill={c.skin} /></>
         ) : (
           limb("M-8 -72 C-15 -62 -12 -56 -3 -55")
@@ -258,5 +262,31 @@ export const City: React.FC<{ y: number; lit: number }> = ({ y, lit }) => (
         </g>
       );
     })}
+  </g>
+);
+
+export const Die: React.FC<{ x: number; y: number; s: number; turn: number; dots: 1 | 2 | 3 | 4 }> = ({ x, y, s, turn, dots }) => (
+  <g transform={`translate(${x} ${y}) rotate(${turn}) scale(${s})`} stroke={GOLD} strokeWidth={2}>
+    <rect x={-50} y={-24} width={100} height={48} rx={10} fill="#f3e6c4" />
+    {([[[0, 0]], [[-24, 0], [24, 0]], [[-28, 0], [0, 0], [28, 0]], [[-24, -10], [24, -10], [-24, 10], [24, 10]]] as number[][][])[dots - 1].map(([a, b], i) => <circle key={i} cx={a} cy={b} r={5.5} fill="#8c2a1c" stroke="none" />)}
+  </g>
+);
+
+// Two long dice thrown across the board between frames `from` and `from + 30`.
+export const Dice: React.FC<{ frame: number; from: number; x?: number; y?: number; s?: number }> = ({ frame, from, x = 540, y = 1120, s = 1.3 }) => {
+  const t = ramp(frame, from, from + 30), k = 1 - (1 - t) ** 3, hop = Math.abs(Math.sin(t * Math.PI * 2.5)) * (1 - t) * 160;
+  return <g opacity={ramp(frame, from, from + 4)}><Die x={x - 420 + 340 * k} y={y - hop} s={s} turn={-520 * (1 - k) - 14} dots={3} /><Die x={x - 340 + 440 * k} y={y + 26 - hop * 0.7} s={s} turn={430 * (1 - k) + 22} dots={1} /></g>;
+};
+
+// A figure lying on the ground, head to the right.
+export const Fallen: React.FC<{ x: number; y: number; h: number; who: Who }> = ({ x, y, h, who }) => <g transform={`translate(${x} ${y}) rotate(90)`}><Person x={0} y={0} h={h} who={who} /></g>;
+
+export const Elephant: React.FC<{ x: number; y: number; s: number; o?: number }> = ({ x, y, s, o = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} fill={INK} stroke={GOLD} strokeWidth={1} strokeLinejoin="round" opacity={o}>
+    <path d="M-60 -60 C-68 -50 -68 -36 -65 -28" fill="none" strokeWidth={2} />
+    <path d="M-60 -40 C-66 -80 -40 -98 -5 -96 C10 -100 22 -106 36 -104 C56 -102 66 -86 66 -70 C67 -50 70 -36 74 -24 C77 -14 84 -12 88 -18 L93 -15 C90 -2 74 -2 67 -12 C60 -24 58 -38 54 -50 C50 -46 46 -44 40 -43 L40 0 L23 0 L22 -32 C8 -27 -14 -27 -27 -32 L-28 0 L-46 0 L-47 -30 C-54 -32 -58 -36 -60 -40 Z" />
+    <path d="M30 -94 C12 -94 6 -70 15 -54 C25 -47 39 -61 41 -78 C41 -88 37 -94 30 -94 Z" fill={SHADE} />
+    <path d="M55 -54 C61 -44 70 -41 80 -46 C71 -47 64 -52 60 -60 Z" fill="#f3e6c4" />
+    <circle cx={51} cy={-83} r={1.8} fill={LIGHT} stroke="none" />
   </g>
 );

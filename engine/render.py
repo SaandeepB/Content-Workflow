@@ -19,7 +19,8 @@ from .ingest import ROOT
 from .search import load_topics
 
 VIDEO = ROOT / "video"
-TAIL = 2.0  # seconds the closing question stays up after the voice ends
+TAIL = 2.0  # seconds the last line stays up after the voice ends
+TAIL_TEASER = 1.5  # the same, when the last line is a teaser
 MAX_CAPTION = 34  # characters
 
 
@@ -105,8 +106,8 @@ def captions(text, start, end, gaps):
     return out
 
 
-def image_name(i, count):
-    return "%d-%s" % (i, "hook" if i == 0 else "question" if i == count - 1 else "beat")
+def image_name(i, line):
+    return "%d-%s" % (i, {"hook": "hook", "closing question": "question", "teaser": "teaser"}.get(line, "beat"))
 
 
 def prepare(topic, script, voice, folder):
@@ -117,15 +118,18 @@ def prepare(topic, script, voice, folder):
     shutil.copy(voice / "narration.wav", folder)
     lines, scenes = json.loads((voice / "timings.json").read_text()), []
     for i, l in enumerate(lines):
-        stem = image_name(i, len(lines))
+        stem = image_name(i, l["line"])
         found = [p for ext in ("jpg", "jpeg", "png", "webp") for p in [ROOT / "episodes" / topic["id"] / "images" / (stem + "." + ext)] if p.exists()]
         if found:
             shutil.copy(found[0], folder)
         scenes.append({"line": l["line"], "start": l["start"], "end": l["end"], "image": found[0].name if found else None,
                        "captions": captions(l["text"], l["start"], l["end"], pauses(voice / ("%02d.wav" % i)))})
-    last = scenes[-1]  # the closing question stays whole
-    last["captions"] = [{"text": lines[-1]["text"], "start": round(last["start"], 3), "end": round(last["end"], 3)}]
-    props = {"id": topic["id"], "telling": script["telling"], "tail": TAIL, "audio": "narration.wav", "scenes": scenes}
+        if l["line"] in ("closing question", "teaser"):  # these stay whole, until the next line begins
+            until = lines[i + 1]["start"] if i + 1 < len(lines) else l["end"]
+            scenes[-1]["captions"] = [{"text": l["text"], "start": round(l["start"], 3), "end": round(until, 3)}]
+    series = topic.get("series")
+    props = {"id": topic["id"], "telling": script["telling"], "series": "%s \u00b7 %d" % (series["name"], series["number"]) if series else None,
+             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else TAIL, "audio": "narration.wav", "scenes": scenes}
     (folder / "props.json").write_text(json.dumps(props, indent=2))
     return props
 

@@ -1,8 +1,8 @@
 {
   "flags": [
     {
-      "line": "hook",
-      "problem": "missing: He thinks the war is already lost.. The passages state the kingdom is already won by Yudhishthira but do not attribute this thought to Karna."
+      "line": "teaser",
+      "problem": "missing: The event is the next one in the story.. The passages describe the lie and Drona's reaction but do not indicate it is the next event."
     }
   ],
   "lines": [
@@ -18,22 +18,22 @@
       ],
       "claims": [
         {
-          "claim": "Karna is offered the whole earth.",
+          "claim": "Karna is offered the whole earth",
           "evidence": "install thee as the lord of the whole earth",
           "verdict": "supported",
-          "reason": "The passage records Krishna offering to install Karna as lord of the whole earth."
+          "reason": "The passage contains an offer to install Karna as lord of the whole earth."
         },
         {
-          "claim": "He thinks the war is already lost.",
-          "evidence": "",
-          "verdict": "missing",
-          "reason": "The passages state the kingdom is already won by Yudhishthira but do not attribute this thought to Karna."
+          "claim": "He thinks the war is already lost",
+          "evidence": "This blazing kingdom, celebrated among all the kings of the earth, is already won (by Yudhishthira)",
+          "verdict": "supported",
+          "reason": "The passage states the kingdom is already won by Yudhishthira, indicating the war is lost from Karna's perspective in his speech."
         },
         {
-          "claim": "He still says no.",
+          "claim": "He refuses the offer",
           "evidence": "I cannot venture to destroy those bonds even for the sake of the whole earth or heaps of gold",
           "verdict": "supported",
-          "reason": "Karna explicitly refuses to break his bonds for the whole earth, declining the offer."
+          "reason": "Karna explicitly refuses to break his bonds for the whole earth, constituting a refusal of the offer."
         }
       ]
     },
@@ -277,6 +277,40 @@
           "evidence": "before me for battle",
           "verdict": "supported",
           "reason": "The passage includes the phrase 'for battle'."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: one lie breaks the great Drona.",
+      "passage_ids": [
+        "MB-07-191-002b",
+        "MB-07-191-002c"
+      ],
+      "claims": [
+        {
+          "claim": "The event is the next one in the story.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages describe the lie and Drona's reaction but do not indicate it is the next event."
+        },
+        {
+          "claim": "One lie is told.",
+          "evidence": "Yudhishthira distinctly said that Aswatthaman was dead, adding indistinctly the world elephant",
+          "verdict": "supported",
+          "reason": "The passage describes a single untruth told by Yudhishthira."
+        },
+        {
+          "claim": "Drona is great.",
+          "evidence": "that foremost of warriors",
+          "verdict": "supported",
+          "reason": "The passage describes Drona as the foremost of warriors."
+        },
+        {
+          "claim": "The lie breaks Drona.",
+          "evidence": "the mighty car-warrior Drona, afflicted with grief, for the (supposed) death of his son, yielded to the influence of despair",
+          "verdict": "supported",
+          "reason": "The passage states Drona was afflicted with grief and yielded to despair after hearing the lie."
         }
       ]
     }

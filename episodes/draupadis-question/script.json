@@ -1,0 +1,75 @@
+{
+  "hook": {
+    "text": "A king gambles away his brothers, then himself, then his wife.",
+    "passage_ids": [
+      "MB-02-066-004"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Duryodhana has won, and he sends for Draupadi. She sends back a question. Whom did Yudhishthira lose first, himself or me?",
+      "passage_ids": [
+        "MB-02-066-001",
+        "MB-02-066-002",
+        "MB-02-066-005",
+        "MB-02-066-006"
+      ]
+    },
+    {
+      "text": "Because if he had already lost himself, was she still his to stake? Yudhishthira gives no answer. The whole hall looks down.",
+      "passage_ids": [
+        "MB-02-066-004",
+        "MB-02-066-006",
+        "MB-02-066-010"
+      ]
+    },
+    {
+      "text": "So Dussasana drags her in by the hair. Karna laughs out loud.",
+      "passage_ids": [
+        "MB-02-066-012a",
+        "MB-02-066-012b",
+        "MB-02-066-014a"
+      ]
+    },
+    {
+      "text": "Bhishma says a man with nothing cannot stake what belongs to others. But a wife, he says, is under her husband's orders. He cannot decide.",
+      "passage_ids": [
+        "MB-02-066-014b"
+      ]
+    },
+    {
+      "text": "One young prince, Vikarna, says it plainly: she was not won. Karna calls him a fool.",
+      "passage_ids": [
+        "MB-02-066-020b",
+        "MB-02-066-021a"
+      ]
+    },
+    {
+      "text": "Dussasana pulls at her robe. She cries out to Krishna. Another robe appears, and another, hundreds of them, until he sits down, tired and ashamed.",
+      "passage_ids": [
+        "MB-02-066-021c",
+        "MB-02-066-022a",
+        "MB-02-066-022b",
+        "MB-02-066-024a"
+      ]
+    },
+    {
+      "text": "The kings applaud her. But the Kauravas still do not answer her question.",
+      "passage_ids": [
+        "MB-02-066-022b",
+        "MB-02-066-024a"
+      ]
+    }
+  ],
+  "closing_question": "Can a man who lost himself stake anyone else?",
+  "teaser": {
+    "text": "Next: four brothers drink from a lake, and die.",
+    "passage_ids": [
+      "MB-03-310-002b",
+      "MB-03-310-002c",
+      "MB-03-310-002e",
+      "MB-03-310-003a"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

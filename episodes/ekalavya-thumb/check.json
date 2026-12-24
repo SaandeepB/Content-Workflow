@@ -239,6 +239,33 @@
           "reason": "The passage says Arjuna became happy and the fever of jealousy left him."
         }
       ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a king gambles away his wife.",
+      "passage_ids": [
+        "MB-02-066-004"
+      ],
+      "claims": [
+        {
+          "claim": "A king acts as the one who gambles away his wife.",
+          "evidence": "When he had nothing else to stake, it was then that Ajatasatru, the son of Pandu, staked thee.",
+          "verdict": "supported",
+          "reason": "The passage states that the king staked his wife, which matches the claim that a king gambles away his wife."
+        },
+        {
+          "claim": "The wife is the one who is acted upon (gambled away).",
+          "evidence": "The king had first staked his brothers, then himself, and then thee, O princess.",
+          "verdict": "supported",
+          "reason": "The passage identifies the princess as the one staked by the king after he had nothing else to stake."
+        },
+        {
+          "claim": "The action is gambling away (staking).",
+          "evidence": "What prince is there who playeth staking his wife?",
+          "verdict": "supported",
+          "reason": "The passage uses the term 'staking' to describe the act of risking the wife in a game."
+        }
+      ]
     }
   ]
 }

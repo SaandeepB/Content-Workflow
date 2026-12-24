@@ -2,7 +2,7 @@ import { Composition } from "remotion";
 import { Episode, type EpisodeProps } from "./Episode";
 
 const FPS = 30;
-const empty: EpisodeProps = { id: "", telling: "", tail: 1, scenes: [], audio: "narration.wav" };
+const empty: EpisodeProps = { id: "", telling: "", series: null, tail: 1, scenes: [], audio: "narration.wav" };
 
 export const Root: React.FC = () => (
   <Composition

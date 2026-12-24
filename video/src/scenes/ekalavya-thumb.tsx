@@ -1,5 +1,5 @@
 import { interpolate } from "remotion";
-import { Person, Arrow, Tree, Hand, Dog, Bow, Gate, Sky, Ground, GOLD, LIGHT, held, type P } from "./parts";
+import { Person, Arrow, Tree, Hand, Dog, Bow, Gate, Sky, Ground, GOLD, LIGHT, held, Dice, ramp, type P } from "./parts";
 
 // Frame numbers below follow the narration of ekalavya-thumb.
 export const ekalavyaThumb: ((p: P) => React.ReactNode)[] = [
@@ -29,4 +29,6 @@ export const ekalavyaThumb: ((p: P) => React.ReactNode)[] = [
   (p) => <><Sky {...p} moon={[540, 480, 190]} /><Ground y={1000} /><Bow x={440} y={940} s={2.9} angle={82} /><Arrow x={interpolate(p.frame, [104, 150], [-20, 940], held)} y={interpolate(p.frame, [104, 118, 150], [720, 690, 985], held)} len={230} angle={interpolate(p.frame, [104, 118, 150], [-14, 8, 62], held)} /></>,
   // The question
   (p) => <><Sky {...p} moon={[455, 600, 225]} /><Hand x={505} y={790} s={3.7} thumb={0} /></>,
+  // Teaser: the dice game
+  (p) => <><Sky {...p} moon={[660, 480, 230]} /><Ground /><Person x={330} y={1085} h={600} who="yudhishthira" bend={interpolate(p.frame, [70, 100], [0, 9], held)} /><Person x={680} y={1070} h={520} who="draupadi" o={ramp(p.frame, 62, 82)} /><Dice frame={p.frame} from={12} x={560} y={1050} s={1.15} /></>,
 ];

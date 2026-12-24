@@ -26,7 +26,7 @@ class Captions(unittest.TestCase):
         self.assertEqual(phrases("Yet Karna calls Yudhishthira fit to rule."), ["Yet Karna calls", "Yudhishthira fit to rule."])
 
     def test_image_names(self):
-        self.assertEqual([image_name(i, 3) for i in range(3)], ["0-hook", "1-beat", "2-question"])
+        self.assertEqual([image_name(i, l) for i, l in enumerate(("hook", "beat 1", "closing question", "teaser"))], ["0-hook", "1-beat", "2-question", "3-teaser"])
 
 
 if __name__ == "__main__":

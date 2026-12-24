@@ -1,5 +1,5 @@
 import { interpolate } from "remotion";
-import { Arrow, Chariot, City, Crown, Gate, GOLD, Ground, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Umbrella, Wheel } from "./parts";
+import { Arrow, Chariot, City, Crown, Gate, GOLD, Ground, held, INK, LIGHT, Bow, Elephant, type P, Person, ramp, SHADE, Sky, Sun, Umbrella, Wheel } from "./parts";
 
 const FIVE = ["yudhishthira", "bhima", "arjuna", "twin", "twin"] as const;
 
@@ -89,4 +89,6 @@ export const karnaRefusesKrishna: ((p: P) => React.ReactNode)[] = [
     {FIVE.map((w, i) => <Person key={i} x={60 + i * 62} y={1080 + (i % 2) * 14} h={300} who={w} o={0.9} />)}
     {[770, 832, 956, 1018].map((x, i) => <Person key={x} x={x} y={1080 + (i % 2) * 14} h={300} who="prince" />)}<Person x={894} y={1094} h={330} who="duryodhana" flip />
     <Person x={540} y={1105} h={600} who="karna" /></>,
+  // Teaser: an elephant, a lie, and Drona
+  (p) => <><Sky {...p} moon={[640, 470, 235]} /><Ground y={1085} /><Elephant x={690} y={1080} s={4.4} /><Person x={250} y={1105} h={620} who="drona" bend={interpolate(p.frame, [62, 100], [0, 17], held)} /><g transform={`translate(${interpolate(p.frame, [62, 92], [395, 430], held)} ${interpolate(p.frame, [62, 92], [780, 1105], held)}) rotate(${interpolate(p.frame, [62, 92], [0, 82], held)})`}><Bow x={0} y={0} s={2} angle={0} /></g></>,
 ];

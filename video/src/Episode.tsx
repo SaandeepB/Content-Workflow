@@ -10,7 +10,7 @@ const body = loadBody("normal", { weights: ["600"], subsets: ["latin"] }).fontFa
 
 export type Caption = { text: string; start: number; end: number };
 export type Scene = { line: string; start: number; end: number; image: string | null; captions: Caption[] };
-export type EpisodeProps = { id: string; telling: string; tail: number; scenes: Scene[]; audio: string };
+export type EpisodeProps = { id: string; telling: string; series: string | null; tail: number; scenes: Scene[]; audio: string };
 
 const FADE = 12; // frames
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -53,7 +53,7 @@ const Words: React.FC<{ caption: Caption; big: boolean; length: number }> = ({ c
   );
 };
 
-export const Episode: React.FC<EpisodeProps> = ({ id, telling, scenes, audio }) => {
+export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, scenes, audio }) => {
   const { fps, durationInFrames } = useVideoConfig();
   const at = (s: number) => Math.round(s * fps);
   return (
@@ -70,7 +70,8 @@ export const Episode: React.FC<EpisodeProps> = ({ id, telling, scenes, audio }) 
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,8,24,.62) 0%, rgba(4,8,24,0) 16%, rgba(4,8,24,0) 56%, rgba(4,8,24,.72) 70%, rgba(4,8,24,.88) 100%)" }} />
       <div style={{ position: "absolute", top: 150, width: "100%", textAlign: "center", fontFamily: title, fontWeight: 600, fontSize: 40, letterSpacing: 3, color: GOLD, textShadow: "0 2px 14px rgba(4,8,24,.95)" }}>
         {telling}
-        <div style={{ margin: "18px auto 0", width: 150, height: 2, background: `linear-gradient(90deg, transparent, ${GOLD}, transparent)` }} />
+        {series ? <div style={{ marginTop: 8, fontFamily: body, fontSize: 34, letterSpacing: 1.5, color: LIGHT, opacity: 0.9 }}>{series}</div> : null}
+        <div style={{ margin: "16px auto 0", width: 150, height: 2, background: `linear-gradient(90deg, transparent, ${GOLD}, transparent)` }} />
       </div>
       {scenes.flatMap((s, i) =>
         s.captions.map((c, j) => {
@@ -78,7 +79,7 @@ export const Episode: React.FC<EpisodeProps> = ({ id, telling, scenes, audio }) 
           const length = last ? durationInFrames - at(c.start) : Math.max(1, at(c.end) - at(c.start));
           return (
             <Sequence key={`${i}-${j}`} from={at(c.start)} durationInFrames={length} name={c.text}>
-              <Words caption={c} big={i === scenes.length - 1} length={length} />
+              <Words caption={c} big={s.line === "closing question" || s.line === "teaser"} length={length} />
             </Sequence>
           );
         }),

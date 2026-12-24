@@ -2,6 +2,10 @@
   {
     "id": "ekalavya-thumb",
     "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 1
+    },
     "title": "Ekalavya's thumb",
     "question": "Was Drona's fee ever fair?",
     "source_refs": [
@@ -18,32 +22,12 @@
     "status": "rendered"
   },
   {
-    "id": "karna-refuses-krishna",
-    "pillar": "grey_dharma",
-    "title": "Karna turns down Krishna",
-    "question": "Is loyalty a virtue when your side is wrong?",
-    "source_refs": [
-      {
-        "work": "Mahabharata",
-        "book": 5,
-        "section": 140,
-        "url": "https://sacred-texts.com/hin/m05/m05140.htm"
-      },
-      {
-        "work": "Mahabharata",
-        "book": 5,
-        "section": 141,
-        "url": "https://sacred-texts.com/hin/m05/m05141.htm"
-      }
-    ],
-    "canon_notes": "Must include, in this order: Krishna takes Karna out in his chariot (MB-05-140-001), tells him he is Kunti's son born before Yudhishthira (140-003a, 003b) and offers him the whole earth, with Yudhishthira as heir and Arjuna as driver (140-003c). Karna already knows; Kunti abandoned him, Adhiratha and Radha raised him (141-001a, 001b). He will not betray Duryodhana (141-001c). He asks for secrecy, because Yudhishthira would refuse the kingdom and he himself would give it to Duryodhana (141-001d). He calls Yudhishthira fit to rule (001d), repents his harsh words and foresees his death by Arjuna (001h). He asks for Arjuna to be brought to battle (141-002). Leave out the offer of Draupadi (140-003b), the long sacrifice metaphor, and Karna's birth from Surya.",
-    "sloka": null,
-    "cta_keyword": null,
-    "status": "rendered"
-  },
-  {
     "id": "draupadis-question",
     "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 2
+    },
     "title": "Draupadi's question",
     "question": "Can a man who lost himself stake anyone else?",
     "source_refs": [
@@ -54,56 +38,18 @@
         "url": "https://sacred-texts.com/book/the-mahabharata-book-2-sabha-parva/section-lxvi"
       }
     ],
-    "canon_notes": "",
+    "canon_notes": "Must include, in this order: Yudhishthira stakes his brothers, then himself, then Draupadi (MB-02-066-004). Duryodhana sends for her (001, 002) and she sends back her question (005). Yudhishthira gives no answer (006) and all sit with faces down (010). Dussasana drags her in by the hair (012a, 012b) and Karna laughs (014a); this is what he regrets in the Karna episode. Bhishma cannot decide (014b). Vikarna says she was not won and Karna attacks him (020b, 021a). Dussasana pulls at her clothes and endless robes cover her (021c, 022a, 022b). The question is never answered (024a). Handle with dignity: leave out her season, her clothing, Karna's insult about her husbands, Bhima's oath and the tale of Prahlada. In this section 'Krishna' often means Draupadi herself; do not confuse them.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
-  },
-  {
-    "id": "ashwatthama-is-dead",
-    "pillar": "grey_dharma",
-    "title": "\"Ashwatthama is dead\"",
-    "question": "Is a half-truth a lie?",
-    "source_refs": [
-      {
-        "work": "Mahabharata",
-        "book": 7,
-        "section": 191,
-        "url": "https://sacred-texts.com/hin/m07/m07187.htm"
-      }
-    ],
-    "canon_notes": "",
-    "sloka": null,
-    "cta_keyword": null,
-    "status": "backlog"
-  },
-  {
-    "id": "karnas-wheel",
-    "pillar": "grey_dharma",
-    "title": "Karna's stuck wheel",
-    "question": "Do the rules protect someone who broke them?",
-    "source_refs": [
-      {
-        "work": "Mahabharata",
-        "book": 8,
-        "section": 90,
-        "url": "https://sacred-texts.com/hin/m08/m08090.htm"
-      },
-      {
-        "work": "Mahabharata",
-        "book": 8,
-        "section": 91,
-        "url": "https://sacred-texts.com/hin/m08/m08090.htm"
-      }
-    ],
-    "canon_notes": "",
-    "sloka": null,
-    "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered"
   },
   {
     "id": "yaksha-at-the-lake",
     "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 3
+    },
     "title": "The Yaksha at the lake",
     "question": "Can patience do what strength could not?",
     "source_refs": [
@@ -126,8 +72,90 @@
     "status": "backlog"
   },
   {
+    "id": "karna-refuses-krishna",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 4
+    },
+    "title": "Karna turns down Krishna",
+    "question": "Is loyalty a virtue when your side is wrong?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 140,
+        "url": "https://sacred-texts.com/hin/m05/m05140.htm"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 141,
+        "url": "https://sacred-texts.com/hin/m05/m05141.htm"
+      }
+    ],
+    "canon_notes": "Must include, in this order: Krishna takes Karna out in his chariot (MB-05-140-001), tells him he is Kunti's son born before Yudhishthira (140-003a, 003b) and offers him the whole earth, with Yudhishthira as heir and Arjuna as driver (140-003c). Karna already knows; Kunti abandoned him, Adhiratha and Radha raised him (141-001a, 001b). He will not betray Duryodhana (141-001c). He asks for secrecy, because Yudhishthira would refuse the kingdom and he himself would give it to Duryodhana (141-001d). He calls Yudhishthira fit to rule (001d), repents his harsh words and foresees his death by Arjuna (001h). He asks for Arjuna to be brought to battle (141-002). Leave out the offer of Draupadi (140-003b), the long sacrifice metaphor, and Karna's birth from Surya.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "rendered"
+  },
+  {
+    "id": "ashwatthama-is-dead",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 5
+    },
+    "title": "\"Ashwatthama is dead\"",
+    "question": "Is a half-truth a lie?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 191,
+        "url": "https://sacred-texts.com/hin/m07/m07187.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
+    "id": "karnas-wheel",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 6
+    },
+    "title": "Karna's stuck wheel",
+    "question": "Do the rules protect someone who broke them?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 8,
+        "section": 90,
+        "url": "https://sacred-texts.com/hin/m08/m08090.htm"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 8,
+        "section": 91,
+        "url": "https://sacred-texts.com/hin/m08/m08090.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
     "id": "yudhishthira-dog",
     "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 7
+    },
     "title": "Yudhishthira and the dog",
     "question": "Would you refuse heaven for a dog?",
     "source_refs": [
@@ -144,8 +172,34 @@
     "status": "backlog"
   },
   {
+    "id": "rama-accepts-exile",
+    "pillar": "grey_dharma",
+    "series": null,
+    "title": "Rama accepts exile",
+    "question": "Is obeying an unfair order a virtue?",
+    "source_refs": [
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 18,
+        "url": "https://sacred-texts.com/hin/rama/ry096.htm"
+      },
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 19,
+        "url": "https://sacred-texts.com/hin/rama/ry096.htm"
+      }
+    ],
+    "canon_notes": "",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "backlog"
+  },
+  {
     "id": "rama-shoots-vali",
     "pillar": "grey_dharma",
+    "series": null,
     "title": "Rama shoots Vali from hiding",
     "question": "Is an arrow from cover ever dharma?",
     "source_refs": [
@@ -174,32 +228,9 @@
     "status": "backlog"
   },
   {
-    "id": "rama-accepts-exile",
-    "pillar": "grey_dharma",
-    "title": "Rama accepts exile",
-    "question": "Is obeying an unfair order a virtue?",
-    "source_refs": [
-      {
-        "work": "Ramayana",
-        "book": 2,
-        "section": 18,
-        "url": "https://sacred-texts.com/hin/rama/ry096.htm"
-      },
-      {
-        "work": "Ramayana",
-        "book": 2,
-        "section": 19,
-        "url": "https://sacred-texts.com/hin/rama/ry096.htm"
-      }
-    ],
-    "canon_notes": "",
-    "sloka": null,
-    "cta_keyword": null,
-    "status": "backlog"
-  },
-  {
     "id": "vibhishana-leaves",
     "pillar": "grey_dharma",
+    "series": null,
     "title": "Vibhishana leaves Ravana",
     "question": "Traitor, or the only honest brother?",
     "source_refs": [

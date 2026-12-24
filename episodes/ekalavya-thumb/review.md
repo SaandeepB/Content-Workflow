@@ -1,6 +1,6 @@
 # Ekalavya's thumb
 
-Vyasa's Mahabharata | 165 words, about 69 seconds | 27 claims checked | no flags
+Vyasa's Mahabharata | 172 words, about 72 seconds | 30 claims checked | no flags
 
 To approve: set `status` to `approved` for `ekalavya-thumb` in topics.json.
 
@@ -91,3 +91,11 @@ To approve: set `status` to `approved` for `ekalavya-thumb` in topics.json.
 ## Closing question
 
 **Was Drona's fee ever fair?**
+
+## Teaser
+
+**Next: a king gambles away his wife.**
+
+`MB-02-066-004` (Sabha Parva, section 66, line 5671 of maha02.txt)
+
+> "The Pratikamin said,--'When he had nothing else to stake, it was then that Ajatasatru, the son of Pandu, staked thee. The king had first staked his brothers, then himself, and then thee, O princess.'

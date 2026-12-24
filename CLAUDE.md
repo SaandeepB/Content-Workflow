@@ -31,7 +31,7 @@ Short videos (45-75 s, 9:16) that retell Mahabharata and Ramayana dilemmas in En
 ## Steps (in order)
 1. Ingest: split both texts into passages with IDs like MB-05-141-003 (book, section, paragraph) and RM-04-016-002 (book, canto, stanza). Keep the source URL for each. Then confirm that each of the 10 references below lands on the right story.
 2. Search: given a topic, return the matching passages.
-3. Script: Claude writes from those passages only, as JSON: hook, beats [text, passage_ids], closing_question, telling. 110-180 words.
+3. Script: Claude writes from those passages only, as JSON: hook, beats [text, passage_ids], closing_question, teaser {text, passage_ids}, telling. 110-180 words.
 4. Check: Sarvam sees only the script and the cited passages, one call per line, and flags any claim a passage does not support.
 5. Review: one Markdown file per episode with each line beside its passage. I set the status to approved.
 6. Voice: approved scripts only.
@@ -39,7 +39,7 @@ Short videos (45-75 s, 9:16) that retell Mahabharata and Ramayana dilemmas in En
 8. I approve the video and upload it by hand. n8n and auto-publishing come later.
 
 ## topics.json (one entry per episode)
-    {"id": "", "pillar": "grey_dharma", "title": "", "question": "",
+    {"id": "", "pillar": "grey_dharma", "series": {"name": "", "number": 0}, "title": "", "question": "",
      "source_refs": [{"work": "", "book": 0, "section": 0, "url": ""}],
      "canon_notes": "", "sloka": null, "cta_keyword": null, "status": "backlog"}
 Status order: backlog, script_review, approved, rendered, published.
@@ -55,6 +55,11 @@ Status order: backlog, script_review, approved, rendered, published.
 8. Rama shoots Vali from hiding | Is an arrow from cover ever dharma? | Ramayana IV.16-18, https://www.sacred-texts.com/hin/rama/ry290.htm
 9. Rama accepts exile | Is obeying an unfair order a virtue? | Ramayana II.18-19, https://sacred-texts.com/hin/rama/ry096.htm
 10. Vibhishana leaves Ravana | Traitor, or the only honest brother? | Ramayana VI.17, index at https://www.sacred-texts.com/hin/rama/
+
+## Series: The Price of Dharma (agreed with SB on 2026-12-24)
+- Release in story order: 1 Ekalavya, 2 Draupadi's question, 3 Yaksha, 4 Karna turns down Krishna, 5 "Ashwatthama is dead", 6 Karna's stuck wheel, 7 Yudhishthira and the dog. The Ramayana three follow as season 2: exile, Vali, Vibhishana.
+- Show "The Price of Dharma · N" under the epic's name. Never "Part N of 7".
+- Every video must make sense alone. After the closing question, one short "Next:" line points to the next episode. It cites passages and is checked like any other line.
 
 ## Done means
 - Episode 1 goes from topics.json to an MP4. Build and test with it before touching the other nine.

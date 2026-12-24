@@ -60,5 +60,12 @@
     }
   ],
   "closing_question": "Is loyalty a virtue when your side is wrong?",
+  "teaser": {
+    "text": "Next: one lie breaks the great Drona.",
+    "passage_ids": [
+      "MB-07-191-002b",
+      "MB-07-191-002c"
+    ]
+  },
   "telling": "Vyasa's Mahabharata"
 }

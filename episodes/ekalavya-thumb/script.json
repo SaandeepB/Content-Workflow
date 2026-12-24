@@ -55,5 +55,11 @@
     }
   ],
   "closing_question": "Was Drona's fee ever fair?",
+  "teaser": {
+    "text": "Next: a king gambles away his wife.",
+    "passage_ids": [
+      "MB-02-066-004"
+    ]
+  },
   "telling": "Vyasa's Mahabharata"
 }

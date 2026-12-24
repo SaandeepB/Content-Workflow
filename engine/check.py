@@ -3,7 +3,7 @@
     python3 -m engine.check ekalavya-thumb --cap 3      paid: rules in code, then one Sarvam call per line
     python3 -m engine.check ekalavya-thumb --rules      free: rules only, nothing is saved
 
-Reads  episodes/<id>/script.json  (hook, beats, closing_question, telling)
+Reads  episodes/<id>/script.json  (hook, beats, closing_question, teaser for the next episode, telling)
 Writes episodes/<id>/check.json and episodes/<id>/review.md, and moves the topic from backlog to script_review.
 A line that already passed is not paid for again unless its words or passages change.
 """
@@ -37,7 +37,10 @@ def lines_of(script):
     """Every spoken line as (label, text, passage_ids)."""
     out = [("hook", script["hook"]["text"], script["hook"]["passage_ids"])]
     out += [("beat %d" % (i + 1), b["text"], b["passage_ids"]) for i, b in enumerate(script["beats"])]
-    return out + [("closing question", script["closing_question"], [])]
+    out.append(("closing question", script["closing_question"], []))
+    if script.get("teaser"):
+        out.append(("teaser", script["teaser"]["text"], script["teaser"]["passage_ids"]))
+    return out
 
 
 def longest_copy(text, passages):
@@ -95,6 +98,17 @@ def claim_flags(label, claims, passages):
 def cited_with_neighbours(ids, passages):
     keep = {j for i, p in enumerate(passages) if p["id"] in ids for j in (i - 1, i, i + 1)}
     return [p for i, p in enumerate(passages) if i in keep]
+
+
+def script_passages(con, topic, script):
+    """The topic's own passages, plus the sections the teaser quotes from the next episode."""
+    out = topic_passages(con, topic)
+    for pid in (script.get("teaser") or {}).get("passage_ids", []):
+        if pid not in {p["id"] for p in out}:
+            row = con.execute("SELECT work, book, section FROM passages WHERE id = ?", (pid,)).fetchone()
+            if row:
+                out += topic_passages(con, {"source_refs": [dict(row)]})
+    return out
 
 
 def show(passages):
@@ -156,7 +170,7 @@ def main():
     topic = load_topics()[a.topic]
     folder = ROOT / "episodes" / topic["id"]
     script = json.loads((folder / "script.json").read_text(encoding="utf-8"))
-    passages = topic_passages(connect(), topic)
+    passages = script_passages(connect(), topic, script)
     rules = rule_flags(script, passages)
     if a.rules or rules:  # never pay to check a script that breaks a free rule
         print("\n".join("FLAG %s | %s" % f for f in rules) or "Rules: no flags")

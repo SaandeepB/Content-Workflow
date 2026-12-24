@@ -13,3 +13,11 @@ date,step,what,inr_before_gst,basis
 2026-12-24,check,karna-refuses-krishna (10 calls),2.33,computed from API usage
 2026-12-24,check,karna-refuses-krishna (3 calls),0.73,computed from API usage
 2026-12-24,voice,karna-refuses-krishna (9 calls),1.90,computed from API usage
+2026-12-24,check,draupadis-question (9 calls),1.72,computed from API usage
+2026-12-24,check,ekalavya-thumb (1 calls),0.22,computed from API usage
+2026-12-24,check,karna-refuses-krishna (2 calls),0.40,computed from API usage
+2026-12-24,check,draupadis-question (1 calls),0.13,computed from API usage
+2026-12-24,check,ekalavya-thumb (1 calls),0.26,computed from API usage
+2026-12-24,voice,draupadis-question (10 calls),1.80,computed from API usage
+2026-12-24,voice,ekalavya-thumb (1 calls),0.07,computed from API usage
+2026-12-24,voice,karna-refuses-krishna (1 calls),0.07,computed from API usage
