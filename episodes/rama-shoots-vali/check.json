@@ -1,0 +1,311 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "changed: He is king of the forest Vanars.. The passage calls him 'The Vánar king' but does not mention the forest."
+    },
+    {
+      "line": "beat 1",
+      "problem": "missing: Vali's wife, Tara, begs him to stay.. The passage says Tárá gives counsel and he spurns it, but does not say she begs him to stay."
+    },
+    {
+      "line": "beat 3",
+      "problem": "changed: The brothers fight with fists.. The passage states they warred with feet, arms, and knees, but does not mention fists."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Rama shoots a king who cannot see him. Dying, the king asks him why.",
+      "passage_ids": [
+        "RM-04-016-004f",
+        "RM-04-017-004a",
+        "RM-04-017-004d",
+        "RM-04-017-004p",
+        "RM-04-018-004b"
+      ],
+      "claims": [
+        {
+          "claim": "Rama shoots a king.",
+          "evidence": "In vain I strove, and struck by thee Fell by a hand I could not see.",
+          "verdict": "supported",
+          "reason": "The king states he was struck by thee (Rama)."
+        },
+        {
+          "claim": "The king cannot see him.",
+          "evidence": "In vain I strove, and struck by thee Fell by a hand I could not see.",
+          "verdict": "supported",
+          "reason": "The king says he fell by a hand he could not see."
+        },
+        {
+          "claim": "The king is dying.",
+          "evidence": "To hear these dying words of mine,",
+          "verdict": "supported",
+          "reason": "The king refers to his words as dying words."
+        },
+        {
+          "claim": "The king asks him why.",
+          "evidence": "Then wherefore is the guiltless slain?",
+          "verdict": "supported",
+          "reason": "The king questions why he was slain."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Vali is king of the forest Vanars. His brother Sugriva challenges him to fight. Vali's wife, Tara, begs him to stay.",
+      "passage_ids": [
+        "RM-04-016-001a",
+        "RM-04-016-001b",
+        "RM-04-016-003a",
+        "RM-04-017-004g",
+        "RM-04-018-001b",
+        "RM-04-018-004d"
+      ],
+      "claims": [
+        {
+          "claim": "Vali is king.",
+          "evidence": "King Báli from the city passed.",
+          "verdict": "supported",
+          "reason": "The passage refers to him as 'King Báli'."
+        },
+        {
+          "claim": "He is king of the forest Vanars.",
+          "evidence": "The Vánar king in turn reproved:",
+          "verdict": "changed",
+          "reason": "The passage calls him 'The Vánar king' but does not mention the forest."
+        },
+        {
+          "claim": "His brother Sugriva challenges him to fight.",
+          "evidence": "My brother, yea my foe, comes nigh And dares me forth with shout and cry.",
+          "verdict": "supported",
+          "reason": "The passage records Báli stating his brother comes nigh and dares him forth."
+        },
+        {
+          "claim": "Vali's wife, Tara, begs him to stay.",
+          "evidence": "Her counsel gave with burning sighs.",
+          "verdict": "missing",
+          "reason": "The passage says Tárá gives counsel and he spurns it, but does not say she begs him to stay."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Rama may be helping Sugriva, Vali tells her. But a man that good would never do wrong.",
+      "passage_ids": [
+        "RM-04-016-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Vali tells Tárá something",
+          "evidence": "But Báli, by her prayers unmoved, Spurned her advice, and thus reproved:",
+          "verdict": "supported",
+          "reason": "The passage identifies Tárá as the one giving counsel and Bálí as reproving her, confirming he is speaking to her."
+        },
+        {
+          "claim": "Vali says that Rama may be helping Sugriva",
+          "evidence": "Though Ráma lend Sugríva aid,",
+          "verdict": "supported",
+          "reason": "The passage states that though Rama lends aid to Sugriva, which matches the claim."
+        },
+        {
+          "claim": "Vali says that a man that good would never do wrong",
+          "evidence": "For one so pure and duteous, one Who loves the right, all sin will shun,",
+          "verdict": "supported",
+          "reason": "The passage says one so pure and duteous who loves the right will shun all sin, matching the claim."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "The brothers fight with fists, stones and trees. Sugriva grows weak, and looks all around him. Then Rama shoots Vali in the chest.",
+      "passage_ids": [
+        "RM-04-016-003c",
+        "RM-04-016-004c",
+        "RM-04-016-004d",
+        "RM-04-016-004e",
+        "RM-04-016-004f"
+      ],
+      "claims": [
+        {
+          "claim": "The brothers fight with fists.",
+          "evidence": "They warred with feet and arms and knees,",
+          "verdict": "changed",
+          "reason": "The passage states they warred with feet, arms, and knees, but does not mention fists."
+        },
+        {
+          "claim": "The brothers fight with stones and trees.",
+          "evidence": "With nails and stones and boughs and trees,",
+          "verdict": "supported",
+          "reason": "The passage explicitly says they warred with stones and boughs and trees."
+        },
+        {
+          "claim": "Sugriva grows weak.",
+          "evidence": "Marked his worn strength grow weak and fail.",
+          "verdict": "supported",
+          "reason": "The passage directly states his worn strength grows weak and fails."
+        },
+        {
+          "claim": "Sugriva looks all around him.",
+          "evidence": "Saw how he turned his wistful eye To every quarter of the sky.",
+          "verdict": "supported",
+          "reason": "The passage describes him turning his eye to every quarter of the sky."
+        },
+        {
+          "claim": "Rama shoots Vali in the chest.",
+          "evidence": "It flew unerring to its aim, And, hissing murder through the air, Pierced Báli’s breast, and quivered there.",
+          "verdict": "supported",
+          "reason": "The arrow pierces Báli's breast, confirming the shot to the chest."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Vali falls. I never hurt you, he says. You struck while I was fighting someone else. Face to face, I would have killed you.",
+      "passage_ids": [
+        "RM-04-016-004f",
+        "RM-04-017-004c",
+        "RM-04-017-004d",
+        "RM-04-017-004j",
+        "RM-04-017-004p"
+      ],
+      "claims": [
+        {
+          "claim": "Vali falls",
+          "evidence": "The mighty Vánar reeled and fell",
+          "verdict": "supported",
+          "reason": "The passage states that the mighty Vánar reeled and fell after being struck by the arrow."
+        },
+        {
+          "claim": "Vali says he never hurt Rama",
+          "evidence": "I wronged thee not in word or deed",
+          "verdict": "supported",
+          "reason": "The passage contains Vali stating he did not wrong Rama in word or deed."
+        },
+        {
+          "claim": "Vali says Rama struck him while he was fighting someone else",
+          "evidence": "To strike me as I fought my foe",
+          "verdict": "supported",
+          "reason": "The passage states Vali held that Rama would scorn to strike him as he fought his foe."
+        },
+        {
+          "claim": "Vali says that face to face he would have killed Rama",
+          "evidence": "met me boldly unconcealed, This day had been thy fate to fall, Slain by this hand",
+          "verdict": "supported",
+          "reason": "The passage says that if Rama had met him openly, this day would have been Rama's fate to fall, slain by this hand."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Rama answers. You took your brother's wife while he was still alive. The law punishes that with death.",
+      "passage_ids": [
+        "RM-04-018-001b",
+        "RM-04-018-001i",
+        "RM-04-018-001j"
+      ],
+      "claims": [
+        {
+          "claim": "Vali took his brother's wife while he was still alive",
+          "evidence": "Thou, Báli, in thy brother’s life Hast robbed him of his wedded wife",
+          "verdict": "supported",
+          "reason": "The passage has Rama accusing Bali of robbing his brother of his wedded wife while the brother was still alive ('in thy brother's life')."
+        },
+        {
+          "claim": "The law punishes that with death",
+          "evidence": "The laws for those who sin like thee The penalty of death decree",
+          "verdict": "supported",
+          "reason": "The passage states that the laws decree the penalty of death for those who sin like Bali."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "And I promised Sugriva his wife and kingdom back. As for hiding, hunters shoot from cover too, and nobody blames them.",
+      "passage_ids": [
+        "RM-04-018-001l",
+        "RM-04-018-001q",
+        "RM-04-018-001r"
+      ],
+      "claims": [
+        {
+          "claim": "Rama promised Sugriva his wife and kingdom back",
+          "evidence": "He brings me blessing, and I swore His wife and kingdom to restore:",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Hunters shoot from cover",
+          "evidence": "we smite From thickest shade, concealed from sight",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Nobody blames the hunters for shooting from cover",
+          "evidence": "And none the eager hunter blame",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Vali admits Rama is right, and asks forgiveness for his angry words. Then he asks Rama to protect his only son.",
+      "passage_ids": [
+        "RM-04-018-002a",
+        "RM-04-018-002b",
+        "RM-04-018-004a",
+        "RM-04-018-004b"
+      ],
+      "claims": [
+        {
+          "claim": "Vali admits Rama is right",
+          "evidence": "True, best of men, is every word That from thy lips these ears have heard",
+          "verdict": "supported",
+          "reason": "Vali states that every word from Rama's lips is true and confesses the sovereign claims of law."
+        },
+        {
+          "claim": "Vali asks forgiveness for his angry words",
+          "evidence": "Forgive the angry taunts that broke From my wild bosom as I spoke.",
+          "verdict": "supported",
+          "reason": "Vali directly requests forgiveness for the angry taunts he spoke."
+        },
+        {
+          "claim": "Vali asks Rama to protect his son",
+          "evidence": "Spare him, O son of Raghu, spare The child entrusted to thy care.",
+          "verdict": "supported",
+          "reason": "Vali directly asks Rama to spare the child entrusted to his care."
+        },
+        {
+          "claim": "The son is his only son",
+          "evidence": "My noble, only little one.",
+          "verdict": "supported",
+          "reason": "The passage refers to the child as Vali's only little one."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Ravana's own brother leaves him, and goes to Rama.",
+      "passage_ids": [
+        "RM-06-017-001a",
+        "RM-06-017-003a",
+        "RM-06-017-003c"
+      ],
+      "claims": [
+        {
+          "claim": "Ravana's own brother leaves him (Ravana).",
+          "evidence": "From Rávaṇ, lord of giants, I His brother, named Vibhishaṇ, fly.",
+          "verdict": "supported",
+          "reason": "The passage states that Vibhishana, Ravaṇ's brother, flies from Ravaṇ."
+        },
+        {
+          "claim": "He goes to Rama.",
+          "evidence": "To Raghu’s sons Vibhishaṇ fled.",
+          "verdict": "supported",
+          "reason": "The passage states that Vibhishana fled to Raghu's sons, and the script context identifies Rama as a Raghu's son."
+        }
+      ]
+    }
+  ]
+}

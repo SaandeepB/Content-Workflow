@@ -1,0 +1,96 @@
+[
+  {
+    "line": "hook",
+    "english": "Rama shoots a king who cannot see him. Dying, the king asks him why.",
+    "hindi": "राम एक ऐसे राजा पर बाण चलाते हैं, जो उन्हें देख नहीं सकता। मरता हुआ राजा उनसे पूछता है, क्यों?",
+    "back": "Rama shoots arrows at a king who cannot see him. The dying king asks him why.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Vali is king of the forest Vanars. His brother Sugriva challenges him to fight. Vali's wife, Tara, begs him to stay.",
+    "hindi": "बाली वन के वानरों का राजा है। उसका भाई सुग्रीव उसे ललकारता है। पत्नी तारा उससे रुकने की विनती करती है।",
+    "back": "Bali is the king of the vanars of the forest. His brother Sugriva challenges him. Wife Tara begs him to stay.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Rama may be helping Sugriva, Vali tells her. But a man that good would never do wrong.",
+    "hindi": "राम शायद सुग्रीव की मदद करें, बाली कहता है। पर इतना अच्छा इंसान कभी ग़लत नहीं करेगा।",
+    "back": "Rama may be helping Sugriva, says Bali. But such a good person will never do wrong.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "बाली कहता है",
+        "issue": "Vali tells her"
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "The brothers fight with fists, stones and trees. Sugriva grows weak, and looks all around him. Then Rama shoots Vali in the chest.",
+    "hindi": "दोनों भाई मुक्कों, पत्थरों और पेड़ों से लड़ते हैं। सुग्रीव कमज़ोर पड़ता है, और चारों ओर देखता है। तभी राम बाली की छाती में बाण मारते हैं।",
+    "back": "Both brothers fight with fists, stones and trees. Sugriva grows weak, and looks all around. Then Rama shoots an arrow in Bali's chest.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Vali falls. I never hurt you, he says. You struck while I was fighting someone else. Face to face, I would have killed you.",
+    "hindi": "बाली गिर पड़ता है। मैंने तुम्हारा कुछ नहीं बिगाड़ा, वह कहता है। मैं किसी और से लड़ रहा था, तब तुमने बाण चलाया। सामने आते, तो मैं तुम्हें मार डालता।",
+    "back": "Bali falls. I have not ruined anything of yours, he says. I was fighting someone else, then you shot the arrow. If we come face to face, I would have killed you.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "सामने आते",
+        "issue": "in English the line is 'Face to face, I would have killed you,' but the Hindi adds a conditional 'if we come face to face'"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Rama answers. You took your brother's wife while he was still alive. The law punishes that with death.",
+    "hindi": "राम जवाब देते हैं। तुमने भाई के जीते-जी उसकी पत्नी छीन ली। क़ानून में इसकी सज़ा मौत है।",
+    "back": "Rama answers. You snatched his wife while the brother was alive. In law, the punishment for this is death.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "छीन ली",
+        "issue": "in English the verb is 'took', but the Hindi uses 'snatched' which is stronger"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "And I promised Sugriva his wife and kingdom back. As for hiding, hunters shoot from cover too, and nobody blames them.",
+    "hindi": "और मैंने सुग्रीव को उसकी पत्नी और राज्य लौटाने का वचन दिया था। शिकारी भी तो छिपकर बाण चलाते हैं, और कोई उन्हें दोष नहीं देता।",
+    "back": "And I had given a promise to Sugriva to return his wife and kingdom. Hunters also shoot arrows from hiding, and no one blames them.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Vali admits Rama is right, and asks forgiveness for his angry words. Then he asks Rama to protect his only son.",
+    "hindi": "बाली मानता है कि राम सही हैं, और अपने कड़वे शब्दों की माफ़ी माँगता है। फिर वह राम से अपने इकलौते बेटे की रक्षा माँगता है।",
+    "back": "Bali admits that Rama is right, and asks forgiveness for his bitter words. Then he asks Rama to protect his only son.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "कड़वे शब्दों",
+        "issue": "in English the words are 'angry', but the Hindi uses 'bitter'"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Is an arrow from cover ever dharma?",
+    "hindi": "क्या छिपकर चलाया बाण कभी धर्म हो सकता है?",
+    "back": "Can an arrow shot from hiding ever be dharma?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Ravana's own brother leaves him, and goes to Rama.",
+    "hindi": "अगली कहानी: रावण का सगा भाई उसे छोड़कर राम के पास जाता है।",
+    "back": "Next story: Ravana's own brother leaves him and goes to Rama.",
+    "problems": []
+  }
+]

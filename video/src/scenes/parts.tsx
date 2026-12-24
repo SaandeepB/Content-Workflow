@@ -8,8 +8,8 @@ export const SHADE = "#0b1536";
 
 export type P = { index: number; frame: number; length: number };
 
-type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva";
-type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
+export type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva" | "tara" | "ruma" | "angad" | "vanar" | "ravana" | "vibhishana";
+export type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
   drona: { robe: "#e6dfcc", torso: "#d3cab3", skin: INK, hair: "#fbf7ea", edge: GOLD }, // white robes, white hair and beard
@@ -43,6 +43,12 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   bharat: { robe: "#d9b13a", torso: "#3f8fa3", skin: "#3f8fa3", hair: INK, edge: LIGHT, crown: GOLD },
   vali: { robe: "#9c2f2a", torso: "#8a5a2c", skin: "#8a5a2c", hair: "#8a5a2c", edge: LIGHT, crown: GOLD },
   sugriva: { robe: "#3a6a4a", torso: "#a9763c", skin: "#a9763c", hair: "#a9763c", edge: GOLD },
+  tara: { robe: "#8e4fb0", torso: "#74409a", skin: "#a9763c", hair: INK, edge: LIGHT, veil: "#8e4fb0" },
+  ruma: { robe: "#d9824a", torso: "#b5673c", skin: "#a9763c", hair: INK, edge: LIGHT, veil: "#d9824a" },
+  angad: { robe: "#d9b13a", torso: "#a9763c", skin: "#a9763c", hair: "#a9763c", edge: LIGHT },
+  vanar: { robe: "#26386f", torso: "#7a5530", skin: "#7a5530", hair: "#7a5530", edge: GOLD },
+  ravana: { robe: "#7a1626", torso: "#39415a", skin: "#39415a", hair: INK, edge: GOLD, crown: "#d99a2e" },
+  vibhishana: { robe: "#d5dbe8", torso: "#56688f", skin: "#56688f", hair: INK, edge: LIGHT, crown: GOLD },
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };
@@ -53,14 +59,15 @@ export const Crown: React.FC<{ fill?: string }> = ({ fill = GOLD }) => (
 
 const LOCKS = ["M-4 -95 C-10 -90 -9 -80 -13 -66", "M-5 -93 C-8 -86 -7 -76 -9 -62", "M4 -95 C10 -90 9 -80 13 -66", "M5 -93 C8 -86 7 -76 9 -62", "M-3 -96 C-7 -92 -6.5 -84 -5.5 -70", "M3 -96 C7 -92 6.5 -84 5.5 -70"];
 
-export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?: Pose; draw?: number; bend?: number; flip?: boolean; o?: number; bare?: boolean }> = ({ x, y, h, who, pose = "stand", draw = 0, bend = 0, flip, o = 1, bare }) => {
+export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?: Pose; draw?: number; bend?: number; flip?: boolean; o?: number; bare?: boolean; kneel?: boolean }> = ({ x, y, h, who, pose = "stand", draw = 0, bend = 0, flip, o = 1, bare, kneel }) => {
   // Drawn 100 units tall with the feet at the origin, facing right. `draw` pulls the bowstring from 0 to 1.
+  const down = kneel || pose === "kneel";
   const c = LOOK[who], old = who === "drona" || who === "dasaratha" || who === "clay" || who === "bhishma", grip = 22 - 13 * draw, royal = !!c.crown;
   const limb = (d: string) => <g fill="none" strokeLinecap="round"><path d={d} strokeWidth={4.2} /><path d={d} strokeWidth={2.8} stroke={old || c.veil ? c.torso : c.skin} /></g>;
   return (
     <g transform={`translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})`} stroke={c.edge} strokeWidth={0.7} strokeLinejoin="round" opacity={o}>
       {pose === "slung" ? <g fill="none" transform="rotate(24 0 -66)"><path d="M-7 -104 C-20 -88 -20 -44 -7 -28" strokeWidth={1.7} /><path d="M-7 -104 L-7 -28" strokeWidth={0.4} /></g> : null}
-      {pose === "kneel" ? (
+      {down ? (
         <path d="M-24 0 C-25 -9 -16 -13 -9 -31 L9 -31 C13 -22 21 -15 19 0 Z" fill={c.robe} />
       ) : (
         <>
@@ -69,7 +76,7 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
           {old ? <path d="M-4 -46 C-6 -30 -7 -15 -8 -2 M4 -46 C6 -30 7 -15 8 -2" fill="none" strokeWidth={0.5} opacity={0.7} /> : null}
         </>
       )}
-      <g transform={`translate(0 ${pose === "kneel" ? 17 : 0}) rotate(${bend} 0 -48)`}>
+      <g transform={`translate(0 ${down ? 17 : 0}) rotate(${bend} 0 -48)`}>
         <path d="M-9.5 -46 C-12 -60 -12 -72 -7 -78 C-3 -80.5 3 -80.5 7 -78 C12 -72 12 -60 9.5 -46 Z" fill={c.torso} />
         <path d="M-9 -74 C-3 -62 4 -54 10 -47" fill="none" strokeWidth={1.1} />
         {royal ? <path d="M-9.7 -48 L9.7 -48 M-6 -78 C-3 -72 3 -72 6 -78" fill="none" strokeWidth={2} /> : null}
@@ -316,3 +323,23 @@ export const Crane: React.FC<{ x: number; y: number; s: number; flip?: boolean; 
     <circle cx={29} cy={-100} r={1.5} fill={INK} stroke="none" />
   </g>
 );
+
+// Rings of sound from a shout, going left.
+export const Cry: React.FC<{ x: number; y: number; frame: number; o: number; s: number }> = ({ x, y, frame, o, s }) => <g transform={`translate(${x} ${y}) scale(${-s} ${s})`} fill="none" stroke={LIGHT} strokeWidth={7} strokeLinecap="round" opacity={o}>{[0, 1, 2].map((i) => { const r = 40 + ((frame * 2.4 + i * 60) % 180); return <path key={i} d={`M${r * 0.8} ${-r * 0.6} A${r} ${r} 0 0 1 ${r * 0.8} ${r * 0.6}`} opacity={1 - (r - 40) / 185} />; })}</g>;
+
+const FUR: Partial<Record<Who, string>> = { vali: "#8a5a2c", vanar: "#7a5530" };
+
+// One of the forest people: a person with a long tail and round ears. Vali wears Indra's gold chain. `struck` shows the arrow in the chest.
+export const Vanara: React.FC<{ x: number; y: number; h: number; who: Who; flip?: boolean; bend?: number; pose?: Pose; kneel?: boolean; struck?: number; o?: number }> = ({ x, y, h, who, flip, bend = 0, pose = "stand", kneel, struck = 0, o = 1 }) => {
+  const c = FUR[who] ?? "#a9763c", d = "M-8 -34 C-34 -30 -46 -52 -36 -74 C-30 -88 -44 -96 -50 -86", at = `translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})`, body = `translate(0 ${kneel || pose === "kneel" ? 17 : 0}) rotate(${bend} 0 -48)`;
+  return (
+    <g opacity={o}>
+      <g transform={at} fill="none" strokeLinecap="round"><path d={d} stroke={LIGHT} strokeWidth={5.4} /><path d={d} stroke={c} strokeWidth={4} /><g transform={body} fill={c} stroke={LIGHT} strokeWidth={0.7}><circle cx={-6} cy={-91} r={2.8} /><circle cx={6} cy={-91} r={2.8} /></g></g>
+      <Person x={x} y={y} h={h} who={who} flip={flip} bend={bend} pose={pose} kneel={kneel} />
+      <g transform={at}><g transform={body} fill="none" strokeLinecap="round">
+        {who === "vali" ? <path d="M-6.5 -77 C-6 -60 6 -60 6.5 -77" stroke={GOLD} strokeWidth={2} strokeDasharray="0.1 2.6" /> : null}
+        {struck > 0 ? <g opacity={struck}><path d="M2 -67 L29 -70" stroke={LIGHT} strokeWidth={1.4} /><path d="M25 -69.6 l3 -3.2 l5 -0.5 l-3 3 l3.6 2.4 l-5 0.9 Z" fill={GOLD} stroke="none" /><circle cx={2} cy={-67} r={1.7} fill="#c0392b" /></g> : null}
+      </g></g>
+    </g>
+  );
+};

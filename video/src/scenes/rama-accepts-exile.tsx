@@ -1,5 +1,5 @@
 import { interpolate } from "remotion";
-import { Arrow, Chariot, City, Crown, GOLD, Ground, held, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Tree, Umbrella } from "./parts";
+import { Arrow, Chariot, City, Crown, Cry, GOLD, Ground, held, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Tree, Umbrella, Vanara } from "./parts";
 
 const LEAF = ["#e8893a", "#e9b531"];
 
@@ -32,17 +32,9 @@ const Couch: React.FC<{ x: number; y: number; w: number }> = ({ x, y, w }) => (
 
 const Tears: React.FC<{ x: number; y: number; fall: number; frame: number; o: number }> = ({ x, y, fall, frame, o }) => <g fill="#cfe4ff" stroke="#2b57a8" strokeWidth={1.5} opacity={o}>{[0, 1, 2].map((i) => { const t = ((frame + i * 15) % 45) / 45; return <path key={i} transform={`translate(${x + (i % 2) * 16} ${y + fall * t * t}) scale(1.35)`} d="M0 -15 C9 0 8 11 0 11 C-8 11 -9 0 0 -15 Z" opacity={1 - t * 0.7} />; })}</g>;
 
-const Cry: React.FC<{ x: number; y: number; frame: number; o: number; s: number }> = ({ x, y, frame, o, s }) => <g transform={`translate(${x} ${y}) scale(${-s} ${s})`} fill="none" stroke={LIGHT} strokeWidth={7} strokeLinecap="round" opacity={o}>{[0, 1, 2].map((i) => { const r = 40 + ((frame * 2.4 + i * 60) % 180); return <path key={i} d={`M${r * 0.8} ${-r * 0.6} A${r} ${r} 0 0 1 ${r * 0.8} ${r * 0.6}`} opacity={1 - (r - 40) / 185} />; })}</g>;
-
 const Wood: React.FC<{ t: number; from?: 1 | -1; o?: number }> = ({ t, from = 1, o = 1 }) => <g opacity={o}>{[[1015, 850], [860, 690], [1085, 640]].map(([x, h], i) => { const at = Math.min(1, Math.max(0, t * 1.4 - i * 0.2)); return <Tree key={i} x={from > 0 ? x + 560 * (1 - at) : 1080 - x - 560 * (1 - at)} y={1110 + i * 8} h={h} />; })}</g>;
 
 const Wish: React.FC<{ x: number; y: number; r: number; o?: number }> = ({ x, y, r, o = 1 }) => <g opacity={o}><circle cx={x} cy={y} r={r * 3} fill="url(#halo)" /><circle cx={x} cy={y} r={r} fill="#fff3c9" filter="url(#glow)" /></g>;
-
-// One of the monkey people: a person with a long tail and round ears.
-const Vanara: React.FC<{ x: number; y: number; h: number; who: "vali" | "sugriva"; flip?: boolean; bend: number; pose: "ask" | "refuse" | "stand" }> = ({ x, y, h, who, flip, bend, pose }) => {
-  const c = who === "vali" ? "#8a5a2c" : "#a9763c", d = "M-8 -34 C-34 -30 -46 -52 -36 -74 C-30 -88 -44 -96 -50 -86";
-  return <g><g transform={`translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})`} fill="none" strokeLinecap="round"><path d={d} stroke={LIGHT} strokeWidth={5.4} /><path d={d} stroke={c} strokeWidth={4} /><g transform={`rotate(${bend} 0 -48)`} fill={c} stroke={LIGHT} strokeWidth={0.7}><circle cx={-6} cy={-91} r={2.8} /><circle cx={6} cy={-91} r={2.8} /></g></g><Person x={x} y={y} h={h} who={who} flip={flip} bend={bend} pose={pose} /></g>;
-};
 
 // Frame numbers follow the narration.
 export const ramaAcceptsExile: ((p: P) => React.ReactNode)[] = [

@@ -75,3 +75,9 @@ date,step,what,inr_before_gst,basis
 2026-12-24,check,rama-accepts-exile Hindi (1 calls),0.16,computed from API usage
 2026-12-24,voice,rama-accepts-exile (10 calls),1.80,computed from API usage
 2026-12-24,voice,rama-accepts-exile Hindi (10 calls),1.75,computed from API usage
+2026-12-24,check,rama-shoots-vali (9 calls),1.81,computed from API usage
+2026-12-24,check,rama-shoots-vali (4 calls),0.92,computed from API usage
+2026-12-24,check,rama-shoots-vali Hindi (1 calls),0.31,computed from API usage
+2026-12-24,check,rama-shoots-vali Hindi (1 calls),0.19,computed from API usage
+2026-12-24,voice,rama-shoots-vali (10 calls),1.89,computed from API usage
+2026-12-24,voice,rama-shoots-vali Hindi (10 calls),1.99,computed from API usage

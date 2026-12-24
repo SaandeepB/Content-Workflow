@@ -1,0 +1,86 @@
+{
+  "hook": {
+    "text": "Rama shoots a king who cannot see him. Dying, the king asks him why.",
+    "passage_ids": [
+      "RM-04-016-004f",
+      "RM-04-017-004a",
+      "RM-04-017-004d",
+      "RM-04-017-004p",
+      "RM-04-018-004b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Vali is king of the forest Vanars. His brother Sugriva challenges him to fight. Vali's wife, Tara, begs him to stay.",
+      "passage_ids": [
+        "RM-04-016-001a",
+        "RM-04-016-001b",
+        "RM-04-016-003a",
+        "RM-04-017-004g",
+        "RM-04-018-001b",
+        "RM-04-018-004d"
+      ]
+    },
+    {
+      "text": "Rama may be helping Sugriva, Vali tells her. But a man that good would never do wrong.",
+      "passage_ids": [
+        "RM-04-016-001b"
+      ]
+    },
+    {
+      "text": "The brothers fight with fists, stones and trees. Sugriva grows weak, and looks all around him. Then Rama shoots Vali in the chest.",
+      "passage_ids": [
+        "RM-04-016-003c",
+        "RM-04-016-004c",
+        "RM-04-016-004d",
+        "RM-04-016-004e",
+        "RM-04-016-004f"
+      ]
+    },
+    {
+      "text": "Vali falls. I never hurt you, he says. You struck while I was fighting someone else. Face to face, I would have killed you.",
+      "passage_ids": [
+        "RM-04-016-004f",
+        "RM-04-017-004c",
+        "RM-04-017-004d",
+        "RM-04-017-004j",
+        "RM-04-017-004p"
+      ]
+    },
+    {
+      "text": "Rama answers. You took your brother's wife while he was still alive. The law punishes that with death.",
+      "passage_ids": [
+        "RM-04-018-001b",
+        "RM-04-018-001i",
+        "RM-04-018-001j"
+      ]
+    },
+    {
+      "text": "And I promised Sugriva his wife and kingdom back. As for hiding, hunters shoot from cover too, and nobody blames them.",
+      "passage_ids": [
+        "RM-04-018-001l",
+        "RM-04-018-001q",
+        "RM-04-018-001r"
+      ]
+    },
+    {
+      "text": "Vali admits Rama is right, and asks forgiveness for his angry words. Then he asks Rama to protect his only son.",
+      "passage_ids": [
+        "RM-04-018-002a",
+        "RM-04-018-002b",
+        "RM-04-018-004a",
+        "RM-04-018-004b"
+      ]
+    }
+  ],
+  "closing_question": "Is an arrow from cover ever dharma?",
+  "teaser": {
+    "text": "Next: Ravana's own brother leaves him, and goes to Rama.",
+    "passage_ids": [
+      "RM-06-017-001a",
+      "RM-06-017-003a",
+      "RM-06-017-003c"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}
