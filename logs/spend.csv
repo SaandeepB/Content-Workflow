@@ -37,3 +37,18 @@ date,step,what,inr_before_gst,basis
 2026-12-24,check,karnas-wheel (10 calls),2.10,computed from API usage
 2026-12-24,check,karnas-wheel (6 calls),1.27,computed from API usage
 2026-12-24,voice,karnas-wheel (10 calls),1.89,computed from API usage
+2026-12-24,check,yudhishthira-dog (11 calls),2.51,computed from API usage
+2026-12-24,voice,yudhishthira-dog (10 calls),1.88,computed from API usage
+2026-12-24,check,ekalavya-thumb Hindi (10 calls),0.84,computed from API usage
+2026-12-24,check,draupadis-question Hindi (10 calls),0.95,computed from API usage
+2026-12-24,check,yaksha-at-the-lake Hindi (10 calls),0.91,computed from API usage
+2026-12-24,check,karna-refuses-krishna Hindi (10 calls),0.98,computed from API usage
+2026-12-24,check,ashwatthama-is-dead Hindi (10 calls),0.92,computed from API usage
+2026-12-24,check,karnas-wheel Hindi (10 calls),0.92,computed from API usage
+2026-12-24,check,yudhishthira-dog Hindi (10 calls),0.89,computed from API usage
+2026-12-24,voice,yudhishthira-dog Hindi samples (12 calls),2.03,computed from API usage
+2026-12-24,check,draupadis-question Hindi (1 calls),0.34,computed from API usage
+2026-12-24,check,yaksha-at-the-lake Hindi (1 calls),0.22,computed from API usage
+2026-12-24,check,ashwatthama-is-dead Hindi (1 calls),0.24,computed from API usage
+2026-12-24,check,karnas-wheel Hindi (1 calls),0.31,computed from API usage
+2026-12-24,check,yudhishthira-dog Hindi (1 calls),0.26,computed from API usage

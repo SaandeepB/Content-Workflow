@@ -1,0 +1,326 @@
+{
+  "flags": [
+    {
+      "line": "beat 3",
+      "problem": "changed: Indra, lord of the gods, comes with a chariot.. The passage names the deity as Shakra and does not use the name Indra or the exact title lord of the gods."
+    },
+    {
+      "line": "beat 3",
+      "problem": "missing: He comes to take him to heaven.. The passage describes the deity coming on a car and asking Yudhishthira to ascend it, but does not state the purpose is to take him to heaven."
+    },
+    {
+      "line": "beat 4",
+      "problem": "changed: Yudhishthira says the dog is devoted to him.. The passage states the dog is 'exceedingly devoted' to him, which is stronger than the line's 'devoted'."
+    },
+    {
+      "line": "beat 5",
+      "problem": "unproven: Yudhishthira left his brothers behind. The quote given is not in the source: \"By abandoning thy brothers and Krishna, thou hast, O hero, acquired a region of felicity by thy own deeds.\""
+    },
+    {
+      "line": "teaser",
+      "problem": "missing: The text is from the Ramayana.. The passage text does not contain the word 'Ramayana'; the label RM is not the full name."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Yudhishthira is offered heaven, on one condition: he must leave a dog behind.",
+      "passage_ids": [
+        "MB-17-003-004",
+        "MB-17-003-006"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira is offered heaven.",
+          "evidence": "all the felicities of Heaven, thou hast won today",
+          "verdict": "supported",
+          "reason": "The passage states he has won the felicities of Heaven."
+        },
+        {
+          "claim": "The offer is on a condition.",
+          "evidence": "a condition equal to mine",
+          "verdict": "supported",
+          "reason": "The passage mentions a condition equal to the speaker's."
+        },
+        {
+          "claim": "The condition is that he must leave a dog behind.",
+          "evidence": "Do thou cast off this dog.",
+          "verdict": "supported",
+          "reason": "The passage commands him to cast off the dog."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "The five Pandava brothers and Draupadi give up their kingdom and leave the world behind. A dog follows them.",
+      "passage_ids": [
+        "MB-17-001-004",
+        "MB-17-001-006a",
+        "MB-17-001-007a",
+        "MB-17-001-007b"
+      ],
+      "claims": [
+        {
+          "claim": "The five Pandava brothers and Draupadi give up their kingdom.",
+          "evidence": "Yudhishthira made over the kingdom to the son of his uncle by his Vaisya wife.",
+          "verdict": "supported",
+          "reason": "The passage states that Yudhishthira made over the kingdom and the group resolved to retire from the world, indicating the kingdom was given up by the party."
+        },
+        {
+          "claim": "They leave the world behind.",
+          "evidence": "He then set his heart on leaving the world.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Yudhishthira set his heart on leaving the world and his brothers formed the same resolution."
+        },
+        {
+          "claim": "A dog follows them.",
+          "evidence": "While the Pandavas set out for the forest, a dog followed them.",
+          "verdict": "supported",
+          "reason": "The passage directly states that a dog followed the Pandavas as they set out for the forest."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Beyond the Himalayas, they fall one by one. Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Only Yudhishthira and the dog walk on.",
+      "passage_ids": [
+        "MB-17-002-001",
+        "MB-17-002-003",
+        "MB-17-002-005",
+        "MB-17-002-007",
+        "MB-17-002-009",
+        "MB-17-002-011"
+      ],
+      "claims": [
+        {
+          "claim": "They fall beyond the Himalayas.",
+          "evidence": "Crossing the Himavat, they beheld a vast desert of sand.",
+          "verdict": "supported",
+          "reason": "The passage states they cross the Himavat (Himalayas) before the falls occur."
+        },
+        {
+          "claim": "Draupadi falls.",
+          "evidence": "Yajnaseni, falling of from Yoga, dropped down on the Earth.",
+          "verdict": "supported",
+          "reason": "Yajnaseni is identified as Draupadi and she dropped down on the Earth."
+        },
+        {
+          "claim": "Sahadeva falls.",
+          "evidence": "Then Sahadeva of great learning fell down on the Earth.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states Sahadeva fell down on the Earth."
+        },
+        {
+          "claim": "Nakula falls.",
+          "evidence": "the brave Nakula, whose love for kinsmen was very great, fell down himself.",
+          "verdict": "supported",
+          "reason": "The passage states Nakula fell down himself."
+        },
+        {
+          "claim": "Arjuna falls.",
+          "evidence": "Pandus son Arjuna of white steeds, that slayer of hostile heroes, fell down in great grief of heart.",
+          "verdict": "supported",
+          "reason": "The passage states Arjuna fell down in great grief of heart."
+        },
+        {
+          "claim": "Bhima falls.",
+          "evidence": "Then Bhima fell down.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states Bhima fell down."
+        },
+        {
+          "claim": "Only Yudhishthira and the dog continue walking.",
+          "evidence": "He had only one companion, the dog of which I have repeatedly spoken to thee, that followed him now.",
+          "verdict": "supported",
+          "reason": "The passage states Yudhishthira proceeded on with only the dog as his companion."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Then Indra, lord of the gods, comes with a chariot to take him to heaven, alive.",
+      "passage_ids": [
+        "MB-17-003-001",
+        "MB-17-003-002"
+      ],
+      "claims": [
+        {
+          "claim": "Indra, lord of the gods, comes with a chariot.",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passage names the deity as Shakra and does not use the name Indra or the exact title lord of the gods."
+        },
+        {
+          "claim": "He comes to take the son of Pritha.",
+          "evidence": "came to the son of Pritha on a car and asked him to ascend it",
+          "verdict": "supported",
+          "reason": "The passage states the deity came to the son of Pritha and asked him to ascend the car."
+        },
+        {
+          "claim": "He comes to take him to heaven.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passage describes the deity coming on a car and asking Yudhishthira to ascend it, but does not state the purpose is to take him to heaven."
+        },
+        {
+          "claim": "He is alive.",
+          "evidence": "in this very body of thine",
+          "verdict": "supported",
+          "reason": "The passage says Yudhishthira will go in this very body, indicating he is alive."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "This dog is devoted to me, says Yudhishthira. He should come too.",
+      "passage_ids": [
+        "MB-17-003-003"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira says the dog is devoted to him.",
+          "evidence": "Yudhishthira said, This dog, O lord of the Past and the Present, is exceedingly devoted to me.",
+          "verdict": "changed",
+          "reason": "The passage states the dog is 'exceedingly devoted' to him, which is stronger than the line's 'devoted'."
+        },
+        {
+          "claim": "Yudhishthira says the dog should come too.",
+          "evidence": "He should go with me.",
+          "verdict": "supported",
+          "reason": "The passage records Yudhishthira saying the dog should go with him, paraphrased as 'come too'."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Indra refuses. Heaven has no place for people with dogs. You left your brothers behind. Why not a dog?",
+      "passage_ids": [
+        "MB-17-003-006",
+        "MB-17-003-008"
+      ],
+      "claims": [
+        {
+          "claim": "Indra tells Yudhishthira to abandon the dog",
+          "evidence": "Do thou abandon this dog.",
+          "verdict": "supported",
+          "reason": "Indra explicitly commands Yudhishthira to abandon the dog in the passage."
+        },
+        {
+          "claim": "Heaven has no place for people with dogs",
+          "evidence": "There is no place in Heaven for persons with dogs.",
+          "verdict": "supported",
+          "reason": "The passage directly states that there is no place in Heaven for persons with dogs."
+        },
+        {
+          "claim": "Yudhishthira left his brothers behind",
+          "evidence": "By abandoning thy brothers and Krishna, thou hast, O hero, acquired a region of felicity by thy own deeds.",
+          "verdict": "supported",
+          "reason": "Indra references that Yudhishthira abandoned his brothers and Krishna."
+        },
+        {
+          "claim": "Yudhishthira has not renounced the dog",
+          "evidence": "Why then dost thou not renounce this dog?",
+          "verdict": "supported",
+          "reason": "Indra questions why Yudhishthira has not renounced the dog."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "They were dead, he answers. I could not bring them back. But I never left them while they lived. I will not abandon this dog for my own happiness.",
+      "passage_ids": [
+        "MB-17-003-007",
+        "MB-17-003-008"
+      ],
+      "claims": [
+        {
+          "claim": "The brothers were dead.",
+          "evidence": "When my brothers and Krishna died",
+          "verdict": "supported",
+          "reason": "The passage states the brothers died."
+        },
+        {
+          "claim": "Yudhishthira could not bring his brothers back.",
+          "evidence": "I was unable to revive them",
+          "verdict": "supported",
+          "reason": "The passage states he was unable to revive them."
+        },
+        {
+          "claim": "Yudhishthira never left his brothers while they were alive.",
+          "evidence": "I did not, however, abandon them as long as they were alive",
+          "verdict": "supported",
+          "reason": "The passage states he did not abandon them as long as they were alive."
+        },
+        {
+          "claim": "Yudhishthira will not abandon the dog for his own happiness.",
+          "evidence": "I shall not abandon this dog today from desire of my happiness",
+          "verdict": "supported",
+          "reason": "The passage states he shall not abandon the dog from desire of his happiness."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Then the dog changes. He is Dharma, the god of righteousness. He tells Yudhishthira: no one in heaven is your equal.",
+      "passage_ids": [
+        "MB-17-003-009",
+        "MB-17-003-010"
+      ],
+      "claims": [
+        {
+          "claim": "The dog changes.",
+          "evidence": "(the dog became transformed into) the deity of Righteousness",
+          "verdict": "supported",
+          "reason": "The passage states the dog became transformed."
+        },
+        {
+          "claim": "He is Dharma, the god of righteousness.",
+          "evidence": "(the dog became transformed into) the deity of Righteousness",
+          "verdict": "supported",
+          "reason": "The passage identifies the transformed dog as the deity of Righteousness, and the following passage names him Dharma."
+        },
+        {
+          "claim": "He tells Yudhishthira that no one in heaven is his equal.",
+          "evidence": "there is no one in Heaven that is equal to thee",
+          "verdict": "supported",
+          "reason": "Dharma says there is no one in Heaven equal to Yudhishthira."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next, from the Ramayana: Rama is told to give up his throne for fourteen years in the forest.",
+      "passage_ids": [
+        "RM-02-018-004b",
+        "RM-02-018-004c",
+        "RM-02-018-004d"
+      ],
+      "claims": [
+        {
+          "claim": "The text is from the Ramayana.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passage text does not contain the word 'Ramayana'; the label RM is not the full name."
+        },
+        {
+          "claim": "Rama is told to give up his throne.",
+          "evidence": "Seek Daṇḍak forest and resign Rites that would make the empire thine",
+          "verdict": "supported",
+          "reason": "The passage explicitly instructs Rama to resign the rites that would make the empire his."
+        },
+        {
+          "claim": "The exile lasts fourteen years.",
+          "evidence": "Till nine long years and five shall end",
+          "verdict": "supported",
+          "reason": "Nine long years and five equals fourteen years, matching the claim."
+        },
+        {
+          "claim": "The place is the forest.",
+          "evidence": "go this day To Daṇḍak forest far away",
+          "verdict": "supported",
+          "reason": "The passage names Daṇḍak forest as the destination."
+        }
+      ]
+    }
+  ]
+}

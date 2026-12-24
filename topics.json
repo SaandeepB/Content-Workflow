@@ -41,7 +41,8 @@
     "canon_notes": "Must include, in this order: Yudhishthira stakes his brothers, then himself, then Draupadi (MB-02-066-004). Duryodhana sends for her (001, 002) and she sends back her question (005). Yudhishthira gives no answer (006) and all sit with faces down (010). Dussasana drags her in by the hair (012a, 012b) and Karna laughs (014a); this is what he regrets in the Karna episode. Bhishma cannot decide (014b). Vikarna says she was not won and Karna attacks him (020b, 021a). Dussasana pulls at her clothes and endless robes cover her (021c, 022a, 022b). The question is never answered (024a). Handle with dignity: leave out her season, her clothing, Karna's insult about her husbands, Bhima's oath and the tale of Prahlada. In this section 'Krishna' often means Draupadi herself; do not confuse them.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "rendered"
+    "status": "rendered",
+    "status_hi": "script_review"
   },
   {
     "id": "yaksha-at-the-lake",
@@ -69,7 +70,8 @@
     "canon_notes": "Must include, in this order: the thirsty brothers; Nakula hears the warning, drinks and dies (MB-03-310-002a, 002b); Sahadeva, Arjuna (who shoots at the invisible voice) and Bhima die the same way (002c to 003a). Yudhishthira comes last and agrees to answer (311-002a, 002b). Two or three riddles: wind and mind (002e), avarice (002h), the greatest wonder (002p). Allowed one brother, he picks Nakula over Bhima and Arjuna (002q) so that both mothers have a living son (002r). All four revive (002s). Do not retell the dice game; episode 2 covers it (SB). Leave out the riddles about Brahmanas, caste, sacrifice and wives. The Yaksha's true identity is in a later section and is not used.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "rendered"
+    "status": "rendered",
+    "status_hi": "script_review"
   },
   {
     "id": "karna-refuses-krishna",
@@ -125,7 +127,8 @@
     "canon_notes": "Must include, in this order: Drona is destroying the army and cannot be beaten while armed (MB-07-191-001a, 001b). Krishna proposes telling him his son is dead; Arjuna does not approve; Bhima kills an elephant named Ashwatthama and shouts the news (001c). Drona doubts it (001c, 001d) and asks Yudhishthira, whom he trusts (001g). Krishna says such a lie is no sin (002a). Yudhishthira says it clearly and adds 'elephant' indistinctly; his chariot, which had stayed four fingers above the ground, touches the earth (002b). Drona despairs (002c), lays down his weapons and closes his eyes (193-001g, 001h) and is killed by Dhrishtadyumna (001j). Leave out the sages' rebuke, the list of permitted lies, and the beheading details. Section 193's web page is not linked because its address was not verified.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "rendered"
+    "status": "rendered",
+    "status_hi": "script_review"
   },
   {
     "id": "karnas-wheel",
@@ -153,7 +156,8 @@
     "canon_notes": "Must include, in this order: during the last duel the earth swallows a wheel of Karna's chariot; he jumps down, pulls and weeps with rage (MB-08-090-002k). He asks Arjuna to wait and appeals to the rules of battle (002k, 002l, 002m). Krishna, not Arjuna, answers with Karna's own past wrongs (091-001a, 001b, 001c). Karna hangs his head and gives no answer, but keeps fighting (091-002a). His arrow makes Arjuna drop his bow, and he uses that moment to try the wheel again and fails (002c). Krishna says to strike before he climbs back, and Arjuna kills him with the wheel still stuck (002d, 002h). A light leaves his body and enters the sun (002i). Do not say Karna was unarmed throughout or that he was killed during his plea: he fought on in between. Leave out the beheading details, the Brahmana's curse and the forgotten weapon.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "rendered"
+    "status": "rendered",
+    "status_hi": "script_review"
   },
   {
     "id": "yudhishthira-dog",
@@ -168,14 +172,27 @@
       {
         "work": "Mahabharata",
         "book": 17,
+        "section": 1,
+        "url": ""
+      },
+      {
+        "work": "Mahabharata",
+        "book": 17,
+        "section": 2,
+        "url": ""
+      },
+      {
+        "work": "Mahabharata",
+        "book": 17,
         "section": 3,
         "url": "https://sacred-texts.com/hin/m17/m17003.htm"
       }
     ],
-    "canon_notes": "",
+    "canon_notes": "Must include, in this order: the Pandavas and Draupadi give up the kingdom and set out, and a dog follows (MB-17-001-004, 006a, 007a, 007b). Beyond the Himalayas they fall in this order: Draupadi, Sahadeva, Nakula, Arjuna, Bhima; only the dog is left with Yudhishthira (002-001 to 002-011). Indra comes with a chariot and offers heaven in his living body (003-001, 002). Yudhishthira asks for the dog to come (003). Indra refuses and says he already left his brothers (006, 008). Yudhishthira answers that they were dead and he never left them while they lived, and will not abandon the dog (007, 008). The dog becomes Dharma, the god of righteousness (009), who says no one in heaven is his equal (010). Do not say the dog enters heaven as a dog. Leave out the reasons given for each fall, and Dharma's mention of the earlier test at the lake, which episode 3 told.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered",
+    "status_hi": "script_review"
   },
   {
     "id": "rama-accepts-exile",

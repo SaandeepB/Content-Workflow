@@ -1,0 +1,75 @@
+{
+  "hook": {
+    "text": "Yudhishthira is offered heaven, on one condition: he must leave a dog behind.",
+    "passage_ids": [
+      "MB-17-003-004",
+      "MB-17-003-006"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The five Pandava brothers and Draupadi give up their kingdom and leave the world behind. A dog follows them.",
+      "passage_ids": [
+        "MB-17-001-004",
+        "MB-17-001-006a",
+        "MB-17-001-007a",
+        "MB-17-001-007b"
+      ]
+    },
+    {
+      "text": "Beyond the Himalayas, they fall one by one. Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Only Yudhishthira and the dog walk on.",
+      "passage_ids": [
+        "MB-17-002-001",
+        "MB-17-002-003",
+        "MB-17-002-005",
+        "MB-17-002-007",
+        "MB-17-002-009",
+        "MB-17-002-011"
+      ]
+    },
+    {
+      "text": "Then Indra, lord of the gods, comes with a chariot to take him to heaven, alive.",
+      "passage_ids": [
+        "MB-17-003-001",
+        "MB-17-003-002"
+      ]
+    },
+    {
+      "text": "This dog is devoted to me, says Yudhishthira. He should come too.",
+      "passage_ids": [
+        "MB-17-003-003"
+      ]
+    },
+    {
+      "text": "Indra refuses. Heaven has no place for people with dogs. You left your brothers behind. Why not a dog?",
+      "passage_ids": [
+        "MB-17-003-006",
+        "MB-17-003-008"
+      ]
+    },
+    {
+      "text": "They were dead, he answers. I could not bring them back. But I never left them while they lived. I will not abandon this dog for my own happiness.",
+      "passage_ids": [
+        "MB-17-003-007",
+        "MB-17-003-008"
+      ]
+    },
+    {
+      "text": "Then the dog changes. He is Dharma, the god of righteousness. He tells Yudhishthira: no one in heaven is your equal.",
+      "passage_ids": [
+        "MB-17-003-009",
+        "MB-17-003-010"
+      ]
+    }
+  ],
+  "closing_question": "Would you refuse heaven for a dog?",
+  "teaser": {
+    "text": "Next, from the Ramayana: Rama is told to give up his throne for fourteen years in the forest.",
+    "passage_ids": [
+      "RM-02-018-004b",
+      "RM-02-018-004c",
+      "RM-02-018-004d"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}
