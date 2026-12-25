@@ -1,0 +1,84 @@
+[
+  {
+    "line": "hook",
+    "english": "War is coming. The king's own brother walks out, and joins the enemy.",
+    "hindi": "युद्ध सिर पर है। राजा का सगा भाई उसे छोड़कर दुश्मन से जा मिलता है।",
+    "back": "War is imminent. The king's own brother leaves him and goes to join the enemy.",
+    "problems": [
+      {
+        "kind": "language",
+        "hindi": "दुश्मन से जा मिलता है",
+        "issue": "in English, the phrase is unidiomatic; a native speaker would say 'मिल जाता है' or 'शामिल हो जाता है'"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "The king is Ravana of Lanka. He stole Rama's wife, Sita, and now Rama's army is closing in.",
+    "hindi": "राजा है लंका का रावण। उसने राम की पत्नी सीता को चुराया है, और अब राम की सेना पास आ रही है।",
+    "back": "The king is Ravana of Lanka. He has stolen Rama's wife Sita, and now Rama's army is coming near.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "His brother Vibhishana warns him. Give Sita back, or lose your city, your people and your life.",
+    "hindi": "भाई विभीषण उसे चेतावनी देता है। सीता को लौटा दीजिए, वरना अपना नगर, अपनी प्रजा और अपने प्राण खो देंगे।",
+    "back": "Brother Vibhishana warns him. Return Sita, otherwise you will lose your city, your people and your life.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Ravana is furious. Better to live with a snake, he says, than with a false friend. Anyone else would die for this advice.",
+    "hindi": "रावण क्रोध से भर जाता है। झूठे दोस्त के साथ रहने से तो साँप के साथ रहना अच्छा, वह कहता है। यह सलाह कोई और देता, तो मारा जाता।",
+    "back": "Ravana fills with anger. It is better to live with a snake than with a false friend, he says. If anyone else had given this advice, he would be killed.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Vibhishana is angry too. Many will flatter you, he says. Few will speak the bitter truth, or hear it.",
+    "hindi": "विभीषण को भी गुस्सा आता है। चापलूसी करने वाले बहुत मिलेंगे, वह कहता है। कड़वा सच बोलने वाले कम हैं, और सुनने वाले भी।",
+    "back": "Vibhishana also gets angry. There will be many flatterers, he says. Those who speak bitter truth are few, and those who listen too.",
+    "problems": [
+      {
+        "kind": "language",
+        "hindi": "कड़वा सच बोलने वाले कम हैं, और सुनने वाले भी।",
+        "issue": "in English, the sentence is complete; the Hindi omits the predicate for the second clause, leaving it hanging"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "He leaves his wife and children behind, and flies over the sea to Rama.",
+    "hindi": "वह अपनी पत्नी और बच्चों को पीछे छोड़कर, समुद्र के ऊपर से उड़कर राम के पास जाता है।",
+    "back": "He leaves his wife and children behind, and flies over the sea to go to Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Rama's ally Sugriva is suspicious. This one left his brother when danger came, he says. How can he be a true friend?",
+    "hindi": "राम के साथी सुग्रीव को शक होता है। संकट आते ही इसने अपने भाई को छोड़ दिया, वह कहता है। यह सच्चा दोस्त कैसे हो सकता है?",
+    "back": "Rama's companion Sugriva gets suspicion. As soon as danger came, this one left his brother, he says. How can this be a true friend?",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Rama smiles. He may want his brother's throne, he says. But I never refuse anyone who asks for shelter, friend or enemy.",
+    "hindi": "राम मुस्कुराते हैं। शायद इसे अपने भाई का सिंहासन चाहिए, वे कहते हैं। पर जो शरण माँगे, दोस्त हो या दुश्मन, मैं उसे कभी मना नहीं करता।",
+    "back": "Rama smiles. Perhaps he wants his brother's throne, he says. But whoever asks for shelter, whether friend or enemy, I never refuse him.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Vibhishana offers to guide Rama's army against his own city. And while Ravana is still alive, Rama crowns him king of Lanka.",
+    "hindi": "विभीषण अपने ही नगर के ख़िलाफ़ राम की सेना को रास्ता दिखाने का वचन देता है। और रावण के जीते-जी, राम उसे लंका का राजा बना देते हैं।",
+    "back": "Vibhishana gives a promise to show the way to Rama's army against his own city. And while Ravana is still alive, Rama makes him the king of Lanka.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Traitor, or the only honest brother?",
+    "hindi": "गद्दार, या सच बोलने वाला अकेला भाई?",
+    "back": "Traitor, or the only brother who speaks the truth?",
+    "problems": []
+  }
+]

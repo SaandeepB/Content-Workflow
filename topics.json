@@ -273,6 +273,12 @@
       {
         "work": "Ramayana",
         "book": 6,
+        "section": 14,
+        "url": "https://www.sacred-texts.com/hin/rama/"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
         "section": 16,
         "url": "https://www.sacred-texts.com/hin/rama/"
       },
@@ -281,11 +287,24 @@
         "book": 6,
         "section": 17,
         "url": "https://www.sacred-texts.com/hin/rama/"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 18,
+        "url": "https://www.sacred-texts.com/hin/rama/"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 19,
+        "url": "https://www.sacred-texts.com/hin/rama/"
       }
     ],
-    "canon_notes": "",
+    "canon_notes": "Rama himself says Vibhishana may want the throne (canto 18), and crowns him before the war is won (canto 19).",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered",
+    "status_hi": "rendered"
   }
 ]

@@ -81,3 +81,9 @@ date,step,what,inr_before_gst,basis
 2026-12-24,check,rama-shoots-vali Hindi (1 calls),0.19,computed from API usage
 2026-12-24,voice,rama-shoots-vali (10 calls),1.89,computed from API usage
 2026-12-24,voice,rama-shoots-vali Hindi (10 calls),1.99,computed from API usage
+2026-12-24,check,vibhishana-leaves (9 calls),1.90,computed from API usage
+2026-12-24,check,vibhishana-leaves Hindi (1 calls),0.30,computed from API usage
+2026-12-24,check,vibhishana-leaves (3 calls),0.77,computed from API usage
+2026-12-24,check,vibhishana-leaves Hindi (1 calls),0.18,computed from API usage
+2026-12-25,voice,vibhishana-leaves (10 calls),1.89,computed from API usage
+2026-12-25,voice,vibhishana-leaves Hindi (10 calls),1.99,computed from API usage

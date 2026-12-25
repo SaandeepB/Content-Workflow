@@ -22,6 +22,7 @@ from .search import load_topics
 VIDEO = ROOT / "video"
 TAIL = 2.0  # seconds the last line stays up after the voice ends
 TAIL_TEASER = 1.5  # the same, when the last line is a teaser
+MAX_SECONDS = 74.8  # a long voice gets a shorter ending, so the finished file stays under 75 seconds
 MAX_CAPTION = 34  # characters
 SENTENCE = r"[^.?!\u0964]+[.?!\u0964]+"  # the last mark is the Hindi full stop
 
@@ -150,7 +151,7 @@ def prepare(topic, script, voice, folder):
             scenes[-1]["captions"] = [{"text": l["text"], "start": round(l["start"], 3), "end": round(until, 3)}]
     series = topic.get("series")
     props = {"id": topic["id"], "telling": script["telling"], "series": "%s \u00b7 %d" % (series["name"], series["number"]) if series else None,
-             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else TAIL, "audio": "narration.wav", "scenes": scenes}
+             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "scenes": scenes}
     (folder / "props.json").write_text(json.dumps(props, indent=2))
     return props
 

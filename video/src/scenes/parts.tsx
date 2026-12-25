@@ -8,7 +8,7 @@ export const SHADE = "#0b1536";
 
 export type P = { index: number; frame: number; length: number };
 
-export type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva" | "tara" | "ruma" | "angad" | "vanar" | "ravana" | "vibhishana";
+export type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva" | "tara" | "ruma" | "angad" | "vanar" | "ravana" | "vibhishana" | "sita";
 export type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
@@ -49,6 +49,7 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   vanar: { robe: "#26386f", torso: "#7a5530", skin: "#7a5530", hair: "#7a5530", edge: GOLD },
   ravana: { robe: "#7a1626", torso: "#39415a", skin: "#39415a", hair: INK, edge: GOLD, crown: "#d99a2e" },
   vibhishana: { robe: "#d5dbe8", torso: "#56688f", skin: "#56688f", hair: INK, edge: LIGHT, crown: GOLD },
+  sita: { robe: "#e8c04a", torso: "#c7982e", skin: INK, hair: INK, edge: LIGHT, veil: "#e8c04a" },
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };
@@ -89,7 +90,7 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
             <path d="M-5.9 -87 C-5 -84.5 -3 -85.4 0 -85.4 C3 -85.4 5 -84.5 5.9 -87 C6.6 -79 3.6 -72 0 -66 C-3.6 -72 -6.6 -79 -5.9 -87 Z" />
           </g>
         ) : null}
-        {who === "rama" || who === "bharat" ? <g fill={INK} strokeWidth={0.6}>{bare ? <circle cx={0} cy={-99.5} r={3.3} /> : null}<path d="M-5.4 -84 C-8.5 -88 -8 -99 0 -99 C8 -99 8.5 -88 5.4 -84 C6 -90 4.4 -94 0 -94.4 C-4.4 -94 -6 -90 -5.4 -84 Z" /></g> : null}
+        {who === "rama" || who === "bharat" || (who === "vibhishana" && bare) ? <g fill={INK} strokeWidth={0.6}>{bare ? <circle cx={0} cy={-99.5} r={3.3} /> : null}<path d="M-5.4 -84 C-8.5 -88 -8 -99 0 -99 C8 -99 8.5 -88 5.4 -84 C6 -90 4.4 -94 0 -94.4 C-4.4 -94 -6 -90 -5.4 -84 Z" /></g> : null}
         {who === "ekalavya" ? (
           <g fill="none" strokeLinecap="round">
             <path d="M-5.8 -89 C-6.5 -100 6.5 -100 5.8 -89 C4 -94 -4 -94 -5.8 -89 Z" fill={c.hair} strokeWidth={0.5} />
@@ -343,3 +344,28 @@ export const Vanara: React.FC<{ x: number; y: number; h: number; who: Who; flip?
     </g>
   );
 };
+
+// Two hanging lamps between two pillars.
+export const Hall: React.FC<{ frame: number; lit?: number }> = ({ frame, lit = 1 }) => (
+  <g>
+    {[250, 830].map((x) => <g key={x} opacity={0.35 + 0.65 * lit}><line x1={x} y1={60} x2={x} y2={300} stroke={GOLD} strokeWidth={3} /><circle cx={x} cy={325} r={95} fill="url(#halo)" /><path d={`M${x - 30} 312 C${x - 22} 344 ${x + 22} 344 ${x + 30} 312 Z`} fill="#8a6840" stroke={GOLD} strokeWidth={3} /><path d={`M${x} 312 C${x - 13} 296 ${x + Math.sin(frame / 5 + x) * 4} 284 ${x} 268 C${x + 6} 284 ${x + 13} 296 ${x} 312 Z`} fill={LIGHT} /></g>)}
+    <g fill={SHADE} stroke={GOLD} strokeWidth={3}>{[45, 1035].map((x) => <g key={x}><rect x={x - 42} y={210} width={84} height={890} /><path d={`M${x - 66} 210 h132 l-16 -46 h-100 Z M${x - 60} 1100 h120 v-36 h-120 Z`} /></g>)}</g>
+  </g>
+);
+
+// A picture inside a bright disc.
+export const Vision: React.FC<{ id: string; x: number; y: number; r: number; o: number; children: React.ReactNode }> = ({ id, x, y, r, o, children }) => (
+  <g opacity={o}><clipPath id={id}><circle cx={x} cy={y} r={r} /></clipPath><circle cx={x} cy={y} r={r * 1.6} fill="url(#halo)" /><circle cx={x} cy={y} r={r} fill="url(#moon)" stroke={GOLD} strokeWidth={4} /><g clipPath={`url(#${id})`}>{children}</g></g>
+);
+
+// Ravana, with his ten heads.
+export const TenHeads: React.FC<{ x: number; y: number; h: number; o?: number; pose?: Pose; flip?: boolean }> = ({ x, y, h, o = 1, pose = "refuse", flip }) => (
+  <g opacity={o}><g transform={`translate(${x} ${y}) scale(${h / 100})`} fill="#39415a" stroke={GOLD} strokeWidth={0.7}>{[5, -4, 4, -3, 3, -2, 2, -1, 1].map((i) => <g key={i} transform={`translate(${i * 8.6} ${Math.abs(i) * 0.7})`}><path d="M-2 -80 L-2 -85 L2 -85 L2 -80" /><ellipse cx={0} cy={-89.5} rx={4.6} ry={5.8} /><g transform="translate(0 -92) scale(.72)"><Crown fill="#d99a2e" /></g></g>)}</g><Person x={x} y={y} h={h} who="ravana" pose={pose} flip={flip} /></g>
+);
+
+// The sea between Lanka, on the left, and Rama's shore.
+export const Strait: React.FC<{ frame: number; lit?: number }> = ({ frame: f, lit = 1 }) => (
+  <g><g opacity={0.9}><g transform="translate(-60 250) scale(.72)"><City y={1010} lit={lit} /></g></g>
+    <path d="M0 985 H1080 V1920 H0 Z" fill="#16306e" stroke={GOLD} strokeOpacity={0.5} strokeWidth={3} />{Array.from({ length: 8 }, (_, i) => <path key={i} d={`M${((i * 173 + f * 1.1) % 1300) - 150} ${1010 + (i % 3) * 22} q30 -12 60 0 t60 0`} fill="none" stroke={LIGHT} strokeOpacity={0.45} strokeWidth={3} />)}
+    <path d="M0 1010 C150 995 330 1030 430 1110 C450 1140 440 1170 430 1200 H0 Z M1080 1010 C960 1000 800 1040 740 1110 C720 1140 730 1170 740 1200 H1080 Z" fill={INK} stroke={GOLD} strokeOpacity={0.55} strokeWidth={3} /></g>
+);

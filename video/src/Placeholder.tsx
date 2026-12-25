@@ -6,6 +6,7 @@ import { karnaRefusesKrishna } from "./scenes/karna-refuses-krishna";
 import { karnasWheel } from "./scenes/karnas-wheel";
 import { ramaAcceptsExile } from "./scenes/rama-accepts-exile";
 import { ramaShootsVali } from "./scenes/rama-shoots-vali";
+import { vibhishanaLeaves } from "./scenes/vibhishana-leaves";
 import { yakshaAtTheLake } from "./scenes/yaksha-at-the-lake";
 import { yudhishthiraDog } from "./scenes/yudhishthira-dog";
 import type { P } from "./scenes/parts";
@@ -20,6 +21,7 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "yudhishthira-dog": yudhishthiraDog,
   "rama-accepts-exile": ramaAcceptsExile,
   "rama-shoots-vali": ramaShootsVali,
+  "vibhishana-leaves": vibhishanaLeaves,
 };
 
 export const Placeholder: React.FC<P & { id: string }> = ({ id, ...p }) => (

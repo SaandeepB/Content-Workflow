@@ -1,5 +1,5 @@
 import { interpolate } from "remotion";
-import { Arrow, City, Crown, Cry, GOLD, Ground, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Tree, Vanara } from "./parts";
+import { Arrow, Crown, Cry, GOLD, Ground, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Strait, Sun, TenHeads, Tree, Vanara, Vision } from "./parts";
 
 // Leaves low to the ground, to hide behind.
 const Bush: React.FC<{ x: number; y: number; s: number; o?: number }> = ({ x, y, s, o = 1 }) => (
@@ -12,11 +12,6 @@ const Hills: React.FC = () => <g fill="#17265c" stroke={GOLD} strokeOpacity={0.4
 const Rock: React.FC<{ x: number; y: number; w: number; h: number }> = ({ x, y, w, h }) => <path transform={`translate(${x} ${y})`} d={`M${-w / 2} 0 L${-w * 0.42} ${-h * 0.75} L${-w * 0.16} ${-h} L${w * 0.24} ${-h * 0.96} L${w * 0.44} ${-h * 0.6} L${w / 2} 0 Z`} fill={SHADE} stroke={GOLD} strokeWidth={3} strokeLinejoin="round" />;
 
 const Burst: React.FC<{ x: number; y: number; r: number; o: number }> = ({ x, y, r, o }) => <g stroke={LIGHT} strokeWidth={6} strokeLinecap="round" opacity={o}>{[0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const a = (i * Math.PI) / 4 + 0.3; return <line key={i} x1={x + Math.cos(a) * r * 0.45} y1={y + Math.sin(a) * r * 0.45} x2={x + Math.cos(a) * r} y2={y + Math.sin(a) * r} />; })}</g>;
-
-// A picture inside a bright disc.
-const Vision: React.FC<{ id: string; x: number; y: number; r: number; o: number; children: React.ReactNode }> = ({ id, x, y, r, o, children }) => (
-  <g opacity={o}><clipPath id={id}><circle cx={x} cy={y} r={r} /></clipPath><circle cx={x} cy={y} r={r * 1.6} fill="url(#halo)" /><circle cx={x} cy={y} r={r} fill="url(#moon)" stroke={GOLD} strokeWidth={4} /><g clipPath={`url(#${id})`}>{children}</g></g>
-);
 
 const Balance: React.FC<{ x: number; y: number; tilt: number }> = ({ x, y, tilt }) => {
   const r = (tilt * Math.PI) / 180;
@@ -33,11 +28,6 @@ const Deer: React.FC<{ x: number; y: number; s: number; up: number }> = ({ x, y,
 );
 
 const Woods: React.FC<{ o?: number }> = ({ o = 1 }) => <g opacity={o}><Tree x={30} y={1105} h={930} /><Tree x={1060} y={1105} h={860} /></g>;
-
-// Ravana, with his ten heads.
-const TenHeads: React.FC<{ x: number; y: number; h: number; o?: number }> = ({ x, y, h, o = 1 }) => (
-  <g opacity={o}><g transform={`translate(${x} ${y}) scale(${h / 100})`} fill="#39415a" stroke={GOLD} strokeWidth={0.7}>{[5, -4, 4, -3, 3, -2, 2, -1, 1].map((i) => <g key={i} transform={`translate(${i * 8.6} ${Math.abs(i) * 0.7})`}><path d="M-2 -80 L-2 -85 L2 -85 L2 -80" /><ellipse cx={0} cy={-89.5} rx={4.6} ry={5.8} /><g transform="translate(0 -92) scale(.72)"><Crown fill="#d99a2e" /></g></g>)}</g><Person x={x} y={y} h={h} who="ravana" pose="refuse" /></g>
-);
 
 // Frame numbers follow the narration.
 export const ramaShootsVali: ((p: P) => React.ReactNode)[] = [
@@ -126,9 +116,7 @@ export const ramaShootsVali: ((p: P) => React.ReactNode)[] = [
   // Teaser: across the sea, away from his brother
   (p) => {
     const f = p.frame, go = ramp(f, 48, 104), k = go * go * (3 - 2 * go);
-    return <><Sky {...p} moon={[640, 420, 190]} /><g opacity={0.9}><g transform="translate(-60 250) scale(.72)"><City y={1010} lit={1} /></g></g>
-      <path d="M0 985 H1080 V1920 H0 Z" fill="#16306e" stroke={GOLD} strokeOpacity={0.5} strokeWidth={3} />{Array.from({ length: 8 }, (_, i) => <path key={i} d={`M${((i * 173 + f * 1.1) % 1300) - 150} ${1010 + (i % 3) * 22} q30 -12 60 0 t60 0`} fill="none" stroke={LIGHT} strokeOpacity={0.45} strokeWidth={3} />)}
-      <path d="M0 1010 C150 995 330 1030 430 1110 C450 1140 440 1170 430 1200 H0 Z M1080 1010 C960 1000 800 1040 740 1110 C720 1140 730 1170 740 1200 H1080 Z" fill={INK} stroke={GOLD} strokeOpacity={0.55} strokeWidth={3} />
+    return <><Sky {...p} moon={[640, 420, 190]} /><Strait frame={f} />
       <TenHeads x={262} y={1105} h={600} /><circle cx={490 + 180 * k} cy={820 - 210 * Math.sin(Math.PI * k)} r={230} fill="url(#halo)" opacity={go} />
       <Person x={490 + 180 * k} y={1090 - 210 * Math.sin(Math.PI * k)} h={430} who="vibhishana" pose={go >= 1 ? "pray" : "stand"} flip={f < 40} bend={go > 0 && go < 1 ? 14 : 0} />
       <Person x={915} y={1108} h={560} who="rama" bare flip pose={f > 100 ? "ask" : "slung"} /></>;

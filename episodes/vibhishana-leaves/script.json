@@ -1,0 +1,89 @@
+{
+  "hook": {
+    "text": "War is coming. The king's own brother walks out, and joins the enemy.",
+    "passage_ids": [
+      "RM-06-014-002a",
+      "RM-06-016-003",
+      "RM-06-016-004a",
+      "RM-06-017-001a",
+      "RM-06-017-003a",
+      "RM-06-019-008a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The king is Ravana of Lanka. He stole Rama's wife, Sita, and now Rama's army is closing in.",
+      "passage_ids": [
+        "RM-06-014-002a",
+        "RM-06-017-003a",
+        "RM-06-017-010",
+        "RM-06-020-002c"
+      ]
+    },
+    {
+      "text": "His brother Vibhishana warns him. Give Sita back, or lose your city, your people and your life.",
+      "passage_ids": [
+        "RM-06-014-001",
+        "RM-06-014-002a",
+        "RM-06-014-002b",
+        "RM-06-014-002c",
+        "RM-06-014-005c",
+        "RM-06-017-003a"
+      ]
+    },
+    {
+      "text": "Ravana is furious. Better to live with a snake, he says, than with a false friend. Anyone else would die for this advice.",
+      "passage_ids": [
+        "RM-06-016-001",
+        "RM-06-016-002a",
+        "RM-06-016-002e"
+      ]
+    },
+    {
+      "text": "Vibhishana is angry too. Many will flatter you, he says. Few will speak the bitter truth, or hear it.",
+      "passage_ids": [
+        "RM-06-016-003",
+        "RM-06-016-004b"
+      ]
+    },
+    {
+      "text": "He leaves his wife and children behind, and flies over the sea to Rama.",
+      "passage_ids": [
+        "RM-06-017-001a",
+        "RM-06-017-003a",
+        "RM-06-017-003c",
+        "RM-06-017-005a"
+      ]
+    },
+    {
+      "text": "Rama's ally Sugriva is suspicious. This one left his brother when danger came, he says. How can he be a true friend?",
+      "passage_ids": [
+        "RM-06-017-005b",
+        "RM-06-018-002",
+        "RM-06-018-003"
+      ]
+    },
+    {
+      "text": "Rama smiles. He may want his brother's throne, he says. But I never refuse anyone who asks for shelter, friend or enemy.",
+      "passage_ids": [
+        "RM-06-018-001",
+        "RM-06-018-004a",
+        "RM-06-018-004c",
+        "RM-06-018-004d",
+        "RM-06-018-004g"
+      ]
+    },
+    {
+      "text": "Vibhishana offers to guide Rama's army against his own city. And while Ravana is still alive, Rama crowns him king of Lanka.",
+      "passage_ids": [
+        "RM-06-019-002",
+        "RM-06-019-007a",
+        "RM-06-019-007b",
+        "RM-06-019-008a",
+        "RM-06-019-008b"
+      ]
+    }
+  ],
+  "closing_question": "Traitor, or the only honest brother?",
+  "telling": "Valmiki's Ramayana"
+}

@@ -1,0 +1,316 @@
+{
+  "flags": [
+    {
+      "line": "beat 2",
+      "problem": "missing: The warning says to lose your life. The passage does not mention losing life; it mentions thy people and thy friends, and elsewhere not saving thy soul alive, but not the exact claim of losing life."
+    },
+    {
+      "line": "beat 8",
+      "problem": "missing: The crowning happens while Ravana is still alive.. The passages do not state the timing of Ravana's life relative to the crowning."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "War is coming. The king's own brother walks out, and joins the enemy.",
+      "passage_ids": [
+        "RM-06-014-002a",
+        "RM-06-016-003",
+        "RM-06-016-004a",
+        "RM-06-017-001a",
+        "RM-06-017-003a",
+        "RM-06-019-008a"
+      ],
+      "claims": [
+        {
+          "claim": "War is coming.",
+          "evidence": "Those warriors of the woodlands, vast As mountain peaks, approaching fast, Armed with fierce teeth and claws, enclose Thy city with unsparing foes.",
+          "verdict": "supported",
+          "reason": "The passage describes approaching warriors and foes enclosing the city, indicating that war is imminent."
+        },
+        {
+          "claim": "The king's own brother walks out.",
+          "evidence": "Soon as his bitter words were said, To Raghu’s sons Vibhishaṇ fled.",
+          "verdict": "supported",
+          "reason": "The passage states that Vibhishana fled to Raghu's sons after speaking, which corresponds to walking out."
+        },
+        {
+          "claim": "The king's own brother joins the enemy.",
+          "evidence": "Thy conquering army will I guide To storm the city of the foe, And aid the tyrant’s overthrow.",
+          "verdict": "supported",
+          "reason": "The passage shows Vibhishana offering to guide Rama's army against the foe, indicating he joins the enemy."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "The king is Ravana of Lanka. He stole Rama's wife, Sita, and now Rama's army is closing in.",
+      "passage_ids": [
+        "RM-06-014-002a",
+        "RM-06-017-003a",
+        "RM-06-017-010",
+        "RM-06-020-002c"
+      ],
+      "claims": [
+        {
+          "claim": "The king is Ravana of Lanka.",
+          "evidence": "Rávaṇ, O my lord, beware",
+          "verdict": "supported",
+          "reason": "The passage addresses Rávaṇ as lord and later refers to him as lord of Lanká’s isle."
+        },
+        {
+          "claim": "He stole Rama's wife, Sita.",
+          "evidence": "the wife I stole Of Ráma of the prudent soul",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that the wife was stolen from Rama."
+        },
+        {
+          "claim": "Now Rama's army is closing in.",
+          "evidence": "Those warriors of the woodlands, vast As mountain peaks, approaching fast",
+          "verdict": "supported",
+          "reason": "The passage describes warriors approaching fast to enclose the city with unsparing foes."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "His brother Vibhishana warns him. Give Sita back, or lose your city, your people and your life.",
+      "passage_ids": [
+        "RM-06-014-001",
+        "RM-06-014-002a",
+        "RM-06-014-002b",
+        "RM-06-014-002c",
+        "RM-06-014-005c",
+        "RM-06-017-003a"
+      ],
+      "claims": [
+        {
+          "claim": "Vibhishana is the king's brother",
+          "evidence": "His brother, named Vibhishaṇ",
+          "verdict": "supported",
+          "reason": "The passage identifies Vibhishana as the king's brother."
+        },
+        {
+          "claim": "Vibhishana warns the king",
+          "evidence": "Vibhishaṇ ill at ease Addressed the king in words like these",
+          "verdict": "supported",
+          "reason": "The passage states Vibhishana addressed the king in words that constitute a warning."
+        },
+        {
+          "claim": "The warning is to give Sita back",
+          "evidence": "To Raghu’s son the dame restore",
+          "verdict": "supported",
+          "reason": "The passage explicitly commands restoring the Maithil dame to Raghu's son."
+        },
+        {
+          "claim": "The warning says to lose your city",
+          "evidence": "Those warriors of the woodlands, vast As mountain peaks, approaching fast, Armed with fierce teeth and claws, enclose Thy city with unsparing foes",
+          "verdict": "supported",
+          "reason": "The passage says the approaching warriors will enclose thy city with unsparing foes."
+        },
+        {
+          "claim": "The warning says to lose your people",
+          "evidence": "Save from the ruin that impends Thy town, thy people, and thy friends",
+          "verdict": "supported",
+          "reason": "The passage mentions thy people as part of the ruin to be saved from."
+        },
+        {
+          "claim": "The warning says to lose your life",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passage does not mention losing life; it mentions thy people and thy friends, and elsewhere not saving thy soul alive, but not the exact claim of losing life."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Ravana is furious. Better to live with a snake, he says, than with a false friend. Anyone else would die for this advice.",
+      "passage_ids": [
+        "RM-06-016-001",
+        "RM-06-016-002a",
+        "RM-06-016-002e"
+      ],
+      "claims": [
+        {
+          "claim": "Ravana is furious",
+          "evidence": "while his breast with fury swelled,",
+          "verdict": "supported",
+          "reason": "The passage states that his breast swelled with fury as he spoke."
+        },
+        {
+          "claim": "Ravana states it is better to live with a snake than with a false friend",
+          "evidence": "Better with foes thy dwelling make, Or house thee with the venomed snake, Than live with false familiar friends",
+          "verdict": "supported",
+          "reason": "The passage contains the exact comparison of dwelling with a venomed snake versus false familiar friends."
+        },
+        {
+          "claim": "Anyone else would die for this advice",
+          "evidence": "If any giant’s tongue but thine Had dared to give this base advice, He should not live to shame me twice.”",
+          "verdict": "supported",
+          "reason": "The passage states that any other giant giving the advice would not live, implying death."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Vibhishana is angry too. Many will flatter you, he says. Few will speak the bitter truth, or hear it.",
+      "passage_ids": [
+        "RM-06-016-003",
+        "RM-06-016-004b"
+      ],
+      "claims": [
+        {
+          "claim": "Vibhishana is angry",
+          "evidence": "Then just Vibhishaṇ in the heat Of anger started from his seat",
+          "verdict": "supported",
+          "reason": "The passage states Vibhishaṇ started from his seat in the heat of anger."
+        },
+        {
+          "claim": "Many will flatter you",
+          "evidence": "A thousand courtiers wilt thou meet, With flattering lips of smooth deceit",
+          "verdict": "supported",
+          "reason": "The passage says a thousand courtiers will meet with flattering lips of smooth deceit."
+        },
+        {
+          "claim": "Few will speak the bitter truth",
+          "evidence": "But rare are they whose tongue or ear Will speak the bitter truth",
+          "verdict": "supported",
+          "reason": "The passage says it is rare for them to speak the bitter truth."
+        },
+        {
+          "claim": "Few will hear it",
+          "evidence": "Will speak the bitter truth, or hear",
+          "verdict": "supported",
+          "reason": "The passage includes 'or hear' in the same clause about the bitter truth."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "He leaves his wife and children behind, and flies over the sea to Rama.",
+      "passage_ids": [
+        "RM-06-017-001a",
+        "RM-06-017-003a",
+        "RM-06-017-003c",
+        "RM-06-017-005a"
+      ],
+      "claims": [
+        {
+          "claim": "Vibhishana leaves his wife and children behind.",
+          "evidence": "I left my children and my wife,",
+          "verdict": "supported",
+          "reason": "The passage directly records Vibhishana stating he left his children and wife."
+        },
+        {
+          "claim": "He is borne over the sea.",
+          "evidence": "Borne o’er the sea,",
+          "verdict": "supported",
+          "reason": "The passage explicitly states he was borne over the sea."
+        },
+        {
+          "claim": "He flies to Rama (Raghu's son).",
+          "evidence": "And fly to Raghu’s son for life.",
+          "verdict": "supported",
+          "reason": "The passage states he flies to Raghu's son, who is identified as Rama in the script context."
+        },
+        {
+          "claim": "He leaves his family before seeking refuge with Rama.",
+          "evidence": "I left my children and my wife, And fly to Raghu’s son for life.",
+          "verdict": "supported",
+          "reason": "The passage presents the departure from his family as preceding the flight to Raghu's son."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Rama's ally Sugriva is suspicious. This one left his brother when danger came, he says. How can he be a true friend?",
+      "passage_ids": [
+        "RM-06-017-005b",
+        "RM-06-018-002",
+        "RM-06-018-003"
+      ],
+      "claims": [
+        {
+          "claim": "Sugriva is suspicious of the newcomer",
+          "evidence": "A secret foe, he comes to slay,",
+          "verdict": "supported",
+          "reason": "The passage describes Vibhishana as a secret foe coming to slay, which directly indicates suspicion on Sugriva's part."
+        },
+        {
+          "claim": "Vibhishana left his brother when danger came",
+          "evidence": "When threatening clouds of danger rise, Deserts his brother’s side and flies?",
+          "verdict": "supported",
+          "reason": "The passage states that the Rákshas deserts his brother's side and flies when threatening clouds of danger rise."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Rama smiles. He may want his brother's throne, he says. But I never refuse anyone who asks for shelter, friend or enemy.",
+      "passage_ids": [
+        "RM-06-018-001",
+        "RM-06-018-004a",
+        "RM-06-018-004c",
+        "RM-06-018-004d",
+        "RM-06-018-004g"
+      ],
+      "claims": [
+        {
+          "claim": "Rama smiles.",
+          "evidence": "Upon his lips there played a smile",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Rama says that Vibhishana may want his brother's throne.",
+          "evidence": "He in his brother’s stead would reign",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Rama says that he never refuses anyone who asks for shelter, friend or enemy.",
+          "evidence": "The suppliant will I ne’er forsake, Nor my protecting aid refuse When one in name of friendship sues.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Vibhishana offers to guide Rama's army against his own city. And while Ravana is still alive, Rama crowns him king of Lanka.",
+      "passage_ids": [
+        "RM-06-019-002",
+        "RM-06-019-007a",
+        "RM-06-019-007b",
+        "RM-06-019-008a",
+        "RM-06-019-008b"
+      ],
+      "claims": [
+        {
+          "claim": "Vibhishana offers to guide Rama's army against his own city.",
+          "evidence": "Thy conquering army will I guide To storm the city of the foe",
+          "verdict": "supported",
+          "reason": "The passage records Vibhishana offering to guide the conquering army to storm the city of the foe."
+        },
+        {
+          "claim": "Rama crowns him king.",
+          "evidence": "And cried to Lakshmaṇ: “Haste and bring Sea-water for the new-made king.”",
+          "verdict": "supported",
+          "reason": "Rama commands Lakshmana to bring sea-water for the new-made king, indicating the crowning."
+        },
+        {
+          "claim": "He is crowned king of Lanka.",
+          "evidence": "The giants’ king and Lanká’s lord",
+          "verdict": "supported",
+          "reason": "The passage hails him as the giants' king and Lanká's lord after the consecration."
+        },
+        {
+          "claim": "The crowning happens while Ravana is still alive.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not state the timing of Ravana's life relative to the crowning."
+        }
+      ]
+    }
+  ]
+}

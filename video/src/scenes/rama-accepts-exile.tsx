@@ -1,15 +1,7 @@
 import { interpolate } from "remotion";
-import { Arrow, Chariot, City, Crown, Cry, GOLD, Ground, held, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Tree, Umbrella, Vanara } from "./parts";
+import { Arrow, Chariot, City, Crown, Cry, GOLD, Ground, Hall, held, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Tree, Umbrella, Vanara } from "./parts";
 
 const LEAF = ["#e8893a", "#e9b531"];
-
-// Marigold strings and hanging lamps between two pillars.
-const Hall: React.FC<{ frame: number; lit?: number }> = ({ frame, lit = 1 }) => (
-  <g>
-    {[250, 830].map((x) => <g key={x} opacity={0.35 + 0.65 * lit}><line x1={x} y1={60} x2={x} y2={300} stroke={GOLD} strokeWidth={3} /><circle cx={x} cy={325} r={95} fill="url(#halo)" /><path d={`M${x - 30} 312 C${x - 22} 344 ${x + 22} 344 ${x + 30} 312 Z`} fill="#8a6840" stroke={GOLD} strokeWidth={3} /><path d={`M${x} 312 C${x - 13} 296 ${x + Math.sin(frame / 5 + x) * 4} 284 ${x} 268 C${x + 6} 284 ${x + 13} 296 ${x} 312 Z`} fill={LIGHT} /></g>)}
-    <g fill={SHADE} stroke={GOLD} strokeWidth={3}>{[45, 1035].map((x) => <g key={x}><rect x={x - 42} y={210} width={84} height={890} /><path d={`M${x - 66} 210 h132 l-16 -46 h-100 Z M${x - 60} 1100 h120 v-36 h-120 Z`} /></g>)}</g>
-  </g>
-);
 
 const Garland: React.FC<{ x: number; y: number; w: number; drop: number }> = ({ x, y, w, drop }) => <g stroke="#7a3f12" strokeWidth={1.5}>{Array.from({ length: Math.round(w / 21) + 1 }, (_, i, n = Math.round(w / 21)) => <circle key={i} cx={x + (w * i) / n} cy={y + drop * 4 * (i / n) * (1 - i / n)} r={11} fill={LEAF[i % 2]} />)}</g>;
 
