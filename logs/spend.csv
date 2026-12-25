@@ -143,3 +143,17 @@ date,step,what,inr_before_gst,basis
 2026-12-25,voice,vibhishana-leaves Tamil (10 calls),2.30,computed from API usage
 2026-12-25,check,yudhishthira-dog Tamil (1 calls),0.11,computed from API usage
 2026-12-25,voice,yudhishthira-dog Tamil (1 calls),0.20,computed from API usage
+2026-12-25,check,bhishmas-vow (10 calls),2.09,computed from API usage
+2026-12-25,check,bhishmas-vow (5 calls),1.09,computed from API usage
+2026-12-25,check,bhishmas-vow (3 calls),0.56,computed from API usage
+2026-12-25,check,bhishmas-vow Hindi (1 calls),0.25,computed from API usage
+2026-12-25,check,bhishmas-vow Telugu (1 calls),0.31,computed from API usage
+2026-12-25,check,bhishmas-vow Tamil (1 calls),0.20,computed from API usage
+2026-12-25,check,bhishmas-vow (2 calls),0.50,computed from API usage
+2026-12-25,check,bhishmas-vow Hindi (1 calls),0.09,computed from API usage
+2026-12-25,check,bhishmas-vow Telugu (1 calls),0.07,computed from API usage
+2026-12-25,check,bhishmas-vow Tamil (1 calls),0.04,computed from API usage
+2026-12-25,voice,bhishmas-vow (11 calls),1.88,computed from API usage
+2026-12-25,voice,bhishmas-vow Hindi (11 calls),1.94,computed from API usage
+2026-12-25,voice,bhishmas-vow Telugu (11 calls),1.99,computed from API usage
+2026-12-25,voice,bhishmas-vow Tamil (11 calls),2.22,computed from API usage

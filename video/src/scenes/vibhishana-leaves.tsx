@@ -1,5 +1,5 @@
 import { interpolate } from "remotion";
-import { City, Crown, GOLD, Ground, Hall, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Strait, Sun, TenHeads, Vanara, Vision } from "./parts";
+import { City, Crown, GOLD, Ground, Hall, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Strait, Sun, TenHeads, Throne, Vanara, Vision } from "./parts";
 
 const RED = "#7a1626";
 
@@ -37,8 +37,6 @@ const Mace: React.FC<{ x: number; y: number; s: number; angle?: number }> = ({ x
 );
 
 const Sword: React.FC<{ x: number; y: number; s: number; angle: number }> = ({ x, y, s, angle }) => <g transform={`translate(${x} ${y}) rotate(${angle}) scale(${s})`} stroke={LIGHT} strokeWidth={2} strokeLinejoin="round"><path d="M-6 -12 C-10 -80 -4 -150 18 -196 C22 -140 16 -70 8 -12 Z" fill="#cfd6e6" /><path d="M-20 -12 H22 V-4 H-20 Z M-4 -4 H6 V28 H-4 Z" fill="#c98f35" /></g>;
-
-const Throne: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) => <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round"><path d="M-70 -60 V-220 C-70 -274 -26 -280 0 -322 C26 -280 70 -274 70 -220 V-60 Z" fill="#8c2a3a" /><path d="M-48 -90 V-210 C-48 -246 -18 -254 0 -280 C18 -254 48 -246 48 -210 V-90 Z" fill="#b5473f" /><path d="M-92 -100 H-66 V0 H-92 Z M66 -100 H92 V0 H66 Z M-92 -72 H92 V-34 H-92 Z" fill="#a8741f" /></g>;
 
 const Dove: React.FC<{ x: number; y: number; s: number; frame: number }> = ({ x, y, s, frame }) => { const w = Math.sin(frame / 3.5) * 26; return <g transform={`translate(${x} ${y}) scale(${s})`} fill="#f7f3e6" stroke={GOLD} strokeWidth={2} strokeLinejoin="round"><path d={`M-4 -4 C-14 ${-30 - w} -34 ${-44 - w} -52 ${-40 - w} C-40 ${-20 - w / 2} -28 -4 -16 4 Z`} /><path d="M46 -8 C38 -20 24 -18 16 -8 C0 -10 -20 0 -30 8 L-62 6 L-50 18 C-20 28 18 20 30 0 Z" /><path d={`M6 0 C2 ${-26 - w} -12 ${-46 - w} -30 ${-50 - w} C-26 ${-24 - w / 2} -18 0 -8 8 Z`} /></g>; };
 

@@ -15,7 +15,7 @@ const body = loadBody("normal", { weights: ["600"], subsets: ["latin"] }).fontFa
 // long: closing lines over this many characters get this smaller size, so they stay below the figures.
 type Lang = "hi" | "te" | "ta";
 const SCRIPT: Record<Lang, { load: () => { fontFamily: string }; size: number; big: number; height: number; long?: [number, number] }> = {
-  hi: { load: () => loadHindi("normal", { weights: ["600"], subsets: ["devanagari", "latin"] }), size: 72, big: 70, height: 1.4 },
+  hi: { load: () => loadHindi("normal", { weights: ["600"], subsets: ["devanagari", "latin"] }), size: 72, big: 70, height: 1.4, long: [75, 60] },
   te: { load: () => loadTelugu("normal", { weights: ["600"], subsets: ["telugu", "latin"] }), size: 66, big: 64, height: 1.45, long: [80, 54] },
   ta: { load: () => loadTamil("normal", { weights: ["600"], subsets: ["tamil", "latin"] }), size: 58, big: 56, height: 1.45, long: [60, 48] },
 };

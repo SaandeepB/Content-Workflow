@@ -1,0 +1,313 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "changed: The actor is named Shantanu.. The passage names the king as Santanu, not Shantanu."
+    },
+    {
+      "line": "beat 6",
+      "problem": "changed: The chief of fishermen says, \"But what about your children?\". The passage records the chief of fishermen saying \"But I have my doubts in respect of the children thou mayst beget,\" not the exact words in the line."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "A prince gives up his throne, and all hope of children, so his father can marry.",
+      "passage_ids": [
+        "MB-01-100-004b",
+        "MB-01-100-008a",
+        "MB-01-100-009a",
+        "MB-01-100-010",
+        "MB-01-100-011"
+      ],
+      "claims": [
+        {
+          "claim": "A prince gives up his throne.",
+          "evidence": "I have already relinquished my right to the throne",
+          "verdict": "supported",
+          "reason": "The passage states Devavrata relinquished his right to the throne."
+        },
+        {
+          "claim": "The prince gives up all hope of children.",
+          "evidence": "from this day I adopt the vow of Brahmacharya (study and meditation in celibacy). If I die sonless",
+          "verdict": "supported",
+          "reason": "The passage states he adopts celibacy and will die sonless."
+        },
+        {
+          "claim": "The father can marry.",
+          "evidence": "personally repaired to the chief of the fishermen and begged of him his daughter on behalf of the king",
+          "verdict": "supported",
+          "reason": "The passage shows the king sought the fisherman's daughter in marriage."
+        },
+        {
+          "claim": "The prince does this so his father can marry.",
+          "evidence": "moved thereto by the desire of benefiting his father",
+          "verdict": "supported",
+          "reason": "The passage indicates the act was motivated by benefiting his father, who desired to marry."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "King Shantanu wants to marry a fisherman's daughter.",
+      "passage_ids": [
+        "MB-01-100-005a"
+      ],
+      "claims": [
+        {
+          "claim": "The actor is named Shantanu.",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passage names the king as Santanu, not Shantanu."
+        },
+        {
+          "claim": "The actor wants to marry.",
+          "evidence": "desired her for his wife",
+          "verdict": "supported",
+          "reason": "The passage states that Santanu desired the maiden for his wife and solicited her father's consent."
+        },
+        {
+          "claim": "The person to be married is a fisherman's daughter.",
+          "evidence": "the daughter of a fisherman",
+          "verdict": "supported",
+          "reason": "The passage describes the maiden as the daughter of a fisherman."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Her father has one condition. Her son must be king. But Shantanu already has an heir, Devavrata. He goes home miserable.",
+      "passage_ids": [
+        "MB-01-100-002",
+        "MB-01-100-004b",
+        "MB-01-100-005b",
+        "MB-01-100-006",
+        "MB-01-100-007a"
+      ],
+      "claims": [
+        {
+          "claim": "Her father (the chief of the fishermen) has a condition for the marriage.",
+          "evidence": "if thou desirest to obtain this maiden as a gift from me, give, me then this pledge.",
+          "verdict": "supported",
+          "reason": "The chief of the fishermen states he will only bestow his daughter if the king gives a pledge, indicating a condition."
+        },
+        {
+          "claim": "The condition is that her son must be king.",
+          "evidence": "the son born of this maiden shall be installed by thee on thy throne and none else shall thou make thy successor",
+          "verdict": "supported",
+          "reason": "The fisherman explicitly requires that the son born of the maiden be installed on the throne and no other successor be made."
+        },
+        {
+          "claim": "Shantanu already has an heir named Devavrata.",
+          "evidence": "And Santanu's son, the Vasu born of Ganga, named Devavrata resembled Santanu himself in personal beauty",
+          "verdict": "supported",
+          "reason": "The passage names Devavrata as Santanu's son, and another passage notes he was installed as heir-apparent."
+        },
+        {
+          "claim": "Shantanu goes home miserable.",
+          "evidence": "The king with his heart afflicted by desire returned to Hastinapura",
+          "verdict": "supported",
+          "reason": "The passage describes the king returning to Hastinapura with his heart afflicted by desire and later passing his time in sorrowful meditation."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Devavrata asks what is wrong. I do not want another wife, says the king. But if you die, our line may end.",
+      "passage_ids": [
+        "MB-01-100-007a",
+        "MB-01-100-007b",
+        "MB-01-100-007c"
+      ],
+      "claims": [
+        {
+          "claim": "Devavrata asks what is wrong",
+          "evidence": "All is prosperity with thee; all chiefs obey thee; then how is it that thou grievest thus?",
+          "verdict": "supported",
+          "reason": "The passage records Devavrata asking his father why he grievest and what disease he sufferest from."
+        },
+        {
+          "claim": "The king says he does not want another wife",
+          "evidence": "I do not, therefore, desire to wed again.",
+          "verdict": "supported",
+          "reason": "The king explicitly states he does not desire to wed again."
+        },
+        {
+          "claim": "The king says if Devavrata dies their line may end",
+          "evidence": "If any danger overtake thee, O child of Ganga, the result is that we become sonless.",
+          "verdict": "supported",
+          "reason": "The king states that if danger overtakes Devavrata, they become sonless, meaning the line ends."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "A minister tells him the truth. So the prince goes to the fisherman on his father's behalf.",
+      "passage_ids": [
+        "MB-01-100-008a"
+      ],
+      "claims": [
+        {
+          "claim": "A minister tells him the truth.",
+          "evidence": "the latter told him about the boon that was demanded by the chief of the fishermen in respect of his daughter Gandhavati",
+          "verdict": "supported",
+          "reason": "The passage states the minister told Devavrata about the condition demanded by the fisherman."
+        },
+        {
+          "claim": "The prince goes to the fisherman on his father's behalf.",
+          "evidence": "personally repaired to the chief of the fishermen and begged of him his daughter on behalf of the king",
+          "verdict": "supported",
+          "reason": "The passage describes Devavrata going to the chief of the fishermen on behalf of the king."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "No rival of yours is safe, says the fisherman. Then her son will be king, says the prince.",
+      "passage_ids": [
+        "MB-01-100-008b",
+        "MB-01-100-009a"
+      ],
+      "claims": [
+        {
+          "claim": "The fisherman states that a rival of the prince has no security.",
+          "evidence": "he hath no security, even if he be an Asura or a Gandharva, who hath a rival in thee",
+          "verdict": "supported",
+          "reason": "The passage records the fisherman saying that he who hath a rival in thee hath no security."
+        },
+        {
+          "claim": "The prince states that the son of the maiden will be king.",
+          "evidence": "The son that may be born of this maiden shall be our king",
+          "verdict": "supported",
+          "reason": "The passage records Devavrata saying that the son born of the maiden shall be their king."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "But what about your children? So the prince makes a second vow: from today, a life of celibacy.",
+      "passage_ids": [
+        "MB-01-100-009a",
+        "MB-01-100-009b",
+        "MB-01-100-010"
+      ],
+      "claims": [
+        {
+          "claim": "The chief of fishermen says, \"But what about your children?\"",
+          "evidence": "But I have my doubts in respect of the children thou mayst beget.",
+          "verdict": "changed",
+          "reason": "The passage records the chief of fishermen saying \"But I have my doubts in respect of the children thou mayst beget,\" not the exact words in the line."
+        },
+        {
+          "claim": "The prince makes a second vow.",
+          "evidence": "I have already relinquished my right to the throne, I shall now settle the matter of my children.",
+          "verdict": "supported",
+          "reason": "The passage shows the prince had already relinquished his right to the throne and then says he shall now settle the matter of his children, indicating a second vow after the first."
+        },
+        {
+          "claim": "The vow is a life of celibacy from today.",
+          "evidence": "from this day I adopt the vow of Brahmacharya (study and meditation in celibacy).",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the prince adopts the vow of Brahmacharya (celibacy) from this day."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Flowers fall from the sky. The gods name him Bhishma, the terrible. He calls the girl mother, and takes her home.",
+      "passage_ids": [
+        "MB-01-100-011",
+        "MB-01-100-012"
+      ],
+      "claims": [
+        {
+          "claim": "Flowers fall from the sky.",
+          "evidence": "the Apsaras and the gods with diverse tribes of Rishis began to rain down flowers from the firmament upon the head of Devavrata",
+          "verdict": "supported",
+          "reason": "The passage states that the Apsaras and gods rained down flowers from the firmament."
+        },
+        {
+          "claim": "The gods name him Bhishma, the terrible.",
+          "evidence": "exclaimed, 'This one is Bhishma (the terrible).'",
+          "verdict": "supported",
+          "reason": "The passage records the gods exclaiming that he is Bhishma (the terrible)."
+        },
+        {
+          "claim": "He calls the girl mother.",
+          "evidence": "addressed the illustrious damsel and said, 'O mother, ascend this chariot, and let us go unto our house.'",
+          "verdict": "supported",
+          "reason": "The passage records him addressing the damsel as 'O mother'."
+        },
+        {
+          "claim": "He takes her home.",
+          "evidence": "let us go unto our house.",
+          "verdict": "supported",
+          "reason": "The passage records him saying they should go unto their house, and he later arrives with her at Hastinapura."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "The delighted king gives him a gift: death will come only when Bhishma allows it.",
+      "passage_ids": [
+        "MB-01-100-012"
+      ],
+      "claims": [
+        {
+          "claim": "The king is delighted",
+          "evidence": "And Santanu also, hearing of the extraordinary achievements of his son, became highly gratified",
+          "verdict": "supported",
+          "reason": "The passage states that Santanu became highly gratified."
+        },
+        {
+          "claim": "The king gives Bhishma a gift",
+          "evidence": "bestowed upon the high-souled prince the boon of death at will",
+          "verdict": "supported",
+          "reason": "The passage states the king bestowed the boon of death at will upon the prince."
+        },
+        {
+          "claim": "The gift is that death will come only when Bhishma allows it",
+          "evidence": "Truly death shall approach thee, O sinless one, having first obtained thy command",
+          "verdict": "supported",
+          "reason": "The passage says death shall approach only after obtaining his command."
+        },
+        {
+          "claim": "The king says this",
+          "evidence": "saying, 'Death shall never come to thee as long as thou desirest to live.",
+          "verdict": "supported",
+          "reason": "The passage records the king saying these words."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Bhishma carries off three princesses. One loves another king.",
+      "passage_ids": [
+        "MB-05-174-002b",
+        "MB-05-174-002c",
+        "MB-05-175-001a",
+        "MB-05-175-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Bhishma carries off maidens by force.",
+          "evidence": "Bhishma, the son of Santanu, is carrying away by force these maidens.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states Bhishma is carrying away the maidens by force."
+        },
+        {
+          "claim": "There are three maidens.",
+          "evidence": "three maidens, all unrivalled for beauty, daughters of the ruler of Kasi, by name Amva, Amvika, and Amvalika would select husbands for themselves",
+          "verdict": "supported",
+          "reason": "The passage names three distinct maidens."
+        },
+        {
+          "claim": "One of the maidens loves another king.",
+          "evidence": "The ruler of the Salwas was before this mentally chosen by me as my lord.",
+          "verdict": "supported",
+          "reason": "The eldest daughter states she had mentally chosen the ruler of the Salwas as her lord."
+        }
+      ]
+    }
+  ]
+}

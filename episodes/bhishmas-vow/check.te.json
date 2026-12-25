@@ -1,0 +1,101 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince gives up his throne, and all hope of children, so his father can marry.",
+    "text": "తండ్రి పెళ్ళి కోసం, ఒక రాకుమారుడు సింహాసనాన్ని, పిల్లలు పుట్టే ఆశను వదులుకుంటాడు.",
+    "back": "For the father's marriage, a prince gives up the throne and the hope of having children.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Shantanu wants to marry a fisherman's daughter.",
+    "text": "శంతనుడనే రాజు ఒక జాలరి కూతురిని పెళ్ళి చేసుకోవాలనుకుంటాడు.",
+    "back": "The king named Shantanu wants to marry a fisherman's daughter.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Her father has one condition. Her son must be king. But Shantanu already has an heir, Devavrata. He goes home miserable.",
+    "text": "ఆమె తండ్రిది ఒకే షరతు. ఆమె కొడుకే రాజు కావాలి. కానీ శంతనుడికి అప్పటికే దేవవ్రతుడనే వారసుడు ఉన్నాడు. రాజు బాధతో ఇంటికి వెళ్తాడు.",
+    "back": "Her father's is one condition. Her son only must become king. But Shantanu already has an heir named Devavrata. The king goes home with sorrow.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "ఆమె తండ్రిది ఒకే షరతు",
+        "issue": "In English"
+      },
+      {
+        "kind": "meaning",
+        "words": "ఆమె కొడుకే రాజు కావాలి",
+        "issue": "In English"
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Devavrata asks what is wrong. I do not want another wife, says the king. But if you die, our line may end.",
+    "text": "ఏమైందని దేవవ్రతుడు అడుగుతాడు. నాకు ఇంకో భార్య వద్దు, అంటాడు రాజు. కానీ నువ్వు చనిపోతే, మన వంశం ఆగిపోవచ్చు.",
+    "back": "What happened, Devavrata asks. I do not want another wife, says the king. But if you die, our lineage may stop.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "A minister tells him the truth. So the prince goes to the fisherman on his father's behalf.",
+    "text": "ఒక మంత్రి అతనికి నిజం చెబుతాడు. దాంతో రాకుమారుడు తండ్రి తరఫున జాలరి దగ్గరకు వెళ్తాడు.",
+    "back": "A minister tells him the truth. With that, the prince goes to the fisherman on behalf of the father.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "No rival of yours is safe, says the fisherman. Then her son will be king, says the prince.",
+    "text": "నీతో పోటీ పడే ఎవరికీ రక్షణ లేదు, అంటాడు జాలరి. అయితే ఆమె కొడుకే రాజవుతాడు, అంటాడు రాకుమారుడు.",
+    "back": "No one who competes with you has protection, says the fisherman. However her son only will become king, says the prince.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "నీతో పోటీ పడే ఎవరికీ రక్షణ లేదు",
+        "issue": "In English"
+      },
+      {
+        "kind": "meaning",
+        "words": "ఆమె కొడుకే రాజవుతాడు",
+        "issue": "In English"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "But what about your children? So the prince makes a second vow: from today, a life of celibacy.",
+    "text": "మరి నీ పిల్లల సంగతేంటి? దాంతో రాకుమారుడు రెండో ప్రతిజ్ఞ చేస్తాడు: ఈరోజు నుంచి జీవితాంతం బ్రహ్మచర్యం.",
+    "back": "But what about your children? With that the prince makes a second vow: from today, lifelong celibacy.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Flowers fall from the sky. The gods name him Bhishma, the terrible. He calls the girl mother, and takes her home.",
+    "text": "ఆకాశం నుంచి పూలు కురుస్తాయి. దేవతలు అతనికి భీష్ముడు, అంటే భయంకరుడు, అని పేరు పెడతారు. అతను ఆమెను అమ్మా అని పిలిచి, ఇంటికి తీసుకెళ్తాడు.",
+    "back": "Flowers fall from the sky. The gods name him Bhishma, that is terrible. He calls her mother and takes her home.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The delighted king gives him a gift: death will come only when Bhishma allows it.",
+    "text": "సంతోషించిన రాజు అతనికి ఒక వరం ఇస్తాడు: భీష్ముడు అనుమతిస్తేనే చావు వస్తుంది.",
+    "back": "The delighted king gives him a boon: death will come only if Bhishma permits.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Should a son pay for his father's happiness?",
+    "text": "తండ్రి సంతోషానికి కొడుకు మూల్యం చెల్లించాలా?",
+    "back": "Should a son pay the price for his father's happiness?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Bhishma carries off three princesses. One loves another king.",
+    "text": "తర్వాతి కథ: భీష్ముడు ముగ్గురు రాకుమార్తెలను ఎత్తుకెళ్తాడు. ఒకామె మరో రాజును ప్రేమిస్తోంది.",
+    "back": "Next story: Bhishma carries off three princesses. One woman loves another king.",
+    "problems": []
+  }
+]

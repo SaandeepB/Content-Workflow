@@ -1,0 +1,83 @@
+{
+  "hook": {
+    "text": "A prince gives up his throne, and all hope of children, so his father can marry.",
+    "passage_ids": [
+      "MB-01-100-004b",
+      "MB-01-100-008a",
+      "MB-01-100-009a",
+      "MB-01-100-010",
+      "MB-01-100-011"
+    ]
+  },
+  "beats": [
+    {
+      "text": "King Shantanu wants to marry a fisherman's daughter.",
+      "passage_ids": [
+        "MB-01-100-005a"
+      ]
+    },
+    {
+      "text": "Her father has one condition. Her son must be king. But Shantanu already has an heir, Devavrata. He goes home miserable.",
+      "passage_ids": [
+        "MB-01-100-002",
+        "MB-01-100-004b",
+        "MB-01-100-005b",
+        "MB-01-100-006",
+        "MB-01-100-007a"
+      ]
+    },
+    {
+      "text": "Devavrata asks what is wrong. I do not want another wife, says the king. But if you die, our line may end.",
+      "passage_ids": [
+        "MB-01-100-007a",
+        "MB-01-100-007b",
+        "MB-01-100-007c"
+      ]
+    },
+    {
+      "text": "A minister tells him the truth. So the prince goes to the fisherman on his father's behalf.",
+      "passage_ids": [
+        "MB-01-100-008a"
+      ]
+    },
+    {
+      "text": "No rival of yours is safe, says the fisherman. Then her son will be king, says the prince.",
+      "passage_ids": [
+        "MB-01-100-008b",
+        "MB-01-100-009a"
+      ]
+    },
+    {
+      "text": "But what about your children? So the prince makes a second vow: from today, a life of celibacy.",
+      "passage_ids": [
+        "MB-01-100-009a",
+        "MB-01-100-009b",
+        "MB-01-100-010"
+      ]
+    },
+    {
+      "text": "Flowers fall from the sky. The gods name him Bhishma, the terrible. He calls the girl mother, and takes her home.",
+      "passage_ids": [
+        "MB-01-100-011",
+        "MB-01-100-012"
+      ]
+    },
+    {
+      "text": "The delighted king gives him a gift: death will come only when Bhishma allows it.",
+      "passage_ids": [
+        "MB-01-100-012"
+      ]
+    }
+  ],
+  "closing_question": "Should a son pay for his father's happiness?",
+  "teaser": {
+    "text": "Next: Bhishma carries off three princesses. One loves another king.",
+    "passage_ids": [
+      "MB-05-174-002b",
+      "MB-05-174-002c",
+      "MB-05-175-001a",
+      "MB-05-175-001b"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

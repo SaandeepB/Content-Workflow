@@ -1,0 +1,79 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince gives up his throne, and all hope of children, so his father can marry.",
+    "text": "एक राजकुमार सिंहासन और संतान की हर उम्मीद छोड़ देता है, ताकि उसके पिता शादी कर सकें।",
+    "back": "A prince gives up the throne and every hope of children, so that his father can marry.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Shantanu wants to marry a fisherman's daughter.",
+    "text": "राजा शांतनु एक मछुआरे की बेटी से शादी करना चाहते हैं।",
+    "back": "King Shantanu wants to marry a fisherman's daughter.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Her father has one condition. Her son must be king. But Shantanu already has an heir, Devavrata. He goes home miserable.",
+    "text": "उसके पिता की एक शर्त है। उसका बेटा ही राजा बनेगा। लेकिन शांतनु का वारिस पहले से है, देवव्रत। वे दुखी होकर लौटते हैं।",
+    "back": "Her father has one condition. His son will be king. But Shantanu's heir is already there, Devavrata. They return miserable.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Devavrata asks what is wrong. I do not want another wife, says the king. But if you die, our line may end.",
+    "text": "देवव्रत पूछता है कि क्या हुआ। मुझे दूसरी पत्नी नहीं चाहिए, राजा कहते हैं। लेकिन तुम मर गए, तो हमारा वंश खत्म हो सकता है।",
+    "back": "Devavrata asks what happened. I do not want another wife, says the king. But if you die, our line may end.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "A minister tells him the truth. So the prince goes to the fisherman on his father's behalf.",
+    "text": "एक मंत्री उसे सच बताता है। तब राजकुमार पिता की ओर से मछुआरे के पास जाता है।",
+    "back": "A minister tells him the truth. Then the prince goes to the fisherman on behalf of the father.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "No rival of yours is safe, says the fisherman. Then her son will be king, says the prince.",
+    "text": "जिसका मुकाबला तुमसे हो, वह सुरक्षित नहीं, मछुआरा कहता है। तो फिर उसका बेटा ही राजा बनेगा, राजकुमार कहता है।",
+    "back": "Whoever has a match with you, he is not safe, says the fisherman. Then his son only will be king, says the prince.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "But what about your children? So the prince makes a second vow: from today, a life of celibacy.",
+    "text": "लेकिन तुम्हारे बच्चों का क्या? तब राजकुमार दूसरी प्रतिज्ञा करता है: आज से जीवन भर ब्रह्मचर्य।",
+    "back": "But what about your children? Then the prince makes a second vow: from today, life-long celibacy.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Flowers fall from the sky. The gods name him Bhishma, the terrible. He calls the girl mother, and takes her home.",
+    "text": "आसमान से फूल बरसते हैं। देवता उसे भीष्म नाम देते हैं, यानी भयंकर। वह लड़की को माँ कहता है, और घर ले आता है।",
+    "back": "Flowers fall from the sky. The gods give him the name Bhishma, that is, terrible. He calls the girl mother, and brings her home.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The delighted king gives him a gift: death will come only when Bhishma allows it.",
+    "text": "खुश होकर राजा उसे एक वरदान देते हैं: मौत तभी आएगी, जब भीष्म इजाज़त देगा।",
+    "back": "Being happy, the king gives him a gift: death will come only when Bhishma allows it.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Should a son pay for his father's happiness?",
+    "text": "क्या पिता की खुशी की कीमत बेटे को चुकानी चाहिए?",
+    "back": "Should the son pay the price of the father's happiness?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Bhishma carries off three princesses. One loves another king.",
+    "text": "अगली कहानी: भीष्म तीन राजकुमारियों को उठा ले जाता है। उनमें से एक किसी और राजा से प्यार करती है।",
+    "back": "Next story: Bhishma carries off three princesses. One of them loves another king.",
+    "problems": []
+  }
+]

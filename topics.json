@@ -347,7 +347,10 @@
     "canon_notes": "Devavrata gives up the throne and marriage. Starts the thread that runs through 12 and 14.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered"
   },
   {
     "id": "amba",

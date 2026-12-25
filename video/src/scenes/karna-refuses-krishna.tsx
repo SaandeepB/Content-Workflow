@@ -1,5 +1,5 @@
 import { interpolate } from "remotion";
-import { Arrow, Chariot, City, Crown, Gate, GOLD, Ground, held, INK, LIGHT, Bow, Elephant, type P, Person, ramp, SHADE, Sky, Sun, Umbrella, Wheel } from "./parts";
+import { Arrow, Chariot, City, Crown, Gate, GOLD, Ground, held, INK, LIGHT, Bow, Elephant, type P, Person, ramp, River, SHADE, Sky, Sun, Umbrella, Wheel } from "./parts";
 
 const FIVE = ["yudhishthira", "bhima", "arjuna", "twin", "twin"] as const;
 
@@ -7,13 +7,6 @@ const Banner: React.FC<{ x: number; y: number; angle: number; h: number; o: numb
   <g transform={`translate(${x} ${y}) rotate(${angle})`} opacity={o} stroke={GOLD} strokeWidth={3}>
     <line x1={0} y1={0} x2={0} y2={-h} strokeWidth={6} />
     <path d={`M0 ${-h} L95 ${-h + 14} L62 ${-h + 34} L98 ${-h + 58} L40 ${-h + 66} L0 ${-h + 82} Z`} fill="#5d2c78" />
-  </g>
-);
-
-const River: React.FC<{ frame: number }> = ({ frame }) => (
-  <g>
-    <path d="M0 1010 C260 975 520 1035 780 1000 C900 985 1000 1000 1080 990 V1920 H0 Z" fill="#16306e" stroke={GOLD} strokeOpacity={0.5} strokeWidth={3} />
-    {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${((i * 173 + frame * 1.3) % 1300) - 150} ${1035 + (i % 4) * 22} q30 -12 60 0 t60 0`} fill="none" stroke={LIGHT} strokeOpacity={0.45} strokeWidth={3} />)}
   </g>
 );
 

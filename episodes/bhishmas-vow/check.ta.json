@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince gives up his throne, and all hope of children, so his father can marry.",
+    "text": "தந்தை திருமணம் செய்துகொள்ள, ஓர் இளவரசன் அரியணையையும், பிள்ளை பெறும் நம்பிக்கையையும் துறக்கிறான்.",
+    "back": "So that the father can marry, a prince gives up the throne and the hope of having children.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Shantanu wants to marry a fisherman's daughter.",
+    "text": "மன்னர் சந்தனு ஒரு மீனவரின் மகளை மணக்க விரும்புகிறார்.",
+    "back": "King Shantanu wants to marry a fisherman's daughter.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Her father has one condition. Her son must be king. But Shantanu already has an heir, Devavrata. He goes home miserable.",
+    "text": "அவள் தந்தைக்கு ஒரே நிபந்தனை. அவள் மகனே மன்னனாக வேண்டும். ஆனால் சந்தனுவுக்கு ஏற்கெனவே தேவவிரதன் என்ற வாரிசு இருக்கிறான். அவர் துயரத்தோடு திரும்புகிறார்.",
+    "back": "Her father has one condition. Her son must become king. But Shantanu already has an heir named Devavrata. He returns with sorrow.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Devavrata asks what is wrong. I do not want another wife, says the king. But if you die, our line may end.",
+    "text": "என்ன ஆயிற்று, என்கிறான் தேவவிரதன். எனக்கு இன்னொரு மனைவி வேண்டாம், என்கிறார் மன்னர். ஆனால் நீ இறந்தால், நம் வம்சம் முடிந்துபோகலாம்.",
+    "back": "What happened, asks Devavrata. I do not want another wife, says the king. But if you die, our lineage may end.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "A minister tells him the truth. So the prince goes to the fisherman on his father's behalf.",
+    "text": "ஓர் அமைச்சர் உண்மையைச் சொல்கிறார். இளவரசன் தந்தை சார்பாக மீனவரிடம் செல்கிறான்.",
+    "back": "A minister tells the truth. The prince goes to the fisherman on behalf of the father.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ஒரு அமைச்சர் உண்மையைச் சொல்கிறார்",
+        "issue": "in English the minister tells him the truth, but the Tamil omits the object 'him'"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "No rival of yours is safe, says the fisherman. Then her son will be king, says the prince.",
+    "text": "உன் போட்டியாளருக்குப் பாதுகாப்பு இல்லை, என்கிறார் மீனவர். சரி, அவள் மகனே மன்னனாவான், என்கிறான் இளவரசன்.",
+    "back": "There is no safety for your rival, says the fisherman. Okay, her son will become king, says the prince.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "But what about your children? So the prince makes a second vow: from today, a life of celibacy.",
+    "text": "ஆனால் உன் பிள்ளைகள்? இளவரசன் இரண்டாவது சபதம் செய்கிறான்: இன்றுமுதல் வாழ்நாள் முழுதும் பிரம்மச்சரியம்.",
+    "back": "But your children? The prince makes a second vow: from today, celibacy for the whole of life.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Flowers fall from the sky. The gods name him Bhishma, the terrible. He calls the girl mother, and takes her home.",
+    "text": "வானிலிருந்து பூக்கள் பொழிகின்றன. தேவர்கள் அவனுக்குப் பீஷ்மர், அதாவது பயங்கரமானவர், என்று பெயரிடுகிறார்கள். அவன் அவளை அம்மா என்று அழைத்து, வீட்டுக்குக் கூட்டிச் செல்கிறான்.",
+    "back": "Flowers fall from the sky. The gods name him Bhishma, that is, the terrible one. He calls her mother and takes her home.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The delighted king gives him a gift: death will come only when Bhishma allows it.",
+    "text": "மகிழ்ந்த மன்னர் அவனுக்கு ஒரு வரம் தருகிறார்: அவன் அனுமதித்தால் மட்டுமே மரணம் வரும்.",
+    "back": "The delighted king gives him a gift: death will come only if he allows it.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Should a son pay for his father's happiness?",
+    "text": "தந்தையின் மகிழ்ச்சிக்கு மகன் விலை கொடுக்க வேண்டுமா?",
+    "back": "Should a son pay a price for the father's happiness?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Bhishma carries off three princesses. One loves another king.",
+    "text": "அடுத்த கதை: பீஷ்மர் மூன்று இளவரசிகளைக் கவர்ந்து செல்கிறார். ஒருத்தி வேறொரு மன்னனை நேசிக்கிறாள்.",
+    "back": "Next story: Bhishma carries off three princesses. One loves another king.",
+    "problems": []
+  }
+]

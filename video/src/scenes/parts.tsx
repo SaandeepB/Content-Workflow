@@ -8,7 +8,7 @@ export const SHADE = "#0b1536";
 
 export type P = { index: number; frame: number; length: number };
 
-export type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva" | "tara" | "ruma" | "angad" | "vanar" | "ravana" | "vibhishana" | "sita";
+export type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva" | "tara" | "ruma" | "angad" | "vanar" | "ravana" | "vibhishana" | "sita" | "shantanu" | "devavrata" | "satyavati" | "fisherman" | "minister" | "amba" | "ambika" | "ambalika" | "salwa";
 export type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
@@ -50,6 +50,15 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   ravana: { robe: "#7a1626", torso: "#39415a", skin: "#39415a", hair: INK, edge: GOLD, crown: "#d99a2e" },
   vibhishana: { robe: "#d5dbe8", torso: "#56688f", skin: "#56688f", hair: INK, edge: LIGHT, crown: GOLD },
   sita: { robe: "#e8c04a", torso: "#c7982e", skin: INK, hair: INK, edge: LIGHT, veil: "#e8c04a" },
+  shantanu: { robe: "#2e6f6a", torso: "#23544f", skin: INK, hair: "#aeb4c4", edge: GOLD, crown: GOLD },
+  devavrata: { robe: "#aeb9d4", torso: "#8f9cbd", skin: INK, hair: INK, edge: LIGHT, crown: GOLD }, // the young Bhishma, in the same robes as the old one
+  satyavati: { robe: "#4fb3c8", torso: "#2f8299", skin: INK, hair: INK, edge: LIGHT, veil: "#4fb3c8" },
+  fisherman: { robe: "#6d7f3a", torso: INK, skin: INK, hair: INK, edge: GOLD },
+  minister: { robe: "#a08a5a", torso: "#7c693f", skin: INK, hair: "#fbf7ea", edge: GOLD },
+  amba: { robe: "#c8483f", torso: "#9e332c", skin: INK, hair: INK, edge: LIGHT, veil: "#c8483f" },
+  ambika: { robe: "#d9a441", torso: "#b5832c", skin: INK, hair: INK, edge: GOLD, veil: "#d9a441" },
+  ambalika: { robe: "#8c6fd0", torso: "#6d52ad", skin: INK, hair: INK, edge: GOLD, veil: "#8c6fd0" },
+  salwa: { robe: "#4f8a3c", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD },
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };
@@ -63,7 +72,7 @@ const LOCKS = ["M-4 -95 C-10 -90 -9 -80 -13 -66", "M-5 -93 C-8 -86 -7 -76 -9 -62
 export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?: Pose; draw?: number; bend?: number; flip?: boolean; o?: number; bare?: boolean; kneel?: boolean }> = ({ x, y, h, who, pose = "stand", draw = 0, bend = 0, flip, o = 1, bare, kneel }) => {
   // Drawn 100 units tall with the feet at the origin, facing right. `draw` pulls the bowstring from 0 to 1.
   const down = kneel || pose === "kneel";
-  const c = LOOK[who], old = who === "drona" || who === "dasaratha" || who === "clay" || who === "bhishma", grip = 22 - 13 * draw, royal = !!c.crown;
+  const c = LOOK[who], old = who === "drona" || who === "dasaratha" || who === "clay" || who === "bhishma" || who === "shantanu" || who === "minister", grip = 22 - 13 * draw, royal = !!c.crown;
   const limb = (d: string) => <g fill="none" strokeLinecap="round"><path d={d} strokeWidth={4.2} /><path d={d} strokeWidth={2.8} stroke={old || c.veil ? c.torso : c.skin} /></g>;
   return (
     <g transform={`translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})`} stroke={c.edge} strokeWidth={0.7} strokeLinejoin="round" opacity={o}>
@@ -90,7 +99,8 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
             <path d="M-5.9 -87 C-5 -84.5 -3 -85.4 0 -85.4 C3 -85.4 5 -84.5 5.9 -87 C6.6 -79 3.6 -72 0 -66 C-3.6 -72 -6.6 -79 -5.9 -87 Z" />
           </g>
         ) : null}
-        {who === "rama" || who === "bharat" || (who === "vibhishana" && bare) ? <g fill={INK} strokeWidth={0.6}>{bare ? <circle cx={0} cy={-99.5} r={3.3} /> : null}<path d="M-5.4 -84 C-8.5 -88 -8 -99 0 -99 C8 -99 8.5 -88 5.4 -84 C6 -90 4.4 -94 0 -94.4 C-4.4 -94 -6 -90 -5.4 -84 Z" /></g> : null}
+        {who === "rama" || who === "bharat" || ((who === "vibhishana" || who === "devavrata") && bare) ? <g fill={INK} strokeWidth={0.6}>{bare ? <circle cx={0} cy={-99.5} r={3.3} /> : null}<path d="M-5.4 -84 C-8.5 -88 -8 -99 0 -99 C8 -99 8.5 -88 5.4 -84 C6 -90 4.4 -94 0 -94.4 C-4.4 -94 -6 -90 -5.4 -84 Z" /></g> : null}
+        {who === "fisherman" ? <path d="M-7.4 -91 C-9.5 -98 -5 -101.5 0 -101.5 C5 -101.5 9.5 -98 7.4 -91 C4 -94 -4 -94 -7.4 -91 Z M-7 -94 C-2 -98 3 -98 7.5 -95" fill="#c8553d" strokeWidth={0.6} /> : null}
         {who === "ekalavya" ? (
           <g fill="none" strokeLinecap="round">
             <path d="M-5.8 -89 C-6.5 -100 6.5 -100 5.8 -89 C4 -94 -4 -94 -5.8 -89 Z" fill={c.hair} strokeWidth={0.5} />
@@ -369,3 +379,13 @@ export const Strait: React.FC<{ frame: number; lit?: number }> = ({ frame: f, li
     <path d="M0 985 H1080 V1920 H0 Z" fill="#16306e" stroke={GOLD} strokeOpacity={0.5} strokeWidth={3} />{Array.from({ length: 8 }, (_, i) => <path key={i} d={`M${((i * 173 + f * 1.1) % 1300) - 150} ${1010 + (i % 3) * 22} q30 -12 60 0 t60 0`} fill="none" stroke={LIGHT} strokeOpacity={0.45} strokeWidth={3} />)}
     <path d="M0 1010 C150 995 330 1030 430 1110 C450 1140 440 1170 430 1200 H0 Z M1080 1010 C960 1000 800 1040 740 1110 C720 1140 730 1170 740 1200 H1080 Z" fill={INK} stroke={GOLD} strokeOpacity={0.55} strokeWidth={3} /></g>
 );
+
+// Moving water across the whole width.
+export const River: React.FC<{ frame: number }> = ({ frame }) => (
+  <g>
+    <path d="M0 1010 C260 975 520 1035 780 1000 C900 985 1000 1000 1080 990 V1920 H0 Z" fill="#16306e" stroke={GOLD} strokeOpacity={0.5} strokeWidth={3} />
+    {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${((i * 173 + frame * 1.3) % 1300) - 150} ${1035 + (i % 4) * 22} q30 -12 60 0 t60 0`} fill="none" stroke={LIGHT} strokeOpacity={0.45} strokeWidth={3} />)}
+  </g>
+);
+
+export const Throne: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) => <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round"><path d="M-70 -60 V-220 C-70 -274 -26 -280 0 -322 C26 -280 70 -274 70 -220 V-60 Z" fill="#8c2a3a" /><path d="M-48 -90 V-210 C-48 -246 -18 -254 0 -280 C18 -254 48 -246 48 -210 V-90 Z" fill="#b5473f" /><path d="M-92 -100 H-66 V0 H-92 Z M66 -100 H92 V0 H66 Z M-92 -72 H92 V-34 H-92 Z" fill="#a8741f" /></g>;
