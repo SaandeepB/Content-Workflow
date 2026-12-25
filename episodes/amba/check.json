@@ -1,0 +1,334 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "One man takes her by force. The man she loves turns her away. She swears revenge on one of them.",
+      "passage_ids": [
+        "MB-05-174-002c",
+        "MB-05-176-001d",
+        "MB-05-176-002",
+        "MB-05-177-001b",
+        "MB-05-190-001b"
+      ],
+      "claims": [
+        {
+          "claim": "One man takes her by force.",
+          "evidence": "Bhishma, the son of Santanu, is carrying away by force these maidens.",
+          "verdict": "supported",
+          "reason": "The passage states Bhishma is carrying away the maidens by force."
+        },
+        {
+          "claim": "The man she loves turns her away.",
+          "evidence": "Salwa, however, O chief of the Bharatas, rejected that daughter of the ruler of Kasi, like a snake casting off his slough.",
+          "verdict": "supported",
+          "reason": "The passage states Salwa rejected the daughter of the ruler of Kasi."
+        },
+        {
+          "claim": "She swears revenge on one of them.",
+          "evidence": "My observance of this vow is for his destruction",
+          "verdict": "supported",
+          "reason": "The passage states the maiden's vow is for the destruction of Bhishma."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Princess Amba is about to choose a husband. Bhishma carries off her and her sisters, as brides for his brother.",
+      "passage_ids": [
+        "MB-05-174-002b",
+        "MB-05-174-002c",
+        "MB-05-174-002d",
+        "MB-05-175-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Princess Amba is about to choose a husband.",
+          "evidence": "three maidens, all unrivalled for beauty, daughters of the ruler of Kasi, by name Amva, Amvika, and Amvalika would select husbands for themselves",
+          "verdict": "supported",
+          "reason": "The passage states the three maidens, including Amva (Amba), would select husbands for themselves."
+        },
+        {
+          "claim": "Bhishma carries off Amba and her sisters.",
+          "evidence": "Bhishma, the son of Santanu, is carrying away by force these maidens",
+          "verdict": "supported",
+          "reason": "The passage describes Bhishma taking the three maidens by force on his car."
+        },
+        {
+          "claim": "The purpose is as brides for his brother.",
+          "evidence": "abducted by me for the sake of Vichitravirya",
+          "verdict": "supported",
+          "reason": "The passage states the maidens were abducted for the sake of Vichitravirya."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "But I have already chosen King Salwa, she says. So Bhishma lets her go.",
+      "passage_ids": [
+        "MB-05-175-001a",
+        "MB-05-175-001b",
+        "MB-05-176-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Amba has already chosen King Salwa as her lord.",
+          "evidence": "The ruler of the Salwas was before this mentally chosen by me as my lord.",
+          "verdict": "supported",
+          "reason": "The passage records Amba stating that the ruler of the Salwas was mentally chosen by her as her lord."
+        },
+        {
+          "claim": "Bhishma permits Amba to depart.",
+          "evidence": "and then permitted, O king, the eldest of those maidens, Amva, to depart.",
+          "verdict": "supported",
+          "reason": "The passage states that Bhishma permitted the eldest maiden to depart."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Salwa laughs at her. I no longer want you, he says. Bhishma captured you.",
+      "passage_ids": [
+        "MB-05-176-001a",
+        "MB-05-176-001b",
+        "MB-05-176-002"
+      ],
+      "claims": [
+        {
+          "claim": "Salwa laughs at her (Amba).",
+          "evidence": "the lord of the Salwas said with a laughter",
+          "verdict": "supported",
+          "reason": "The passage states the lord of the Salwas spoke with laughter when addressing her."
+        },
+        {
+          "claim": "Salwa says he no longer wants her as a wife.",
+          "evidence": "I no longer desire to make a wife of thee who wast to be wedded to another",
+          "verdict": "supported",
+          "reason": "The exact words show Salwa refusing to take her as his wife."
+        },
+        {
+          "claim": "Salwa says Bhishma captured her.",
+          "evidence": "thou art Bhishma's capture!",
+          "verdict": "supported",
+          "reason": "The passage records Salwa saying she is Bhishma's capture."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "I wept the whole way, she tells him. I never wanted anyone but you. Go, he says. Go.",
+      "passage_ids": [
+        "MB-05-176-001b",
+        "MB-05-176-001c",
+        "MB-05-176-001d",
+        "MB-05-176-002"
+      ],
+      "claims": [
+        {
+          "claim": "Amba says she wept the whole way",
+          "evidence": "He took me away by force, having routed all the kings, and I was weeping all the while.",
+          "verdict": "supported",
+          "reason": "The passage records Amba stating she was weeping all the while during the journey."
+        },
+        {
+          "claim": "Amba says she never wanted anyone but Salwa",
+          "evidence": "I swear, O tiger among men, by touching my own head that I have never thought of any other husband than thee!",
+          "verdict": "supported",
+          "reason": "The passage explicitly states she never thought of any other husband than him."
+        },
+        {
+          "claim": "Salwa says \"Go\" to her",
+          "evidence": "Go, go,--were the words that Salwa said unto her repeatedly.",
+          "verdict": "supported",
+          "reason": "The passage records Salwa saying \"Go, go\" to her."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "She is too ashamed to go home. Who is to blame? Her father, Salwa, even herself. But above all, Bhishma.",
+      "passage_ids": [
+        "MB-05-177-001a",
+        "MB-05-177-001b",
+        "MB-05-177-002a",
+        "MB-05-178-004e"
+      ],
+      "claims": [
+        {
+          "claim": "She is too ashamed to go home",
+          "evidence": "I do not venture to go back to my relatives, ye ascetics, rejected and cheerless that I am knowing that I have been humiliated by",
+          "verdict": "supported",
+          "reason": "The passage states she does not venture to go back to her relatives and has been humiliated, indicating shame and refusal to return home."
+        },
+        {
+          "claim": "Her father is to blame",
+          "evidence": "Or, that foolish father of mine who made arrangements for my self-choice",
+          "verdict": "supported",
+          "reason": "She explicitly questions whether to blame her father for making arrangements for her self-choice."
+        },
+        {
+          "claim": "Salwa is to blame",
+          "evidence": "Cursed be king Salwa himself",
+          "verdict": "supported",
+          "reason": "She explicitly curses Salwa."
+        },
+        {
+          "claim": "She is to blame even herself",
+          "evidence": "Perhaps, it is my own fault!",
+          "verdict": "supported",
+          "reason": "She explicitly considers it her own fault."
+        },
+        {
+          "claim": "Bhishma is to blame above all",
+          "evidence": "Bhishma is considered by her to be its root!",
+          "verdict": "supported",
+          "reason": "The passage states Bhishma is considered the root of her sorrow."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Bhishma's old teacher orders him to marry her. He refuses: her heart belongs to another. They fight, and the teacher cannot win.",
+      "passage_ids": [
+        "MB-05-181-002",
+        "MB-05-181-003a",
+        "MB-05-181-003b",
+        "MB-05-181-003c",
+        "MB-05-189-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Bhishma's old teacher orders him to marry her.",
+          "evidence": "Take her therefore, to thyself, O Bharata, at my command.",
+          "verdict": "supported",
+          "reason": "The teacher commands Bhishma to take the maiden for himself."
+        },
+        {
+          "claim": "He refuses to marry her.",
+          "evidence": "I cannot, by any means, bestow this girl on my brother.",
+          "verdict": "supported",
+          "reason": "Bhishma states he cannot give the girl to his brother, showing refusal."
+        },
+        {
+          "claim": "Her heart belongs to another.",
+          "evidence": "who is there that would admit into his abode a woman whose heart is another's",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the woman's heart is another's."
+        },
+        {
+          "claim": "They fight.",
+          "evidence": "I have fought according to the best of my power and displayed my prowess!",
+          "verdict": "supported",
+          "reason": "The teacher describes having fought against Bhishma."
+        },
+        {
+          "claim": "The teacher cannot win.",
+          "evidence": "Shooting mighty weapons Bhishma hath vanquished me!",
+          "verdict": "supported",
+          "reason": "The teacher admits Bhishma vanquished him in combat."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Then I will kill him myself, says Amba. She fasts and does penance for twelve years.",
+      "passage_ids": [
+        "MB-05-189-001b",
+        "MB-05-189-001c",
+        "MB-05-189-001d",
+        "MB-05-189-001f"
+      ],
+      "claims": [
+        {
+          "claim": "Amba says she will kill Bhishma herself",
+          "evidence": "where I may (obtain the means to) myself slay Bhishma in battle!",
+          "verdict": "supported",
+          "reason": "The maiden states she will herself slay Bhishma in battle."
+        },
+        {
+          "claim": "She fasts and does penance for twelve years",
+          "evidence": "And thus for twelve years, she made the heavens hot by her austerities.",
+          "verdict": "supported",
+          "reason": "The passage states she performed austerities for twelve years."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "At last Shiva appears, with a promise. You will be born again, a fierce warrior. And you will kill Bhishma.",
+      "passage_ids": [
+        "MB-05-190-001b",
+        "MB-05-190-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Shiva appears",
+          "evidence": "Soon, the divine lord of Uma, bearing the trident, showed himself in his own form",
+          "verdict": "supported",
+          "reason": "The passage describes the divine lord of Uma showing himself."
+        },
+        {
+          "claim": "Shiva makes a promise",
+          "evidence": "Thou shalt slay him,--were the words the god said unto that lady of great force of mind.",
+          "verdict": "supported",
+          "reason": "The god utters a statement about slaying, which functions as a promise."
+        },
+        {
+          "claim": "Amba will be born again",
+          "evidence": "Thou shalt also remember all the incidents (of this life) even when thou shalt obtain a new body.",
+          "verdict": "supported",
+          "reason": "The passage states she will obtain a new body, implying rebirth."
+        },
+        {
+          "claim": "Amba will be a fierce warrior",
+          "evidence": "Quick in the use of weapons and a fierce warrior, thou shalt be well-skilled in battle.",
+          "verdict": "supported",
+          "reason": "The passage explicitly calls her a fierce warrior."
+        },
+        {
+          "claim": "Amba will kill Bhishma",
+          "evidence": "Thou shalt slay Bhishma",
+          "verdict": "supported",
+          "reason": "The passage directly states she shall slay Bhishma."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: one feast tricks a king into leading the wrong army.",
+      "passage_ids": [
+        "MB-05-008-001a",
+        "MB-05-008-001b",
+        "MB-05-008-001c",
+        "MB-05-008-002",
+        "MB-05-008-003a"
+      ],
+      "claims": [
+        {
+          "claim": "A king is led to lead an army.",
+          "evidence": "Be it so! What else is to be done?",
+          "verdict": "supported",
+          "reason": "Salya agrees to Duryodhana's request to lead the army after being asked in the previous passage."
+        },
+        {
+          "claim": "A feast is used to influence the king.",
+          "evidence": "caused finely decorated places of entertainment to be constructed at different spots for his reception",
+          "verdict": "supported",
+          "reason": "The passage describes the entertainment built for Salya before he is asked to lead the army."
+        },
+        {
+          "claim": "The king is tricked into this.",
+          "evidence": "Duryodhana, who had remained concealed, came forward and showed himself to his maternal uncle.",
+          "verdict": "supported",
+          "reason": "The passage states Duryodhana remained concealed before revealing himself to make the request."
+        },
+        {
+          "claim": "The army led is the wrong one.",
+          "evidence": "was coming to the Pandavas",
+          "verdict": "supported",
+          "reason": "Salya was en route to the Pandavas but then agreed to lead Duryodhana's army instead."
+        }
+      ]
+    }
+  ]
+}

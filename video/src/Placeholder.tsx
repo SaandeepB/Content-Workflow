@@ -1,4 +1,5 @@
 // The painted sheet every drawn scene sits on. Each episode has its own file in scenes/.
+import { amba } from "./scenes/amba";
 import { ashwatthamaIsDead } from "./scenes/ashwatthama-is-dead";
 import { bhishmasVow } from "./scenes/bhishmas-vow";
 import { draupadisQuestion } from "./scenes/draupadis-question";
@@ -10,7 +11,7 @@ import { ramaShootsVali } from "./scenes/rama-shoots-vali";
 import { vibhishanaLeaves } from "./scenes/vibhishana-leaves";
 import { yakshaAtTheLake } from "./scenes/yaksha-at-the-lake";
 import { yudhishthiraDog } from "./scenes/yudhishthira-dog";
-import type { P } from "./scenes/parts";
+import { type P, Puppets } from "./scenes/parts";
 
 const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "ekalavya-thumb": ekalavyaThumb,
@@ -24,7 +25,24 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "rama-shoots-vali": ramaShootsVali,
   "vibhishana-leaves": vibhishanaLeaves,
   "bhishmas-vow": bhishmasVow,
+  amba,
 };
+
+// Shadow puppets on a lit cloth. The cloth, curtain and stage are in Puppet.tsx and stand still while the scenes slide.
+export const PuppetScene: React.FC<P & { id: string }> = ({ id, ...p }) => (
+  <svg viewBox="0 0 1080 1920" width="100%" height="100%" style={{ "--ink": "#2b100a", "--shade": "#5a2412", "--gold": "#f3c86a", "--light": "#fff0c4" } as React.CSSProperties}>
+    <defs>
+      <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8a3415" /><stop offset=".3" stopColor="#4a160c" /></linearGradient>
+      <linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff0c4" stopOpacity=".9" /><stop offset="1" stopColor="#f3b04a" stopOpacity=".5" /></linearGradient>
+      <radialGradient id="moon"><stop offset="0" stopColor="#fffbe6" /><stop offset=".7" stopColor="#ffe9a8" /><stop offset="1" stopColor="#f3b04a" /></radialGradient>
+      <radialGradient id="halo"><stop offset="0" stopColor="#fff3cf" stopOpacity=".8" /><stop offset="1" stopColor="#fff3cf" stopOpacity="0" /></radialGradient>
+      <radialGradient id="wrath"><stop offset="0" stopColor="#c2210f" stopOpacity=".75" /><stop offset="1" stopColor="#c2210f" stopOpacity="0" /></radialGradient>
+      <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+      <filter id="cloth" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" /><feOffset dx="13" dy="9" /><feComponentTransfer><feFuncA type="linear" slope=".38" /></feComponentTransfer><feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+    </defs>
+    <g filter="url(#cloth)"><g transform="translate(0 400)"><Puppets.Provider value="rods">{art[id]?.[p.index]?.(p)}</Puppets.Provider></g></g>
+  </svg>
+);
 
 export const Placeholder: React.FC<P & { id: string }> = ({ id, ...p }) => (
   <svg viewBox="0 0 1080 1920" width="100%" height="100%">

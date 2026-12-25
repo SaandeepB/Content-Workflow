@@ -1,5 +1,5 @@
 import { interpolate } from "remotion";
-import { City, Crown, GOLD, Ground, Hall, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Strait, Sun, TenHeads, Throne, Vanara, Vision } from "./parts";
+import { City, Crown, Flame, GOLD, Ground, Hall, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Strait, Sun, TenHeads, Throne, Vanara, Vision } from "./parts";
 
 const RED = "#7a1626";
 
@@ -15,10 +15,6 @@ const Sides: React.FC<{ frame: number; war?: number }> = ({ frame: f, war = 1 })
 
 const Spears: React.FC<{ xs: number[]; y: number; h: number; frame: number; flag: string }> = ({ xs, y, h, frame, flag }) => (
   <g stroke={GOLD} strokeWidth={5} strokeLinejoin="round" opacity={0.75}>{xs.map((x, i) => { const top = y - h - (i % 2) * 50; return <g key={x}><line x1={x} y1={y} x2={x} y2={top} /><path d={`M${x - 10} ${top} L${x} ${top - 42} L${x + 10} ${top} Z`} fill={LIGHT} strokeWidth={2} />{i % 3 === 1 ? <path d={`M${x} ${top + 12} q30 ${-10 + Math.sin(frame / 6 + i) * 8} 62 ${6 + Math.sin(frame / 6 + i + 1) * 8} L${x + 50} ${top + 62} q-26 -14 -50 0 Z`} fill={flag} strokeWidth={2} /> : null}</g>; })}</g>
-);
-
-const Flame: React.FC<{ x: number; y: number; s: number; frame: number }> = ({ x, y, s, frame }) => (
-  <g transform={`translate(${x} ${y}) scale(${s} ${s * (1 + 0.14 * Math.sin(frame / 3 + x))})`} strokeLinejoin="round"><path d="M0 0 C-34 -8 -36 -50 -10 -80 C-10 -58 10 -62 4 -102 C36 -72 38 -12 0 0 Z" fill="#d9571f" stroke={LIGHT} strokeWidth={2} /><path d="M0 -4 C-16 -10 -16 -34 -2 -50 C2 -36 16 -30 0 -4 Z" fill="#f6c65a" /></g>
 );
 
 const Cobra: React.FC<{ x: number; y: number; s: number; frame: number }> = ({ x, y, s, frame }) => {

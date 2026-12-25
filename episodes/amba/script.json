@@ -1,0 +1,95 @@
+{
+  "hook": {
+    "text": "One man takes her by force. The man she loves turns her away. She swears revenge on one of them.",
+    "passage_ids": [
+      "MB-05-174-002c",
+      "MB-05-176-001d",
+      "MB-05-176-002",
+      "MB-05-177-001b",
+      "MB-05-190-001b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Princess Amba is about to choose a husband. Bhishma carries off her and her sisters, as brides for his brother.",
+      "passage_ids": [
+        "MB-05-174-002b",
+        "MB-05-174-002c",
+        "MB-05-174-002d",
+        "MB-05-175-001a"
+      ]
+    },
+    {
+      "text": "But I have already chosen King Salwa, she says. So Bhishma lets her go.",
+      "passage_ids": [
+        "MB-05-175-001a",
+        "MB-05-175-001b",
+        "MB-05-176-001a"
+      ]
+    },
+    {
+      "text": "Salwa laughs at her. I no longer want you, he says. Bhishma captured you.",
+      "passage_ids": [
+        "MB-05-176-001a",
+        "MB-05-176-001b",
+        "MB-05-176-002"
+      ]
+    },
+    {
+      "text": "I wept the whole way, she tells him. I never wanted anyone but you. Go, he says. Go.",
+      "passage_ids": [
+        "MB-05-176-001b",
+        "MB-05-176-001c",
+        "MB-05-176-001d",
+        "MB-05-176-002"
+      ]
+    },
+    {
+      "text": "She is too ashamed to go home. Who is to blame? Her father, Salwa, even herself. But above all, Bhishma.",
+      "passage_ids": [
+        "MB-05-177-001a",
+        "MB-05-177-001b",
+        "MB-05-177-002a",
+        "MB-05-178-004e"
+      ]
+    },
+    {
+      "text": "Bhishma's old teacher orders him to marry her. He refuses: her heart belongs to another. They fight, and the teacher cannot win.",
+      "passage_ids": [
+        "MB-05-181-002",
+        "MB-05-181-003a",
+        "MB-05-181-003b",
+        "MB-05-181-003c",
+        "MB-05-189-001a"
+      ]
+    },
+    {
+      "text": "Then I will kill him myself, says Amba. She fasts and does penance for twelve years.",
+      "passage_ids": [
+        "MB-05-189-001b",
+        "MB-05-189-001c",
+        "MB-05-189-001d",
+        "MB-05-189-001f"
+      ]
+    },
+    {
+      "text": "At last Shiva appears, with a promise. You will be born again, a fierce warrior. And you will kill Bhishma.",
+      "passage_ids": [
+        "MB-05-190-001b",
+        "MB-05-190-001c"
+      ]
+    }
+  ],
+  "closing_question": "Who owes Amba justice?",
+  "teaser": {
+    "text": "Next: one feast tricks a king into leading the wrong army.",
+    "passage_ids": [
+      "MB-05-008-001a",
+      "MB-05-008-001b",
+      "MB-05-008-001c",
+      "MB-05-008-002",
+      "MB-05-008-003a"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

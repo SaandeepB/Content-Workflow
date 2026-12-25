@@ -391,12 +391,34 @@
         "book": 5,
         "section": 178,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 181,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 189,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 190,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "Ganguli spells her Amva. She is reborn as Shikhandi (Udyoga Parva 191 and 195).",
+    "canon_notes": "Ganguli spells her Amva. The script ends on the god's promise; it leaves out that she then walks into a fire (Udyoga Parva 190). She is reborn as Shikhandi (191 and 195), which episode 14 uses.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
+    "look": "puppet"
   },
   {
     "id": "shalyas-promise",

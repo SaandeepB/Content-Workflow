@@ -1,0 +1,103 @@
+[
+  {
+    "line": "hook",
+    "english": "One man takes her by force. The man she loves turns her away. She swears revenge on one of them.",
+    "text": "एक आदमी उसे ज़बरदस्ती उठा ले जाता है। उसका प्रेमी उसे ठुकरा देता है। वह एक से बदला लेने की कसम खाती है।",
+    "back": "One man takes her by force. Her lover rejects her. She takes a vow to take revenge from one of them.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Princess Amba is about to choose a husband. Bhishma carries off her and her sisters, as brides for his brother.",
+    "text": "राजकुमारी अंबा पति चुनने वाली है। भीष्म उसे और उसकी बहनों को अपने भाई की शादी के लिए उठा ले जाता है।",
+    "back": "Princess Amba is about to choose a husband. Bhishma takes her and her sisters for his brother's wedding.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "अपने भाई की शादी के लिए",
+        "issue": "in English the detail 'as brides' is dropped"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "But I have already chosen King Salwa, she says. So Bhishma lets her go.",
+    "text": "लेकिन मैं राजा शाल्व को चुन चुकी हूँ, वह कहती है। तो भीष्म उसे जाने देता है।",
+    "back": "But I have already chosen King Salwa, she says. So Bhishma lets her go.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Salwa laughs at her. I no longer want you, he says. Bhishma captured you.",
+    "text": "शाल्व उस पर हँसता है। मुझे अब तुम नहीं चाहिए, वह कहता है। तुम्हें भीष्म छीन ले गया।",
+    "back": "Salwa laughs at her. I do not want you now, he says. Bhishma snatched you away.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "तुम्हें भीष्म छीन ले गया",
+        "issue": "in English it is weaker (captured) than the Hindi (snatched away)"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "I wept the whole way, she tells him. I never wanted anyone but you. Go, he says. Go.",
+    "text": "मैं पूरे रास्ते रोती रही, वह बताती है। मैंने सिर्फ़ तुम्हें चाहा। जाओ, वह कहता है। जाओ।",
+    "back": "I kept crying the whole way, she tells him. I only wanted you. Go, he says. Go.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "She is too ashamed to go home. Who is to blame? Her father, Salwa, even herself. But above all, Bhishma.",
+    "text": "शर्म से वह घर नहीं जा सकती। दोष किसका है? पिता का, शाल्व का, उसका अपना भी। पर सबसे ज़्यादा, भीष्म का।",
+    "back": "She cannot go home out of shame. Whose fault is it? Father's, Salwa's, her own too. But most of all, Bhishma's.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Bhishma's old teacher orders him to marry her. He refuses: her heart belongs to another. They fight, and the teacher cannot win.",
+    "text": "भीष्म के गुरु उसे अंबा से शादी का आदेश देते हैं। वह मना करता है: अंबा का दिल किसी और का है। दोनों लड़ते हैं, गुरु जीत नहीं पाते।",
+    "back": "Bhishma's teacher orders him to marry Amba. He refuses: Amba's heart is of someone else. Both fight, the teacher cannot win.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "भीष्म के गुरु",
+        "issue": "Drops 'old' from 'old teacher'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Then I will kill him myself, says Amba. She fasts and does penance for twelve years.",
+    "text": "तो मैं उसे खुद मारूँगी, अंबा कहती है। वह बारह साल उपवास और तपस्या करती है।",
+    "back": "Then I will kill him myself, Amba says. She does fast and penance for twelve years.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "At last Shiva appears, with a promise. You will be born again, a fierce warrior. And you will kill Bhishma.",
+    "text": "आखिर शिव प्रकट होकर वचन देते हैं। तुम फिर जन्म लोगी, भयंकर योद्धा बनकर। और तुम भीष्म को मारोगी।",
+    "back": "Finally Shiva appears and gives a promise. You will take birth again, becoming a fierce warrior. And you will kill Bhishma.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Who owes Amba justice?",
+    "text": "अंबा को न्याय देना किसका फ़र्ज़ है?",
+    "back": "Whose duty is it to give Amba justice?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: one feast tricks a king into leading the wrong army.",
+    "text": "अगली कहानी: एक दावत राजा को धोखे से गलत सेना का सेनापति बनाती है।",
+    "back": "Next story: a feast deceives a king into making the wrong army's commander.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "गलत सेना का सेनापति बनाती है",
+        "issue": "Means 'makes [him] commander of the wrong army' rather than 'leading the wrong army'."
+      }
+    ]
+  }
+]

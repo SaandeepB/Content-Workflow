@@ -1,0 +1,113 @@
+[
+  {
+    "line": "hook",
+    "english": "One man takes her by force. The man she loves turns her away. She swears revenge on one of them.",
+    "text": "ஒருவர் அவளைக் கட்டாயமாகத் தூக்கிச் செல்கிறார். அவள் நேசித்தவன் அவளைத் துரத்துகிறான். அவர்களில் ஒருவரைப் பழிவாங்க அவள் சபதம் செய்கிறாள்.",
+    "back": "One man takes her by force. The man she loved turns her away. She vows to take revenge on one of them.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Princess Amba is about to choose a husband. Bhishma carries off her and her sisters, as brides for his brother.",
+    "text": "இளவரசி அம்பை கணவனைத் தேர்ந்தெடுக்கப் போகிறாள். பீஷ்மர் தன் தம்பியின் திருமணத்துக்காக அவளையும் அவள் தங்கைகளையும் கவர்ந்து செல்கிறார்.",
+    "back": "Princess Amba is about to choose a husband. Bhishma carries off her and her younger sisters for his brother's wedding.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அவள் தங்கைகளையும்",
+        "issue": "in English the text says 'her sisters' but the Tamil specifies 'her younger sisters', adding a relationship not present in the English"
+      },
+      {
+        "kind": "meaning",
+        "words": "தன் தம்பியின் திருமணத்துக்காக",
+        "issue": "in English the text says 'as brides for his brother' but the Tamil says 'for his brother's wedding', dropping the 'as brides' aspect"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "But I have already chosen King Salwa, she says. So Bhishma lets her go.",
+    "text": "ஆனால் நான் ஏற்கெனவே சால்வ மன்னனைத் தேர்ந்தெடுத்துவிட்டேன், என்கிறாள். அதனால் பீஷ்மர் அவளைப் போகவிடுகிறார்.",
+    "back": "But I have already chosen King Salwa, she says. So Bhishma lets her go.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Salwa laughs at her. I no longer want you, he says. Bhishma captured you.",
+    "text": "சால்வன் சிரிக்கிறான். இனி நீ எனக்கு வேண்டாம், என்கிறான். பீஷ்மர் உன்னைக் கவர்ந்துவிட்டார்.",
+    "back": "Salwa laughs. 'I no longer want you,' he says. Bhishma has carried you off.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "சால்வன் சிரிக்கிறான்",
+        "issue": "in English the text says 'Salwa laughs at her' but the Tamil just says 'Salwa laughs', omitting 'at her'"
+      },
+      {
+        "kind": "meaning",
+        "words": "பீஷ்மர் உன்னைக் கவர்ந்துவிட்டார்",
+        "issue": "in English the text says 'Bhishma captured you' but the Tamil says 'Bhishma has carried you off', using a different verb"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "I wept the whole way, she tells him. I never wanted anyone but you. Go, he says. Go.",
+    "text": "வழி முழுவதும் அழுதேன், என்கிறாள். உன்னைத் தவிர யாரையும் விரும்பியதில்லை. போ, என்கிறான். போ.",
+    "back": "I wept the whole way, she says. I have never wanted anyone but you. Go, he says. Go.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "She is too ashamed to go home. Who is to blame? Her father, Salwa, even herself. But above all, Bhishma.",
+    "text": "வெட்கத்தால் அவளால் வீடு திரும்ப முடியவில்லை. யார் குற்றம்? அவள் தந்தை, சால்வன், அவளும்கூட. ஆனால் எல்லோருக்கும் மேலாக, பீஷ்மர்.",
+    "back": "Out of shame she cannot return home. Who is to blame? Her father, Salwa, even herself. But above all, Bhishma.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Bhishma's old teacher orders him to marry her. He refuses: her heart belongs to another. They fight, and the teacher cannot win.",
+    "text": "அவளை மணக்கும்படி பீஷ்மரின் குரு கட்டளையிடுகிறார். அவர் மறுக்கிறார்: அவள் மனம் வேறொருவனுடையது. இருவரும் போரிடுகிறார்கள், குருவால் வெல்ல முடியவில்லை.",
+    "back": "His teacher orders Bhishma to marry her. He refuses: her heart belongs to another. They fight, and the teacher cannot win.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then I will kill him myself, says Amba. She fasts and does penance for twelve years.",
+    "text": "அப்படியென்றால் நானே அவரைக் கொல்வேன், என்கிறாள் அம்பை. பன்னிரண்டு ஆண்டுகள் பட்டினியிருந்து தவம் செய்கிறாள்.",
+    "back": "Then I will kill him myself, says Amba. She fasts and does penance for twelve years.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "At last Shiva appears, with a promise. You will be born again, a fierce warrior. And you will kill Bhishma.",
+    "text": "கடைசியில் சிவன் தோன்றி, ஒரு வாக்குத் தருகிறார். நீ மீண்டும் பிறப்பாய், கடும் வீரனாக. பீஷ்மரை நீயே கொல்வாய்.",
+    "back": "Finally Shiva appears and gives a promise. You will be born again, a fierce warrior. You yourself will kill Bhishma.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "பீஷ்மரை நீயே கொல்வாய்",
+        "issue": "in English 'And you will kill Bhishma'"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Who owes Amba justice?",
+    "text": "அம்பைக்கு நீதி தர வேண்டியது யார்?",
+    "back": "Who is to give justice to Amba?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: one feast tricks a king into leading the wrong army.",
+    "text": "அடுத்த கதை: ஒரு விருந்து மன்னனை ஏமாற்றி, தவறான படைக்குத் தலைவனாக்குகிறது.",
+    "back": "Next story: a feast deceives a king and makes him leader of the wrong army.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "தவறான படைக்குத் தலைவனாக்குகிறது",
+        "issue": "in English 'tricks a king into leading the wrong army'"
+      }
+    ]
+  }
+]

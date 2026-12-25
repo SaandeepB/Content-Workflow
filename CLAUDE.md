@@ -37,7 +37,7 @@ Short videos (45-75 s, 9:16) that retell Mahabharata and Ramayana dilemmas in En
 4. Check: Sarvam sees only the script and the cited passages, one call per line, and flags any claim a passage does not support.
 5. Review: one Markdown file per episode with each line beside its passage. I set the status to approved.
 6. Voice: approved scripts only.
-7. Render: 1080x1920, captions on screen, deep navy and gold painterly look. Placeholder art until I supply images. Show a sloka card only if I gave a verse. Add a low tanpura bed only if I supply a licensed file.
+7. Render: 1080x1920, captions on screen, deep navy and gold painterly look for episodes 1 to 11 (from 12 on, see the look rule under Series). Placeholder art until I supply images. Show a sloka card only if I gave a verse. Add a low tanpura bed only if I supply a licensed file.
 8. I approve the video and upload it by hand. n8n and auto-publishing come later.
 
 ## topics.json (one entry per episode)
@@ -61,6 +61,7 @@ Status order: backlog, script_review, approved, rendered, published.
 ## Series: The Price of Dharma (agreed with SB on 2026-12-24)
 - Release in story order: 1 Ekalavya, 2 Draupadi's question, 3 Yaksha, 4 Karna turns down Krishna, 5 "Ashwatthama is dead", 6 Karna's stuck wheel, 7 Yudhishthira and the dog. The Ramayana three follow as season 2: exile, Vali, Vibhishana. They keep the series name and count on as 8, 9 and 10.
 - Show "The Price of Dharma · N" under the epic's name. Never "Part N of 7".
+- Look: from episode 12 on, change the style so viewers don't take a new video for one they have seen (asked for by SB on 2026-12-25). Set `look` in topics.json; no `look` means navy and gold. Never change how a finished episode looks. The epic's name, the series line and the voices stay the same. Episode 12 is `puppet`: a lit shadow-puppet theatre, captions on the curtain at the top.
 - Every video must make sense alone. After the closing question, one short "Next:" line points to the next episode. It cites passages and is checked like any other line.
 
 ## Done means

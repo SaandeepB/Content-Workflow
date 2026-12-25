@@ -157,3 +157,17 @@ date,step,what,inr_before_gst,basis
 2026-12-25,voice,bhishmas-vow Hindi (11 calls),1.94,computed from API usage
 2026-12-25,voice,bhishmas-vow Telugu (11 calls),1.99,computed from API usage
 2026-12-25,voice,bhishmas-vow Tamil (11 calls),2.22,computed from API usage
+2026-12-25,check,amba (11 calls),2.50,computed from API usage
+2026-12-25,check,amba (2 calls),0.49,computed from API usage
+2026-12-25,check,amba Hindi (1 calls),0.23,computed from API usage
+2026-12-25,check,amba Telugu (1 calls),0.30,computed from API usage
+2026-12-25,check,amba Tamil (1 calls),0.30,computed from API usage
+2026-12-25,check,amba Hindi (1 calls),0.22,computed from API usage
+2026-12-25,check,amba Telugu (1 calls),0.19,computed from API usage
+2026-12-25,check,amba Tamil (1 calls),0.14,computed from API usage
+2026-12-25,voice,amba (11 calls),1.88,computed from API usage
+2026-12-25,voice,amba Hindi (11 calls),1.94,computed from API usage
+2026-12-25,voice,amba Telugu (11 calls),2.01,computed from API usage
+2026-12-25,voice,amba Tamil (11 calls),2.29,computed from API usage
+2026-12-25,check,amba Hindi (1 calls),0.20,computed from API usage
+2026-12-25,voice,amba Hindi (2 calls),0.38,computed from API usage

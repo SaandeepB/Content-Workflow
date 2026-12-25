@@ -152,7 +152,7 @@ def prepare(topic, script, voice, folder):
             scenes[-1]["captions"] = [{"text": l["text"], "start": round(l["start"], 3), "end": round(until, 3)}]
     series = topic.get("series")
     props = {"id": topic["id"], "telling": script["telling"], "series": "%s \u00b7 %d" % (series["name"], series["number"]) if series else None,
-             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "scenes": scenes}
+             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "look": topic.get("look"), "scenes": scenes}
     (folder / "props.json").write_text(json.dumps(props, indent=2))
     return props
 

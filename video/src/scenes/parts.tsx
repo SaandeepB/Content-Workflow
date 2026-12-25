@@ -1,14 +1,20 @@
 // Figures and scenery shared by every episode: navy night, gold outlines.
-import { interpolate, random } from "remotion";
+import { createContext, useContext } from "react";
+import { interpolate, random, useCurrentFrame } from "remotion";
 
-export const GOLD = "#d8b062";
-export const LIGHT = "#f6e2a8";
-export const INK = "#070d24";
-export const SHADE = "#0b1536";
+// A look can change these four; without one they are the night colours.
+export const GOLD = "var(--gold, #d8b062)";
+export const LIGHT = "var(--light, #f6e2a8)";
+export const INK = "var(--ink, #070d24)";
+export const SHADE = "var(--shade, #0b1536)";
+
+// Set in the shadow-puppet look: figures are painted leather, with pierced patterns and eyes. "rods" also shows the stick each one is held up by.
+export const Puppets = createContext<"rods" | "plain" | null>(null);
+const LEATHER = "#a9623a";
 
 export type P = { index: number; frame: number; length: number };
 
-export type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva" | "tara" | "ruma" | "angad" | "vanar" | "ravana" | "vibhishana" | "sita" | "shantanu" | "devavrata" | "satyavati" | "fisherman" | "minister" | "amba" | "ambika" | "ambalika" | "salwa";
+export type Who = "drona" | "arjuna" | "ekalavya" | "prince" | "clay" | "karna" | "krishna" | "yudhishthira" | "bhima" | "twin" | "duryodhana" | "kunti" | "adhiratha" | "radha" | "child" | "draupadi" | "dussasana" | "bhishma" | "vikarna" | "nakula" | "madri" | "yaksha" | "ashwatthama" | "dhrishtadyumna" | "abhimanyu" | "indra" | "dharma" | "rama" | "dasaratha" | "kaikeyi" | "bharat" | "vali" | "sugriva" | "tara" | "ruma" | "angad" | "vanar" | "ravana" | "vibhishana" | "sita" | "shantanu" | "devavrata" | "satyavati" | "fisherman" | "minister" | "amba" | "ambika" | "ambalika" | "salwa" | "kasi" | "teacher" | "brother" | "shiva" | "warrior" | "shalya";
 export type Pose = "stand" | "draw" | "slung" | "refuse" | "ask" | "kneel" | "pray";
 
 const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: string; edge: string; crown?: string; veil?: string }> = {
@@ -59,6 +65,12 @@ const LOOK: Record<Who, { robe: string; torso: string; skin: string; hair: strin
   ambika: { robe: "#d9a441", torso: "#b5832c", skin: INK, hair: INK, edge: GOLD, veil: "#d9a441" },
   ambalika: { robe: "#8c6fd0", torso: "#6d52ad", skin: INK, hair: INK, edge: GOLD, veil: "#8c6fd0" },
   salwa: { robe: "#4f8a3c", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD },
+  kasi: { robe: "#7a3a7a", torso: "#5c2a5e", skin: INK, hair: "#e9e2d0", edge: GOLD, crown: GOLD }, // Amba's father
+  teacher: { robe: "#8a5a2c", torso: "#6b431f", skin: INK, hair: "#f3ecd9", edge: GOLD }, // Bhishma's teacher: deer-skins and matted locks (MB-05-179-003a)
+  brother: { robe: "#2f8f8a", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD },
+  shiva: { robe: "#b5642a", torso: "#7d93b5", skin: "#7d93b5", hair: INK, edge: LIGHT },
+  warrior: { robe: "#c8483f", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD }, // Amba reborn, in her colour
+  shalya: { robe: "#3f6f3a", torso: INK, skin: INK, hair: INK, edge: LIGHT, crown: GOLD },
   child: { robe: "#a63a24", torso: INK, skin: INK, hair: INK, edge: LIGHT },
   clay: { robe: "#8a6840", torso: "#8a6840", skin: "#8a6840", hair: "#a37e50", edge: LIGHT },
 };
@@ -72,10 +84,12 @@ const LOCKS = ["M-4 -95 C-10 -90 -9 -80 -13 -66", "M-5 -93 C-8 -86 -7 -76 -9 -62
 export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?: Pose; draw?: number; bend?: number; flip?: boolean; o?: number; bare?: boolean; kneel?: boolean }> = ({ x, y, h, who, pose = "stand", draw = 0, bend = 0, flip, o = 1, bare, kneel }) => {
   // Drawn 100 units tall with the feet at the origin, facing right. `draw` pulls the bowstring from 0 to 1.
   const down = kneel || pose === "kneel";
-  const c = LOOK[who], old = who === "drona" || who === "dasaratha" || who === "clay" || who === "bhishma" || who === "shantanu" || who === "minister", grip = 22 - 13 * draw, royal = !!c.crown;
+  const puppet = useContext(Puppets), sway = 1.3 * Math.sin(useCurrentFrame() / 10 + x / 90);
+  const look = LOOK[who], c = puppet ? { ...look, skin: look.skin === INK ? LEATHER : look.skin, torso: look.torso === INK ? LEATHER : look.torso } : look, old = who === "drona" || who === "dasaratha" || who === "clay" || who === "bhishma" || who === "shantanu" || who === "minister" || who === "kasi" || who === "teacher", grip = 22 - 13 * draw, royal = !!c.crown;
   const limb = (d: string) => <g fill="none" strokeLinecap="round"><path d={d} strokeWidth={4.2} /><path d={d} strokeWidth={2.8} stroke={old || c.veil ? c.torso : c.skin} /></g>;
   return (
-    <g transform={`translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})`} stroke={c.edge} strokeWidth={0.7} strokeLinejoin="round" opacity={o}>
+    <g transform={`translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})${puppet ? ` rotate(${sway})` : ""}`} stroke={c.edge} strokeWidth={0.7} strokeLinejoin="round" opacity={o}>
+      {puppet === "rods" ? <path d="M0 -4 V80" stroke="#4a1a0c" strokeWidth={1.7} /> : null}
       {pose === "slung" ? <g fill="none" transform="rotate(24 0 -66)"><path d="M-7 -104 C-20 -88 -20 -44 -7 -28" strokeWidth={1.7} /><path d="M-7 -104 L-7 -28" strokeWidth={0.4} /></g> : null}
       {down ? (
         <path d="M-24 0 C-25 -9 -16 -13 -9 -31 L9 -31 C13 -22 21 -15 19 0 Z" fill={c.robe} />
@@ -86,6 +100,7 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
           {old ? <path d="M-4 -46 C-6 -30 -7 -15 -8 -2 M4 -46 C6 -30 7 -15 8 -2" fill="none" strokeWidth={0.5} opacity={0.7} /> : null}
         </>
       )}
+      {puppet ? <path d={down ? "M-20 -3.6 C-8 -1.6 6 -1.6 16 -3.6" : "M-12.6 -9 C-5 -6.6 6 -6.6 13.4 -9 M-11.8 -13.6 C-5 -11.2 6 -11.2 12.6 -13.6"} fill="none" stroke={LIGHT} strokeWidth={1.25} strokeDasharray="0.1 2.5" strokeLinecap="round" /> : null}
       <g transform={`translate(0 ${down ? 17 : 0}) rotate(${bend} 0 -48)`}>
         <path d="M-9.5 -46 C-12 -60 -12 -72 -7 -78 C-3 -80.5 3 -80.5 7 -78 C12 -72 12 -60 9.5 -46 Z" fill={c.torso} />
         <path d="M-9 -74 C-3 -62 4 -54 10 -47" fill="none" strokeWidth={1.1} />
@@ -99,7 +114,7 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
             <path d="M-5.9 -87 C-5 -84.5 -3 -85.4 0 -85.4 C3 -85.4 5 -84.5 5.9 -87 C6.6 -79 3.6 -72 0 -66 C-3.6 -72 -6.6 -79 -5.9 -87 Z" />
           </g>
         ) : null}
-        {who === "rama" || who === "bharat" || ((who === "vibhishana" || who === "devavrata") && bare) ? <g fill={INK} strokeWidth={0.6}>{bare ? <circle cx={0} cy={-99.5} r={3.3} /> : null}<path d="M-5.4 -84 C-8.5 -88 -8 -99 0 -99 C8 -99 8.5 -88 5.4 -84 C6 -90 4.4 -94 0 -94.4 C-4.4 -94 -6 -90 -5.4 -84 Z" /></g> : null}
+        {who === "rama" || who === "bharat" || who === "shiva" || ((who === "vibhishana" || who === "devavrata") && bare) || (puppet && royal && !old) ? <g fill={INK} strokeWidth={0.6}>{bare ? <circle cx={0} cy={-99.5} r={3.3} /> : null}<path d="M-5.4 -84 C-8.5 -88 -8 -99 0 -99 C8 -99 8.5 -88 5.4 -84 C6 -90 4.4 -94 0 -94.4 C-4.4 -94 -6 -90 -5.4 -84 Z" /></g> : null}
         {who === "fisherman" ? <path d="M-7.4 -91 C-9.5 -98 -5 -101.5 0 -101.5 C5 -101.5 9.5 -98 7.4 -91 C4 -94 -4 -94 -7.4 -91 Z M-7 -94 C-2 -98 3 -98 7.5 -95" fill="#c8553d" strokeWidth={0.6} /> : null}
         {who === "ekalavya" ? (
           <g fill="none" strokeLinecap="round">
@@ -111,6 +126,8 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
         {who === "krishna" ? <g transform="translate(3 -103) rotate(16)"><path d="M0 0 C-5 -6 -4 -14 0 -18 C4 -14 5 -6 0 0 Z" fill="#1f8a7a" strokeWidth={0.5} /><ellipse cx={0} cy={-11} rx={2} ry={2.8} fill="#1b2f8f" stroke={LIGHT} strokeWidth={0.5} /></g> : null}
         {who === "yaksha" ? <g stroke="none"><ellipse cx={-2.3} cy={-90.5} rx={1.7} ry={1.2} fill="#fffbe0" /><ellipse cx={2.3} cy={-90.5} rx={1.7} ry={1.2} fill="#fffbe0" /><circle cx={-2.3} cy={-90.5} r={0.6} fill="#8c1c0c" /><circle cx={2.3} cy={-90.5} r={0.6} fill="#8c1c0c" /></g> : null}
         {c.veil ? <path d="M-6.2 -84 C-9 -102 9 -102 6.2 -84 C9 -72 13 -62 13 -46 L8 -46 C8.5 -60 7 -72 5 -84 C4.5 -95 -4.5 -95 -5 -84 C-7 -72 -8.5 -60 -8 -46 L-13 -46 C-13 -62 -9 -72 -6.2 -84 Z" fill={c.veil} strokeWidth={0.6} /> : null}
+        {puppet && c.veil ? <path d="M-5.2 -87 C-5 -96.5 5 -96.5 5.2 -87 C3.4 -92.6 -1 -93.6 -5.2 -87 Z" fill={INK} stroke="none" /> : null}
+        {puppet ? <g strokeWidth={0.5}><path d="M5 -93 C6.6 -91.4 8.2 -89.8 7.5 -88.9 L5.1 -88.2 Z" fill={c.skin} /><path d="M-1.2 -91 C1 -93.4 4 -93.2 5.2 -91.2 C3.6 -89.8 1 -89.7 -1.2 -91 Z" fill="#fff6dc" stroke={INK} strokeWidth={0.55} /><circle cx={2.5} cy={-91.4} r={1} fill="#1a0a08" stroke="none" /><path d="M-1.4 -94 C1.2 -95.7 4 -95.4 5.3 -94.1" fill="none" stroke={INK} strokeWidth={0.8} strokeLinecap="round" /><path d="M2.6 -86.4 C3.6 -85.8 4.6 -85.9 5.4 -86.5" fill="none" stroke="#7a1410" strokeWidth={0.9} strokeLinecap="round" />{royal && !old ? <path d="M1.4 -87.4 C3 -88.6 5 -88.4 6.6 -86.6" fill="none" stroke={INK} strokeWidth={0.9} strokeLinecap="round" /> : null}<path d="M-6 -75.5 C-3 -68.5 3 -68.5 6 -75.5" fill="none" stroke={LIGHT} strokeWidth={1.1} strokeDasharray="0.1 2" strokeLinecap="round" /></g> : null}
         {pose === "draw" ? (
           <>
             {limb(`M-8 -73 L${-10 - 7 * draw} -66 L${grip - 1} -70`)}
@@ -389,3 +406,7 @@ export const River: React.FC<{ frame: number }> = ({ frame }) => (
 );
 
 export const Throne: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) => <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round"><path d="M-70 -60 V-220 C-70 -274 -26 -280 0 -322 C26 -280 70 -274 70 -220 V-60 Z" fill="#8c2a3a" /><path d="M-48 -90 V-210 C-48 -246 -18 -254 0 -280 C18 -254 48 -246 48 -210 V-90 Z" fill="#b5473f" /><path d="M-92 -100 H-66 V0 H-92 Z M66 -100 H92 V0 H66 Z M-92 -72 H92 V-34 H-92 Z" fill="#a8741f" /></g>;
+
+export const Flame: React.FC<{ x: number; y: number; s: number; frame: number }> = ({ x, y, s, frame }) => (
+  <g transform={`translate(${x} ${y}) scale(${s} ${s * (1 + 0.14 * Math.sin(frame / 3 + x))})`} strokeLinejoin="round"><path d="M0 0 C-34 -8 -36 -50 -10 -80 C-10 -58 10 -62 4 -102 C36 -72 38 -12 0 0 Z" fill="#d9571f" stroke={LIGHT} strokeWidth={2} /><path d="M0 -4 C-16 -10 -16 -34 -2 -50 C2 -36 16 -30 0 -4 Z" fill="#f6c65a" /></g>
+);
