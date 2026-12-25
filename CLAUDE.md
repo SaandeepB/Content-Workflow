@@ -61,7 +61,7 @@ Status order: backlog, script_review, approved, rendered, published.
 ## Series: The Price of Dharma (agreed with SB on 2026-12-24)
 - Release in story order: 1 Ekalavya, 2 Draupadi's question, 3 Yaksha, 4 Karna turns down Krishna, 5 "Ashwatthama is dead", 6 Karna's stuck wheel, 7 Yudhishthira and the dog. The Ramayana three follow as season 2: exile, Vali, Vibhishana. They keep the series name and count on as 8, 9 and 10.
 - Show "The Price of Dharma · N" under the epic's name. Never "Part N of 7".
-- Look: from episode 12 on, change the style so viewers don't take a new video for one they have seen (asked for by SB on 2026-12-25). Set `look` in topics.json; no `look` means navy and gold. Never change how a finished episode looks. The epic's name, the series line and the voices stay the same. Episode 12 is `puppet`: a lit shadow-puppet theatre, captions on the curtain at the top.
+- Look: from episode 12 on, change the style so viewers don't take a new video for one they have seen (asked for by SB on 2026-12-25). Set `look` in topics.json; no `look` means navy and gold. Never change how a finished episode looks. The epic's name, the series line and the voices stay the same. Episode 12 is `puppet`: a lit shadow-puppet theatre, captions on the curtain at the top. Episode 13 is `scroll`: a painted cloth scroll that winds sideways, ink captions below the picture.
 - Every video must make sense alone. After the closing question, one short "Next:" line points to the next episode. It cites passages and is checked like any other line.
 
 ## Done means

@@ -1,4 +1,5 @@
 // The painted sheet every drawn scene sits on. Each episode has its own file in scenes/.
+import { SCROLL } from "./Scroll";
 import { amba } from "./scenes/amba";
 import { ashwatthamaIsDead } from "./scenes/ashwatthama-is-dead";
 import { bhishmasVow } from "./scenes/bhishmas-vow";
@@ -8,10 +9,11 @@ import { karnaRefusesKrishna } from "./scenes/karna-refuses-krishna";
 import { karnasWheel } from "./scenes/karnas-wheel";
 import { ramaAcceptsExile } from "./scenes/rama-accepts-exile";
 import { ramaShootsVali } from "./scenes/rama-shoots-vali";
+import { shalyasPromise } from "./scenes/shalyas-promise";
 import { vibhishanaLeaves } from "./scenes/vibhishana-leaves";
 import { yakshaAtTheLake } from "./scenes/yaksha-at-the-lake";
 import { yudhishthiraDog } from "./scenes/yudhishthira-dog";
-import { type P, Puppets } from "./scenes/parts";
+import { GOLD, LIGHT, type P, Puppets } from "./scenes/parts";
 
 const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "ekalavya-thumb": ekalavyaThumb,
@@ -26,6 +28,7 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "vibhishana-leaves": vibhishanaLeaves,
   "bhishmas-vow": bhishmasVow,
   amba,
+  "shalyas-promise": shalyasPromise,
 };
 
 // Shadow puppets on a lit cloth. The cloth, curtain and stage are in Puppet.tsx and stand still while the scenes slide.
@@ -41,6 +44,23 @@ export const PuppetScene: React.FC<P & { id: string }> = ({ id, ...p }) => (
       <filter id="cloth" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" /><feOffset dx="13" dy="9" /><feComponentTransfer><feFuncA type="linear" slope=".38" /></feComponentTransfer><feMerge><feMergeNode /><feMergeNode in="SourceGraphic" /></feMerge></filter>
     </defs>
     <g filter="url(#cloth)"><g transform="translate(0 400)"><Puppets.Provider value="rods">{art[id]?.[p.index]?.(p)}</Puppets.Provider></g></g>
+  </svg>
+);
+
+// Painted on the scroll in Scroll.tsx. Every gold or light outline becomes ink.
+export const ScrollScene: React.FC<P & { id: string }> = ({ id, ...p }) => (
+  <svg className="scroll" viewBox="0 0 1080 1920" width="100%" height="100%" style={{ "--ink": SCROLL.ink, "--shade": "#8c5a34", "--gold": SCROLL.mustard, "--light": "#fff3d2" } as React.CSSProperties}>
+    <style>{`.scroll [stroke="${GOLD}"], .scroll [stroke="${LIGHT}"] { stroke: ${SCROLL.ink}; stroke-opacity: 1 } .scroll .grey > g { fill: #8f9aa6 }`}</style>
+    <defs>
+      <linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff3d2" /><stop offset="1" stopColor={SCROLL.mustard} /></linearGradient>
+      <radialGradient id="moon"><stop offset="0" stopColor="#fff8e2" /><stop offset="1" stopColor="#f3cf7e" /></radialGradient>
+      <radialGradient id="halo"><stop offset="0" stopColor="#f3b83f" stopOpacity=".75" /><stop offset="1" stopColor="#f3b83f" stopOpacity="0" /></radialGradient>
+      <radialGradient id="wrath"><stop offset="0" stopColor={SCROLL.madder} stopOpacity=".7" /><stop offset="1" stopColor={SCROLL.madder} stopOpacity="0" /></radialGradient>
+      <pattern id="motif" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M4.5 1.8 L6 4.5 L4.5 7.2 L3 4.5 Z" fill="#fff3d2" opacity=".6" /><circle cx="0" cy="0" r="1" fill="#2b1a12" opacity=".45" /><circle cx="9" cy="0" r="1" fill="#2b1a12" opacity=".45" /><circle cx="0" cy="9" r="1" fill="#2b1a12" opacity=".45" /><circle cx="9" cy="9" r="1" fill="#2b1a12" opacity=".45" /></pattern>
+      <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+      <filter id="hand" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="4" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="5" /></filter>
+    </defs>
+    <g filter="url(#hand)"><g transform="translate(0 70)"><Puppets.Provider value="scroll">{art[id]?.[p.index]?.(p)}</Puppets.Provider></g></g>
   </svg>
 );
 

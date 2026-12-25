@@ -171,3 +171,19 @@ date,step,what,inr_before_gst,basis
 2026-12-25,voice,amba Tamil (11 calls),2.29,computed from API usage
 2026-12-25,check,amba Hindi (1 calls),0.20,computed from API usage
 2026-12-25,voice,amba Hindi (2 calls),0.38,computed from API usage
+2026-12-25,check,shalyas-promise (10 calls),1.92,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.36,computed from API usage
+2026-12-25,check,shalyas-promise Telugu (1 calls),0.27,computed from API usage
+2026-12-25,check,shalyas-promise (2 calls),0.50,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.29,computed from API usage
+2026-12-25,check,shalyas-promise Telugu (1 calls),0.25,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.34,computed from API usage
+2026-12-25,check,shalyas-promise Telugu (1 calls),0.09,computed from API usage
+2026-12-25,check,shalyas-promise Tamil (1 calls),0.32,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.18,computed from API usage
+2026-12-25,check,shalyas-promise Tamil (1 calls),0.18,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.27,computed from API usage
+2026-12-25,voice,shalyas-promise (11 calls),1.85,computed from API usage
+2026-12-25,voice,shalyas-promise Hindi (11 calls),1.89,computed from API usage
+2026-12-25,voice,shalyas-promise Telugu (11 calls),2.01,computed from API usage
+2026-12-25,voice,shalyas-promise Tamil (11 calls),2.28,computed from API usage

@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
+    "text": "एक राजा अपने भांजों की मदद को निकलता है। एक दावत के बाद, वह उनके दुश्मन की सेना संभालने का वचन दे देता है।",
+    "back": "A king sets out to help his nephews. After one feast, he gives a promise to take charge of their enemy's army.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Shalya is bringing a huge army to the Pandavas. Two of them are his sister's sons.",
+    "text": "राजा शल्य पांडवों के पास विशाल सेना ला रहा है। उनमें दो उसकी बहन के बेटे हैं।",
+    "back": "King Shalya is bringing a huge army to the Pandavas. Two of them are his sister's sons.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "At stop after stop, he finds splendid rest houses. The servants treat him like a god.",
+    "text": "हर पड़ाव पर शानदार विश्राम-घर मिलते हैं। सेवक देवता की तरह उसकी सेवा करते हैं।",
+    "back": "At every stop, splendid rest houses are found. Servants serve him like a god.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Which of Yudhishthira's men built these, he asks. I must reward them.",
+    "text": "ये युधिष्ठिर के किन लोगों ने बनाए, वह पूछता है। मुझे उन्हें इनाम देना है।",
+    "back": "Which of Yudhishthira's people built these, he asks. I must give them reward.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "किन लोगों ने",
+        "issue": "The English says 'which of Yudhishthira's men', but the Hindi uses the more general 'people' (लोगों) instead of 'men'."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Duryodhana steps out of hiding. The Pandavas' enemy built it all. Shalya hugs him. Ask for anything, he says.",
+    "text": "छिपा हुआ दुर्योधन सामने आता है। सब पांडवों के इसी दुश्मन ने बनवाया था। शल्य उसे गले लगाता है। जो चाहो माँग लो, वह कहता है।",
+    "back": "Hidden Duryodhana comes forward. All this was built by the Pandavas' same enemy. Shalya hugs him. Ask for whatever you want, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Lead my whole army, says Duryodhana. So be it, says Shalya.",
+    "text": "मेरी पूरी सेना के सेनापति बनिए, दुर्योधन कहता है। ऐसा ही हो, शल्य कहता है।",
+    "back": "Become the commander of my whole army, Duryodhana says. Let it be so, Shalya says.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Then he tells Yudhishthira everything. You did well to give your word, says Yudhishthira.",
+    "text": "वह युधिष्ठिर को सब बताता है। आपने वचन देकर अच्छा किया, युधिष्ठिर कहते हैं।",
+    "back": "He tells Yudhishthira everything. You did well to give your word, Yudhishthira says.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "But do one thing for me, even if it is wrong. You will drive Karna's chariot. Break his spirit. Shalya promises that too.",
+    "text": "लेकिन मेरा एक काम कीजिए, चाहे गलत हो। आप कर्ण का रथ चलाएँगे। उसका हौसला तोड़ दीजिए। शल्य यह वचन भी देता है।",
+    "back": "But do one thing for me, even if it is wrong. You will drive Karna's chariot. Break his spirit. Shalya gives this promise too.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "And he does both. He mocks Karna in battle. Then he leads Duryodhana's army. And Yudhishthira kills him.",
+    "text": "वह दोनों करता है। युद्ध में कर्ण का मज़ाक उड़ाता है। फिर दुर्योधन की सेना का सेनापति बनता है। युधिष्ठिर उसे मार देते हैं।",
+    "back": "He does both. In battle he mocks Karna. Then he becomes commander of Duryodhana's army. Yudhishthira kills him.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "फिर दुर्योधन की सेना का सेनापति बनता है",
+        "issue": "The English says he leads Duryodhana's army, but the Hindi says he becomes commander of the army."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Does a promise won by a trick still bind you?",
+    "text": "क्या छल से लिया गया वचन भी निभाना चाहिए?",
+    "back": "Should a promise taken by a trick also be kept?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the Pandavas ask Bhishma how to kill him. And he tells them.",
+    "text": "अगली कहानी: पांडव भीष्म से पूछते हैं, आपको कैसे मारें। वे बता देते हैं।",
+    "back": "Next story: the Pandavas ask Bhishma, how to kill you. They tell.",
+    "problems": []
+  }
+]

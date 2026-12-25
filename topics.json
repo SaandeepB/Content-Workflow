@@ -435,12 +435,40 @@
         "book": 5,
         "section": 8,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 8,
+        "section": 41,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 9,
+        "section": 6,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 9,
+        "section": 7,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 9,
+        "section": 17,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "He also promises Yudhishthira to dishearten Karna.",
+    "canon_notes": "He is the brother of Madri, so uncle to the twins Nakula and Sahadeva. Yudhishthira himself calls his request improper. The script skips Karna's own time in command: Shalya mocks him in Karna Parva 41, leads the army after Karna's death (Shalya Parva 6 and 7) and is killed by Yudhishthira (17).",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "rendered",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
+    "look": "scroll"
   },
   {
     "id": "bhishmas-secret",

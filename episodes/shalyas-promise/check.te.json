@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
+    "text": "ఒక రాజు మేనల్లుళ్ళ సాయానికి బయలుదేరతాడు. ఒక్క విందు తర్వాత, వాళ్ళ శత్రువు సైన్యాన్ని నడిపిస్తానని మాట ఇస్తాడు.",
+    "back": "A king sets out to help his nephews. After one feast, he gives his word to lead their enemy's army.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Shalya is bringing a huge army to the Pandavas. Two of them are his sister's sons.",
+    "text": "శల్య రాజు పాండవుల కోసం పెద్ద సైన్యం తెస్తున్నాడు. పాండవుల్లో ఇద్దరు అతని సోదరి కొడుకులు.",
+    "back": "King Shalya is bringing a big army for the Pandavas. Two of the Pandavas are his sister's sons.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "At stop after stop, he finds splendid rest houses. The servants treat him like a god.",
+    "text": "ప్రతి మజిలీలో అద్భుతమైన విడిది గృహాలు. సేవకులు అతన్ని దేవుడిలా చూసుకుంటారు.",
+    "back": "In every stop, there are wonderful rest houses. The servants treat him like a god.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ప్రతి మజిలీలో అద్భుతమైన విడిది గృహాలు",
+        "issue": "The English says 'he finds splendid rest houses', but the Telugu only states that wonderful rest houses exist at every stop, dropping the subject 'he' and the verb 'finds'."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Which of Yudhishthira's men built these, he asks. I must reward them.",
+    "text": "వీటిని కట్టిన యుధిష్ఠిరుడి మనుషులెవరు, అంటాడు. వాళ్ళకు బహుమతి ఇవ్వాలి.",
+    "back": "Who among Yudhishthira's men built these, he says. Must give reward to them.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Duryodhana steps out of hiding. The Pandavas' enemy built it all. Shalya hugs him. Ask for anything, he says.",
+    "text": "దాక్కున్న దుర్యోధనుడు బయటికి వస్తాడు. అదంతా కట్టించింది పాండవుల శత్రువే. శల్యుడు అతన్ని హత్తుకుంటాడు. ఏం కావాలో కోరుకో, అంటాడు.",
+    "back": "Hiding Duryodhana comes out. The Pandavas' enemy built all that. Shalya hugs him. Ask for whatever you want, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Lead my whole army, says Duryodhana. So be it, says Shalya.",
+    "text": "నా సైన్యమంతా మీరే నడిపించండి, అంటాడు దుర్యోధనుడు. అలాగే, అంటాడు శల్యుడు.",
+    "back": "You all lead my whole army, says Duryodhana. So be it, says Shalya.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Then he tells Yudhishthira everything. You did well to give your word, says Yudhishthira.",
+    "text": "తర్వాత యుధిష్ఠిరుడికి అంతా చెబుతాడు. మాట ఇచ్చి మంచి పని చేశారు, అంటాడు యుధిష్ఠిరుడు.",
+    "back": "Afterwards he tells Yudhishthira everything. You did well to give your word, says Yudhishthira.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "But do one thing for me, even if it is wrong. You will drive Karna's chariot. Break his spirit. Shalya promises that too.",
+    "text": "కానీ నా కోసం ఒక పని చేయండి, అది తప్పే అయినా. మీరు కర్ణుడి రథం నడుపుతారు. అతని ధైర్యం దెబ్బతీయండి. దానికీ శల్యుడు మాట ఇస్తాడు.",
+    "back": "But do one work for me, even if it is wrong. You will drive Karna's chariot. Break his courage. For that too Shalya gives word.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "And he does both. He mocks Karna in battle. Then he leads Duryodhana's army. And Yudhishthira kills him.",
+    "text": "ఆ రెండూ చేస్తాడు. యుద్ధంలో కర్ణుడిని ఎగతాళి చేస్తాడు. తర్వాత దుర్యోధనుడి సైన్యాన్ని నడిపిస్తాడు. యుధిష్ఠిరుడు అతన్ని చంపుతాడు.",
+    "back": "And he does both. He mocks Karna in battle. Then he leads Duryodhana's army. Yudhishthira kills him.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does a promise won by a trick still bind you?",
+    "text": "మోసంతో తీసుకున్న మాటకు కట్టుబడి ఉండాలా?",
+    "back": "Must one be bound to a word taken by trick?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మోసంతో తీసుకున్న మాటకు కట్టుబడి ఉండాలా?",
+        "issue": "The English asks 'Does a promise won by a trick still bind you?' but the Telugu uses an impersonal construction and omits the 'you'."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the Pandavas ask Bhishma how to kill him. And he tells them.",
+    "text": "తర్వాతి కథ: మిమ్మల్ని ఎలా చంపాలి, అని పాండవులు భీష్ముడిని అడుగుతారు. అతను చెప్పేస్తాడు.",
+    "back": "Next story: How to kill you, thus the Pandavas ask Bhishma. He tells it.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మిమ్మల్ని ఎలా చంపాలి",
+        "issue": "The English says 'how to kill him', but the Telugu uses the second-person pronoun 'you' instead of 'him'."
+      }
+    ]
+  }
+]

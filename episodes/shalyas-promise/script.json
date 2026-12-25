@@ -1,0 +1,88 @@
+{
+  "hook": {
+    "text": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
+    "passage_ids": [
+      "MB-05-008-001a",
+      "MB-05-008-001b",
+      "MB-05-008-001c",
+      "MB-05-008-002",
+      "MB-05-008-003a",
+      "MB-05-008-003b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "King Shalya is bringing a huge army to the Pandavas. Two of them are his sister's sons.",
+      "passage_ids": [
+        "MB-05-008-001a",
+        "MB-05-008-003b"
+      ]
+    },
+    {
+      "text": "At stop after stop, he finds splendid rest houses. The servants treat him like a god.",
+      "passage_ids": [
+        "MB-05-008-001b"
+      ]
+    },
+    {
+      "text": "Which of Yudhishthira's men built these, he asks. I must reward them.",
+      "passage_ids": [
+        "MB-05-008-001b",
+        "MB-05-008-001c"
+      ]
+    },
+    {
+      "text": "Duryodhana steps out of hiding. The Pandavas' enemy built it all. Shalya hugs him. Ask for anything, he says.",
+      "passage_ids": [
+        "MB-05-008-001b",
+        "MB-05-008-001c",
+        "MB-05-008-003c"
+      ]
+    },
+    {
+      "text": "Lead my whole army, says Duryodhana. So be it, says Shalya.",
+      "passage_ids": [
+        "MB-05-008-002",
+        "MB-05-008-003a"
+      ]
+    },
+    {
+      "text": "Then he tells Yudhishthira everything. You did well to give your word, says Yudhishthira.",
+      "passage_ids": [
+        "MB-05-008-003b",
+        "MB-05-008-004a"
+      ]
+    },
+    {
+      "text": "But do one thing for me, even if it is wrong. You will drive Karna's chariot. Break his spirit. Shalya promises that too.",
+      "passage_ids": [
+        "MB-05-008-004a",
+        "MB-05-008-004b"
+      ]
+    },
+    {
+      "text": "And he does both. He mocks Karna in battle. Then he leads Duryodhana's army. And Yudhishthira kills him.",
+      "passage_ids": [
+        "MB-05-008-002",
+        "MB-05-008-004b",
+        "MB-08-041-001a",
+        "MB-08-041-003e",
+        "MB-09-006-004",
+        "MB-09-007-001b",
+        "MB-09-017-001h",
+        "MB-09-017-002a"
+      ]
+    }
+  ],
+  "closing_question": "Does a promise won by a trick still bind you?",
+  "teaser": {
+    "text": "Next: the Pandavas ask Bhishma how to kill him. And he tells them.",
+    "passage_ids": [
+      "MB-06-108-003b",
+      "MB-06-108-003d",
+      "MB-06-108-005b",
+      "MB-06-108-005c"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

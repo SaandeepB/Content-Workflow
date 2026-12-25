@@ -9,8 +9,9 @@ export const INK = "var(--ink, #070d24)";
 export const SHADE = "var(--shade, #0b1536)";
 
 // Set in the shadow-puppet look: figures are painted leather, with pierced patterns and eyes. "rods" also shows the stick each one is held up by.
-export const Puppets = createContext<"rods" | "plain" | null>(null);
-const LEATHER = "#a9623a";
+// "scroll" is the painted-scroll look: the same faces, inked, in patterned cloth.
+export const Puppets = createContext<"rods" | "plain" | "scroll" | null>(null);
+const LEATHER = "#a9623a", OCHRE = "#cd8f4f";
 
 export type P = { index: number; frame: number; length: number };
 
@@ -84,8 +85,8 @@ const LOCKS = ["M-4 -95 C-10 -90 -9 -80 -13 -66", "M-5 -93 C-8 -86 -7 -76 -9 -62
 export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?: Pose; draw?: number; bend?: number; flip?: boolean; o?: number; bare?: boolean; kneel?: boolean }> = ({ x, y, h, who, pose = "stand", draw = 0, bend = 0, flip, o = 1, bare, kneel }) => {
   // Drawn 100 units tall with the feet at the origin, facing right. `draw` pulls the bowstring from 0 to 1.
   const down = kneel || pose === "kneel";
-  const puppet = useContext(Puppets), sway = 1.3 * Math.sin(useCurrentFrame() / 10 + x / 90);
-  const look = LOOK[who], c = puppet ? { ...look, skin: look.skin === INK ? LEATHER : look.skin, torso: look.torso === INK ? LEATHER : look.torso } : look, old = who === "drona" || who === "dasaratha" || who === "clay" || who === "bhishma" || who === "shantanu" || who === "minister" || who === "kasi" || who === "teacher", grip = 22 - 13 * draw, royal = !!c.crown;
+  const puppet = useContext(Puppets), scroll = puppet === "scroll", tan = scroll ? OCHRE : LEATHER, sway = (scroll ? 0.7 : 1.3) * Math.sin(useCurrentFrame() / 10 + x / 90);
+  const look = LOOK[who], c = puppet ? { ...look, skin: look.skin === INK ? tan : look.skin, torso: look.torso === INK ? tan : look.torso } : look, old = who === "drona" || who === "dasaratha" || who === "clay" || who === "bhishma" || who === "shantanu" || who === "minister" || who === "kasi" || who === "teacher", grip = 22 - 13 * draw, royal = !!c.crown;
   const limb = (d: string) => <g fill="none" strokeLinecap="round"><path d={d} strokeWidth={4.2} /><path d={d} strokeWidth={2.8} stroke={old || c.veil ? c.torso : c.skin} /></g>;
   return (
     <g transform={`translate(${x} ${y}) scale(${((flip ? -1 : 1) * h) / 100} ${h / 100})${puppet ? ` rotate(${sway})` : ""}`} stroke={c.edge} strokeWidth={0.7} strokeLinejoin="round" opacity={o}>
@@ -100,7 +101,7 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
           {old ? <path d="M-4 -46 C-6 -30 -7 -15 -8 -2 M4 -46 C6 -30 7 -15 8 -2" fill="none" strokeWidth={0.5} opacity={0.7} /> : null}
         </>
       )}
-      {puppet ? <path d={down ? "M-20 -3.6 C-8 -1.6 6 -1.6 16 -3.6" : "M-12.6 -9 C-5 -6.6 6 -6.6 13.4 -9 M-11.8 -13.6 C-5 -11.2 6 -11.2 12.6 -13.6"} fill="none" stroke={LIGHT} strokeWidth={1.25} strokeDasharray="0.1 2.5" strokeLinecap="round" /> : null}
+      {scroll ? <g stroke="none"><path d={down ? "M-24 0 C-25 -9 -16 -13 -9 -31 L9 -31 C13 -22 21 -15 19 0 Z" : "M-15 0 C-14 -22 -11 -40 -9 -48 L9 -48 C11 -40 14 -22 16 0 Z"} fill="url(#motif)" /><path d={down ? "M-23 -2.4 C-8 0 6 0 18 -2.4" : "M-14.4 -2.6 C-5 -0.4 6 -0.4 15.4 -2.6"} fill="none" stroke="#e2ae3f" strokeWidth={3} /></g> : puppet ? <path d={down ? "M-20 -3.6 C-8 -1.6 6 -1.6 16 -3.6" : "M-12.6 -9 C-5 -6.6 6 -6.6 13.4 -9 M-11.8 -13.6 C-5 -11.2 6 -11.2 12.6 -13.6"} fill="none" stroke={LIGHT} strokeWidth={1.25} strokeDasharray="0.1 2.5" strokeLinecap="round" /> : null}
       <g transform={`translate(0 ${down ? 17 : 0}) rotate(${bend} 0 -48)`}>
         <path d="M-9.5 -46 C-12 -60 -12 -72 -7 -78 C-3 -80.5 3 -80.5 7 -78 C12 -72 12 -60 9.5 -46 Z" fill={c.torso} />
         <path d="M-9 -74 C-3 -62 4 -54 10 -47" fill="none" strokeWidth={1.1} />
@@ -127,7 +128,7 @@ export const Person: React.FC<{ x: number; y: number; h: number; who: Who; pose?
         {who === "yaksha" ? <g stroke="none"><ellipse cx={-2.3} cy={-90.5} rx={1.7} ry={1.2} fill="#fffbe0" /><ellipse cx={2.3} cy={-90.5} rx={1.7} ry={1.2} fill="#fffbe0" /><circle cx={-2.3} cy={-90.5} r={0.6} fill="#8c1c0c" /><circle cx={2.3} cy={-90.5} r={0.6} fill="#8c1c0c" /></g> : null}
         {c.veil ? <path d="M-6.2 -84 C-9 -102 9 -102 6.2 -84 C9 -72 13 -62 13 -46 L8 -46 C8.5 -60 7 -72 5 -84 C4.5 -95 -4.5 -95 -5 -84 C-7 -72 -8.5 -60 -8 -46 L-13 -46 C-13 -62 -9 -72 -6.2 -84 Z" fill={c.veil} strokeWidth={0.6} /> : null}
         {puppet && c.veil ? <path d="M-5.2 -87 C-5 -96.5 5 -96.5 5.2 -87 C3.4 -92.6 -1 -93.6 -5.2 -87 Z" fill={INK} stroke="none" /> : null}
-        {puppet ? <g strokeWidth={0.5}><path d="M5 -93 C6.6 -91.4 8.2 -89.8 7.5 -88.9 L5.1 -88.2 Z" fill={c.skin} /><path d="M-1.2 -91 C1 -93.4 4 -93.2 5.2 -91.2 C3.6 -89.8 1 -89.7 -1.2 -91 Z" fill="#fff6dc" stroke={INK} strokeWidth={0.55} /><circle cx={2.5} cy={-91.4} r={1} fill="#1a0a08" stroke="none" /><path d="M-1.4 -94 C1.2 -95.7 4 -95.4 5.3 -94.1" fill="none" stroke={INK} strokeWidth={0.8} strokeLinecap="round" /><path d="M2.6 -86.4 C3.6 -85.8 4.6 -85.9 5.4 -86.5" fill="none" stroke="#7a1410" strokeWidth={0.9} strokeLinecap="round" />{royal && !old ? <path d="M1.4 -87.4 C3 -88.6 5 -88.4 6.6 -86.6" fill="none" stroke={INK} strokeWidth={0.9} strokeLinecap="round" /> : null}<path d="M-6 -75.5 C-3 -68.5 3 -68.5 6 -75.5" fill="none" stroke={LIGHT} strokeWidth={1.1} strokeDasharray="0.1 2" strokeLinecap="round" /></g> : null}
+        {scroll ? <g strokeWidth={0.6}><path d="M5 -94 C7 -92 9.8 -89.6 8.8 -88.6 L5.1 -88 Z" fill={c.skin} /><path d="M-2.4 -91 C0.4 -94.6 4.4 -94.2 6 -91.4 C3.8 -88.8 0.4 -88.8 -2.4 -91 Z" fill="#fffaf0" stroke="#2b1a12" strokeWidth={0.7} /><circle cx={2.5} cy={-91.4} r={1.35} fill="#2b1a12" stroke="none" /><path d="M-2.4 -95 C1 -97 4.4 -96.6 6 -95" fill="none" stroke="#2b1a12" strokeWidth={0.9} strokeLinecap="round" /><path d="M2.4 -86 C3.6 -85.2 4.8 -85.3 5.6 -86" fill="none" stroke="#a8321f" strokeWidth={1.2} strokeLinecap="round" />{royal && !old ? <path d="M1 -87.2 C3 -88.8 5.2 -88.4 7.4 -85.8" fill="none" stroke="#2b1a12" strokeWidth={1} strokeLinecap="round" /> : null}<path d="M-6 -75.5 C-3 -68.5 3 -68.5 6 -75.5" fill="none" stroke="#e2ae3f" strokeWidth={1.8} /></g> : puppet ? <g strokeWidth={0.5}><path d="M5 -93 C6.6 -91.4 8.2 -89.8 7.5 -88.9 L5.1 -88.2 Z" fill={c.skin} /><path d="M-1.2 -91 C1 -93.4 4 -93.2 5.2 -91.2 C3.6 -89.8 1 -89.7 -1.2 -91 Z" fill="#fff6dc" stroke={INK} strokeWidth={0.55} /><circle cx={2.5} cy={-91.4} r={1} fill="#1a0a08" stroke="none" /><path d="M-1.4 -94 C1.2 -95.7 4 -95.4 5.3 -94.1" fill="none" stroke={INK} strokeWidth={0.8} strokeLinecap="round" /><path d="M2.6 -86.4 C3.6 -85.8 4.6 -85.9 5.4 -86.5" fill="none" stroke="#7a1410" strokeWidth={0.9} strokeLinecap="round" />{royal && !old ? <path d="M1.4 -87.4 C3 -88.6 5 -88.4 6.6 -86.6" fill="none" stroke={INK} strokeWidth={0.9} strokeLinecap="round" /> : null}<path d="M-6 -75.5 C-3 -68.5 3 -68.5 6 -75.5" fill="none" stroke={LIGHT} strokeWidth={1.1} strokeDasharray="0.1 2" strokeLinecap="round" /></g> : null}
         {pose === "draw" ? (
           <>
             {limb(`M-8 -73 L${-10 - 7 * draw} -66 L${grip - 1} -70`)}

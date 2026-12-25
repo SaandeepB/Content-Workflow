@@ -1,0 +1,141 @@
+[
+  {
+    "line": "hook",
+    "english": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
+    "text": "ஒரு மன்னர் சகோதரியின் மகன்களுக்கு உதவப் புறப்படுகிறார். ஒரே விருந்தில், அவர்கள் எதிரியின் படைக்குத் தலைமை தாங்க வாக்குத் தருகிறார்.",
+    "back": "A king sets out to help his sister's sons. In a single feast, they promise to lead their enemy's army.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "அவர்கள்",
+        "issue": "in English the subject is the king (he), not 'they', and the verb is singular so it mismatches"
+      },
+      {
+        "kind": "meaning",
+        "words": "ஒரே விருந்தில்",
+        "issue": "in English it says 'One feast later', but the Tamil says 'In a single feast' which omits the temporal sequence"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "King Shalya is bringing a huge army to the Pandavas. Two of them are his sister's sons.",
+    "text": "சல்லிய மன்னர் பெரும் படையோடு பாண்டவர்களிடம் வருகிறார். பாண்டவர்களில் இருவர் அவர் சகோதரியின் மகன்கள்.",
+    "back": "King Shalya comes to the Pandavas with a huge army. Two among the Pandavas are his sister's sons.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "At stop after stop, he finds splendid rest houses. The servants treat him like a god.",
+    "text": "ஒவ்வொரு நிறுத்தத்திலும் அருமையான விடுதிகள். பணியாளர்கள் அவரைக் கடவுள்போல் கவனிக்கிறார்கள்.",
+    "back": "At every stop, wonderful rest houses. The servants treat him like a god.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ஒவ்வொரு நிறுத்தத்திலும் அருமையான விடுதிகள்.",
+        "issue": "The verb and subject 'he finds' are dropped, leaving a fragment where the English has a full sentence."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Which of Yudhishthira's men built these, he asks. I must reward them.",
+    "text": "இதைக் கட்டிய யுதிஷ்டிரரின் ஆட்கள் யார், என்கிறார். அவர்களுக்குப் பரிசு தர வேண்டும்.",
+    "back": "Who are the men of Yudhishthira who built this, he asks. A gift must be given to them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "இதைக்",
+        "issue": "in English the object is 'these' (plural), but the Tamil uses the singular 'this'"
+      },
+      {
+        "kind": "meaning",
+        "words": "அவர்களுக்குப் பரிசு தர வேண்டும்",
+        "issue": "in English the speaker says 'I must reward them', but the Tamil omits the first-person subject and uses an impersonal construction"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Duryodhana steps out of hiding. The Pandavas' enemy built it all. Shalya hugs him. Ask for anything, he says.",
+    "text": "ஒளிந்திருந்த துரியோதனன் வெளியே வருகிறான். எல்லாம் பாண்டவர்களின் இந்த எதிரி கட்டியது. சல்லியர் அவனைத் தழுவுகிறார். என்ன வேண்டும் கேள், என்கிறார்.",
+    "back": "Duryodhana who was hiding comes out. All this the enemy of the Pandavas built. Shalya hugs him. What do you want, ask, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "இந்த எதிரி",
+        "issue": "The word 'இந்த' (this) is added where the English just says 'the Pandavas' enemy'."
+      },
+      {
+        "kind": "meaning",
+        "words": "என்ன வேண்டும் கேள், என்கிறார்",
+        "issue": "The phrasing 'What do you want, ask' differs from the English 'Ask for anything'; it uses a question form rather than a direct imperative."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Lead my whole army, says Duryodhana. So be it, says Shalya.",
+    "text": "என் முழுப் படைக்கும் தலைமை தாங்குங்கள், என்கிறான் துரியோதனன். ஆகட்டும், என்கிறார் சல்லியர்.",
+    "back": "Lead for my whole army, says Duryodhana. Let it be, says Shalya.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Then he tells Yudhishthira everything. You did well to give your word, says Yudhishthira.",
+    "text": "பிறகு யுதிஷ்டிரரிடம் எல்லாம் சொல்கிறார். வாக்குக் கொடுத்தது நல்லதே, என்கிறார் யுதிஷ்டிரர்.",
+    "back": "Then he tells everything to Yudhishthira. Giving the word is good, says Yudhishthira.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "வாக்குக் கொடுத்தது நல்லதே",
+        "issue": "The Tamil drops the second-person subject and renders the English as a general statement 'giving the word is good' instead of 'You did well to give your word'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "But do one thing for me, even if it is wrong. You will drive Karna's chariot. Break his spirit. Shalya promises that too.",
+    "text": "ஆனால் எனக்காக ஒன்று செய்யுங்கள், அது தவறானாலும். நீங்கள் கர்ணனின் தேரை ஓட்டுவீர்கள். அவன் உறுதியை உடையுங்கள். அதற்கும் சல்லியர் வாக்குத் தருகிறார்.",
+    "back": "But do one thing for me, even if it is wrong. You will drive Karna's chariot. Break his spirit. For that too Shalya promises.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "And he does both. He mocks Karna in battle. Then he leads Duryodhana's army. And Yudhishthira kills him.",
+    "text": "இரண்டையும் செய்கிறார். போரில் கர்ணனைக் கேலி செய்கிறார். பிறகு துரியோதனனின் படையை நடத்துகிறார். யுதிஷ்டிரர் அவரைக் கொல்கிறார்.",
+    "back": "He does both. In battle he mocks Karna. Then he leads Duryodhana's army. Yudhishthira kills him.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does a promise won by a trick still bind you?",
+    "text": "ஏமாற்றிப் பெற்ற வாக்கைக் காப்பாற்ற வேண்டுமா?",
+    "back": "Must one keep a promise obtained by cheating?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "வேண்டுமா",
+        "issue": "The Tamil uses an impersonal 'must one' where the English directly addresses 'you' with 'still bind you'; the subject and the sense of personal obligation differ."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the Pandavas ask Bhishma how to kill him. And he tells them.",
+    "text": "அடுத்த கதை: உங்களை எப்படிக் கொல்வது, என்று பாண்டவர்கள் பீஷ்மரைக் கேட்கிறார்கள். அவர் சொல்கிறார்.",
+    "back": "Next story: How to kill you, the Pandavas ask Bhishma. He tells.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "உங்களை எப்படிக் கொல்வது",
+        "issue": "The Tamil uses 'you' (உங்களை) where the English has 'him'; the person referred to is different."
+      },
+      {
+        "kind": "meaning",
+        "words": "அவர் சொல்கிறார்",
+        "issue": "The object 'them' is dropped; the English says 'And he tells them' but the Tamil only says 'He tells'."
+      }
+    ]
+  }
+]

@@ -1,0 +1,273 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
+      "passage_ids": [
+        "MB-05-008-001a",
+        "MB-05-008-001b",
+        "MB-05-008-001c",
+        "MB-05-008-002",
+        "MB-05-008-003a",
+        "MB-05-008-003b"
+      ],
+      "claims": [
+        {
+          "claim": "A king marches to help his nephews.",
+          "evidence": "was coming to the Pandavas.",
+          "verdict": "supported",
+          "reason": "The passage states Salya was coming to the Pandavas with a large army, and the text identifies the Pandavas as his sister's sons (nephews)."
+        },
+        {
+          "claim": "He has promised to lead their enemy's army.",
+          "evidence": "Be it so! What else is to be done?",
+          "verdict": "supported",
+          "reason": "This is Salya's agreement to Duryodhana's preceding request to be the leader of all his army, which is the enemy of the Pandavas."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "King Shalya is bringing a huge army to the Pandavas. Two of them are his sister's sons.",
+      "passage_ids": [
+        "MB-05-008-001a",
+        "MB-05-008-003b"
+      ],
+      "claims": [
+        {
+          "claim": "King Shalya is bringing a huge army to the Pandavas",
+          "evidence": "Salya, accompanied by a large body of troops and by his sons, all of whom were mighty in battle, was coming to the Pandavas",
+          "verdict": "supported",
+          "reason": "The passage states Shalya was coming to the Pandavas with a large body of troops and an Akshauhini."
+        },
+        {
+          "claim": "Two of the Pandavas are his sister's sons",
+          "evidence": "and the sons of his sister the two twin-brothers",
+          "verdict": "supported",
+          "reason": "The passage identifies the two twin-brothers as the sons of his sister among those he embraced."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "At stop after stop, he finds splendid rest houses. The servants treat him like a god.",
+      "passage_ids": [
+        "MB-05-008-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Shalya finds splendid rest houses at stop after stop",
+          "evidence": "caused finely decorated places of entertainment to be constructed at different spots for his reception",
+          "verdict": "supported",
+          "reason": "The passage states that finely decorated places of entertainment were constructed at different spots for his reception, and Shalya arrived at them."
+        },
+        {
+          "claim": "The servants treat him like a god",
+          "evidence": "waited upon like a very god by the servants of Duryodhana located at different spots",
+          "verdict": "supported",
+          "reason": "The passage explicitly says the servants waited upon him like a very god."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Which of Yudhishthira's men built these, he asks. I must reward them.",
+      "passage_ids": [
+        "MB-05-008-001b",
+        "MB-05-008-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Shalya asks which of Yudhishthira's men built these rest houses",
+          "evidence": "Where are those men of Yudhishthira, who have prepared these places of refreshment?",
+          "verdict": "supported",
+          "reason": "The passage records Shalya asking the servants about Yudhishthira's men in connection with the rest houses, though the exact verb in the source is 'prepared' rather than 'built'."
+        },
+        {
+          "claim": "Shalya says he must reward them",
+          "evidence": "I must reward them, let it so please the son of Kunti!",
+          "verdict": "supported",
+          "reason": "The passage directly records Shalya stating that he must reward the men who made these."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Duryodhana steps out of hiding. The Pandavas' enemy built it all. Shalya hugs him. Ask for anything, he says.",
+      "passage_ids": [
+        "MB-05-008-001b",
+        "MB-05-008-001c",
+        "MB-05-008-003c"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana steps out of hiding.",
+          "evidence": "Duryodhana, who had remained concealed, came forward and showed himself to his maternal uncle.",
+          "verdict": "supported",
+          "reason": "The passage states that Duryodhana had remained concealed and then came forward and showed himself to his maternal uncle."
+        },
+        {
+          "claim": "The Pandavas' enemy built it all.",
+          "evidence": "caused finely decorated places of entertainment to be constructed at different spots for his reception",
+          "verdict": "supported",
+          "reason": "The passage identifies king Duryodhana as the one who caused the places of entertainment to be constructed."
+        },
+        {
+          "claim": "Shalya hugs him.",
+          "evidence": "And Salya embraced Duryodhana",
+          "verdict": "supported",
+          "reason": "The passage states that Salya embraced Duryodhana."
+        },
+        {
+          "claim": "Ask for anything, he says.",
+          "evidence": "Accept something that you may desire.",
+          "verdict": "supported",
+          "reason": "The passage records Salya saying to accept something he may desire, which conveys the same open offer."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Lead my whole army, says Duryodhana. So be it, says Shalya.",
+      "passage_ids": [
+        "MB-05-008-002",
+        "MB-05-008-003a"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana says to Shalya to be the leader of all his army",
+          "evidence": "I ask thee to be the leader of all my army.",
+          "verdict": "supported",
+          "reason": "The passage records Duryodhana asking to be the leader of all his army."
+        },
+        {
+          "claim": "Shalya says 'Be it so!' in response",
+          "evidence": "Be it so! What else is to be done?",
+          "verdict": "supported",
+          "reason": "The passage records Shalya saying 'Be it so!' after hearing Duryodhana's request."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Then he tells Yudhishthira everything. You did well to give your word, says Yudhishthira.",
+      "passage_ids": [
+        "MB-05-008-003b",
+        "MB-05-008-004a"
+      ],
+      "claims": [
+        {
+          "claim": "Shalya tells Yudhishthira a detailed account of his meeting with Duryodhana and the promise he granted.",
+          "evidence": "the king spoke of his meeting with Duryodhana and gave a detailed account regarding that promise of his and that boon granted by himself",
+          "verdict": "supported",
+          "reason": "The passage states the king gave a detailed account of his meeting with Duryodhana and the promise/boon, which matches the claim that he told Yudhishthira everything."
+        },
+        {
+          "claim": "Yudhishthira says that Shalya did well to give his word.",
+          "evidence": "it has been well-done by thee that being pleased at heart thou hast plighted thy truth to Duryodhana",
+          "verdict": "supported",
+          "reason": "Yudhishthira's statement in the passage directly corresponds to saying Shalya did well to give his word."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "But do one thing for me, even if it is wrong. You will drive Karna's chariot. Break his spirit. Shalya promises that too.",
+      "passage_ids": [
+        "MB-05-008-004a",
+        "MB-05-008-004b"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira asks Shalya to do one thing for him.",
+          "evidence": "I ask thee to do one thing only.",
+          "verdict": "supported",
+          "reason": "The passage records Yudhishthira asking Shalya to do one thing only."
+        },
+        {
+          "claim": "Yudhishthira says the act may not be proper.",
+          "evidence": "though it may not be proper to be done.",
+          "verdict": "supported",
+          "reason": "The passage states the act may not be proper to be done."
+        },
+        {
+          "claim": "Yudhishthira says Shalya will drive Karna's chariot.",
+          "evidence": "thou wilt have to drive Karna's car.",
+          "verdict": "supported",
+          "reason": "The passage states Shalya will have to drive Karna's car."
+        },
+        {
+          "claim": "Yudhishthira says to dishearten Karna.",
+          "evidence": "thou must likewise so act that the Suta's son Karna may be dispirited",
+          "verdict": "supported",
+          "reason": "The passage records Yudhishthira asking Shalya to act so that Karna may be dispirited."
+        },
+        {
+          "claim": "Shalya promises to do that too.",
+          "evidence": "Asked by thee to do it, this I am determined to do, O my son.",
+          "verdict": "supported",
+          "reason": "The passage shows Shalya determined to do what Yudhishthira asked."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "And he does both. He mocks Karna in battle. Then he leads Duryodhana's army. And Yudhishthira kills him.",
+      "passage_ids": [
+        "MB-05-008-002",
+        "MB-05-008-004b",
+        "MB-08-041-001a",
+        "MB-08-041-003e",
+        "MB-09-006-004",
+        "MB-09-007-001b",
+        "MB-09-017-001h",
+        "MB-09-017-002a"
+      ],
+      "claims": [
+        {
+          "claim": "He mocks Karna",
+          "evidence": "Beholding also thy brother slain by Savyasaci, in the very sight of the Kuru heroes, it was thou that didst fly away first.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "He leads Duryodhana's army",
+          "evidence": "I will become the leader of thy troops.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Yudhishthira kills him",
+          "evidence": "King Yudhishthira the just, in that battle, carefully hurled that dart",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: the Pandavas ask Bhishma how to kill him. And he tells them.",
+      "passage_ids": [
+        "MB-06-108-003b",
+        "MB-06-108-003d",
+        "MB-06-108-005b",
+        "MB-06-108-005c"
+      ],
+      "claims": [
+        {
+          "claim": "The sons of Pandu ask Bhishma for the means of his death.",
+          "evidence": "Tell us the means of thy own death.",
+          "verdict": "supported",
+          "reason": "The passage records Yudhishthira speaking on behalf of the sons of Pandu and explicitly asking Bhishma for the means of his own death."
+        },
+        {
+          "claim": "Bhishma tells the sons of Pandu to smite him down.",
+          "evidence": "smite me down without delay. I give you permission, ye sons of Pritha, strike me as ye please.",
+          "verdict": "supported",
+          "reason": "Bhishma directly instructs the sons of Pandu to smite him down and gives them permission to strike him, which is the means of his death."
+        }
+      ]
+    }
+  ]
+}
