@@ -21,6 +21,7 @@ Short videos (45-75 s, 9:16) that retell Mahabharata and Ramayana dilemmas in En
 - Script: Claude writes it (changed by SB on 2026-12-24; Sarvam ran long and dropped key points). Check: Sarvam 105B.
 - Voice: Sarvam Bulbul V4 Flash. Names are respelled for the voice only, in `SAY` in engine/voice.py (SB chose "Yudhishtira" for Yudhishthira on 2026-12-24). Captions keep the normal spelling. Use this for every episode.
 - Hindi versions (asked for by SB on 2026-12-24): `script.hi.json` translates the approved English line by line, with the same number of sentences, so it keeps the same passages. Sarvam 105B compares it with the English. Voice: Bulbul V4 Flash `anand_hi_documentary` at pace 1.1 (SB heard it and approved it on 2026-12-24). At most 1000 characters. Status is `status_hi`. The art is re-timed from the English recording.
+- Telugu and Tamil versions (asked for by SB on 2026-12-25): the same way as Hindi, with `script.te.json` and `script.ta.json`, `status_te` and `status_ta`, and `python3 -m engine.translate <id> --lang te`. Pace 1.1. At most 1015 characters in Telugu and 1150 in Tamil. Voices: `tarun_te_narration` and `senthil_ta_documentary` (SB said to go ahead with these on 2026-12-25).
 - Video: Remotion. Audio mix: ffmpeg, -14 LUFS.
 - Read the current Sarvam and Remotion docs before coding against them.
 

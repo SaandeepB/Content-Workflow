@@ -1,0 +1,101 @@
+[
+  {
+    "line": "hook",
+    "english": "Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?",
+    "text": "விதிகளின்படி போரிடும்படி கர்ணன் எதிரியைக் கேட்கிறான். கிருஷ்ணர் அவனிடம் கேட்கிறார்: உன் விதிகள் எங்கே போயின?",
+    "back": "Karna asks the enemy to fight according to the rules. Krishna asks him: where did your rules go?",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Karna and Arjuna are in their final duel. Then the earth swallows a wheel of Karna's chariot.",
+    "text": "கர்ணனும் அர்ஜுனனும் இறுதிப் போரில் மோதுகிறார்கள். அப்போது பூமி கர்ணனின் தேர்ச் சக்கரம் ஒன்றை விழுங்குகிறது.",
+    "back": "Karna and Arjuna are clashing in the final battle. Then the earth swallows one wheel of Karna's chariot.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He jumps down and pulls so hard that the earth itself rises. But the wheel is still stuck, and he weeps with rage.",
+    "text": "அவன் கீழே குதித்து, பூமியே மேலெழும் அளவுக்கு இழுக்கிறான். ஆனால் சக்கரம் இன்னும் சிக்கியே இருக்கிறது, அவன் கோபத்தில் அழுகிறான்.",
+    "back": "He jumps down and pulls so hard that the earth itself rises. But the wheel is still stuck, he weeps in anger.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Wait a moment, he calls to Arjuna. Good warriors never shoot a man who has put away his weapon.",
+    "text": "ஒரு கணம் பொறு, என்று அர்ஜுனனை அழைக்கிறான். ஆயுதத்தைக் கீழே வைத்தவன் மீது நல்ல வீரர்கள் ஒருபோதும் அம்பு எய்வதில்லை.",
+    "back": "Wait a moment, he calls to Arjuna. Good warriors never shoot an arrow at one who has put down his weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Krishna answers. How lucky that you remember virtue now! Where was it when Draupadi stood in the hall, and you laughed at her?",
+    "text": "கிருஷ்ணர் பதில் சொல்கிறார். இப்போதாவது உனக்குத் தர்மம் நினைவுக்கு வந்ததே, என்ன அதிர்ஷ்டம்! சபையில் திரௌபதி நின்றபோது, நீ அவளைப் பார்த்துச் சிரித்தபோது, அது எங்கே இருந்தது?",
+    "back": "Krishna answers. At least now virtue has come to your memory, what luck! When Draupadi stood in the hall, when you looked at her and laughed, where was it then?",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Where was it when many warriors surrounded the boy Abhimanyu, and killed him?",
+    "text": "பல வீரர்கள் சிறுவன் அபிமன்யுவைச் சூழ்ந்து, கொன்றபோது, அது எங்கே இருந்தது?",
+    "back": "When many warriors surrounded the boy Abhimanyu and killed him, where was it then?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Karna hangs his head in shame, but fights on. One arrow makes Arjuna drop his bow, and Karna jumps down to try the wheel again.",
+    "text": "கர்ணன் வெட்கத்தில் தலைகுனிகிறான், ஆனால் தொடர்ந்து போரிடுகிறான். அவனது ஒரு அம்பால் அர்ஜுனனின் வில் நழுவுகிறது, கர்ணன் சக்கரத்தை எடுக்க மீண்டும் கீழே குதிக்கிறான்.",
+    "back": "Karna bows his head in shame, but continues to fight. By one of his arrows, Arjuna's bow slips, Karna jumps down again to take the wheel.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அர்ஜுனனின் வில் நழுவுகிறது",
+        "issue": "in English, Arjuna drops his bow, but in Tamil the bow itself slips"
+      },
+      {
+        "kind": "meaning",
+        "words": "கர்ணன் சக்கரத்தை எடுக்க மீண்டும் கீழே குதிக்கிறான்",
+        "issue": "in English, he jumps down to try the wheel again, but in Tamil he jumps down to take the wheel"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "It will not move. Shoot before he climbs back, says Krishna. Arjuna does. Karna falls. A light leaves his body and enters the sun.",
+    "text": "அது அசையவில்லை. அவன் தேரில் ஏறுவதற்குள் அம்பு எய், என்கிறார் கிருஷ்ணர். அர்ஜுனன் எய்கிறான். கர்ணன் விழுகிறான். அவன் உடலிலிருந்து ஓர் ஒளி வெளியேறி சூரியனில் கலக்கிறது.",
+    "back": "It did not move. Before he climbs onto the chariot, shoot an arrow, says Krishna. Arjuna shoots. Karna falls. A light from his body exits and merges into the sun.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அது அசையவில்லை",
+        "issue": "in English, it will not move (future), but in Tamil it did not move (past)"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Do the rules protect someone who broke them?",
+    "text": "விதிகளை மீறியவனை விதிகள் காக்குமா?",
+    "back": "Will rules protect one who broke the rules?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "விதிகள் காக்குமா?",
+        "issue": "in English, it is present tense 'Do the rules protect', but in Tamil it is future 'will protect'"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Yudhishthira is offered heaven, if he will abandon a dog.",
+    "text": "அடுத்த கதை: ஒரு நாயைக் கைவிட்டால், யுதிஷ்டிரருக்குச் சொர்க்கம் கிடைக்கும்.",
+    "back": "Next story: if he abandons a dog, Yudhishthira will get heaven.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "யுதிஷ்டிரருக்குச் சொர்க்கம் கிடைக்கும்",
+        "issue": "in English, Yudhishthira is offered heaven, but in Tamil he will get or obtain heaven"
+      }
+    ]
+  }
+]

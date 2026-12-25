@@ -1,0 +1,90 @@
+[
+  {
+    "line": "hook",
+    "english": "War is coming. The king's own brother walks out, and joins the enemy.",
+    "text": "యుద్ధం రాబోతోంది. రాజు తమ్ముడే వెళ్ళి శత్రువుతో చేరతాడు.",
+    "back": "War is coming. The king's own brother goes and joins the enemy.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The king is Ravana of Lanka. He stole Rama's wife, Sita, and now Rama's army is closing in.",
+    "text": "ఆ రాజు లంకను ఏలే రావణుడు. అతను రాముడి భార్య సీతను ఎత్తుకొచ్చాడు, ఇప్పుడు రాముడి సైన్యం వచ్చేస్తోంది.",
+    "back": "That king is Ravana who rules Lanka. He kidnapped Rama's wife Sita, and now Rama's army is coming.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఎత్తుకొచ్చాడు",
+        "issue": "The English says 'stole' but the Telugu uses 'kidnapped' (ఎత్తుకొచ్చాడు), which is a stronger and more specific action."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "His brother Vibhishana warns him. Give Sita back, or lose your city, your people and your life.",
+    "text": "తమ్ముడు విభీషణుడు అతన్ని హెచ్చరిస్తాడు. సీతను తిరిగిచ్చెయ్యి, లేదంటే నగరాన్ని, ప్రజలను, ప్రాణాన్ని కోల్పోతావు.",
+    "back": "Younger brother Vibhishana warns him. Give Sita back, or else you will lose the city, the people, [your] life.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "తమ్ముడు విభీషణుడు",
+        "issue": "The English says 'His brother Vibhishana' but the Telugu adds 'younger' (తమ్ముడు), specifying the relationship."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Ravana is furious. Better to live with a snake, he says, than with a false friend. Anyone else would die for this advice.",
+    "text": "రావణుడు కోపంతో ఊగిపోతాడు. కపట స్నేహితుడితో బతకడం కంటే, పాముతో బతకడం మేలు, అంటాడు. ఈ సలహా ఇంకెవరైనా ఇచ్చి ఉంటే, చచ్చేవాడు.",
+    "back": "Ravana shakes with anger. Living with a snake is better than living with a false friend, he says. If anyone else had given this advice, he would have died.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Vibhishana is angry too. Many will flatter you, he says. Few will speak the bitter truth, or hear it.",
+    "text": "విభీషణుడికీ కోపం వస్తుంది. ముఖస్తుతి చేసేవాళ్ళు చాలామంది దొరుకుతారు, అంటాడు. చేదు నిజం చెప్పేవాళ్ళు కొందరే, వినేవాళ్ళూ కొందరే.",
+    "back": "Vibhishana also gets angry. Those who flatter are found in many, he says. Those who tell the bitter truth are few, and those who listen are few.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "He leaves his wife and children behind, and flies over the sea to Rama.",
+    "text": "భార్యను, పిల్లలను వదిలి, సముద్రం మీదుగా ఎగిరి రాముడి దగ్గరకు వెళ్తాడు.",
+    "back": "Leaving wife and children, flying over the sea, he goes to Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Rama's ally Sugriva is suspicious. This one left his brother when danger came, he says. How can he be a true friend?",
+    "text": "మిత్రుడు సుగ్రీవుడికి అనుమానం వస్తుంది. ఆపద రాగానే అన్ననే వదిలేశాడు, అంటాడు. ఇతను నిజమైన స్నేహితుడు ఎలా అవుతాడు?",
+    "back": "Friend Sugriva gets suspicion. As soon as danger came, he left his elder brother, he says. How will this one become a true friend?",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Rama smiles. He may want his brother's throne, he says. But I never refuse anyone who asks for shelter, friend or enemy.",
+    "text": "రాముడు చిరునవ్వు నవ్వుతాడు. అతనికి అన్న సింహాసనం కావాలేమో, అంటాడు. కానీ శరణు కోరినవారిని, మిత్రుడైనా శత్రువైనా, ఎప్పుడూ కాదనను.",
+    "back": "Rama smiles a smile. He may want his elder brother's throne, he says. But I never refuse those who ask for shelter, whether friend or enemy.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "అన్న సింహాసనం",
+        "issue": "The English says 'his brother's throne' but the Telugu adds 'elder' (అన్న), specifying the relationship."
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Vibhishana offers to guide Rama's army against his own city. And while Ravana is still alive, Rama crowns him king of Lanka.",
+    "text": "సొంత నగరంపైకి రాముడి సైన్యానికి దారి చూపిస్తానని విభీషణుడు అంటాడు. రావణుడు బతికి ఉండగానే, రాముడు విభీషణుడికి లంక రాజుగా పట్టాభిషేకం చేస్తాడు.",
+    "back": "Vibhishana says he will show the way for Rama's army onto his own city. While Ravana is still alive, Rama crowns Vibhishana as king of Lanka.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Traitor, or the only honest brother?",
+    "text": "విభీషణుడు ద్రోహియా, లేక నిజాయితీ గల ఏకైక సోదరుడా?",
+    "back": "Is Vibhishana a traitor, or the only honest brother?",
+    "problems": []
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "line": "hook",
+    "english": "War is coming. The king's own brother walks out, and joins the enemy.",
+    "text": "போர் வரப்போகிறது. மன்னனின் சொந்தத் தம்பியே வெளியேறி, எதிரியோடு சேருகிறான்.",
+    "back": "War is about to come. The king's own younger brother goes out, and joins with the enemy.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The king is Ravana of Lanka. He stole Rama's wife, Sita, and now Rama's army is closing in.",
+    "text": "அந்த மன்னன் இலங்கையின் ராவணன். அவன் ராமரின் மனைவி சீதையைக் கவர்ந்து வந்தான், இப்போது ராமரின் படை நெருங்குகிறது.",
+    "back": "That king is Ravana of Lanka. He abducted Sita and brought her, and now Rama's army is approaching.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "His brother Vibhishana warns him. Give Sita back, or lose your city, your people and your life.",
+    "text": "தம்பி விபீஷணன் அவனை எச்சரிக்கிறான். சீதையைத் திருப்பிக் கொடு, இல்லையென்றால் உன் நகரையும், மக்களையும், உயிரையும் இழப்பாய்.",
+    "back": "Younger brother Vibhishana warns him. Give Sita back, or else you will lose your city, your people, and your life.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Ravana is furious. Better to live with a snake, he says, than with a false friend. Anyone else would die for this advice.",
+    "text": "ராவணன் கடும் கோபம் கொள்கிறான். போலி நண்பனோடு வாழ்வதைவிட, பாம்போடு வாழ்வது மேல், என்கிறான். வேறு யார் இந்த ஆலோசனை சொல்லியிருந்தாலும், செத்திருப்பான்.",
+    "back": "Ravana becomes very angry. It is better to live with a snake than with a false friend, he says. If anyone else had given this advice, he would be dead.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "வேறு யார் இந்த ஆலோசனை சொல்லியிருந்தாலும், செத்திருப்பான்",
+        "issue": "in English: the line is a general statement 'Anyone else would die for this advice', but the Tamil makes it a conditional 'If anyone else had given this advice, he would be dead'."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Vibhishana is angry too. Many will flatter you, he says. Few will speak the bitter truth, or hear it.",
+    "text": "விபீஷணனுக்கும் கோபம் வருகிறது. முகஸ்துதி செய்பவர்கள் பலர் கிடைப்பார்கள், என்கிறான். கசப்பான உண்மையைச் சொல்பவர்கள் சிலரே, கேட்பவர்களும் சிலரே.",
+    "back": "Anger also comes to Vibhishana. Those who flatter will be found in many, he says. Those who speak the bitter truth are few, and those who listen are few.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "முகஸ்துதி செய்பவர்கள் பலர் கிடைப்பார்கள்",
+        "issue": "in English: the Tamil drops the direct address 'you' and changes the structure to passive 'flatterers will be found in many' instead of 'Many will flatter you'."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "He leaves his wife and children behind, and flies over the sea to Rama.",
+    "text": "மனைவியையும் பிள்ளைகளையும் விட்டு, கடலுக்கு மேலே பறந்து ராமரிடம் செல்கிறான்.",
+    "back": "Leaving wife and children, flying over the sea, he goes to Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Rama's ally Sugriva is suspicious. This one left his brother when danger came, he says. How can he be a true friend?",
+    "text": "ராமரின் நண்பன் சுக்ரீவனுக்குச் சந்தேகம் வருகிறது. ஆபத்து வந்ததும் அண்ணனையே விட்டுவிட்டான், என்கிறான். எப்படி உண்மையான நண்பனாவான்?",
+    "back": "Rama's friend Sugriva gets suspicion. As soon as danger came, he left his elder brother, he says. How can he become a true friend?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அண்ணனையே",
+        "issue": "in English: adds 'elder' to 'brother', specifying 'elder brother' where the English just says 'brother'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Rama smiles. He may want his brother's throne, he says. But I never refuse anyone who asks for shelter, friend or enemy.",
+    "text": "ராமர் புன்னகைக்கிறார். அவன் அண்ணனின் அரியணையை விரும்பலாம், என்கிறார். ஆனால் அடைக்கலம் கேட்கும் யாரையும், நண்பனோ எதிரியோ, ஒருபோதும் மறுப்பதில்லை.",
+    "back": "Rama smiles. He may want his elder brother's throne, he says. But I never refuse anyone who asks for shelter, friend or enemy.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அண்ணனின்",
+        "issue": "in English: adds 'elder' to 'brother', specifying 'elder brother's throne' where the English just says 'brother's throne'."
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Vibhishana offers to guide Rama's army against his own city. And while Ravana is still alive, Rama crowns him king of Lanka.",
+    "text": "தன் சொந்த நகருக்கு எதிராக ராமரின் படைக்கு வழிகாட்டுவதாக விபீஷணன் சொல்கிறான். ராவணன் உயிரோடு இருக்கும்போதே, ராமர் விபீஷணனுக்கு இலங்கை மன்னனாக முடிசூட்டுகிறார்.",
+    "back": "Vibhishana says that he will guide Rama's army against his own city. While Ravana is still alive, Rama crowns Vibhishana as the king of Lanka.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Traitor, or the only honest brother?",
+    "text": "விபீஷணன் துரோகியா, அல்லது நேர்மையான ஒரே சகோதரனா?",
+    "back": "Is Vibhishana a traitor, or the only honest brother?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "விபீஷணன் துரோகியா, அல்லது நேர்மையான ஒரே சகோதரனா?",
+        "issue": "in English: the English is a fragment 'Traitor, or the only honest brother?' but the Tamil adds the subject 'Vibhishana' and forms a full question."
+      }
+    ]
+  }
+]

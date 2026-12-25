@@ -9,6 +9,12 @@ KEY = {
     "yaksha-at-the-lake": ["MB-03-310-002d", "MB-03-311-002r"], "yudhishthira-dog": ["MB-17-003-008", "MB-17-003-010"],
     "rama-shoots-vali": ["RM-04-016-004f", "RM-04-017-004a", "RM-04-018-001i"], "rama-accepts-exile": ["RM-02-018-004d", "RM-02-019-004c"],
     "vibhishana-leaves": ["RM-06-016-003", "RM-06-017-005b"],
+    # Shortlist for 11-20, not scripted yet.
+    "bhishmas-vow": ["MB-01-100-009a", "MB-01-100-010"], "amba": ["MB-05-174-002b", "MB-05-175-001b", "MB-05-177-001b"],
+    "shalyas-promise": ["MB-05-008-002", "MB-05-008-004b"], "bhishmas-secret": ["MB-06-108-005b", "MB-06-108-005c"],
+    "truth-that-killed": ["MB-08-069-004c"], "bhimas-foul-blow": ["MB-09-058-002d", "MB-09-060-002a"],
+    "night-attack": ["MB-10-001-008a", "MB-10-005-003a", "MB-10-008-003a"], "arrow-in-the-dark": ["RM-02-063-001j", "RM-02-064-008b"],
+    "marichas-choice": ["RM-03-040-002h", "RM-03-042-005a"], "kumbhakarna-fights": ["RM-06-063-001b", "RM-06-063-003a"],
 }
 # Plain questions, worded the way a person would, and a section that must be in the top five.
 ASK = [

@@ -1,0 +1,96 @@
+[
+  {
+    "line": "hook",
+    "english": "On the day he should be crowned, Rama is told to go and live in the forest. He agrees.",
+    "text": "పట్టాభిషేకం జరగాల్సిన రోజునే, అడవికి వెళ్ళి ఉండమని రాముడికి చెబుతారు. అతను ఒప్పుకుంటాడు.",
+    "back": "On the day the coronation is to take place, they tell Rama to go and live in the forest. He agrees.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Rama finds his father, the king, in tears. The king says his name, and cannot say another word.",
+    "text": "రాముడు తన తండ్రి అయిన రాజు ఏడుస్తూ ఉండటం చూస్తాడు. రాజు అతని పేరు పలికి, ఇంకో మాట మాట్లాడలేకపోతాడు.",
+    "back": "Rama sees his father, the king, crying. The king says his name, and cannot speak another word.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Queen Kaikeyi will explain, but only if Rama first swears to keep his father's promise. He gives his word.",
+    "text": "రాణి కైకేయి విషయం చెబుతుంది, కానీ ముందు తండ్రి మాట నిలబెడతానని రాముడు ప్రమాణం చేయాలి. అతను మాట ఇస్తాడు.",
+    "back": "Queen Kaikeyi will tell the matter, but first Rama must swear to keep his father's word. He gives his word.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Years ago she saved the king's life, and he promised her two wishes. Now she names them. Her son Bharat will be king. Rama will spend fourteen years in the forest.",
+    "text": "ఏళ్ళ క్రితం ఆమె రాజు ప్రాణం కాపాడింది, అతను ఆమెకు రెండు వరాలు ఇస్తానన్నాడు. ఇప్పుడు ఆమె వాటిని అడుగుతుంది. ఆమె కొడుకు భరతుడు రాజవుతాడు. రాముడు పద్నాలుగేళ్ళు అడవిలో ఉంటాడు.",
+    "back": "Years ago she saved the king's life, and he told her he would give two boons. Now she asks for them. Her son Bharata will become king. Rama will stay in the forest for fourteen years.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Only one thing hurts Rama. His father did not tell him himself.",
+    "text": "రాముడిని ఒక్కటే బాధిస్తుంది. తండ్రి ఈ మాట తనకు స్వయంగా చెప్పలేదు.",
+    "back": "Only one thing hurts Rama. Father did not tell this word to him himself.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఈ మాట",
+        "issue": "The approved English says 'His father did not tell him himself' but the Telugu adds 'this word' (ఈ మాట), which is not present in the English."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "I would have given Bharat everything without being asked, he says. I will leave today.",
+    "text": "అడగకుండానే భరతుడికి అన్నీ ఇచ్చేసేవాడిని, అంటాడు. నేను ఈ రోజే వెళ్తాను.",
+    "back": "I would have given everything to Bharata without being asked, he says. I will leave today.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The king cries out and faints. Rama lifts him up. A son's first duty, he says, is to keep his father's word.",
+    "text": "రాజు గట్టిగా అరిచి స్పృహ తప్పుతాడు. రాముడు అతన్ని పైకి లేపుతాడు. తండ్రి మాట నిలబెట్టడమే కొడుకు మొదటి ధర్మం, అంటాడు.",
+    "back": "The king cries out loudly and faints. Rama lifts him up. Keeping the father's word is the son's first duty, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "గట్టిగా అరిచి",
+        "issue": "The English says 'cries out' but the Telugu adds 'loudly'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Then he walks out, past the vessels set ready for his crowning. Nobody can tell from his face that anything has changed.",
+    "text": "తర్వాత పట్టాభిషేకానికి సిద్ధంగా ఉంచిన కలశాల పక్కనుంచి బయటికి నడుస్తాడు. ఏదైనా మారిందని అతని ముఖం చూసి ఎవరూ చెప్పలేరు.",
+    "back": "Then he walks out past the vessels set ready for the coronation. Looking at his face, nobody can tell that anything has changed.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is obeying an unfair order a virtue?",
+    "text": "అన్యాయమైన ఆజ్ఞను పాటించడం మంచి గుణమేనా?",
+    "back": "Is obeying an unfair order a good quality?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మంచి గుణమేనా",
+        "issue": "The English says 'virtue', which is stronger and more specific than 'good quality'."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Rama shoots Vali from hiding.",
+    "text": "తర్వాతి కథ: రాముడు చాటు నుంచి వాలిపై బాణం వేస్తాడు.",
+    "back": "Next story: Rama shoots an arrow at Vali from hiding.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "బాణం వేస్తాడు",
+        "issue": "The English says 'shoots Vali' but the Telugu adds 'an arrow'."
+      }
+    ]
+  }
+]

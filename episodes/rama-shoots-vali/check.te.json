@@ -1,0 +1,90 @@
+[
+  {
+    "line": "hook",
+    "english": "Rama shoots a king who cannot see him. Dying, the king asks him why.",
+    "text": "తనను చూడలేని ఒక రాజుపై రాముడు బాణం వేస్తాడు. చనిపోతూ ఆ రాజు అడుగుతాడు, ఎందుకు?",
+    "back": "Rama shoots an arrow at a king who cannot see him. Dying, that king asks why.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Vali is king of the forest Vanars. His brother Sugriva challenges him to fight. Vali's wife, Tara, begs him to stay.",
+    "text": "వాలి అడవి వానరులకు రాజు. తమ్ముడు సుగ్రీవుడు అతన్ని పోరుకు పిలుస్తాడు. భార్య తార, వెళ్ళొద్దని వేడుకుంటుంది.",
+    "back": "Vali is king of the forest vanars. Younger brother Sugriva calls him to fight. Wife Tara begs to not go.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Rama may be helping Sugriva, Vali tells her. But a man that good would never do wrong.",
+    "text": "రాముడు అతనికి సాయం చేస్తుండవచ్చు, అంటాడు వాలి. కానీ అంత మంచివాడు తప్పు చేయడు.",
+    "back": "Rama may be helping him, says Vali. But a man that good won't do wrong.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "The brothers fight with fists, stones and trees. Sugriva grows weak, and looks all around him. Then Rama shoots Vali in the chest.",
+    "text": "అన్నదమ్ములు పిడికిళ్ళతో, రాళ్ళతో, చెట్లతో పోరాడతారు. సుగ్రీవుడు నీరసపడి, చుట్టూ చూస్తాడు. అప్పుడు రాముడు వాలి ఛాతీలో బాణం వేస్తాడు.",
+    "back": "The brothers fight with fists, stones, and trees. Sugriva becomes weak, and looks around. Then Rama shoots an arrow in Vali's chest.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Vali falls. I never hurt you, he says. You struck while I was fighting someone else. Face to face, I would have killed you.",
+    "text": "వాలి పడిపోతాడు. నేను నీకు ఏ హానీ చేయలేదు, అంటాడు. వేరొకరితో పోరాడుతుండగా కొట్టావు. ముఖాముఖిగా వచ్చి ఉంటే, నిన్ను చంపేసేవాడిని.",
+    "back": "Vali falls. I never did any harm to you, says he. While fighting with another person, you struck. If you had come face to face, I would have killed you.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ముఖాముఖిగా వచ్చి ఉంటే",
+        "issue": "The English says 'Face to face, I would have killed you' but the Telugu adds a conditional 'if you had come', which is not in the English and changes the meaning."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Rama answers. You took your brother's wife while he was still alive. The law punishes that with death.",
+    "text": "రాముడు జవాబు ఇస్తాడు. నీ తమ్ముడు బతికి ఉండగానే అతని భార్యను తీసుకున్నావు. చట్టం ప్రకారం దానికి శిక్ష మరణం.",
+    "back": "Rama gives answer. Your younger brother while being alive his wife you took. According to law, the punishment for that is death.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "చట్టం ప్రకారం దానికి శిక్ష మరణం",
+        "issue": "The English says 'The law punishes that with death' but the Telugu says 'according to law, the punishment for that is death', removing the law as the active punisher."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "And I promised Sugriva his wife and kingdom back. As for hiding, hunters shoot from cover too, and nobody blames them.",
+    "text": "పైగా సుగ్రీవుడికి అతని భార్యను, రాజ్యాన్ని తిరిగి ఇప్పిస్తానని మాటిచ్చాను. చాటు అంటావా, వేటగాళ్ళూ చాటు నుంచే వేస్తారు, వాళ్ళను ఎవరూ తప్పుపట్టరు.",
+    "back": "Moreover, to Sugriva his wife and kingdom back I will make get, I promised. Cover you say, hunters too from cover shoot, them nobody blames.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "చాటు అంటావా",
+        "issue": "The phrase 'చాటు అంటావా' is unnatural; a native speaker would not use this to mean 'as for hiding'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Vali admits Rama is right, and asks forgiveness for his angry words. Then he asks Rama to protect his only son.",
+    "text": "రాముడు చెప్పింది సరైనదేనని వాలి ఒప్పుకుని, తన కోపపు మాటలకు క్షమాపణ అడుగుతాడు. తర్వాత తన ఏకైక కొడుకును కాపాడమని రాముడిని కోరతాడు.",
+    "back": "That what Rama said is right Vali having agreed, for his angry words forgiveness asks. Later his only son to protect Rama he asks.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is an arrow from cover ever dharma?",
+    "text": "చాటు నుంచి వేసిన బాణం ఎప్పటికైనా ధర్మం అవుతుందా?",
+    "back": "From cover shot arrow ever becomes dharma?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Ravana's own brother leaves him, and goes to Rama.",
+    "text": "తర్వాతి కథ: రావణుడి తమ్ముడు అతన్ని వదిలి, రాముడి దగ్గరకు వెళ్తాడు.",
+    "back": "Next story: Ravana's younger brother him leaving, to Rama near goes.",
+    "problems": []
+  }
+]

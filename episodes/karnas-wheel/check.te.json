@@ -1,0 +1,83 @@
+[
+  {
+    "line": "hook",
+    "english": "Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?",
+    "text": "నియమాల ప్రకారం పోరాడమని కర్ణుడు శత్రువును అడుగుతాడు. కృష్ణుడు అతన్ని అడుగుతాడు: మరి నీ నియమాలు ఎక్కడికి పోయాయి?",
+    "back": "According to the rules, Karna asks the enemy to fight. Krishna asks him: so where did your rules go?",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Karna and Arjuna are in their final duel. Then the earth swallows a wheel of Karna's chariot.",
+    "text": "కర్ణుడు, అర్జునుడు తమ చివరి పోరులో ఉన్నారు. అప్పుడు భూమి కర్ణుడి రథచక్రాన్ని మింగేస్తుంది.",
+    "back": "Karna and Arjuna are in their final fight. Then the earth swallows Karna's chariot wheel.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He jumps down and pulls so hard that the earth itself rises. But the wheel is still stuck, and he weeps with rage.",
+    "text": "అతను కిందికి దూకి, భూమే పైకి లేచేంత గట్టిగా లాగుతాడు. చక్రం ఇంకా ఇరుక్కునే ఉంది, కోపంతో ఏడుస్తాడు.",
+    "back": "He jumps down and pulls so hard that the earth itself rises. The wheel is still stuck, and he weeps with anger.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Wait a moment, he calls to Arjuna. Good warriors never shoot a man who has put away his weapon.",
+    "text": "ఒక్క క్షణం ఆగు, అని అర్జునుడిని పిలుస్తాడు. ఆయుధం పక్కన పెట్టినవాడిపై మంచి యోధులు ఎప్పుడూ బాణం వేయరు.",
+    "back": "Wait a moment, he calls to Arjuna. Good warriors never shoot an arrow at one who has put aside his weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Krishna answers. How lucky that you remember virtue now! Where was it when Draupadi stood in the hall, and you laughed at her?",
+    "text": "కృష్ణుడు జవాబు ఇస్తాడు. ఇప్పుడైనా నీకు ధర్మం గుర్తొచ్చింది, ఎంత అదృష్టం! సభలో నిలబడ్డ ద్రౌపదిని చూసి నువ్వు నవ్వినప్పుడు, అది ఎక్కడుంది?",
+    "back": "Krishna gives an answer. Even now you have remembered dharma, what luck! When you laughed seeing Draupadi standing in the hall, where was it?",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Where was it when many warriors surrounded the boy Abhimanyu, and killed him?",
+    "text": "ఎందరో యోధులు బాలుడైన అభిమన్యుడిని చుట్టుముట్టి చంపినప్పుడు, అది ఎక్కడుంది?",
+    "back": "When many warriors surrounded the boy Abhimanyu and killed him, where was it?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Karna hangs his head in shame, but fights on. One arrow makes Arjuna drop his bow, and Karna jumps down to try the wheel again.",
+    "text": "కర్ణుడు సిగ్గుతో తల దించుకుంటాడు, కానీ పోరాడుతూనే ఉంటాడు. అతని బాణానికి అర్జునుడి విల్లు జారిపోతుంది, కర్ణుడు చక్రం కోసం మళ్ళీ దూకుతాడు.",
+    "back": "Karna lowers his head in shame, but keeps fighting. At his arrow Arjuna's bow slips, and Karna jumps again for the wheel.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "అతని బాణానికి అర్జునుడి విల్లు జారిపోతుంది",
+        "issue": "The English says one arrow makes Arjuna drop his bow, but the Telugu says the bow slips at his arrow, changing the actor and action."
+      },
+      {
+        "kind": "language",
+        "words": "అతని బాణానికి",
+        "issue": "The dative case is unnatural here; a native speaker would use an instrumental or causal form such as 'అతని బాణం వల్ల'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "It will not move. Shoot before he climbs back, says Krishna. Arjuna does. Karna falls. A light leaves his body and enters the sun.",
+    "text": "అది కదలదు. అతను రథం ఎక్కేలోపే బాణం వెయ్యి, అంటాడు కృష్ణుడు. అర్జునుడు వేస్తాడు. కర్ణుడు పడిపోతాడు. శరీరం నుంచి ఒక వెలుగు వచ్చి సూర్యుడిలో కలుస్తుంది.",
+    "back": "It will not move. Shoot before he climbs the chariot, says Krishna. Arjuna shoots. Karna falls. A light comes from the body and merges in the sun.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Do the rules protect someone who broke them?",
+    "text": "నియమాలను ఉల్లంఘించినవాడిని ఆ నియమాలు కాపాడతాయా?",
+    "back": "Do those rules protect the one who violated them?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Yudhishthira is offered heaven, if he will abandon a dog.",
+    "text": "తర్వాతి కథ: ఒక కుక్కను వదిలేస్తే, యుధిష్ఠిరుడికి స్వర్గం ఇస్తామంటారు.",
+    "back": "Next story: if (he) abandons a dog, they say they will give heaven to Yudhishthira.",
+    "problems": []
+  }
+]

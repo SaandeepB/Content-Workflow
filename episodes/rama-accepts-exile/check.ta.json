@@ -1,0 +1,102 @@
+[
+  {
+    "line": "hook",
+    "english": "On the day he should be crowned, Rama is told to go and live in the forest. He agrees.",
+    "text": "முடிசூட வேண்டிய நாளிலேயே, காட்டுக்குச் சென்று வாழும்படி ராமரிடம் சொல்கிறார்கள். அவர் சம்மதிக்கிறார்.",
+    "back": "On the very day he should be crowned, they tell Rama to go and live in the forest. He agrees.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Rama finds his father, the king, in tears. The king says his name, and cannot say another word.",
+    "text": "தன் தந்தையான மன்னர் கண்ணீரோடு இருப்பதை ராமர் காண்கிறார். மன்னர் அவர் பெயரைச் சொல்கிறார், அதற்குமேல் ஒரு வார்த்தையும் பேச முடியவில்லை.",
+    "back": "Rama sees his father, the king, in tears. The king says his name, and cannot speak even one more word.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Queen Kaikeyi will explain, but only if Rama first swears to keep his father's promise. He gives his word.",
+    "text": "ராணி கைகேயி விளக்குவாள், ஆனால் முதலில் தந்தையின் வாக்கைக் காப்பதாக ராமர் சத்தியம் செய்ய வேண்டும். அவர் வாக்குக் கொடுக்கிறார்.",
+    "back": "Queen Kaikeyi will explain, but first Rama must swear to keep his father's promise. He gives his word.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ஆனால் முதலில் தந்தையின் வாக்கைக் காப்பதாக ராமர் சத்தியம் செய்ய வேண்டும்",
+        "issue": "The English says 'only if Rama first swears', but the Tamil says 'but first Rama must swear', dropping the conditional 'only if'."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Years ago she saved the king's life, and he promised her two wishes. Now she names them. Her son Bharat will be king. Rama will spend fourteen years in the forest.",
+    "text": "பல ஆண்டுகளுக்கு முன் அவள் மன்னரின் உயிரைக் காப்பாற்றினாள், அவர் இரண்டு வரங்கள் தருவதாக வாக்களித்தார். இப்போது அவள் அவற்றைக் கேட்கிறாள். அவள் மகன் பரதன் மன்னனாவான். ராமர் பதினான்கு ஆண்டுகள் காட்டில் இருப்பார்.",
+    "back": "Many years ago she saved the king's life, and he promised to give two boons. Now she asks for them. Her son Bharata will be king. Rama will spend fourteen years in the forest.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "இப்போது அவள் அவற்றைக் கேட்கிறாள்",
+        "issue": "The English says 'Now she names them', but the Tamil says 'Now she asks for them', which changes the action from stating the wishes to requesting them."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Only one thing hurts Rama. His father did not tell him himself.",
+    "text": "ராமரை ஒன்றுதான் வருத்துகிறது. தந்தை இதை அவரிடம் நேரடியாகச் சொல்லவில்லை.",
+    "back": "Only one thing troubles Rama. The father did not tell this to him directly.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "தந்தை இதை அவரிடம் நேரடியாகச் சொல்லவில்லை",
+        "issue": "The English says the father did not tell him himself (implying another person did), but the Tamil says the father did not tell this directly to him (implying the father may have conveyed it indirectly or through a messenger)."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "I would have given Bharat everything without being asked, he says. I will leave today.",
+    "text": "கேட்காமலேயே பரதனுக்கு எல்லாவற்றையும் கொடுத்திருப்பேன், என்கிறார். நான் இன்றே புறப்படுகிறேன்.",
+    "back": "Even without being asked, I would have given everything to Bharata, he says. I am leaving today.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The king cries out and faints. Rama lifts him up. A son's first duty, he says, is to keep his father's word.",
+    "text": "மன்னர் கதறி மயங்கி விழுகிறார். ராமர் அவரைத் தூக்குகிறார். தந்தையின் வாக்கைக் காப்பதே மகனின் முதல் கடமை, என்கிறார்.",
+    "back": "The king cries out and faints and falls. Rama lifts him up. To keep the father's promise is the son's first duty, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "கதறி மயங்கி விழுகிறார்",
+        "issue": "The English says 'cries out and faints', but the Tamil adds 'and falls' (விழுகிறார்), which is an extra action not in the English."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Then he walks out, past the vessels set ready for his crowning. Nobody can tell from his face that anything has changed.",
+    "text": "பிறகு முடிசூட்டுக்குத் தயாராக வைத்த கலசங்களைக் கடந்து வெளியே நடக்கிறார். ஏதோ மாறிவிட்டது என்று அவர் முகத்தைப் பார்த்து யாராலும் சொல்ல முடியவில்லை.",
+    "back": "Then, passing the vessels set ready for the coronation, he walks out. Looking at his face, no one can tell that something has changed.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is obeying an unfair order a virtue?",
+    "text": "அநியாயமான கட்டளைக்குக் கீழ்ப்படிவது நற்பண்பா?",
+    "back": "Is obeying an unfair command a virtue?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Rama shoots Vali from hiding.",
+    "text": "அடுத்த கதை: ராமர் மறைந்திருந்து வாலி மீது அம்பு எய்கிறார்.",
+    "back": "Next story: Rama shoots an arrow at Vali from hiding.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "மறைந்திருந்து வாலி மீது அம்பு எய்கிறார்",
+        "issue": "The English says 'shoots Vali from hiding', but the Tamil adds 'an arrow' (அம்பு), which is an extra detail not in the English."
+      }
+    ]
+  }
+]

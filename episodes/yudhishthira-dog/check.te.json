@@ -1,0 +1,84 @@
+[
+  {
+    "line": "hook",
+    "english": "Yudhishthira is offered heaven, on one condition: he must leave a dog behind.",
+    "text": "యుధిష్ఠిరుడికి స్వర్గం ఇస్తామంటారు, కానీ ఒక షరతు: ఒక కుక్కను వదిలేసి రావాలి.",
+    "back": "They say they will give Yudhishthira heaven, but one condition: he must leave a dog and come.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The five Pandava brothers and Draupadi give up their kingdom and leave the world behind. A dog follows them.",
+    "text": "ఐదుగురు పాండవులు, ద్రౌపది తమ రాజ్యాన్ని, లోకాన్ని వదిలి బయలుదేరతారు. ఒక కుక్క వాళ్ళ వెంట వస్తుంది.",
+    "back": "Five Pandavas and Draupadi leave their kingdom and the world and depart. A dog comes behind them.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Beyond the Himalayas, they fall one by one. Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Only Yudhishthira and the dog walk on.",
+    "text": "హిమాలయాలు దాటాక, వాళ్ళు ఒక్కొక్కరుగా పడిపోతారు. ద్రౌపది, సహదేవుడు, నకులుడు, అర్జునుడు, భీముడు. యుధిష్ఠిరుడు, ఆ కుక్క మాత్రమే ముందుకు నడుస్తారు.",
+    "back": "After crossing the Himalayas, they fall one by one. Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Yudhishthira and that dog only walk forward.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Then Indra, lord of the gods, comes with a chariot to take him to heaven, alive.",
+    "text": "అప్పుడు దేవతల రాజు ఇంద్రుడు, అతన్ని ప్రాణాలతోనే స్వర్గానికి తీసుకెళ్ళడానికి రథంతో వస్తాడు.",
+    "back": "Then the king of gods Indra comes with a chariot to take him to heaven alive.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "This dog is devoted to me, says Yudhishthira. He should come too.",
+    "text": "ఈ కుక్కకు నేనంటే ఎంతో భక్తి, అంటాడు యుధిష్ఠిరుడు. ఇది కూడా రావాలి.",
+    "back": "This dog has so much devotion to me, says Yudhishthira. This also must come.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "నేనంటే",
+        "issue": "A native speaker would not use 'నేనంటే' to mean 'to me'; the natural phrasing would be 'నాకు' or 'నాపై'."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Indra refuses. Heaven has no place for people with dogs. You left your brothers behind. Why not a dog?",
+    "text": "ఇంద్రుడు ఒప్పుకోడు. కుక్కలు ఉన్నవాళ్ళకు స్వర్గంలో చోటు లేదు. నీ తమ్ముళ్ళను వదిలేసి వచ్చావు. మరి కుక్కను ఎందుకు వదలవు?",
+    "back": "Indra does not agree. There is no place in heaven for those who have dogs. You left your brothers and came. Then why do you not leave the dog?",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "వదలవు",
+        "issue": "A native speaker would not use 'వదలవు'; the standard form would be 'వదిలిపెడతావా?' or 'వదిలిస్తావా?'."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "They were dead, he answers. I could not bring them back. But I never left them while they lived. I will not abandon this dog for my own happiness.",
+    "text": "వాళ్ళు చనిపోయారు, అని అతను జవాబిస్తాడు. వాళ్ళను నేను తిరిగి తీసుకురాలేకపోయాను. కానీ బతికి ఉండగా వాళ్ళను ఎప్పుడూ వదల్లేదు. నా సుఖం కోసం ఈ కుక్కను వదిలిపెట్టను.",
+    "back": "They died, he answers. I could not bring them back. But while they were alive I never left them. I will not leave this dog for my own happiness.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then the dog changes. He is Dharma, the god of righteousness. He tells Yudhishthira: no one in heaven is your equal.",
+    "text": "అప్పుడు ఆ కుక్క రూపం మారుతుంది. అతనే ధర్ముడు, ధర్మానికి దేవుడు. యుధిష్ఠిరుడితో అంటాడు: స్వర్గంలో నీకు సాటి ఎవరూ లేరు.",
+    "back": "Then that dog's form changes. He himself is Dharma, the god of righteousness. He says to Yudhishthira: in heaven no one equal to you is there.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Would you refuse heaven for a dog?",
+    "text": "మీరైతే ఒక కుక్క కోసం స్వర్గాన్ని వద్దంటారా?",
+    "back": "If it is you, would you refuse heaven for a dog?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next, from the Ramayana: Rama is told to give up his throne for fourteen years in the forest.",
+    "text": "తర్వాతి కథ, రామాయణం నుంచి: సింహాసనం వదులుకుని పద్నాలుగేళ్ళు అడవిలో ఉండమని రాముడికి చెబుతారు.",
+    "back": "Next story, from the Ramayana: they tell Rama to give up the throne and stay in the forest for fourteen years.",
+    "problems": []
+  }
+]

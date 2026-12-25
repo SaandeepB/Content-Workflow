@@ -2,7 +2,7 @@
 
     python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary            full video
     python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary --stills   one picture per scene
-    python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary --hindi anand_hi_documentary   Hindi video, art re-timed from the English
+    python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary --lang hi --voice anand_hi_documentary   another language, art re-timed from the English
 
 Images: put 0-hook.jpg, 1-beat.jpg ... 8-question.jpg (or .png, .webp) in episodes/<id>/images/.
 A scene without an image uses the placeholder art. The final audio is set to -14 LUFS.
@@ -18,6 +18,7 @@ from itertools import combinations
 
 from .ingest import ROOT
 from .search import load_topics
+from .translate import LANGUAGES
 
 VIDEO = ROOT / "video"
 TAIL = 2.0  # seconds the last line stays up after the voice ends
@@ -120,7 +121,7 @@ def sentence_starts(text, length, gaps):
 
 
 def retime(props, voice, english):
-    """Give every scene a clock from Hindi seconds to the English seconds its art was drawn for."""
+    """Give every scene a clock from the translation's seconds to the English seconds its art was drawn for."""
     starts = lambda folder: [sentence_starts(l["text"], l["end"] - l["start"], pauses(folder / ("%02d.wav" % i))) for i, l in enumerate(json.loads((folder / "timings.json").read_text()))]
     for scene, here, there in zip(props["scenes"], starts(voice), starts(english)):
         if len(here) != len(there):
@@ -173,21 +174,24 @@ def main():
     ap.add_argument("topic")
     ap.add_argument("--speaker", required=True)
     ap.add_argument("--stills", action="store_true")
-    ap.add_argument("--hindi", metavar="SPEAKER")
+    ap.add_argument("--lang", choices=LANGUAGES, help="a translated version; needs --voice")
+    ap.add_argument("--voice", metavar="SPEAKER")
     a = ap.parse_args()
+    if bool(a.lang) != bool(a.voice):
+        raise SystemExit("Give --lang and --voice together")
     topic = load_topics()[a.topic]
-    key = "status_hi" if a.hindi else "status"
+    key = "status_" + a.lang if a.lang else "status"
     if topic.get(key) not in ("approved", "rendered"):
         raise SystemExit("%s is '%s'. Only approved scripts are rendered." % (topic["id"], topic.get(key)))
-    name, audio = topic["id"] + ("-hi" if a.hindi else ""), ROOT / "audio" / topic["id"]
-    script = json.loads((ROOT / "episodes" / topic["id"] / ("script.hi.json" if a.hindi else "script.json")).read_text(encoding="utf-8"))
+    name, audio = topic["id"] + ("-" + a.lang if a.lang else ""), ROOT / "audio" / topic["id"]
+    script = json.loads((ROOT / "episodes" / topic["id"] / ("script.%s.json" % a.lang if a.lang else "script.json")).read_text(encoding="utf-8"))
     folder, out = ROOT / "data" / "render" / name, ROOT / "out" / topic["id"]
-    if a.hindi and topic.get("series"):
+    if a.lang and topic.get("series"):
         topic["series"]["name"] = script["series"]
-    props = prepare(topic, script, audio / (a.hindi or a.speaker), folder)
-    if a.hindi:
-        retime(props, audio / a.hindi, audio / a.speaker)
-        props["hindi"] = True
+    props = prepare(topic, script, audio / (a.voice or a.speaker), folder)
+    if a.lang:
+        retime(props, audio / a.voice, audio / a.speaker)
+        props["lang"] = a.lang
         (folder / "props.json").write_text(json.dumps(props, indent=2))
     out.mkdir(parents=True, exist_ok=True)
     common = ["--props=%s" % (folder / "props.json"), "--public-dir=%s" % folder, "--gl=angle"]  # the Mac graphics chip: 7x faster

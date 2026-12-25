@@ -84,7 +84,7 @@ class Run:
                 self.calls += 1
 
     def speak(self, text, speaker, pace=1.0, language="en-IN"):
-        """Return one line of narration as WAV bytes. English unless Hindi is asked for; never a verse."""
+        """Return one line of narration as WAV bytes. English unless another language is asked for; never a verse."""
         if (language == "en-IN" and not text.isascii()) or "\u0965" in text:
             raise ValueError("This text may not be sent to text-to-speech: %r" % text)
         body = {"text": text, "language_code": language, "speaker": speaker, "model": VOICE_MODEL, "pace": pace,
