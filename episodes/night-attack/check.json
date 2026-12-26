@@ -1,0 +1,293 @@
+{
+  "flags": [
+    {
+      "line": "beat 5",
+      "problem": "changed: Kripa says the act would be a red stain on a white sheet. The source uses 'red spot' while the line says 'red stain'."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "The war is won. The winners are asleep. And one man creeps into their camp.",
+      "passage_ids": [
+        "MB-10-008-003a",
+        "MB-10-008-018",
+        "MB-10-008-021",
+        "MB-10-010-003a"
+      ],
+      "claims": [
+        {
+          "claim": "The war is won.",
+          "evidence": "Having won the victory",
+          "verdict": "supported",
+          "reason": "The passage states the Pandava side has won the victory."
+        },
+        {
+          "claim": "The winners are asleep.",
+          "evidence": "the men were all asleep",
+          "verdict": "supported",
+          "reason": "The passage states the men in the camp were all asleep."
+        },
+        {
+          "claim": "One man creeps into their camp.",
+          "evidence": "he penetrated into it by a spot where there was no door",
+          "verdict": "supported",
+          "reason": "The passage describes the son of Drona entering the camp by a secret spot, indicating a stealthy entry by one man."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "He is Ashwatthama. His side has lost. Only he and two friends are left.",
+      "passage_ids": [
+        "MB-10-001-011b",
+        "MB-10-001-006",
+        "MB-10-009-001a"
+      ],
+      "claims": [
+        {
+          "claim": "He is Ashwatthama",
+          "evidence": "the three heroes who were the sole survivors of his army, Ashvatthama and Kripa and Kritavarma",
+          "verdict": "supported",
+          "reason": "The passage identifies Ashvatthama as one of the three heroes who are the sole survivors, which corresponds to the subject described in beat 1."
+        },
+        {
+          "claim": "His side has lost",
+          "evidence": "So great hath been the havoc made by the Pandavas on the Dhartarashtras that we three are the only survivors of that great carnage!",
+          "verdict": "supported",
+          "reason": "The passage states the Pandavas caused great havoc on the Dhartarashtras and that only three survived, indicating the side lost."
+        },
+        {
+          "claim": "Only he and two friends are left",
+          "evidence": "we three are the only survivors of that great carnage",
+          "verdict": "supported",
+          "reason": "The passage says the three of them are the only survivors, meaning he and two friends remain."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "His father was killed after laying down his weapons. His king fell to a foul blow.",
+      "passage_ids": [
+        "MB-10-005-004a",
+        "MB-10-009-003a"
+      ],
+      "claims": [
+        {
+          "claim": "Ashwatthama's father was killed after laying down his weapons",
+          "evidence": "my sire, after he had laid down his weapons, was slain by Dhrishtadyumna",
+          "verdict": "supported",
+          "reason": "The passage states that Ashvatthama's sire was slain after laying down his weapons."
+        },
+        {
+          "claim": "Ashwatthama's king fell to a foul blow",
+          "evidence": "the king lying prostrate on the earth with his thighs broken",
+          "verdict": "supported",
+          "reason": "The passage describes the king lying prostrate with broken thighs after being slain by Bhimasena, indicating an unrighteously struck blow."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "He cannot sleep. He sees an owl kill crows as they sleep. That owl is my teacher, he thinks.",
+      "passage_ids": [
+        "MB-10-001-007a",
+        "MB-10-001-007b",
+        "MB-10-001-008a"
+      ],
+      "claims": [
+        {
+          "claim": "Drona's son could not sleep",
+          "evidence": "Drona's son, however, O Bharata, yielding to the influence of wrath and reverence, could not sleep, but continued to breathe like a snake",
+          "verdict": "supported",
+          "reason": "The passage states Drona's son could not sleep."
+        },
+        {
+          "claim": "He saw an owl appear near a banyan where thousands of crows slept at ease",
+          "evidence": "those crows slept at ease, O Kauravya! As, however, those birds were sleeping securely on every side, Ashvatthama beheld an owl",
+          "verdict": "supported",
+          "reason": "The passage describes the crows sleeping and Ashvatthama beholding an owl."
+        },
+        {
+          "claim": "The owl slew a large number of sleeping enemies",
+          "evidence": "that slayer of crows, alighting on one of the branches of the banyan, slew a large number of his sleeping enemies",
+          "verdict": "supported",
+          "reason": "The passage states the slayer of crows slew many sleeping enemies."
+        },
+        {
+          "claim": "He thought the owl was his teacher and that it teaches him a lesson in battle",
+          "evidence": "He said unto himself, 'This owl teaches me a lesson in battle.'",
+          "verdict": "supported",
+          "reason": "The passage records him saying to himself that the owl teaches him a lesson in battle."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "His uncle Kripa begs him to stop. It is wrong to kill people in their sleep. Fight them in the morning.",
+      "passage_ids": [
+        "MB-10-001-010",
+        "MB-10-004-001b",
+        "MB-10-005-002",
+        "MB-10-005-003a"
+      ],
+      "claims": [
+        {
+          "claim": "His uncle Kripa begs him to stop.",
+          "evidence": "do my bidding, O son, so that thou mayst not have to repent afterwards.",
+          "verdict": "supported",
+          "reason": "Kripa speaks to Ashwatthama urging him to restrain himself and do his bidding, which constitutes a plea to stop."
+        },
+        {
+          "claim": "It is wrong to kill people in their sleep.",
+          "evidence": "the slaughter of sleeping persons is not applauded, agreeably to the dictates of religion.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that slaughter of sleeping persons is not applauded according to religious dictates."
+        },
+        {
+          "claim": "Fight them in the morning.",
+          "evidence": "we shall slay the foe tomorrow morning!",
+          "verdict": "supported",
+          "reason": "Kripa states they will slay the foe tomorrow morning after resting and sleeping."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "You have never done wrong, says Kripa. This would be a red stain on a white sheet.",
+      "passage_ids": [
+        "MB-10-005-003a",
+        "MB-10-005-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Kripa says the addressee has never done wrong",
+          "evidence": "Thou hast not as yet committed even a minute trespass.",
+          "verdict": "supported",
+          "reason": "The source passage states the addressee has not committed even a minute trespass, matching the claim."
+        },
+        {
+          "claim": "Kripa says the act would be a red stain on a white sheet",
+          "evidence": "This censurable deed, so impossible in one like thee, will look like a red spot on a white sheet.",
+          "verdict": "changed",
+          "reason": "The source uses 'red spot' while the line says 'red stain'."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "They broke every rule first, says Ashwatthama. Why do you not blame them?",
+      "passage_ids": [
+        "MB-10-005-004a",
+        "MB-10-005-004b"
+      ],
+      "claims": [
+        {
+          "claim": "Ashwatthama says that they broke every rule first",
+          "evidence": "The Pandavas, however, have before this broken the bridge of righteousness into a hundred fragments.",
+          "verdict": "supported",
+          "reason": "The passage records Ashvatthama stating that the Pandavas broke the bridge of righteousness into a hundred fragments before this, which corresponds to breaking every rule first."
+        },
+        {
+          "claim": "Ashwatthama asks why you do not blame them",
+          "evidence": "Why do you not censure them who have transgressed all considerations?",
+          "verdict": "supported",
+          "reason": "The passage contains the question asking why they are not censured for transgressing all considerations, matching the claim that he asks why they are not blamed."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "That night he kills his father's killer, and almost everyone in the camp. Kripa guards the gate, and lets no one out.",
+      "passage_ids": [
+        "MB-10-005-005a",
+        "MB-10-008-004a",
+        "MB-10-008-012",
+        "MB-10-008-015",
+        "MB-10-010-002"
+      ],
+      "claims": [
+        {
+          "claim": "He kills his father's killer that night.",
+          "evidence": "and slew his foe like a lion slaying an infuriated elephant",
+          "verdict": "supported",
+          "reason": "The passage describes Ashvatthama slaying the Pancala prince who had killed his father."
+        },
+        {
+          "claim": "He kills almost everyone in the camp that night.",
+          "evidence": "Before half the night was over, the son of Drona, O monarch, despatched the large host of the Pandavas unto Yama's abode",
+          "verdict": "supported",
+          "reason": "The passage states the large host of the Pandavas was slain before half the night was over."
+        },
+        {
+          "claim": "Kripa guards the gate.",
+          "evidence": "were slain by Kritavarma and Kripa at the gate",
+          "verdict": "supported",
+          "reason": "The passage places Kripa at the gate where he slays fleeing men."
+        },
+        {
+          "claim": "Kripa lets no one out.",
+          "evidence": "None amongst those that escaped from the camp was let off by those two wicked persons, Kripa and Kritavarma",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that none that escaped was let off by Kripa and Kritavarma."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "The five Pandava brothers were away. But their five sons by Draupadi are dead.",
+      "passage_ids": [
+        "MB-10-008-007b",
+        "MB-10-008-007c",
+        "MB-10-008-021",
+        "MB-10-010-002",
+        "MB-10-010-003a",
+        "MB-10-010-008"
+      ],
+      "claims": [
+        {
+          "claim": "The five Pandava brothers were away.",
+          "evidence": "It was owing to the absence of the Parthas and the intelligent Keshava as also of Satyaki, that Drona's son could accomplish it.",
+          "verdict": "supported",
+          "reason": "The passage states the absence of the Parthas, which corresponds to the Pandava brothers being away."
+        },
+        {
+          "claim": "Their five sons by Draupadi are dead.",
+          "evidence": "All the Pancalas have been slain, as also all the sons of Draupadi!",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that all the sons of Draupadi have been slain."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a prince shoots at a sound in the dark, and hits a boy.",
+      "passage_ids": [
+        "RM-02-063-001e",
+        "RM-02-063-001j",
+        "RM-02-063-001k",
+        "RM-02-063-001m"
+      ],
+      "claims": [
+        {
+          "claim": "A prince shoots at a sound.",
+          "evidence": "An archer prince who shoots by sound.",
+          "verdict": "supported",
+          "reason": "The passage explicitly describes an archer prince who shoots by sound."
+        },
+        {
+          "claim": "The shooting occurs in the dark.",
+          "evidence": "When all around was dark and still, I heard a pitcher slowly fill",
+          "verdict": "supported",
+          "reason": "The passage states it was dark and still when the sound was heard."
+        },
+        {
+          "claim": "The prince hits a boy.",
+          "evidence": "Why should a boy so harmless feel The vengeance of the winged steel?",
+          "verdict": "supported",
+          "reason": "The passage indicates the boy was struck by the arrow, as he feels the vengeance of the winged steel."
+        }
+      ]
+    }
+  ]
+}

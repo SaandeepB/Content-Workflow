@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "The war is won. The winners are asleep. And one man creeps into their camp.",
+    "text": "యుద్ధంలో గెలుపు వచ్చింది. గెలిచినవాళ్ళు నిద్రపోతున్నారు. ఒకడు రహస్యంగా వాళ్ళ శిబిరంలోకి వెళ్తాడు.",
+    "back": "In the war victory has come. The winners are sleeping. One man secretly goes into their camp.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Ashwatthama. His side has lost. Only he and two friends are left.",
+    "text": "అతను అశ్వత్థామ. అతని పక్షం ఓడిపోయింది. అతను, ఇద్దరు మిత్రులు మాత్రమే మిగిలారు.",
+    "back": "He is Ashwatthama. His side has lost. He, two friends only are left.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "His father was killed after laying down his weapons. His king fell to a foul blow.",
+    "text": "ఆయుధాలు కింద పెట్టాక అతని తండ్రిని చంపారు. అతని రాజు ఒక అధర్మ దెబ్బకు పడిపోయాడు.",
+    "back": "After putting weapons down his father was killed. His king fell to an unrighteous blow.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He cannot sleep. He sees an owl kill crows as they sleep. That owl is my teacher, he thinks.",
+    "text": "అతనికి నిద్ర పట్టదు. నిద్రపోతున్న కాకులను ఒక గుడ్లగూబ చంపడం చూస్తాడు. ఆ గుడ్లగూబే నా గురువు, అనుకుంటాడు.",
+    "back": "He cannot sleep. He sees an owl killing sleeping crows. That owl itself is my teacher, he thinks.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "His uncle Kripa begs him to stop. It is wrong to kill people in their sleep. Fight them in the morning.",
+    "text": "ఆగమని మేనమామ కృపుడు అతన్ని వేడుకుంటాడు. నిద్రపోతున్నవాళ్ళను చంపడం తప్పు. ఉదయం వాళ్ళతో పోరాడు.",
+    "back": "To stop, uncle Kripa begs him. Killing sleeping people is wrong. In the morning fight with them.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "You have never done wrong, says Kripa. This would be a red stain on a white sheet.",
+    "text": "నువ్వు ఎప్పుడూ తప్పు చేయలేదు, అంటాడు కృపుడు. ఇది తెల్లని వస్త్రంపై ఎర్రని మరకలా ఉంటుంది.",
+    "back": "You have never done wrong, says Kripa. This would be a red stain on a white cloth.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "They broke every rule first, says Ashwatthama. Why do you not blame them?",
+    "text": "ముందు ప్రతి నియమాన్నీ ఉల్లంఘించింది వాళ్ళే, అంటాడు అశ్వత్థామ. వాళ్ళను ఎందుకు నిందించవు?",
+    "back": "First every rule they themselves violated, says Ashwatthama. Why do you not blame them?",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "ముందు ప్రతి నియమాన్నీ ఉల్లంఘించింది వాళ్ళే",
+        "issue": "The verb 'ఉల్లంఘించింది' is singular neuter but the subject 'వాళ్ళే' is plural; it should be 'ఉల్లంఘించారు'. The word order is also unnatural."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "That night he kills his father's killer, and almost everyone in the camp. Kripa guards the gate, and lets no one out.",
+    "text": "ఆ రాత్రి అతను తన తండ్రిని చంపినవాడిని, శిబిరంలో దాదాపు అందరినీ చంపేస్తాడు. కృపుడు ద్వారం దగ్గర కాపలా కాసి, ఎవరినీ బయటకు వెళ్ళనివ్వడు.",
+    "back": "That night he kills the one who killed his father, and in the camp he kills almost everyone. Kripa having guarded near the gate, does not let anyone go out.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The five Pandava brothers were away. But their five sons by Draupadi are dead.",
+    "text": "పాండవ సోదరులు ఐదుగురూ అక్కడ లేరు. కానీ ద్రౌపదికి పుట్టిన ఐదుగురు కొడుకులూ చనిపోయారు.",
+    "back": "The five Pandava brothers all were not there. But the five sons born to Draupadi are dead.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "If they broke the rules first, can you?",
+    "text": "ముందు వాళ్ళే నియమాలు ఉల్లంఘిస్తే, నువ్వూ ఉల్లంఘించవచ్చా?",
+    "back": "If they violate the rules first, can you too?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ముందు వాళ్ళే నియమాలు ఉల్లంఘిస్తే, నువ్వూ ఉల్లంఘించవచ్చా?",
+        "issue": "The Telugu uses present conditional 'ఉల్లంఘిస్తే' (if they violate) instead of past 'broke', and adds 'నువ్వూ' (you too) which is not in the English."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a prince shoots at a sound in the dark, and hits a boy.",
+    "text": "తర్వాతి కథ: ఒక రాకుమారుడు చీకటిలో శబ్దం విని బాణం వేస్తాడు, అది ఒక బాలుడికి తగులుతుంది.",
+    "back": "Next story: a prince, having heard a sound in the dark, shoots an arrow, it hits a boy.",
+    "problems": []
+  }
+]

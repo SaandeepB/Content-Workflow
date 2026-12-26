@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "The war is won. The winners are asleep. And one man creeps into their camp.",
+    "text": "போரில் வெற்றி கிடைத்துவிட்டது. வென்றவர்கள் தூங்குகிறார்கள். ஒருவன் ரகசியமாக அவர்கள் முகாமுக்குள் நுழைகிறான்.",
+    "back": "Victory has been won in the war. The victors are sleeping. One man secretly enters their camp.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Ashwatthama. His side has lost. Only he and two friends are left.",
+    "text": "அவன் அஸ்வத்தாமன். அவன் பக்கம் தோற்றுவிட்டது. அவனும் இரண்டு நண்பர்களும் மட்டுமே மிஞ்சியிருக்கிறார்கள்.",
+    "back": "He is Ashwatthama. His side has lost. He and two friends alone are remaining.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "His father was killed after laying down his weapons. His king fell to a foul blow.",
+    "text": "ஆயுதங்களைக் கீழே வைத்த பிறகு அவன் தந்தை கொல்லப்பட்டார். அவன் மன்னன் விதியை மீறிய ஓர் அடியில் வீழ்ந்தான்.",
+    "back": "After laying down weapons, his father was killed. His king fell by a blow that violated the rules.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He cannot sleep. He sees an owl kill crows as they sleep. That owl is my teacher, he thinks.",
+    "text": "அவனுக்குத் தூக்கம் வரவில்லை. தூங்கும் காகங்களை ஓர் ஆந்தை கொல்வதைப் பார்க்கிறான். அந்த ஆந்தைதான் என் குரு, என்று நினைக்கிறான்.",
+    "back": "Sleep does not come to him. He sees an owl killing sleeping crows. That owl is my teacher, he thinks.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "His uncle Kripa begs him to stop. It is wrong to kill people in their sleep. Fight them in the morning.",
+    "text": "நிறுத்தும்படி அவன் தாய்மாமன் கிருபர் கெஞ்சுகிறார். தூங்குபவர்களைக் கொல்வது தவறு. காலையில் அவர்களோடு போரிடு.",
+    "back": "Begging him to stop, his uncle Kripa pleads. Killing those who are sleeping is wrong. Fight with them in the morning.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "You have never done wrong, says Kripa. This would be a red stain on a white sheet.",
+    "text": "நீ ஒருபோதும் தவறு செய்ததில்லை, என்கிறார் கிருபர். இது வெள்ளைத் துணியில் சிவப்புக் கறையாக இருக்கும்.",
+    "back": "You have never done wrong, says Kripa. This will be a red stain on a white cloth.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "They broke every rule first, says Ashwatthama. Why do you not blame them?",
+    "text": "முதலில் எல்லா விதிகளையும் மீறியது அவர்கள்தான், என்கிறான் அஸ்வத்தாமன். அவர்களை ஏன் குறை சொல்லவில்லை?",
+    "back": "First, it was they who broke all the rules, says Ashwatthama. Why do you not blame them?",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "That night he kills his father's killer, and almost everyone in the camp. Kripa guards the gate, and lets no one out.",
+    "text": "அன்று இரவு, தன் தந்தையைக் கொன்றவனையும், முகாமில் ஏறக்குறைய எல்லோரையும் கொல்கிறான். கிருபர் வாசலைக் காத்து, யாரையும் வெளியே விடாமல் தடுக்கிறார்.",
+    "back": "That night, he kills the one who killed his father, and almost everyone in the camp. Kripa guards the gate, and prevents anyone from going out.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The five Pandava brothers were away. But their five sons by Draupadi are dead.",
+    "text": "பாண்டவர் ஐவரும் அங்கே இல்லை. ஆனால் திரௌபதிக்குப் பிறந்த அவர்களின் ஐந்து மகன்களும் இறந்துவிட்டார்கள்.",
+    "back": "The five Pandavas are not there. But the five sons born to Draupadi from them have died.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "பாண்டவர் ஐவரும் அங்கே இல்லை",
+        "issue": "in English the approved line uses past tense 'were away' but the Tamil uses present tense 'are not there'"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "If they broke the rules first, can you?",
+    "text": "முதலில் அவர்கள் விதிகளை மீறினால், நீயும் மீறலாமா?",
+    "back": "If they break the rules first, can you too break?",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "முதலில் அவர்கள் விதிகளை மீறினால்",
+        "issue": "in English the approved line uses past tense 'broke' but the Tamil uses present conditional 'மீறினால்' (if they break)"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a prince shoots at a sound in the dark, and hits a boy.",
+    "text": "அடுத்த கதை: ஓர் இளவரசர் இருட்டில் சத்தத்தை நோக்கி அம்பு எய்கிறார், அது ஒரு சிறுவன்மீது படுகிறது.",
+    "back": "Next story: a prince in the dark shoots an arrow at a sound, and it falls on a boy.",
+    "problems": []
+  }
+]

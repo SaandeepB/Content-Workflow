@@ -54,6 +54,8 @@ def http_post(body, url=URL):
             if attempt == 3 or (e.code != 429 and e.code < 500):
                 raise RuntimeError("Sarvam HTTP %d: %s" % (e.code, e.read()[:300].decode("utf-8", "replace"))) from None
             time.sleep(3 * attempt)
+        except OSError as e:  # a timeout or a dropped line; the caller keeps the answers it already has
+            raise BadReply("no reply from Sarvam (%s)" % e) from None
 
 
 class Run:

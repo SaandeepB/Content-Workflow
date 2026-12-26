@@ -1,0 +1,320 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
+      "passage_ids": [
+        "RM-03-040-002l",
+        "RM-03-040-002m"
+      ],
+      "claims": [
+        {
+          "claim": "The king (Ravana) says to Maricha that if Maricha helps him, Maricha's life is in jeopardy.",
+          "evidence": "Thy life, if thou the task assay, In jeopardy may stand;",
+          "verdict": "supported",
+          "reason": "The passage states that if the addressee undertakes the task, his life is in jeopardy, which corresponds to the offer that helping may result in death."
+        },
+        {
+          "claim": "The king says to Maricha that if Maricha refuses to aid him, the king will kill him today.",
+          "evidence": "Oppose me, and this very day Thou diest by this hand.",
+          "verdict": "supported",
+          "reason": "The passage states that if the addressee opposes the speaker, he will die by the speaker's hand this very day, matching the refusal clause."
+        },
+        {
+          "claim": "The offer is the king's.",
+          "evidence": "With half my realm I thee endow",
+          "verdict": "supported",
+          "reason": "The script context identifies the speaker as the king (Ravana), and the passage shows the speaker offering half his realm, confirming the offer belongs to the king."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "The king is Ravana. He wants to steal Rama's wife, Sita. He needs Maricha, who can change his shape.",
+      "passage_ids": [
+        "RM-03-036-002b",
+        "RM-03-036-002d",
+        "RM-03-036-002e",
+        "RM-03-040-002h",
+        "RM-03-042-002a",
+        "RM-03-042-005a"
+      ],
+      "claims": [
+        {
+          "claim": "The king is Ravana.",
+          "evidence": "Thus Rávaṇ spoke, Márícha heard Obedient to his master’s word,",
+          "verdict": "supported",
+          "reason": "The passage identifies the king as Rávaṇ when he speaks."
+        },
+        {
+          "claim": "He wants to steal Rama's wife, Sita.",
+          "evidence": "This Ráma’s wife who bears the name Of Sítá, in her face and frame Fair as a daughter of the skies,— Her will I seize",
+          "verdict": "supported",
+          "reason": "The speaker declares his intent to seize Sítá, Rama's wife."
+        },
+        {
+          "claim": "He needs Maricha.",
+          "evidence": "For this I seek thy willing aid.",
+          "verdict": "supported",
+          "reason": "The speaker asks for the listener's willing aid to carry out the plan."
+        },
+        {
+          "claim": "Maricha can change his shape.",
+          "evidence": "Threw off his giant shape and near The cottage strayed a beauteous deer. With magic power, by rapid change,",
+          "verdict": "supported",
+          "reason": "The passage describes Maricha throwing off his giant shape and undergoing a rapid change."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Maricha used to kill holy men. Twice, Rama's arrows nearly killed him. Now he lives as a humble hermit.",
+      "passage_ids": [
+        "RM-03-038-006c",
+        "RM-03-039-001b",
+        "RM-03-039-001f"
+      ],
+      "claims": [
+        {
+          "claim": "Maricha used to kill holy men.",
+          "evidence": "many a hermit slew",
+          "verdict": "supported",
+          "reason": "The passage states he slew many hermits in the wood."
+        },
+        {
+          "claim": "Rama's arrows nearly killed him twice.",
+          "evidence": "And hurled a hundred leagues away Deep in the ocean waves I lay.",
+          "verdict": "supported",
+          "reason": "One passage describes being hurled into the ocean by Rama's arrow; another passage describes escaping by rapid flight after arrows were shot, so the claim follows directly from the context."
+        },
+        {
+          "claim": "He now lives as a humble hermit.",
+          "evidence": "Now to deep thought my days I give, And as a humble hermit live.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states he lives as a humble hermit."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "He is so afraid that he sees Rama in every tree.",
+      "passage_ids": [
+        "RM-03-039-001g",
+        "RM-03-039-001h"
+      ],
+      "claims": [
+        {
+          "claim": "Maricha is afraid",
+          "evidence": "And wakes me with the wild affright",
+          "verdict": "supported",
+          "reason": "The passage describes his wild affright and terror."
+        },
+        {
+          "claim": "Maricha sees Rama in every tree",
+          "evidence": "In every shrub, in every tree I view that noblest devotee",
+          "verdict": "supported",
+          "reason": "The passage states he views the noblest devotee in every tree and shrub."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Do not do it, he begs. Taking another man's wife is the worst of sins. Your city will burn.",
+      "passage_ids": [
+        "RM-03-038-006g",
+        "RM-03-038-006h"
+      ],
+      "claims": [
+        {
+          "claim": "Maricha begs",
+          "evidence": "If deaf to every friendly prayer, Thou still wilt seek the strife,",
+          "verdict": "supported",
+          "reason": "The passage refers to a friendly prayer, indicating a plea."
+        },
+        {
+          "claim": "Maricha warns not to do it",
+          "evidence": "I warn thee, cast not all away,",
+          "verdict": "supported",
+          "reason": "The passage contains a warning not to do it."
+        },
+        {
+          "claim": "Taking another man's wife is the worst of sins",
+          "evidence": "A sin that tops all sins in shame Is outrage to another’s dame,",
+          "verdict": "supported",
+          "reason": "The passage states that outrage to another's dame tops all sins in shame."
+        },
+        {
+          "claim": "The city will burn",
+          "evidence": "Will see thy stately city burn,",
+          "verdict": "supported",
+          "reason": "The passage states the city will burn."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "I did not ask for advice, says Ravana. Obey, and half my kingdom is yours. Refuse, and die.",
+      "passage_ids": [
+        "RM-03-040-002g",
+        "RM-03-040-002k",
+        "RM-03-040-002l",
+        "RM-03-040-002m"
+      ],
+      "claims": [
+        {
+          "claim": "Ravana states he did not ask for advice.",
+          "evidence": "I asked thee not my strength to scan, Or loss and profit in the plan.",
+          "verdict": "supported",
+          "reason": "The passage records Ravana saying he did not ask for Maricha's assessment of his strength or the plan."
+        },
+        {
+          "claim": "Ravana states that if the other obeys, half his kingdom will be given.",
+          "evidence": "With half my realm I thee endow.",
+          "verdict": "supported",
+          "reason": "The passage states Ravana will endow the listener with half his realm upon lending aid."
+        },
+        {
+          "claim": "Ravana states that if the other refuses, he will die.",
+          "evidence": "Oppose me, and this very day Thou diest by this hand.",
+          "verdict": "supported",
+          "reason": "The passage states that opposing Ravana will result in death by his hand this very day."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Then I am dead either way, says Maricha. I would rather Rama killed me than you.",
+      "passage_ids": [
+        "RM-03-040-002m",
+        "RM-03-041-001h",
+        "RM-03-041-001i",
+        "RM-03-042-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Maricha says that he is dead either way (that death is certain regardless of his choice).",
+          "evidence": "Me first perchance will Ráma kill, But soon his hand thy blood will spill.",
+          "verdict": "supported",
+          "reason": "The passage states that either Rama will kill him or the king will kill him, making death inevitable."
+        },
+        {
+          "claim": "Maricha says that he would rather be killed by Rama than by the king.",
+          "evidence": "I die, and if by Ráma slain And not by thee, I count it gain.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says he counts it a gain to be slain by Rama and not by the king."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "He becomes a golden deer, shining with jewels. Sita wants it. Rama follows it, and shoots.",
+      "passage_ids": [
+        "RM-03-040-002h",
+        "RM-03-042-005a",
+        "RM-03-042-005b",
+        "RM-03-043-003a",
+        "RM-03-044-001a",
+        "RM-03-044-001f"
+      ],
+      "claims": [
+        {
+          "claim": "He becomes a golden deer.",
+          "evidence": "In semblance of a golden deer",
+          "verdict": "supported",
+          "reason": "The passage states he appears in the semblance of a golden deer."
+        },
+        {
+          "claim": "The deer is shining with jewels.",
+          "evidence": "With tints of every gem bedecked",
+          "verdict": "supported",
+          "reason": "The passage describes the deer as bedecked with every gem."
+        },
+        {
+          "claim": "Sita wants it.",
+          "evidence": "For my delight this precious thing",
+          "verdict": "supported",
+          "reason": "Sita asks for the deer to be brought for her delight."
+        },
+        {
+          "claim": "Rama follows it.",
+          "evidence": "With sword and bow the chief pursued Where’er the fleeing deer he viewed",
+          "verdict": "supported",
+          "reason": "The chief pursues the fleeing deer with sword and bow."
+        },
+        {
+          "claim": "Rama shoots it.",
+          "evidence": "To the false deer the missile flew",
+          "verdict": "supported",
+          "reason": "The missile flies to the false deer, indicating Rama shot it."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Dying, Maricha still obeys. He cries for help in Rama's voice, so that Sita will be left alone.",
+      "passage_ids": [
+        "RM-03-040-002i",
+        "RM-03-040-002j",
+        "RM-03-044-001g",
+        "RM-03-044-001h"
+      ],
+      "claims": [
+        {
+          "claim": "Maricha is dying",
+          "evidence": "Half lifeless, as he pressed the ground",
+          "verdict": "supported",
+          "reason": "The passage describes him as half lifeless and about to die."
+        },
+        {
+          "claim": "Maricha still obeys",
+          "evidence": "Remembering still his lord’s behest",
+          "verdict": "supported",
+          "reason": "He remembers his lord's command and acts to fulfill it."
+        },
+        {
+          "claim": "He cries for help",
+          "evidence": "called aloud with eager cry",
+          "verdict": "supported",
+          "reason": "The passage states he called aloud with an eager cry."
+        },
+        {
+          "claim": "He uses Rama's voice",
+          "evidence": "the tone He borrowed was like Ráma’s own",
+          "verdict": "supported",
+          "reason": "The passage says the tone he borrowed was like Rama's own."
+        },
+        {
+          "claim": "The purpose is to leave Sita alone",
+          "evidence": "how best Sítá might send her guard away",
+          "verdict": "supported",
+          "reason": "The passage says he pondered how best Sita might send her guard away."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: he knows his brother is wrong. He goes to war for him anyway.",
+      "passage_ids": [
+        "RM-06-012-005a",
+        "RM-06-012-005b",
+        "RM-06-063-001a",
+        "RM-06-063-003a"
+      ],
+      "claims": [
+        {
+          "claim": "he knows his brother is wrong",
+          "evidence": "We warned thee, but thou wouldst not hear; And now the fruits of sin appear.",
+          "verdict": "supported",
+          "reason": "The passage records the character warning his brother and stating that the fruits of sin have appeared, indicating he believes his brother erred."
+        },
+        {
+          "claim": "He goes to war for him anyway",
+          "evidence": "The toil of war I will not shun.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the character will not avoid the toil of war, showing he proceeds to fight for his brother despite the earlier warning."
+        }
+      ]
+    }
+  ]
+}

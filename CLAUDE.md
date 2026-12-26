@@ -22,6 +22,7 @@ Short videos (45-75 s, 9:16) that retell Mahabharata and Ramayana dilemmas in En
 - Voice: Sarvam Bulbul V4 Flash. Names are respelled for the voice only, in `SAY` in engine/voice.py (SB chose "Yudhishtira" for Yudhishthira on 2026-12-24). Captions keep the normal spelling. Use this for every episode.
 - Hindi versions (asked for by SB on 2026-12-24): `script.hi.json` translates the approved English line by line, with the same number of sentences, so it keeps the same passages. Sarvam 105B compares it with the English. Voice: Bulbul V4 Flash `anand_hi_documentary` at pace 1.1 (SB heard it and approved it on 2026-12-24). At most 1000 characters. Status is `status_hi`. The art is re-timed from the English recording.
 - Telugu and Tamil versions (asked for by SB on 2026-12-25): the same way as Hindi, with `script.te.json` and `script.ta.json`, `status_te` and `status_ta`, and `python3 -m engine.translate <id> --lang te`. Pace 1.1. At most 1015 characters in Telugu and 1150 in Tamil. Voices: `tarun_te_narration` and `senthil_ta_documentary` (SB said to go ahead with these on 2026-12-25).
+- For now (asked for by SB on 2026-12-25): after a script is approved, record the English voice only. Render no videos until SB says so. Keep writing the next scripts, in all four languages. Upload finished videos to SB's Google Drive folder, not `out/upload` (the link is not kept here, because this repo is public).
 - Video: Remotion. Audio mix: ffmpeg, -14 LUFS.
 - Read the current Sarvam and Remotion docs before coding against them.
 
@@ -61,7 +62,7 @@ Status order: backlog, script_review, approved, rendered, published.
 ## Series: The Price of Dharma (agreed with SB on 2026-12-24)
 - Release in story order: 1 Ekalavya, 2 Draupadi's question, 3 Yaksha, 4 Karna turns down Krishna, 5 "Ashwatthama is dead", 6 Karna's stuck wheel, 7 Yudhishthira and the dog. The Ramayana three follow as season 2: exile, Vali, Vibhishana. They keep the series name and count on as 8, 9 and 10.
 - Show "The Price of Dharma · N" under the epic's name. Never "Part N of 7".
-- Look: from episode 12 on, change the style so viewers don't take a new video for one they have seen (asked for by SB on 2026-12-25). Set `look` in topics.json; no `look` means navy and gold. Never change how a finished episode looks. The epic's name, the series line and the voices stay the same. Episode 12 is `puppet`: a lit shadow-puppet theatre, captions on the curtain at the top. Episode 13 is `scroll`: a painted cloth scroll that winds sideways, ink captions below the picture.
+- Look: from episode 12 on, change the style so viewers don't take a new video for one they have seen (asked for by SB on 2026-12-25). Set `look` in topics.json; no `look` means navy and gold. Never change how a finished episode looks. The epic's name, the series line and the voices stay the same. Episode 12 is `puppet`: a lit shadow-puppet theatre, captions on the curtain at the top. Episode 13 is `scroll`: a painted cloth scroll that winds sideways, ink captions below the picture. Episode 14 will be a carved block print in black, cream and blood red with thick, rough lines (approved by SB on 2026-12-25, not built yet).
 - Every video must make sense alone. After the closing question, one short "Next:" line points to the next episode. It cites passages and is checked like any other line.
 
 ## Done means

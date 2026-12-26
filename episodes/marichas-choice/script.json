@@ -1,0 +1,93 @@
+{
+  "hook": {
+    "text": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
+    "passage_ids": [
+      "RM-03-040-002l",
+      "RM-03-040-002m"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The king is Ravana. He wants to steal Rama's wife, Sita. He needs Maricha, who can change his shape.",
+      "passage_ids": [
+        "RM-03-036-002b",
+        "RM-03-036-002d",
+        "RM-03-036-002e",
+        "RM-03-040-002h",
+        "RM-03-042-002a",
+        "RM-03-042-005a"
+      ]
+    },
+    {
+      "text": "Maricha used to kill holy men. Twice, Rama's arrows nearly killed him. Now he lives as a humble hermit.",
+      "passage_ids": [
+        "RM-03-038-006c",
+        "RM-03-039-001b",
+        "RM-03-039-001f"
+      ]
+    },
+    {
+      "text": "He is so afraid that he sees Rama in every tree.",
+      "passage_ids": [
+        "RM-03-039-001g",
+        "RM-03-039-001h"
+      ]
+    },
+    {
+      "text": "Do not do it, he begs. Taking another man's wife is the worst of sins. Your city will burn.",
+      "passage_ids": [
+        "RM-03-038-006g",
+        "RM-03-038-006h"
+      ]
+    },
+    {
+      "text": "I did not ask for advice, says Ravana. Obey, and half my kingdom is yours. Refuse, and die.",
+      "passage_ids": [
+        "RM-03-040-002g",
+        "RM-03-040-002k",
+        "RM-03-040-002l",
+        "RM-03-040-002m"
+      ]
+    },
+    {
+      "text": "Then I am dead either way, says Maricha. I would rather Rama killed me than you.",
+      "passage_ids": [
+        "RM-03-040-002m",
+        "RM-03-041-001h",
+        "RM-03-041-001i",
+        "RM-03-042-001a"
+      ]
+    },
+    {
+      "text": "He becomes a golden deer, shining with jewels. Sita wants it. Rama follows it, and shoots.",
+      "passage_ids": [
+        "RM-03-040-002h",
+        "RM-03-042-005a",
+        "RM-03-042-005b",
+        "RM-03-043-003a",
+        "RM-03-044-001a",
+        "RM-03-044-001f"
+      ]
+    },
+    {
+      "text": "Dying, Maricha still obeys. He cries for help in Rama's voice, so that Sita will be left alone.",
+      "passage_ids": [
+        "RM-03-040-002i",
+        "RM-03-040-002j",
+        "RM-03-044-001g",
+        "RM-03-044-001h"
+      ]
+    }
+  ],
+  "closing_question": "Is it still your crime if you were forced?",
+  "teaser": {
+    "text": "Next: he knows his brother is wrong. He goes to war for him anyway.",
+    "passage_ids": [
+      "RM-06-012-005a",
+      "RM-06-012-005b",
+      "RM-06-063-001a",
+      "RM-06-063-003a"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

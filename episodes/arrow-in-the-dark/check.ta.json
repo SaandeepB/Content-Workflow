@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince thinks he hears an elephant in the dark. He shoots. Then a human voice cries out.",
+    "text": "இருட்டில் ஒரு சத்தம் கேட்டு, அது யானை என்று நினைக்கிறார் ஓர் இளவரசர். அம்பு எய்கிறார். அப்போது ஒரு மனிதக் குரல் அலறுகிறது.",
+    "back": "In the dark, hearing a sound, a prince thinks it is an elephant. He shoots an arrow. Then a human voice cries out.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Dasaratha, long before his son Rama is born. He is proud that he can shoot by sound alone.",
+    "text": "அவர் தசரதர், மகன் ராமர் பிறப்பதற்கு வெகு காலம் முன்பு. சத்தத்தை மட்டும் கேட்டு அம்பு எய்ய முடியும் என்பதில் அவருக்குப் பெருமை.",
+    "back": "He is Dasaratha, long before his son Rama is born. He is proud that he can shoot an arrow by hearing only.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "It was no elephant. It was a boy, filling a jar for his old, blind parents.",
+    "text": "அது யானை இல்லை. பார்வையற்ற, வயதான பெற்றோருக்காகக் குடத்தில் நீர் நிரப்பிய ஒரு சிறுவன்.",
+    "back": "It is not an elephant. A boy filling water in a pot for blind, old parents.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "What did I do to you, asks the boy. My parents are waiting, and thirsty. One arrow kills all three of us.",
+    "text": "உங்களுக்கு நான் என்ன செய்தேன், என்று கேட்கிறான் சிறுவன். என் பெற்றோர் தாகத்தோடு காத்திருக்கிறார்கள். ஒரே அம்பு எங்கள் மூவரையும் கொல்கிறது.",
+    "back": "What did I do to you, asks the boy. My parents are waiting with thirst. One arrow kills all three of us.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "The boy dies. Dasaratha takes the full jar to the parents. The father hears footsteps. Son, why are you so late?",
+    "text": "சிறுவன் இறக்கிறான். தசரதர் நிறைந்த குடத்தை அந்தப் பெற்றோரிடம் கொண்டுசெல்கிறார். தந்தைக்குக் காலடிச் சத்தம் கேட்கிறது. மகனே, ஏன் இவ்வளவு தாமதம்?",
+    "back": "The boy dies. Dasaratha takes the full pot to those parents. The father hears footstep sound. Son, why so much delay?",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Dasaratha tells them the truth. I did not know, he says. Please forgive me.",
+    "text": "தசரதர் அவர்களிடம் உண்மையைச் சொல்கிறார். எனக்குத் தெரியவில்லை, என்கிறார். என்னை மன்னியுங்கள்.",
+    "back": "Dasaratha tells them the truth. I did not know, he says. Please forgive me.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "You live only because you did not mean it, says the father. But one day you too will die, grieving for a son.",
+    "text": "வேண்டுமென்று செய்யாததால்தான் நீ உயிரோடு இருக்கிறாய், என்கிறார் தந்தை. ஆனால் ஒரு நாள் நீயும் மகனுக்காகத் துயரப்பட்டு இறப்பாய்.",
+    "back": "Because you did not do it intentionally, you are alive, says the father. But one day you too will die grieving for a son.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Years later, Rama is sent to the forest. Dasaratha remembers what he did.",
+    "text": "பல ஆண்டுகளுக்குப் பிறகு, ராமர் காட்டுக்கு அனுப்பப்படுகிறார். தான் செய்தது தசரதருக்கு நினைவுக்கு வருகிறது.",
+    "back": "After many years, Rama is sent to the forest. What he did comes to Dasara's memory.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "He tells his queen the story, and dies grieving for his son.",
+    "text": "ராணியிடம் அந்தக் கதையைச் சொல்லி, மகனுக்காகத் துயரப்பட்டு இறக்கிறார்.",
+    "back": "Having told that story to the queen, he dies grieving for a son.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "If you never meant it, are you still guilty?",
+    "text": "வேண்டுமென்று செய்யாவிட்டாலும், நீ குற்றவாளியா?",
+    "back": "Even if you did not do it intentionally, are you guilty?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "குற்றவாளியா",
+        "issue": "The English asks 'are you still guilty?', but the Tamil omits 'still', making the question weaker."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: help the king steal another man's wife, or die today.",
+    "text": "அடுத்த கதை: இன்னொருவர் மனைவியைக் கவர மன்னனுக்கு உதவு, இல்லையென்றால் இன்றே இறந்துபோ.",
+    "back": "Next story: help the king to attract another man's wife, or else die today.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "இன்னொருவர் மனைவியைக் கவர",
+        "issue": "The English says 'steal another man's wife', but the Tamil uses 'attract' (கவர), which is weaker and changes the meaning."
+      }
+    ]
+  }
+]

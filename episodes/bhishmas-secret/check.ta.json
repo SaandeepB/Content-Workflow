@@ -1,0 +1,114 @@
+[
+  {
+    "line": "hook",
+    "english": "His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.",
+    "text": "இரவில் எதிரிகள் அவர் கூடாரத்துக்கு வருகிறார்கள். உங்களை எப்படிக் கொல்வது, என்று கேட்கிறார்கள். பீஷ்மர் சொல்லிவிடுகிறார்.",
+    "back": "At night enemies come to his tent. How to kill you, they ask. Bhishma tells them.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Bhishma fights for Duryodhana, against the orphans he raised: the Pandavas. No one can defeat him.",
+    "text": "பீஷ்மர் துரியோதனனுக்காக, தான் வளர்த்த அநாதைகளோடு போரிடுகிறார்: பாண்டவர்களோடு. அவரை யாராலும் வெல்ல முடியாது.",
+    "back": "Bhishma fights for Duryodhana, with the orphans he raised: with the Pandavas. No one can defeat him.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "போரிடுகிறார்: பாண்டவர்களோடு",
+        "issue": "in English the fight is against the orphans he raised, but the Tamil says with the orphans and with the Pandavas"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "They take off their armour, enter his tent and bow. What can I do for you, he asks.",
+    "text": "பாண்டவர்கள் கவசத்தைக் கழற்றி, கூடாரத்தில் நுழைந்து வணங்குகிறார்கள். உங்களுக்கு என்ன செய்ய வேண்டும், என்கிறார்.",
+    "back": "The Pandavas take off armor, enter in the tent and bow. What must be done for you, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "How can you die, asks Yudhishthira. While I live, you cannot win, he says. Strike me down.",
+    "text": "நீங்கள் எப்படி இறப்பீர்கள், என்கிறார் யுதிஷ்டிரர். நான் வாழும்வரை நீங்கள் வெல்ல முடியாது, என்கிறார். என்னை வீழ்த்துங்கள்.",
+    "back": "How will you die, says Yudhishthira. While I live, you cannot win, he says. Strike me down.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "நீங்கள் எப்படி இறப்பீர்கள்",
+        "issue": "in English the question is 'How can you die', but the Tamil uses future tense 'How will you die'"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "But I will never fight Shikhandi, who was born a girl. Put Shikhandi in front, and let Arjuna shoot.",
+    "text": "ஆனால் பெண்ணாகப் பிறந்த சிகண்டியோடு நான் போரிட மாட்டேன். சிகண்டியை முன்னே நிறுத்தி, அர்ஜுனன் அம்பு விடட்டும்.",
+    "back": "But with Shikhandi who was born a girl I will not fight. Put Shikhandi in front, let Arjuna shoot arrow.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "சிகண்டியோடு நான் போரிட மாட்டேன்",
+        "issue": "The Tamil says 'I will not fight with Shikhandi' instead of 'I will never fight Shikhandi'."
+      },
+      {
+        "kind": "meaning",
+        "words": "அர்ஜுனன் அம்பு விடட்டும்",
+        "issue": "The Tamil adds the word 'arrow' where the English just says 'shoot'."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Shikhandi was Amba, reborn. Bhishma once carried her off, and she swore to kill him.",
+    "text": "சிகண்டி, மீண்டும் பிறந்த அம்பை. பீஷ்மர் ஒருமுறை அவளைக் கவர்ந்தார், அவரைக் கொல்வேன் என்று அவள் சபதம் செய்தாள்.",
+    "back": "Shikhandi, reborn Amba. Bhishma once carried her off, and she vowed to kill him.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Arjuna is filled with grief and shame. As a child I climbed into his lap. I called him father. How can I kill him?",
+    "text": "அர்ஜுனன் துயரத்திலும் வெட்கத்திலும் துடிக்கிறான். சிறுவயதில் அவர் மடியில் ஏறினேன். அவரை அப்பா என்று அழைத்தேன். அவரை எப்படிக் கொல்வேன்?",
+    "back": "Arjuna thrashes in grief and shame. In childhood I climbed into his lap. I called him father. How shall I kill him?",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "In battle, Shikhandi goes first. Bhishma will not shoot him. Arjuna's arrows cover his body.",
+    "text": "போரில் சிகண்டி முன்னே செல்கிறான். பீஷ்மர் அவன்மீது அம்பு விட மாட்டார். அர்ஜுனனின் அம்புகள் பீஷ்மரின் உடலை மூடுகின்றன.",
+    "back": "In battle, Shikhandi goes forward. Bhishma will not shoot arrow on him. Arjuna's arrows cover Bhishma's body.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "முன்னே செல்கிறான்",
+        "issue": "in English Shikhandi goes first, but the Tamil says he goes forward"
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "He falls on a bed of arrows. Even then, he chooses when to die.",
+    "text": "அவர் அம்புப் படுக்கையில் விழுகிறார். அப்போதும், இறக்கும் நேரத்தை அவரே தேர்ந்தெடுக்கிறார்.",
+    "back": "He falls on a bed of arrows. Even then, he himself chooses the time of death.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was it honour, or betrayal of his own side?",
+    "text": "இது கௌரவமா, தன் பக்கத்துக்கே துரோகமா?",
+    "back": "Is this honour, or betrayal to his own side?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "தன் பக்கத்துக்கே துரோகமா",
+        "issue": "The Tamil says 'betrayal to his own side' instead of 'betrayal of his own side'."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a hermit who never lies tells one truth, and lands in hell.",
+    "text": "அடுத்த கதை: பொய்யே சொல்லாத முனிவர் ஒரு உண்மையைச் சொல்லி, நரகத்துக்குப் போகிறார்.",
+    "back": "Next story: a hermit who never lies tells one truth, and goes to hell.",
+    "problems": []
+  }
+]

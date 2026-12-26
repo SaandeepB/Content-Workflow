@@ -1,0 +1,302 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: Ravana is king of Lanka.. The passage calls him lord of giants but does not state he is king of Lanka."
+    },
+    {
+      "line": "beat 1",
+      "problem": "changed: He stole Rama's wife, Sita.. The passage says he stole the child of Janak, not Rama's wife or Sita."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "This is your own fault, he tells his brother. Then he goes out to fight for him.",
+      "passage_ids": [
+        "RM-06-063-001a",
+        "RM-06-065-001"
+      ],
+      "claims": [
+        {
+          "claim": "He tells his brother that it is his own fault.",
+          "evidence": "We warned thee, but thou wouldst not hear; And now the fruits of sin appear.",
+          "verdict": "supported",
+          "reason": "The passage shows Kumbhakarṇa addressing Rāvaṇa and stating that Rāvaṇa ignored warnings and now faces the consequences, which is the same as saying it is his own fault."
+        },
+        {
+          "claim": "He then goes out to fight for his brother.",
+          "evidence": "Ride, conqueror, to the battle ride, And tame the foeman’s senseless pride.",
+          "verdict": "supported",
+          "reason": "The passage shows Rāvaṇa telling Kumbhakarṇa to ride to the battle, indicating he goes out to fight for him after the earlier speech."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army is at the walls, and Ravana is afraid.",
+      "passage_ids": [
+        "RM-06-017-003a",
+        "RM-06-060-005a",
+        "RM-06-062-002b",
+        "RM-06-063-001b"
+      ],
+      "claims": [
+        {
+          "claim": "The brother is Ravana.",
+          "evidence": "From Rávaṇ, lord of giants, I His brother, named Vibhishaṇ, fly.",
+          "verdict": "supported",
+          "reason": "The passage identifies Ravaṇ as a brother of Vibhishana."
+        },
+        {
+          "claim": "Ravana is king of Lanka.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passage calls him lord of giants but does not state he is king of Lanka."
+        },
+        {
+          "claim": "He stole Rama's wife, Sita.",
+          "evidence": "From Janasthán he stole the child Of Janak by his art beguiled",
+          "verdict": "changed",
+          "reason": "The passage says he stole the child of Janak, not Rama's wife or Sita."
+        },
+        {
+          "claim": "Rama's army is at the walls.",
+          "evidence": "Round Lanká’s walls his hosts arrayed.",
+          "verdict": "supported",
+          "reason": "The passage states Rama's hosts are arrayed around Lanka's walls."
+        },
+        {
+          "claim": "Ravana is afraid.",
+          "evidence": "Hence comes my fear.",
+          "verdict": "supported",
+          "reason": "The passage records Ravaṇ saying he has fear."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "He sends for his strongest warrior, the giant Kumbhakarna. But a curse makes the giant sleep for six months at a time.",
+      "passage_ids": [
+        "RM-06-060-003c",
+        "RM-06-061-002d",
+        "RM-06-061-002f"
+      ],
+      "claims": [
+        {
+          "claim": "Ravana sends for the giant Kumbhakarna.",
+          "evidence": "The giant lords his hest obeyed, They left him, trembling and afraid, And from the royal palace strode To Kumbhakarṇa's vast abode.",
+          "verdict": "supported",
+          "reason": "The passage shows his command was obeyed and they went to Kumbhakarna's abode, confirming he was summoned."
+        },
+        {
+          "claim": "A curse makes the giant sleep.",
+          "evidence": "By Brahmá’s curse, for months has lain.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the curse causes him to lie slumbering for months."
+        },
+        {
+          "claim": "The sleep lasts six months at a time.",
+          "evidence": "Six months in slumber shall he lie And then arising for a day",
+          "verdict": "supported",
+          "reason": "The passage states he shall lie six months in slumber and then arise for a day, matching the duration and cycle."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Drums do not wake him. Clubs do not wake him. In the end, elephants have to walk on him.",
+      "passage_ids": [
+        "RM-06-060-004c",
+        "RM-06-060-004d",
+        "RM-06-060-004e",
+        "RM-06-060-004f"
+      ],
+      "claims": [
+        {
+          "claim": "Drums do not wake him.",
+          "evidence": "With shell and drum and shout and roar. But still he slept and took his rest.",
+          "verdict": "supported",
+          "reason": "The passage mentions drum among the efforts and states he still slept."
+        },
+        {
+          "claim": "Clubs do not wake him.",
+          "evidence": "Clubs, maces, fragments of the rock: He moved not once, nor felt the shock.",
+          "verdict": "supported",
+          "reason": "The passage mentions clubs and states he moved not once nor felt the shock."
+        },
+        {
+          "claim": "In the end, elephants have to walk on him.",
+          "evidence": "And elephants with ponderous tread Stamped on his limbs and chest and head.",
+          "verdict": "supported",
+          "reason": "The passage states elephants stamped on his limbs and chest as the final effort to wake him."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "He hears the news and goes to the king. We all warned you, he says. Now give Sita back.",
+      "passage_ids": [
+        "RM-06-060-005a",
+        "RM-06-062-001a",
+        "RM-06-063-001a",
+        "RM-06-063-001b"
+      ],
+      "claims": [
+        {
+          "claim": "He hears the news.",
+          "evidence": "No God or fiend excites our fear. But men in arms our walls assail:",
+          "verdict": "supported",
+          "reason": "The passage shows Yúpáksha delivering the news to the giant, implying he hears it."
+        },
+        {
+          "claim": "He goes to the king.",
+          "evidence": "He reached the monarch’s gate whereon Rich gems and golden fretwork shone.",
+          "verdict": "supported",
+          "reason": "The passage describes the giant reaching the monarch's gate and standing in the chamber with his brother."
+        },
+        {
+          "claim": "He says 'We all warned you'.",
+          "evidence": "We warned thee, but thou wouldst not hear; And now the fruits of sin appear. We warned thee, I, thy nobles, all",
+          "verdict": "supported",
+          "reason": "The source contains the words 'We warned thee, I, thy nobles, all', matching the claim."
+        },
+        {
+          "claim": "He says 'Now give Sita back'.",
+          "evidence": "And Sítá to her lord restore.”",
+          "verdict": "supported",
+          "reason": "The source commands to restore Sita to her lord, equivalent to giving her back."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Their brother Vibhishana gave the same advice. Ravana would not listen, so Vibhishana joined Rama.",
+      "passage_ids": [
+        "RM-06-017-003a",
+        "RM-06-017-003b",
+        "RM-06-017-003c",
+        "RM-06-063-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Vibhishana is the brother of Ravana",
+          "evidence": "His brother, named Vibhishaṇ, fly.",
+          "verdict": "supported",
+          "reason": "The passage identifies Vibhishana as the brother of Rávana."
+        },
+        {
+          "claim": "Vibhishana gave advice to restore Sita to Rama",
+          "evidence": "The counsel sage Vibhishaṇ gave, The prudent counsel spurned before, And Sítá to her lord restore",
+          "verdict": "supported",
+          "reason": "The passage states that the counsel given by Vibhishana was to restore Sita to her lord."
+        },
+        {
+          "claim": "Ravana did not listen to the advice",
+          "evidence": "No credence to my counsel lent",
+          "verdict": "supported",
+          "reason": "The passage says Ravana gave no credence to the counsel."
+        },
+        {
+          "claim": "Vibhishana joined Rama",
+          "evidence": "And fly to Raghu’s son for life.",
+          "verdict": "supported",
+          "reason": "The passage says Vibhishana flies to Raghu's son."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Ravana is angry. If I made mistakes, this is no time to blame me. Brother, help me put them right.",
+      "passage_ids": [
+        "RM-06-063-002"
+      ],
+      "claims": [
+        {
+          "claim": "Ravana is angry",
+          "evidence": "The monarch frowned, by passion moved And thus in angry words reproved",
+          "verdict": "supported",
+          "reason": "The passage describes the monarch frowning and using angry words, and the script context identifies the monarch as Ravana."
+        },
+        {
+          "claim": "The speaker states that if he has erred there is no time for vain reproach",
+          "evidence": "If deeds of old were done amiss, No time for vain reproach is this.",
+          "verdict": "supported",
+          "reason": "The exact words in the passage state that if deeds of old were done amiss there is no time for vain reproach."
+        },
+        {
+          "claim": "The speaker addresses his brother and asks him to repair the errors",
+          "evidence": "Up, brother; let thy loving care The errors of thy king repair.”",
+          "verdict": "supported",
+          "reason": "The exact words show the speaker calling the addressee brother and asking him to repair the errors."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Kumbhakarna calms him. Forget the past, he says. I would fight the gods themselves for you.",
+      "passage_ids": [
+        "RM-06-063-003a",
+        "RM-06-063-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Kumbhakarna calms him",
+          "evidence": "To calm his wrath, his soul to ease, The younger spake in words like these",
+          "verdict": "supported",
+          "reason": "The passage states the younger spoke to calm the king's wrath, and the script context identifies the younger as Kumbhakarna."
+        },
+        {
+          "claim": "He says to forget the past",
+          "evidence": "from our bosoms let us cast All idle sorrow for the past",
+          "verdict": "supported",
+          "reason": "The passage records the younger saying to cast idle sorrow for the past, which summarizes the claim to forget the past."
+        },
+        {
+          "claim": "He says he would fight the gods themselves for you",
+          "evidence": "Still would I fight with all and slay Thy banded foes, my King, to-day",
+          "verdict": "supported",
+          "reason": "The passage records the younger promising to fight and slay the king's foes, summarizing the claim to fight the gods for the king."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Rama's soldiers run from him in terror. He fights on until he meets Rama, and Rama kills him.",
+      "passage_ids": [
+        "RM-06-066-001a",
+        "RM-06-067-001j",
+        "RM-06-067-007a",
+        "RM-06-067-009c",
+        "RM-06-067-009d",
+        "RM-06-067-010"
+      ],
+      "claims": [
+        {
+          "claim": "Rama's soldiers run from him in terror.",
+          "evidence": "The Vánars saw the chief draw nigh Whom not the ruler of the sky, Nor Yáma, monarch of the dead, Might vanquish, and affrighted fled.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "He fights on.",
+          "evidence": "The giant seized his ponderous spear, And charged the foe in swift career.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "He meets Rama.",
+          "evidence": "Straight at the king the giant sped, And earth was shaken at his tread.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Rama kills him.",
+          "evidence": "Through skin and flesh and bone it smote And rent asunder head and throat.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

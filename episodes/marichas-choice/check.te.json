@@ -1,0 +1,79 @@
+[
+  {
+    "line": "hook",
+    "english": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
+    "text": "నాకు సాయం చేస్తే, నువ్వు చనిపోవచ్చు. కాదంటే, ఈ రోజే చస్తావు. ఇదే రాజు ఇచ్చే అవకాశం.",
+    "back": "If you help me, you may die. If not, you will die today. This is the offer given by the king.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The king is Ravana. He wants to steal Rama's wife, Sita. He needs Maricha, who can change his shape.",
+    "text": "ఆ రాజు రావణుడు. అతను రాముడి భార్య సీతను ఎత్తుకెళ్ళాలనుకుంటాడు. అందుకు రూపం మార్చగల మారీచుడు కావాలి.",
+    "back": "That king is Ravana. He wants to abduct Rama's wife Sita. For that, Maricha who can change form is needed.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Maricha used to kill holy men. Twice, Rama's arrows nearly killed him. Now he lives as a humble hermit.",
+    "text": "మారీచుడు ఒకప్పుడు మునులను చంపేవాడు. రాముడి బాణాల వల్ల రెండుసార్లు చావు అంచుకు వెళ్ళాడు. ఇప్పుడు అతను వినయంగా మునిలా బతుకుతున్నాడు.",
+    "back": "Maricha used to kill sages. Because of Rama's arrows, he went to the edge of death twice. Now he is living as a humble sage.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He is so afraid that he sees Rama in every tree.",
+    "text": "అతనికి ఎంత భయమంటే, ప్రతి చెట్టులోనూ రాముడే కనిపిస్తాడు.",
+    "back": "He has so much fear that in every tree Rama himself is seen.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Do not do it, he begs. Taking another man's wife is the worst of sins. Your city will burn.",
+    "text": "వద్దు, అని వేడుకుంటాడు. మరొకరి భార్యను ఎత్తుకెళ్ళడం అన్నిటికంటే పెద్ద పాపం. మీ నగరం కాలిపోతుంది.",
+    "back": "No, he pleads. Abducting another's wife is the biggest sin of all. Your city will burn.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "I did not ask for advice, says Ravana. Obey, and half my kingdom is yours. Refuse, and die.",
+    "text": "నేను సలహా అడగలేదు, అంటాడు రావణుడు. మాట వింటే, నా రాజ్యంలో సగం నీది. కాదంటే, చావు.",
+    "back": "I did not ask for advice, says Ravana. If you listen to the word, half of my kingdom is yours. If not, death.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Then I am dead either way, says Maricha. I would rather Rama killed me than you.",
+    "text": "అయితే ఎలాగైనా నాకు చావే, అంటాడు మారీచుడు. మీ చేతిలో కంటే, రాముడి చేతిలో చావడం మేలు.",
+    "back": "Then no matter how, for me there is death, says Maricha. Than in your hand, in Rama's hand dying is better.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "He becomes a golden deer, shining with jewels. Sita wants it. Rama follows it, and shoots.",
+    "text": "అతను రత్నాలతో మెరిసే బంగారు జింకగా మారతాడు. సీత దాన్ని కోరుకుంటుంది. రాముడు దాని వెంట వెళ్ళి, బాణం వేస్తాడు.",
+    "back": "He becomes a golden deer shining with jewels. Sita desires it. Rama goes after it and shoots an arrow.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Dying, Maricha still obeys. He cries for help in Rama's voice, so that Sita will be left alone.",
+    "text": "చనిపోతూ కూడా మారీచుడు ఆజ్ఞ పాటిస్తాడు. సీత ఒంటరిగా మిగిలేలా, రాముడి గొంతుతో సాయం కోసం అరుస్తాడు.",
+    "back": "While dying also Maricha obeys the order. So that Sita is left alone, with Rama's voice he cries for help.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it still your crime if you were forced?",
+    "text": "నిన్ను బలవంతం చేసినా, అది నీ నేరమేనా?",
+    "back": "If you were forced, is that your crime?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: he knows his brother is wrong. He goes to war for him anyway.",
+    "text": "తర్వాతి కథ: తన అన్నది తప్పని అతనికి తెలుసు. అయినా అన్న కోసం యుద్ధానికి వెళ్తాడు.",
+    "back": "Next story: his elder brother is wrong, he knows that. Even so, for elder brother he goes to war.",
+    "problems": []
+  }
+]

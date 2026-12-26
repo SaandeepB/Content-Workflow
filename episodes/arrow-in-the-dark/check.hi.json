@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince thinks he hears an elephant in the dark. He shoots. Then a human voice cries out.",
+    "text": "अँधेरे में आवाज़ सुनकर एक राजकुमार सोचता है, यह हाथी है। वह बाण चलाता है। तभी एक इंसान चीख़ उठता है।",
+    "back": "In the dark, hearing a voice, a prince thinks this is an elephant. He shoots an arrow. Then a human cries out.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Dasaratha, long before his son Rama is born. He is proud that he can shoot by sound alone.",
+    "text": "वे दशरथ हैं, अपने बेटे राम के जन्म से बहुत पहले। उन्हें गर्व है कि वे सिर्फ़ आवाज़ सुनकर बाण चला सकते हैं।",
+    "back": "They are Dasharatha, long before the birth of their son Ram. They have pride that they can shoot an arrow by hearing only sound.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "It was no elephant. It was a boy, filling a jar for his old, blind parents.",
+    "text": "वह हाथी नहीं था। एक लड़का अपने बूढ़े, अंधे माता-पिता के लिए घड़ा भर रहा था।",
+    "back": "It was not an elephant. A boy was filling a pot for his old, blind parents.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "What did I do to you, asks the boy. My parents are waiting, and thirsty. One arrow kills all three of us.",
+    "text": "मैंने आपका क्या बिगाड़ा था, लड़का पूछता है। मेरे प्यासे माता-पिता राह देख रहे हैं। एक ही बाण हम तीनों को मार रहा है।",
+    "back": "What did I spoil for you, the boy asks. My thirsty parents are waiting. One arrow is killing all three of us.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "The boy dies. Dasaratha takes the full jar to the parents. The father hears footsteps. Son, why are you so late?",
+    "text": "लड़का मर जाता है। दशरथ भरा घड़ा उसके माता-पिता के पास ले जाते हैं। पिता को क़दमों की आहट सुनाई देती है। बेटा, इतनी देर क्यों हुई?",
+    "back": "The boy dies. Dasaratha takes the full jar to his parents. The father hears the sound of footsteps. Son, why are you so late?",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Dasaratha tells them the truth. I did not know, he says. Please forgive me.",
+    "text": "दशरथ उन्हें सच बता देते हैं। मुझे पता नहीं था, वे कहते हैं। मुझे क्षमा कर दीजिए।",
+    "back": "Dasharatha tells them the truth. I did not know, they say. Please forgive me.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "You live only because you did not mean it, says the father. But one day you too will die, grieving for a son.",
+    "text": "तुम इसीलिए जीवित हो कि तुमने यह जान-बूझकर नहीं किया, पिता कहते हैं। पर एक दिन तुम भी बेटे के शोक में मरोगे।",
+    "back": "You are alive only because you did not do this intentionally, says the father. But one day you too will die in grief for a son.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Years later, Rama is sent to the forest. Dasaratha remembers what he did.",
+    "text": "बरसों बाद राम को वन भेजा जाता है। दशरथ को अपना किया याद आता है।",
+    "back": "Years later, Rama is sent to the forest. Dasaratha remembers his own doing.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "He tells his queen the story, and dies grieving for his son.",
+    "text": "वे रानी को यह कहानी सुनाते हैं, और बेटे के शोक में प्राण छोड़ देते हैं।",
+    "back": "He tells the queen this story, and dies in grief for a son.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "If you never meant it, are you still guilty?",
+    "text": "अगर ग़लती अनजाने में हुई, तो क्या तुम फिर भी दोषी हो?",
+    "back": "If the mistake happened unknowingly, then are you still guilty?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ग़लती अनजाने में हुई",
+        "issue": "in English the condition is on the person never meaning it, but the Hindi makes it about the mistake happening unknowingly"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: help the king steal another man's wife, or die today.",
+    "text": "अगली कहानी: पराई पत्नी को चुराने में राजा की मदद करो, या आज ही मरो।",
+    "back": "Next story: help the king in stealing another's wife, or die today.",
+    "problems": []
+  }
+]

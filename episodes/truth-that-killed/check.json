@@ -1,0 +1,304 @@
+{
+  "flags": [
+    {
+      "line": "beat 3",
+      "problem": "missing: Krishna stops Arjuna with a story. The passages do not state that Krishna stops Arjuna with a story."
+    },
+    {
+      "line": "beat 3",
+      "problem": "changed: A hermit named Kaushika vowed always to speak the truth. The passage names the hermit Kausika, not Kaushika."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "A hermit who never lies tells one truth. People die for it, and he goes to hell.",
+      "passage_ids": [
+        "MB-08-069-004b",
+        "MB-08-069-004c"
+      ],
+      "claims": [
+        {
+          "claim": "The hermit made a vow to always speak the truth.",
+          "evidence": "He made a vow, saying, 'I must always speak the truth.'",
+          "verdict": "supported",
+          "reason": "The passage states the hermit Kausika made a vow to always speak the truth."
+        },
+        {
+          "claim": "The hermit told the truth about where hidden people were.",
+          "evidence": "Thus adjured, Kausika told them the truth, saying, 'Those men have entered this wood crowded with many trees and creepers and plants'.",
+          "verdict": "supported",
+          "reason": "The passage records Kausika telling the truth about the men's location in the wood."
+        },
+        {
+          "claim": "People died because of that truth.",
+          "evidence": "Then those cruel men, it is heard, finding out the persons they sought, slew them all.",
+          "verdict": "supported",
+          "reason": "The passage says the robbers found and slew the persons after the truth was told."
+        },
+        {
+          "claim": "The hermit went to hell.",
+          "evidence": "In consequence of that great sin consisting in the words spoken, Kausika, ignorant of the subtilities of morality, fell into a grievous hell",
+          "verdict": "supported",
+          "reason": "The passage explicitly states Kausika fell into a grievous hell because of his words."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "In the middle of a war, Arjuna draws his sword on his own brother, King Yudhishthira.",
+      "passage_ids": [
+        "MB-08-069-001a",
+        "MB-08-069-001b",
+        "MB-08-069-002b"
+      ],
+      "claims": [
+        {
+          "claim": "The event takes place in the middle of a war.",
+          "evidence": "Thou comest from battle, O son of Kunti, for seeing the king.",
+          "verdict": "supported",
+          "reason": "The passage states Arjuna comes from battle and the Dhartarashtras have been assailed, indicating an ongoing war."
+        },
+        {
+          "claim": "Arjuna draws his sword.",
+          "evidence": "Kunti's son owning white steeds, filled with rage, drew his sword for slaying that bull of Bharata's race.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Kunti's son (Arjuna) drew his sword."
+        },
+        {
+          "claim": "He draws it on his own brother.",
+          "evidence": "to slay thy eldest brother, the King, who is conversant with morality",
+          "verdict": "supported",
+          "reason": "The passage identifies the target of the intended slaying as the eldest brother, the King."
+        },
+        {
+          "claim": "The brother is King Yudhishthira.",
+          "evidence": "Indeed, Yudhishthira is well.",
+          "verdict": "supported",
+          "reason": "The passage names Yudhishthira as the king who has been seen."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Arjuna has a secret vow. Whoever tells him to give away his bow must die. His brother just said it.",
+      "passage_ids": [
+        "MB-08-069-001b",
+        "MB-08-069-004d"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna has a secret vow.",
+          "evidence": "Even this is my secret vow.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Whoever tells him to give away his bow must die.",
+          "evidence": "I would cut off the head of that man who would tell me 'Give thy Gandiva to another person.'",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "His brother just said it.",
+          "evidence": "Those words have been spoken by this king, O thou of immeasurable prowess, in thy presence, O Govinda!",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Krishna stops him with a story. A hermit named Kaushika vowed always to speak the truth. He became famous for it.",
+      "passage_ids": [
+        "MB-08-069-004a",
+        "MB-08-069-004b"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna stops Arjuna with a story",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not state that Krishna stops Arjuna with a story."
+        },
+        {
+          "claim": "A hermit named Kaushika vowed always to speak the truth",
+          "evidence": "an ascetic of the name of Kausika without much knowledge of the scriptures. He made a vow, saying, 'I must always speak the truth.'",
+          "verdict": "changed",
+          "reason": "The passage names the hermit Kausika, not Kaushika."
+        },
+        {
+          "claim": "He became famous for it",
+          "evidence": "He then became celebrated, O Dhananjaya, as a speaker of truth.",
+          "verdict": "supported",
+          "reason": "The passage states he became celebrated as a speaker of truth."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "One day, people hide in his forest from robbers. The robbers ask him, in the name of truth, where they went.",
+      "passage_ids": [
+        "MB-08-069-004b"
+      ],
+      "claims": [
+        {
+          "claim": "One day, people hide in his forest from robbers.",
+          "evidence": "At that time certain persons, from fear of robbers, entered that wood (where Kausika dwelt).",
+          "verdict": "supported",
+          "reason": "The passage states that certain persons entered the wood from fear of robbers."
+        },
+        {
+          "claim": "The robbers ask him where the men went.",
+          "evidence": "they asked him saying, 'O holy one, by which path have a multitude of men gone a little while before?",
+          "verdict": "supported",
+          "reason": "The passage records the robbers asking by which path a multitude of men had gone."
+        },
+        {
+          "claim": "They ask in the name of truth.",
+          "evidence": "Asked in the name of Truth, answer us.",
+          "verdict": "supported",
+          "reason": "The passage includes the phrase 'Asked in the name of Truth' in the context of the robbers' question."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Kaushika does not lie. They are in the forest, he says. The robbers find them and kill them all.",
+      "passage_ids": [
+        "MB-08-069-004c"
+      ],
+      "claims": [
+        {
+          "claim": "Kaushika does not lie",
+          "evidence": "He made a vow, saying, 'I must always speak the truth.' He then became celebrated, O Dhananjaya, as a speaker of truth.",
+          "verdict": "supported",
+          "reason": "The passage states he vowed to always speak the truth and became celebrated as a speaker of truth."
+        },
+        {
+          "claim": "The men are in the forest",
+          "evidence": "Those men have entered this wood crowded with many trees and creepers and plants",
+          "verdict": "supported",
+          "reason": "The passage records Kausika saying the men entered the wood."
+        },
+        {
+          "claim": "The robbers find the men and kill them all",
+          "evidence": "Then those cruel men, it is heard, finding out the persons they sought, slew them all.",
+          "verdict": "supported",
+          "reason": "The passage states the cruel men found the persons and slew them all."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "And for those true words, he falls into hell.",
+      "passage_ids": [
+        "MB-08-069-004c"
+      ],
+      "claims": [
+        {
+          "claim": "Kaushika falls into hell",
+          "evidence": "Kausika, ignorant of the subtilities of morality, fell into a grievous hell",
+          "verdict": "supported",
+          "reason": "The passage states that Kausika fell into a grievous hell, which supports the claim that he falls into hell."
+        },
+        {
+          "claim": "The true words he spoke are that the men entered the wood",
+          "evidence": "Kausika told them the truth, saying, 'Those men have entered this wood crowded with many trees and creepers and plants'",
+          "verdict": "supported",
+          "reason": "The passage records Kausika telling the truth that the men entered the wood."
+        },
+        {
+          "claim": "He falls into hell as a consequence of those true words",
+          "evidence": "In consequence of that great sin consisting in the words spoken",
+          "verdict": "supported",
+          "reason": "The passage directly links the fall into hell to the words spoken."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Nothing is higher than truth, Krishna says. But when a life is in danger, a lie can be right, and the truth can be wrong.",
+      "passage_ids": [
+        "MB-08-069-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Nothing is higher than truth.",
+          "evidence": "There is nothing higher than truth.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "When a life is in danger, a lie can be right.",
+          "evidence": "In a situation of peril to life and in marriage, falsehood becomes utterable.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "When a life is in danger, the truth can be wrong.",
+          "evidence": "falsehood would become truth and truth would become falsehood.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Arjuna listens. He asks Krishna for a way to let his brother live.",
+      "passage_ids": [
+        "MB-08-069-004d",
+        "MB-08-069-004e"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna listens",
+          "evidence": "Hearing this, you decide whether Yudhishthira is to be slaughtered by you or not.",
+          "verdict": "supported",
+          "reason": "Krishna addresses Arjuna with 'Hearing this', indicating Arjuna is hearing the preceding narration."
+        },
+        {
+          "claim": "Arjuna asks Krishna for a way to let his brother live",
+          "evidence": "that my vow, known throughout the world, may become true while at the same time both myself and the eldest son of Pandu may live.",
+          "verdict": "supported",
+          "reason": "Arjuna explicitly requests counsel so that both he and the eldest son of Pandu (Yudhishthira) may live."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a duel for a whole kingdom, won with a foul blow.",
+      "passage_ids": [
+        "MB-09-032-004",
+        "MB-09-058-002g",
+        "MB-09-060-002a"
+      ],
+      "claims": [
+        {
+          "claim": "A duel occurs between Bhima and Duryodhana using maces.",
+          "evidence": "he fiercely hurled his mace at the thighs of the Kuru king",
+          "verdict": "supported",
+          "reason": "The passage describes Bhima hurling his mace at Duryodhana during their single combat with maces."
+        },
+        {
+          "claim": "The duel is for a whole kingdom, with the winner becoming king.",
+          "evidence": "if thou slayest any of us, thou shalt then become king!",
+          "verdict": "supported",
+          "reason": "Yudhishthira states that if Duryodhana slays any of the Pandavas he shall become king, indicating the duel is for the kingdom."
+        },
+        {
+          "claim": "The duel is won by Bhima, as Duryodhana falls after being struck.",
+          "evidence": "That tiger among men, thy son, after his thighs had been broken by Bhimasena, fell down",
+          "verdict": "supported",
+          "reason": "The passage states that Duryodhana fell down after his thighs were broken by Bhima."
+        },
+        {
+          "claim": "The winning blow is foul because it strikes below the navel.",
+          "evidence": "Oh, fie, that in such a fair fight a blow hath been struck below the navel!",
+          "verdict": "supported",
+          "reason": "Baladeva declares that a blow struck below the navel in a fair mace fight is improper, and the earlier passage notes the blow was to the thighs."
+        }
+      ]
+    }
+  ]
+}

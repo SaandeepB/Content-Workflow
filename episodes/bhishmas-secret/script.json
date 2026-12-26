@@ -1,0 +1,88 @@
+{
+  "hook": {
+    "text": "His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.",
+    "passage_ids": [
+      "MB-06-108-001b",
+      "MB-06-108-003a",
+      "MB-06-108-003b",
+      "MB-06-108-003d",
+      "MB-06-108-005b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Bhishma fights for Duryodhana, against the orphans he raised: the Pandavas. No one can defeat him.",
+      "passage_ids": [
+        "MB-06-108-001c",
+        "MB-06-108-002a",
+        "MB-06-108-002b",
+        "MB-06-108-005a"
+      ]
+    },
+    {
+      "text": "They take off their armour, enter his tent and bow. What can I do for you, he asks.",
+      "passage_ids": [
+        "MB-06-108-003a",
+        "MB-06-108-003b"
+      ]
+    },
+    {
+      "text": "How can you die, asks Yudhishthira. While I live, you cannot win, he says. Strike me down.",
+      "passage_ids": [
+        "MB-06-108-003b",
+        "MB-06-108-003d"
+      ]
+    },
+    {
+      "text": "But I will never fight Shikhandi, who was born a girl. Put Shikhandi in front, and let Arjuna shoot.",
+      "passage_ids": [
+        "MB-06-108-005a",
+        "MB-06-108-005b",
+        "MB-05-195-003b"
+      ]
+    },
+    {
+      "text": "Shikhandi was Amba, reborn. Bhishma once carried her off, and she swore to kill him.",
+      "passage_ids": [
+        "MB-05-195-003b",
+        "MB-05-174-002c",
+        "MB-05-189-001b",
+        "MB-05-190-001b"
+      ]
+    },
+    {
+      "text": "Arjuna is filled with grief and shame. As a child I climbed into his lap. I called him father. How can I kill him?",
+      "passage_ids": [
+        "MB-06-108-006a"
+      ]
+    },
+    {
+      "text": "In battle, Shikhandi goes first. Bhishma will not shoot him. Arjuna's arrows cover his body.",
+      "passage_ids": [
+        "MB-06-109-002c",
+        "MB-06-109-004c",
+        "MB-06-119-003e",
+        "MB-06-120-001i",
+        "MB-06-120-001m"
+      ]
+    },
+    {
+      "text": "He falls on a bed of arrows. Even then, he chooses when to die.",
+      "passage_ids": [
+        "MB-06-120-001e",
+        "MB-06-120-001m",
+        "MB-06-120-001n",
+        "MB-06-120-001o"
+      ]
+    }
+  ],
+  "closing_question": "Was it honour, or betrayal of his own side?",
+  "teaser": {
+    "text": "Next: a hermit who never lies tells one truth, and lands in hell.",
+    "passage_ids": [
+      "MB-08-069-004b",
+      "MB-08-069-004c"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

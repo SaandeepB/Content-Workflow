@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince thinks he hears an elephant in the dark. He shoots. Then a human voice cries out.",
+    "text": "చీకటిలో శబ్దం విని, అది ఏనుగు అనుకుంటాడు ఒక రాకుమారుడు. బాణం వేస్తాడు. అప్పుడు ఒక మనిషి అరుపు వినిపిస్తుంది.",
+    "back": "In the dark, hearing a sound, a prince thinks it is an elephant. He shoots an arrow. Then a human voice is heard crying out.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Dasaratha, long before his son Rama is born. He is proud that he can shoot by sound alone.",
+    "text": "అతను దశరథుడు, కొడుకు రాముడు పుట్టడానికి చాలా ముందు. శబ్దం మాత్రమే విని గురి చూసి కొట్టగలనని అతనికి గర్వం.",
+    "back": "He is Dasaratha, long before his son Rama is born. He has pride that he can shoot by hearing sound alone and aiming.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "It was no elephant. It was a boy, filling a jar for his old, blind parents.",
+    "text": "అది ఏనుగు కాదు. ముసలివాళ్ళైన, చూపులేని తల్లిదండ్రుల కోసం కుండ నింపుతున్న ఒక బాలుడు.",
+    "back": "It was not an elephant. A boy filling a pot for old, blind parents.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "What did I do to you, asks the boy. My parents are waiting, and thirsty. One arrow kills all three of us.",
+    "text": "నేను మీకేం చేశాను, అంటాడు బాలుడు. నా తల్లిదండ్రులు దాహంతో ఎదురుచూస్తున్నారు. ఒక్క బాణం మా ముగ్గురినీ చంపుతోంది.",
+    "back": "What have I done to you, says the boy. My parents are waiting with thirst. One arrow is killing all three of us.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "The boy dies. Dasaratha takes the full jar to the parents. The father hears footsteps. Son, why are you so late?",
+    "text": "బాలుడు చనిపోతాడు. దశరథుడు నిండిన కుండను ఆ తల్లిదండ్రుల దగ్గరికి తీసుకెళ్తాడు. తండ్రికి అడుగుల చప్పుడు వినిపిస్తుంది. నాయనా, ఎందుకింత ఆలస్యం?",
+    "back": "The boy dies. Dasaratha takes the full pot to those parents. The father hears the sound of footsteps. Son, why is there so much delay?",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Dasaratha tells them the truth. I did not know, he says. Please forgive me.",
+    "text": "దశరథుడు వాళ్ళకు నిజం చెబుతాడు. నాకు తెలియలేదు, అంటాడు. నన్ను క్షమించండి.",
+    "back": "Dasaratha tells them the truth. I did not know, he says. Please forgive me.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "You live only because you did not mean it, says the father. But one day you too will die, grieving for a son.",
+    "text": "కావాలని చేయలేదు కాబట్టే నువ్వు బతికున్నావు, అంటాడు తండ్రి. కానీ ఒక రోజు నువ్వు కూడా కొడుకు కోసం దుఃఖిస్తూ చనిపోతావు.",
+    "back": "You are living only because you did not do it intentionally, says the father. But one day you too will die grieving for a son.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Years later, Rama is sent to the forest. Dasaratha remembers what he did.",
+    "text": "ఏళ్ళ తర్వాత, రాముడిని అడవికి పంపుతారు. దశరథుడికి తాను చేసింది గుర్తొస్తుంది.",
+    "back": "Years later, they send Rama to the forest. To Dasaratha, what he did comes to mind.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "He tells his queen the story, and dies grieving for his son.",
+    "text": "రాణికి ఆ కథ చెప్పి, కొడుకు కోసం దుఃఖిస్తూ చనిపోతాడు.",
+    "back": "Having told the story to the queen, he dies grieving for a son.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "If you never meant it, are you still guilty?",
+    "text": "కావాలని చేయకపోయినా, నువ్వు దోషివేనా?",
+    "back": "Even if you did not do it intentionally, are you guilty?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "నువ్వు దోషివేనా?",
+        "issue": "The English says 'are you still guilty?' but the Telugu drops 'still', only asking 'are you guilty?'"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: help the king steal another man's wife, or die today.",
+    "text": "తర్వాతి కథ: మరొకరి భార్యను ఎత్తుకెళ్ళడానికి రాజుకు సాయం చెయ్యి, లేదా ఈ రోజే చావు.",
+    "back": "Next story: help the king to kidnap another's wife, or die today.",
+    "problems": []
+  }
+]

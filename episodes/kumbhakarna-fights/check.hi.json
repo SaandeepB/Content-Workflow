@@ -1,0 +1,78 @@
+[
+  {
+    "line": "hook",
+    "english": "This is your own fault, he tells his brother. Then he goes out to fight for him.",
+    "text": "यह आपकी अपनी ग़लती है, वह अपने भाई से कहता है। फिर वह उसी के लिए लड़ने निकलता है।",
+    "back": "This is your own fault, he says to his brother. Then he goes out to fight for him.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army is at the walls, and Ravana is afraid.",
+    "text": "भाई है लंका का राजा रावण। उसने राम की पत्नी सीता को चुराया है। अब राम की सेना दीवारों तक आ पहुँची है, और रावण डरा हुआ है।",
+    "back": "The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army has come up to the walls, and Ravana is scared.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He sends for his strongest warrior, the giant Kumbhakarna. But a curse makes the giant sleep for six months at a time.",
+    "text": "वह अपने सबसे बलवान योद्धा, विशालकाय कुंभकर्ण को बुलवाता है। पर एक शाप के कारण वह एक बार में छह महीने सोता है।",
+    "back": "He calls for his strongest warrior, the giant Kumbhakarna. But because of a curse, he sleeps for six months at a time.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Drums do not wake him. Clubs do not wake him. In the end, elephants have to walk on him.",
+    "text": "ढोल से वह नहीं जागता। गदाओं की मार से भी नहीं जागता। आख़िर हाथियों को उस पर चलना पड़ता है।",
+    "back": "He does not wake with drums. He does not wake even with the strike of maces. In the end, elephants have to walk on him.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "He hears the news and goes to the king. We all warned you, he says. Now give Sita back.",
+    "text": "ख़बर सुनकर वह राजा के पास जाता है। हम सबने आपको चेताया था, वह कहता है। अब सीता को लौटा दीजिए।",
+    "back": "Hearing the news, he goes to the king. We all warned you, he says. Now return Sita.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Their brother Vibhishana gave the same advice. Ravana would not listen, so Vibhishana joined Rama.",
+    "text": "उनके भाई विभीषण ने भी यही सलाह दी थी। रावण ने नहीं सुनी, तो विभीषण राम से जा मिला।",
+    "back": "Their brother Vibhishana had also given this same advice. Ravana did not listen, so Vibhishana joined with Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Ravana is angry. If I made mistakes, this is no time to blame me. Brother, help me put them right.",
+    "text": "रावण को गुस्सा आता है। मुझसे ग़लतियाँ हुई हों, तो भी यह दोष देने का समय नहीं। भाई, उन्हें सुधारने में मेरी मदद करो।",
+    "back": "Ravana gets angry. Even if I have made mistakes, this is not the time to blame. Brother, help me in correcting them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "यह दोष देने का समय नहीं",
+        "issue": "The English says 'blame me' but the Hindi omits the object 'me'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Kumbhakarna calms him. Forget the past, he says. I would fight the gods themselves for you.",
+    "text": "कुंभकर्ण उसे शांत करता है। बीती बातें भूल जाइए, वह कहता है। आपके लिए मैं देवताओं से भी लड़ जाऊँगा।",
+    "back": "Kumbhakarna calms him. Forget the past things, he says. For you I would fight even the gods.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Rama's soldiers run from him in terror. He fights on until he meets Rama, and Rama kills him.",
+    "text": "राम के सैनिक डरकर उससे भागते हैं। वह तब तक लड़ता है जब तक राम सामने नहीं आते, और राम उसे मार देते हैं।",
+    "back": "Rama's soldiers run away from him in fear. He fights until Rama comes in front, and Rama kills him.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is he a better brother than Vibhishana?",
+    "text": "क्या वह विभीषण से बेहतर भाई है?",
+    "back": "Is he a better brother than Vibhishana?",
+    "problems": []
+  }
+]

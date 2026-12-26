@@ -187,3 +187,83 @@ date,step,what,inr_before_gst,basis
 2026-12-25,voice,shalyas-promise Hindi (11 calls),1.89,computed from API usage
 2026-12-25,voice,shalyas-promise Telugu (11 calls),2.01,computed from API usage
 2026-12-25,voice,shalyas-promise Tamil (11 calls),2.28,computed from API usage
+2026-12-25,check,bhishmas-secret (10 calls),1.99,computed from API usage
+2026-12-25,check,bhishmas-secret Hindi (1 calls),0.35,computed from API usage
+2026-12-25,check,bhishmas-secret Telugu (1 calls),0.32,computed from API usage
+2026-12-25,check,bhishmas-secret Tamil (1 calls),0.36,computed from API usage
+2026-12-25,check,bhishmas-secret (5 calls),1.07,computed from API usage
+2026-12-25,check,bhishmas-secret Hindi (1 calls),0.30,computed from API usage
+2026-12-25,check,bhishmas-secret Telugu (1 calls),0.27,computed from API usage
+2026-12-25,check,bhishmas-secret Tamil (1 calls),0.21,computed from API usage
+2026-12-25,check,bhishmas-secret Hindi (1 calls),0.30,computed from API usage
+2026-12-25,check,bhishmas-secret Telugu (1 calls),0.11,computed from API usage
+2026-12-25,voice,bhishmas-secret (11 calls),1.85,computed from API usage
+2026-12-25,check,truth-that-killed (6 calls),1.69,computed from API usage
+2026-12-25,check,bhimas-foul-blow (10 calls),1.87,computed from API usage
+2026-12-25,check,night-attack (11 calls),2.63,computed from API usage
+2026-12-25,check,arrow-in-the-dark (12 calls),2.72,computed from API usage
+2026-12-25,check,marichas-choice (11 calls),2.80,computed from API usage
+2026-12-25,check,kumbhakarna-fights (10 calls),2.60,computed from API usage
+2026-12-25,check,truth-that-killed (11 calls),2.65,computed from API usage
+2026-12-25,check,bhimas-foul-blow (5 calls),1.11,computed from API usage
+2026-12-25,check,night-attack (4 calls),0.99,computed from API usage
+2026-12-25,check,arrow-in-the-dark (7 calls),1.70,computed from API usage
+2026-12-25,check,marichas-choice (10 calls),2.64,computed from API usage
+2026-12-25,check,kumbhakarna-fights (8 calls),2.19,computed from API usage
+2026-12-25,check,truth-that-killed (6 calls),1.73,computed from API usage
+2026-12-25,check,bhimas-foul-blow (1 calls),0.16,computed from API usage
+2026-12-25,check,marichas-choice (2 calls),0.41,computed from API usage
+2026-12-25,check,kumbhakarna-fights (5 calls),1.40,computed from API usage
+2026-12-25,check,truth-that-killed (5 calls),1.26,computed from API usage
+2026-12-25,check,arrow-in-the-dark (7 calls),2.00,computed from API usage
+2026-12-25,check,marichas-choice (1 calls),0.24,computed from API usage
+2026-12-25,check,kumbhakarna-fights (4 calls),1.20,computed from API usage
+2026-12-25,check,truth-that-killed Hindi (1 calls),0.35,computed from API usage
+2026-12-25,check,truth-that-killed Telugu (1 calls),0.29,computed from API usage
+2026-12-25,check,truth-that-killed Tamil (1 calls),0.29,computed from API usage
+2026-12-25,check,bhimas-foul-blow Hindi (1 calls),0.37,computed from API usage
+2026-12-25,check,bhimas-foul-blow Telugu (1 calls),0.31,computed from API usage
+2026-12-25,check,bhimas-foul-blow Tamil (1 calls),0.25,computed from API usage
+2026-12-25,check,night-attack Hindi (1 calls),0.33,computed from API usage
+2026-12-25,check,night-attack Telugu (1 calls),0.34,computed from API usage
+2026-12-25,check,night-attack Tamil (1 calls),0.31,computed from API usage
+2026-12-25,check,arrow-in-the-dark Hindi (1 calls),0.35,computed from API usage
+2026-12-25,check,arrow-in-the-dark Telugu (1 calls),0.41,computed from API usage
+2026-12-25,check,arrow-in-the-dark Tamil (1 calls),0.24,computed from API usage
+2026-12-25,check,marichas-choice Hindi (1 calls),0.26,computed from API usage
+2026-12-25,check,marichas-choice Telugu (1 calls),0.32,computed from API usage
+2026-12-25,check,marichas-choice Tamil (1 calls),0.40,computed from API usage
+2026-12-25,check,kumbhakarna-fights Hindi (1 calls),0.38,computed from API usage
+2026-12-25,check,kumbhakarna-fights Telugu (1 calls),0.29,computed from API usage
+2026-12-25,check,kumbhakarna-fights Tamil (1 calls),0.30,computed from API usage
+2026-12-25,check,truth-that-killed (2 calls),0.52,computed from API usage
+2026-12-25,check,truth-that-killed Hindi (0 calls),0.00,computed from API usage
+2026-12-25,check,truth-that-killed Telugu (1 calls),0.10,computed from API usage
+2026-12-25,check,truth-that-killed Tamil (1 calls),0.25,computed from API usage
+2026-12-25,check,bhimas-foul-blow (1 calls),0.15,computed from API usage
+2026-12-25,check,bhimas-foul-blow Hindi (0 calls),0.00,computed from API usage
+2026-12-25,check,bhimas-foul-blow Telugu (0 calls),0.00,computed from API usage
+2026-12-25,check,bhimas-foul-blow Tamil (1 calls),0.26,computed from API usage
+2026-12-25,check,night-attack (1 calls),0.19,computed from API usage
+2026-12-25,check,night-attack Hindi (1 calls),0.08,computed from API usage
+2026-12-25,check,night-attack Telugu (1 calls),0.19,computed from API usage
+2026-12-25,check,night-attack Tamil (1 calls),0.19,computed from API usage
+2026-12-25,check,arrow-in-the-dark (3 calls),0.51,computed from API usage
+2026-12-25,check,arrow-in-the-dark Hindi (1 calls),0.21,computed from API usage
+2026-12-25,check,arrow-in-the-dark Telugu (1 calls),0.17,computed from API usage
+2026-12-25,check,arrow-in-the-dark Tamil (1 calls),0.17,computed from API usage
+2026-12-25,check,marichas-choice (2 calls),0.62,computed from API usage
+2026-12-25,check,marichas-choice Hindi (0 calls),0.00,computed from API usage
+2026-12-25,check,marichas-choice Telugu (0 calls),0.00,computed from API usage
+2026-12-25,check,marichas-choice Tamil (1 calls),0.05,computed from API usage
+2026-12-25,check,kumbhakarna-fights (3 calls),0.90,computed from API usage
+2026-12-25,check,kumbhakarna-fights Hindi (1 calls),0.09,computed from API usage
+2026-12-25,check,kumbhakarna-fights Telugu (0 calls),0.00,computed from API usage
+2026-12-25,check,kumbhakarna-fights Tamil (1 calls),0.12,computed from API usage
+2026-12-25,check,kumbhakarna-fights (1 calls),0.28,computed from API usage
+2026-12-26,voice,truth-that-killed (11 calls),1.78,computed from API usage
+2026-12-26,voice,bhimas-foul-blow (11 calls),1.87,computed from API usage
+2026-12-26,voice,night-attack (11 calls),1.75,computed from API usage
+2026-12-26,voice,arrow-in-the-dark (11 calls),1.80,computed from API usage
+2026-12-26,voice,marichas-choice (11 calls),1.77,computed from API usage
+2026-12-26,voice,kumbhakarna-fights (10 calls),1.82,computed from API usage

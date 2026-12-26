@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "A hermit who never lies tells one truth. People die for it, and he goes to hell.",
+    "text": "பொய்யே சொல்லாத ஒரு முனிவர் ஒரு உண்மையைச் சொல்கிறார். அதனால் மக்கள் இறக்கிறார்கள், அவர் நரகத்துக்குப் போகிறார்.",
+    "back": "A sage who never tells a lie tells one truth. Because of that, people die, and he goes to hell.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "In the middle of a war, Arjuna draws his sword on his own brother, King Yudhishthira.",
+    "text": "போரின் நடுவே, அர்ஜுனன் தன் சொந்த அண்ணனான மன்னர் யுதிஷ்டிரர் மீது வாளை உருவுகிறான்.",
+    "back": "In the middle of the war, Arjuna draws his sword on his own elder brother, King Yudhishthira.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Arjuna has a secret vow. Whoever tells him to give away his bow must die. His brother just said it.",
+    "text": "அர்ஜுனனுக்கு ஒரு ரகசிய சபதம் உண்டு. அவன் வில்லை வேறொருவருக்குக் கொடுக்கச் சொல்பவர் இறக்க வேண்டும். அண்ணன் இப்போது அதைத்தான் சொன்னார்.",
+    "back": "Arjuna has a secret vow. One who tells to give his bow to another must die. Elder brother just said that.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "சொல்பவர்",
+        "issue": "The English says 'tells him', but the Tamil only says 'one who tells to give his bow to another', dropping the 'him'."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Krishna stops him with a story. A hermit named Kaushika vowed always to speak the truth. He became famous for it.",
+    "text": "கிருஷ்ணர் ஒரு கதையால் அவனைத் தடுக்கிறார். கௌசிகர் என்ற முனிவர் எப்போதும் உண்மையே பேசுவதாக விரதம் எடுத்தார். அதனால் புகழ் பெற்றார்.",
+    "back": "Krishna stops him with a story. A sage named Kaushika took a vow to always speak the truth. Because of that, he became famous.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "One day, people hide in his forest from robbers. The robbers ask him, in the name of truth, where they went.",
+    "text": "ஒரு நாள், சிலர் கொள்ளையரிடமிருந்து தப்பி அவர் காட்டில் ஒளிகிறார்கள். அவர்கள் எங்கே போனார்கள் என்று, சத்தியத்தின் பெயரால் கொள்ளையர் அவரிடம் கேட்கிறார்கள்.",
+    "back": "One day, some people escape from robbers and hide in his forest. Where they went, the robbers ask him in the name of truth.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Kaushika does not lie. They are in the forest, he says. The robbers find them and kill them all.",
+    "text": "கௌசிகர் பொய் சொல்லவில்லை. அவர்கள் காட்டில் இருக்கிறார்கள், என்கிறார். கொள்ளையர் அவர்களைக் கண்டுபிடித்து, எல்லோரையும் கொல்கிறார்கள்.",
+    "back": "Kaushika did not lie. They are in the forest, he says. The robbers find them and kill everyone.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "கௌசிகர் பொய் சொல்லவில்லை",
+        "issue": "The English uses present tense 'does not lie', but the Tamil uses past tense 'did not lie', which is inconsistent with the surrounding present tense narrative."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "And for those true words, he falls into hell.",
+    "text": "அந்த உண்மையான வார்த்தைகளுக்காகவே, அவர் நரகத்தில் விழுகிறார்.",
+    "back": "For those true words, he falls into hell.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Nothing is higher than truth, Krishna says. But when a life is in danger, a lie can be right, and the truth can be wrong.",
+    "text": "உண்மையைவிட உயர்ந்தது எதுவும் இல்லை, என்கிறார் கிருஷ்ணர். ஆனால் உயிர் ஆபத்தில் இருக்கும்போது, பொய் சரியாகலாம், உண்மை தவறாகலாம்.",
+    "back": "Nothing is higher than truth, says Krishna. But when life is in danger, a lie can be right, and truth can be wrong.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Arjuna listens. He asks Krishna for a way to let his brother live.",
+    "text": "அர்ஜுனன் செவிசாய்க்கிறான். அண்ணன் உயிரோடு இருக்க ஒரு வழி சொல்லும்படி கிருஷ்ணரிடம் கேட்கிறான்.",
+    "back": "Arjuna listens. He asks Krishna to tell a way for the brother to be alive.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Can the truth be a sin?",
+    "text": "உண்மையும் பாவமாக முடியுமா?",
+    "back": "Can truth also end up as a sin?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "உண்மையும்",
+        "issue": "The English does not include 'also'; the Tamil adds the suffix உம் to truth."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a duel for a whole kingdom, won with a foul blow.",
+    "text": "அடுத்த கதை: ஒரு முழு ராஜ்யத்துக்கான சண்டை, விதியை மீறிய ஓர் அடியால் வெல்லப்படுகிறது.",
+    "back": "Next story: a fight for a whole kingdom, is won with a blow that broke the rules.",
+    "problems": []
+  }
+]

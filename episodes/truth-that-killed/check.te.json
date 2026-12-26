@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "A hermit who never lies tells one truth. People die for it, and he goes to hell.",
+    "text": "ఎప్పుడూ అబద్ధమాడని ఒక ముని ఒక నిజం చెబుతాడు. దానివల్ల మనుషులు చనిపోతారు, అతను నరకానికి వెళ్తాడు.",
+    "back": "A sage who never lies tells one truth. Because of that, people die, and he goes to hell.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "In the middle of a war, Arjuna draws his sword on his own brother, King Yudhishthira.",
+    "text": "యుద్ధం మధ్యలో, అర్జునుడు సొంత అన్న అయిన రాజు యుధిష్ఠిరుడిపై కత్తి దూస్తాడు.",
+    "back": "In the middle of the war, Arjuna draws his sword on his own brother who is King Yudhishthira.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Arjuna has a secret vow. Whoever tells him to give away his bow must die. His brother just said it.",
+    "text": "అర్జునుడికి ఒక రహస్య శపథం ఉంది. తన విల్లును ఇంకొకరికి ఇచ్చెయ్యమని ఎవరు చెప్పినా, వాళ్ళు చావాలి. అన్న ఇప్పుడే ఆ మాట అన్నాడు.",
+    "back": "Arjuna has a secret vow. Whoever tells to give his bow to another must die. Brother just now said that word.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "తన విల్లును ఇంకొకరికి ఇచ్చెయ్యమని ఎవరు చెప్పినా",
+        "issue": "The English says 'tells him to give away his bow', but the Telugu omits 'him' (Arjuna); it just says 'whoever tells to give his bow to another'."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Krishna stops him with a story. A hermit named Kaushika vowed always to speak the truth. He became famous for it.",
+    "text": "కృష్ణుడు ఒక కథతో అతన్ని ఆపుతాడు. కౌశికుడనే ముని ఎప్పుడూ నిజమే చెబుతానని వ్రతం పట్టాడు. దానితో పేరు పొందాడు.",
+    "back": "Krishna stops him with a story. A sage named Kaushika took a vow to always tell the truth. He got fame with that.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "One day, people hide in his forest from robbers. The robbers ask him, in the name of truth, where they went.",
+    "text": "ఒక రోజు, కొందరు దొంగల నుంచి తప్పించుకుని అతని అడవిలో దాక్కుంటారు. వాళ్ళు ఎటు వెళ్ళారని, సత్యం పేరు మీద దొంగలు అతన్ని అడుగుతారు.",
+    "back": "One day, some escaping from thieves hide in his forest. Where they went, in the name of truth, thieves ask him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Kaushika does not lie. They are in the forest, he says. The robbers find them and kill them all.",
+    "text": "కౌశికుడు అబద్ధం చెప్పడు. వాళ్ళు అడవిలో ఉన్నారు, అంటాడు. దొంగలు వాళ్ళను వెతికి, అందరినీ చంపేస్తారు.",
+    "back": "Kaushika does not lie. They are in the forest, he says. Thieves search them, and kill everyone.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "And for those true words, he falls into hell.",
+    "text": "ఆ నిజమైన మాటల వల్లే, అతను నరకంలో పడతాడు.",
+    "back": "Because of those true words, he falls into hell.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Nothing is higher than truth, Krishna says. But when a life is in danger, a lie can be right, and the truth can be wrong.",
+    "text": "సత్యాన్ని మించింది లేదు, అంటాడు కృష్ణుడు. కానీ ప్రాణం ప్రమాదంలో ఉన్నప్పుడు, అబద్ధం ఒప్పు కావచ్చు, నిజం తప్పు కావచ్చు.",
+    "back": "Nothing is higher than truth, says Krishna. But when life is in danger, a lie can be right, truth can be wrong.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Arjuna listens. He asks Krishna for a way to let his brother live.",
+    "text": "అర్జునుడు వింటాడు. తన అన్న బతికే దారి చెప్పమని కృష్ణుడిని అడుగుతాడు.",
+    "back": "Arjuna listens. He asks Krishna to tell a way for his brother to live.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Can the truth be a sin?",
+    "text": "నిజం కూడా పాపం కాగలదా?",
+    "back": "Can truth also become a sin?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "కూడా",
+        "issue": "The English does not include 'also'; the Telugu adds 'కూడా', making it 'Can truth also become a sin?'"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a duel for a whole kingdom, won with a foul blow.",
+    "text": "తర్వాతి కథ: మొత్తం రాజ్యం కోసం ఒక పోరు, దాన్ని గెలిపించేది ఒక అధర్మ దెబ్బ.",
+    "back": "Next story: a fight for the whole kingdom, that which makes it win is an unrighteous blow.",
+    "problems": []
+  }
+]

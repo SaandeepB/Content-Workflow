@@ -1,0 +1,78 @@
+[
+  {
+    "line": "hook",
+    "english": "This is your own fault, he tells his brother. Then he goes out to fight for him.",
+    "text": "ఇది నీ తప్పే, అని అన్నతో అంటాడు. తర్వాత ఆ అన్న కోసమే పోరాడటానికి వెళ్తాడు.",
+    "back": "This is your fault, he says to his brother. Then he goes to fight for that brother.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army is at the walls, and Ravana is afraid.",
+    "text": "ఆ అన్న లంక రాజు రావణుడు. అతను రాముడి భార్య సీతను ఎత్తుకొచ్చాడు. ఇప్పుడు రాముడి సైన్యం కోట గోడల దగ్గరుంది, రావణుడికి భయం వేస్తోంది.",
+    "back": "That brother is the king of Lanka, Ravana. He kidnapped Rama's wife Sita. Now Rama's army is near the fort walls, and fear is coming to Ravana.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He sends for his strongest warrior, the giant Kumbhakarna. But a curse makes the giant sleep for six months at a time.",
+    "text": "తన అత్యంత బలమైన యోధుడు, భారీకాయుడు కుంభకర్ణుడిని పిలిపిస్తాడు. కానీ ఒక శాపం వల్ల అతను ఒక్కసారి పడుకుంటే ఆరు నెలలు నిద్రపోతాడు.",
+    "back": "He calls his strongest warrior, the giant Kumbhakarna. But because of a curse, if he lies down once, he sleeps for six months.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Drums do not wake him. Clubs do not wake him. In the end, elephants have to walk on him.",
+    "text": "డప్పుల మోతకు అతను లేవడు. గదలతో కొట్టినా లేవడు. చివరికి ఏనుగులు అతని మీద నడవాల్సి వస్తుంది.",
+    "back": "He does not rise at the beat of drums. Even if beaten with clubs, he does not rise. Finally elephants have to walk on him.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "ఏనుగులు అతని మీద నడవాల్సి వస్తుంది",
+        "issue": "Subject-verb agreement error: plural subject 'ఏనుగులు' requires plural verb 'నడవాల్సి వస్తాయి', not singular 'వస్తుంది'."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "He hears the news and goes to the king. We all warned you, he says. Now give Sita back.",
+    "text": "వార్త విని రాజు దగ్గరికి వెళ్తాడు. మేమంతా నిన్ను హెచ్చరించాం, అంటాడు. ఇప్పుడు సీతను తిరిగిచ్చెయ్యి.",
+    "back": "Having heard the news, he goes to the king. We all warned you, he says. Now give back Sita.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Their brother Vibhishana gave the same advice. Ravana would not listen, so Vibhishana joined Rama.",
+    "text": "వాళ్ళ తమ్ముడు విభీషణుడు కూడా ఇదే సలహా ఇచ్చాడు. రావణుడు వినలేదు, దాంతో విభీషణుడు రాముడితో చేరాడు.",
+    "back": "Their younger brother Vibhishana also gave the same advice. Ravana did not listen, so Vibhishana joined with Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Ravana is angry. If I made mistakes, this is no time to blame me. Brother, help me put them right.",
+    "text": "రావణుడికి కోపం వస్తుంది. నేను తప్పులు చేసి ఉన్నా, నిందించే సమయం ఇది కాదు. తమ్ముడూ, వాటిని సరిదిద్దడానికి సాయం చెయ్యి.",
+    "back": "Anger comes to Ravana. Even if I have made mistakes, this is not the time to blame. Younger brother, help to correct them.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Kumbhakarna calms him. Forget the past, he says. I would fight the gods themselves for you.",
+    "text": "కుంభకర్ణుడు అతన్ని శాంతింపజేస్తాడు. జరిగింది మర్చిపో, అంటాడు. నీ కోసం దేవుళ్ళతోనైనా పోరాడతాను.",
+    "back": "Kumbhakarna pacifies him. Forget what happened, he says. I will fight even with gods for you.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Rama's soldiers run from him in terror. He fights on until he meets Rama, and Rama kills him.",
+    "text": "రాముడి సైనికులు భయంతో అతని నుంచి పారిపోతారు. రాముడు ఎదురయ్యేదాకా అతను పోరాడతాడు, రాముడు అతన్ని చంపుతాడు.",
+    "back": "Rama's soldiers flee from him in fear. He fights until he meets Rama, and Rama kills him.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is he a better brother than Vibhishana?",
+    "text": "అతను విభీషణుడి కంటే మంచి సోదరుడా?",
+    "back": "Is he a better brother than Vibhishana?",
+    "problems": []
+  }
+]

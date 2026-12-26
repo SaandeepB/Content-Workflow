@@ -478,19 +478,52 @@
       "number": 14
     },
     "title": "Bhishma tells his enemies how to kill him",
-    "question": "Honour, or betrayal of his own side?",
+    "question": "Was it honour, or betrayal of his own side?",
     "source_refs": [
       {
         "work": "Mahabharata",
         "book": 6,
         "section": 108,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 6,
+        "section": 119,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 6,
+        "section": 120,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 174,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 190,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 195,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "Shikhandi is Amba reborn; keep the wording close to the source.",
+    "canon_notes": "Shikhandi is Amba reborn (Udyoga Parva 195): born a girl, later a man through a Yaksha. The script says only 'born a girl'. Bhishma may choose when he dies (Bhishma Parva 120); he does not die in this episode.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "status_hi": "approved",
+    "status_te": "approved",
+    "status_ta": "approved"
   },
   {
     "id": "truth-that-killed",
@@ -507,12 +540,21 @@
         "book": 8,
         "section": 69,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 8,
+        "section": 70,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "Krishna tells this story to Arjuna. A reply to episode 5.",
+    "canon_notes": "Krishna tells this story to Arjuna. A reply to episode 5. Ganguli spells the hermit Kausika. Leave out Valaka the hunter, the other half of the lesson. Krishna's rule is about danger to life (069-002c); do not make it a general permission to lie. Arjuna spares Yudhishthira, then insults him instead (section 70); the script stops before that.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "status_hi": "approved",
+    "status_te": "approved",
+    "status_ta": "approved"
   },
   {
     "id": "bhimas-foul-blow",
@@ -541,12 +583,39 @@
         "book": 9,
         "section": 61,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 9,
+        "section": 32,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 9,
+        "section": 33,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 9,
+        "section": 55,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 2,
+        "section": 70,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "Duryodhana lists the Pandavas' other tricks; do not retell earlier episodes.",
+    "canon_notes": "The text calls Balarama 'Rama' and 'Baladeva'; the script uses Balarama, so nobody takes him for Rama of the Ramayana. Arjuna strikes his own left thigh as the sign, on Krishna's advice. Duryodhana lists the Pandavas' other tricks (061-002e, 002f); do not retell earlier episodes. He is not dead at the end. Leave out Bhima's foot on his head.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "status_hi": "approved",
+    "status_te": "approved",
+    "status_ta": "approved"
   },
   {
     "id": "night-attack",
@@ -567,6 +636,12 @@
       {
         "work": "Mahabharata",
         "book": 10,
+        "section": 4,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 10,
         "section": 5,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       },
@@ -575,12 +650,21 @@
         "book": 10,
         "section": 8,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 10,
+        "section": 10,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "No gore. Kripa argues against it in section 5.",
+    "canon_notes": "No gore: say who dies, not how. Kripa argues against it in sections 4 and 5, then goes with him (005-006) and guards the gate (008-012), so do not make Kripa innocent. The Pandava brothers, Krishna and Satyaki were not in the camp (008-021). Draupadi's five sons are named in 008-007b and 007c.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "status_hi": "approved",
+    "status_te": "approved",
+    "status_ta": "approved"
   },
   {
     "id": "arrow-in-the-dark",
@@ -590,7 +674,7 @@
       "number": 18
     },
     "title": "The arrow in the dark",
-    "question": "Does \"I didn't mean to\" erase guilt?",
+    "question": "If you never meant it, are you still guilty?",
     "source_refs": [
       {
         "work": "Ramayana",
@@ -605,10 +689,13 @@
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       }
     ],
-    "canon_notes": "Dasaratha tells the story himself. The father's curse leads to his own death.",
+    "canon_notes": "Dasaratha tells the story himself, to Kausalya, on the night he dies. The boy is a hermit's son, not a Brahman (063-003b); leave that out. The father says Dasaratha lives only because he did not plan it (064-003a, 003c), and still curses him (064-008b). Both parents then die on their son's pyre (064-009a); leave it out. The shortlist question was: Does 'I didn't mean to' erase guilt? Reworded because the voice reads no quotation marks.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "status_hi": "approved",
+    "status_te": "approved",
+    "status_ta": "approved"
   },
   {
     "id": "marichas-choice",
@@ -620,6 +707,30 @@
     "title": "Maricha's choice",
     "question": "Is it still your crime if you were forced?",
     "source_refs": [
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 36,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 37,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 38,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 39,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
       {
         "work": "Ramayana",
         "book": 3,
@@ -637,12 +748,27 @@
         "book": 3,
         "section": 42,
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 43,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 44,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       }
     ],
-    "canon_notes": "He would rather be killed by Rama than by Ravana (RM-03-041-001h).",
+    "canon_notes": "He would rather be killed by Rama than by Ravana (041-001h). He killed hermits himself before he became one (039-001b, 001f), so do not make him innocent. Ravana offers half his realm (040-002k). Maricha calls out in Rama's voice as he dies, remembering the order (044-001g, 001h). Do not say what Lakshman does; that comes in canto 45.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "status_hi": "approved",
+    "status_te": "approved",
+    "status_ta": "approved"
   },
   {
     "id": "kumbhakarna-fights",
@@ -657,6 +783,36 @@
       {
         "work": "Ramayana",
         "book": 6,
+        "section": 12,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 14,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 17,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 60,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 61,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
         "section": 62,
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       },
@@ -665,11 +821,32 @@
         "book": 6,
         "section": 63,
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 65,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 66,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 67,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       }
     ],
-    "canon_notes": "The mirror of episode 10.",
+    "canon_notes": "The mirror of episode 10. He warns Ravana (063-001a, 001b), then promises to fight (063-003a to 003c). He is no gentle hero: he eats his enemies (067-001h) and Rama's side fears him. No gore: say that Rama's arrows kill him, not how. No teaser yet, because no episode 21 is agreed.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "status_hi": "approved",
+    "status_te": "approved",
+    "status_ta": "approved"
   }
 ]

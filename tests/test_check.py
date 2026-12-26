@@ -1,7 +1,9 @@
 import json
+import socket
 import unittest
+from unittest import mock
 from engine.check import check, claim_flags, longest_copy, review_page, rule_flags
-from engine.sarvam import BadReply, OverBudget, Run
+from engine.sarvam import BadReply, OverBudget, Run, http_post
 
 P = [{"id": "X-1", "text": "The king fell on the ground, wounded by the arrow of his foe."}, {"id": "X-2", "text": "Then he spoke to his son."}]
 TOPIC = {"id": "t", "title": "T", "question": "Was it fair?", "canon_notes": "Keep the son.", "source_refs": [{"work": "Mahabharata"}]}
@@ -54,6 +56,11 @@ class Money(unittest.TestCase):
         with self.assertRaises(BadReply):
             run.ask("s", "u", 100)
         self.assertGreater(run.spent, 0)
+
+    def test_a_timeout_is_a_lost_reply_not_a_crash(self):
+        with mock.patch("engine.sarvam.api_key", return_value="k"), mock.patch("urllib.request.urlopen", side_effect=socket.timeout("timed out")):
+            with self.assertRaises(BadReply):
+                http_post({})
 
 
 class Flow(unittest.TestCase):

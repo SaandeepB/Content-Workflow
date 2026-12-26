@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.",
+    "text": "रात में दुश्मन उनके तंबू में आते हैं। आपको कैसे मारें, वे पूछते हैं। और भीष्म बता देते हैं।",
+    "back": "At night enemies come to his tent. How to kill you, they ask. And Bhishma tells them.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Bhishma fights for Duryodhana, against the orphans he raised: the Pandavas. No one can defeat him.",
+    "text": "भीष्म दुर्योधन के लिए अपने ही पाले अनाथों से लड़ रहे हैं: पांडवों से। उन्हें कोई हरा नहीं सकता।",
+    "back": "Bhishma is fighting for Duryodhana against the orphans he himself raised: the Pandavas. No one can defeat him.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "पांडवों से",
+        "issue": "The trailing 'से' after the colon makes it read as 'from the Pandavas' instead of an appositive 'the Pandavas', and the first 'से' already means 'against', so the sentence becomes awkward and changes the structure from the English."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "They take off their armour, enter his tent and bow. What can I do for you, he asks.",
+    "text": "वे कवच उतारकर तंबू में आते हैं और प्रणाम करते हैं। मैं तुम्हारे लिए क्या करूँ, भीष्म पूछते हैं।",
+    "back": "They take off their armour, come into the tent and bow. What can I do for you, Bhishma asks.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "How can you die, asks Yudhishthira. While I live, you cannot win, he says. Strike me down.",
+    "text": "आप कैसे मर सकते हैं, युधिष्ठिर पूछते हैं। मेरे जीते-जी तुम नहीं जीतोगे, भीष्म कहते हैं। मुझे मार गिराओ।",
+    "back": "How can you die, Yudhishthira asks. While I live, you will not win, Bhishma says. Strike me down.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "But I will never fight Shikhandi, who was born a girl. Put Shikhandi in front, and let Arjuna shoot.",
+    "text": "पर मैं शिखंडी से कभी नहीं लड़ूँगा, जो जन्म से स्त्री था। शिखंडी को आगे रखो, और अर्जुन बाण चलाए।",
+    "back": "But I will never fight Shikhandi, who was a woman from birth. Put Shikhandi in front, and let Arjuna shoot arrows.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "जो जन्म से स्त्री था",
+        "issue": "who was born a girl - 'स्त्री' means woman, not girl"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Shikhandi was Amba, reborn. Bhishma once carried her off, and she swore to kill him.",
+    "text": "शिखंडी पिछले जन्म में अंबा था। भीष्म ने अंबा का हरण किया था, और उसने उन्हें मारने की कसम खाई।",
+    "back": "Shikhandi was Amba in the previous birth. Bhishma had abducted Amba, and she had sworn to kill him.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Arjuna is filled with grief and shame. As a child I climbed into his lap. I called him father. How can I kill him?",
+    "text": "अर्जुन दुख और शर्म से भर जाता है। बचपन में मैं उनकी गोद में चढ़ा। मैंने उन्हें पिता कहा। मैं उन्हें कैसे मारूँ?",
+    "back": "In battle, Shikhandi goes forward. Bhishma does not shoot arrows on him. Arjuna's arrows cover his body.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "In battle, Shikhandi goes first. Bhishma will not shoot him. Arjuna's arrows cover his body.",
+    "text": "युद्ध में शिखंडी आगे चलता है। भीष्म उस पर बाण नहीं चलाते। अर्जुन के बाण उनका शरीर ढक देते हैं।",
+    "back": "He falls on a bed of arrows. Even then, he himself chooses the time of death.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "He falls on a bed of arrows. Even then, he chooses when to die.",
+    "text": "वे बाणों की शय्या पर गिरते हैं। तब भी, मृत्यु का समय वे ख़ुद चुनते हैं।",
+    "back": "They fall on a bed of arrows. Even then, the time of death they themselves choose.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was it honour, or betrayal of his own side?",
+    "text": "क्या यह सम्मान था, या अपने ही पक्ष से धोखा?",
+    "back": "Was this honour, or betrayal from his own side?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "अपने ही पक्ष से धोखा",
+        "issue": "betrayal of his own side - 'से' means from rather than of"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a hermit who never lies tells one truth, and lands in hell.",
+    "text": "अगली कहानी: कभी झूठ न बोलने वाला तपस्वी एक सच बोलकर नरक पहुँचता है।",
+    "back": "Next story: a hermit who never lies tells one truth and reaches hell.",
+    "problems": []
+  }
+]

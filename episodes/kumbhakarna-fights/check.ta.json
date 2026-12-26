@@ -1,0 +1,90 @@
+[
+  {
+    "line": "hook",
+    "english": "This is your own fault, he tells his brother. Then he goes out to fight for him.",
+    "text": "இது உன் சொந்தத் தவறு, என்று அண்ணனிடம் சொல்கிறான். பிறகு அந்த அண்ணனுக்காகவே போரிடப் போகிறான்.",
+    "back": "This is your own fault, he tells his brother. Then he goes out to fight for that brother only.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அந்த அண்ணனுக்காகவே",
+        "issue": "in English the phrase is 'for him' but the Tamil adds 'that' and 'only', making it 'for that brother only'"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army is at the walls, and Ravana is afraid.",
+    "text": "அந்த அண்ணன் இலங்கை மன்னன் ராவணன். அவன் ராமரின் மனைவி சீதையைக் கவர்ந்து வந்தான். இப்போது ராமரின் படை மதில்களுக்கு அருகே நிற்கிறது, ராவணன் பயப்படுகிறான்.",
+    "back": "That brother is the king of Lanka, Ravana. He stole Rama's wife Sita. Now Rama's army stands near the walls, Ravana is afraid.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He sends for his strongest warrior, the giant Kumbhakarna. But a curse makes the giant sleep for six months at a time.",
+    "text": "தன் மிக வலிமையான வீரன், பேருருவம் கொண்ட கும்பகர்ணனை அழைக்கிறான். ஆனால் ஒரு சாபத்தால் அவன் ஒரு முறை தூங்கினால் ஆறு மாதம் தூங்குவான்.",
+    "back": "He calls his very strongest warrior, the giant Kumbhakarna. But because of a curse, if he sleeps once, he will sleep for six months.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Drums do not wake him. Clubs do not wake him. In the end, elephants have to walk on him.",
+    "text": "முரசுகள் அவனை எழுப்பவில்லை. தடிகளால் அடித்தும் எழவில்லை. கடைசியில் யானைகள் அவன்மீது நடக்க வேண்டியிருக்கிறது.",
+    "back": "Drums did not wake him. Even with clubs hitting, he did not rise. In the end, elephants have to walk on him.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "He hears the news and goes to the king. We all warned you, he says. Now give Sita back.",
+    "text": "செய்தி கேட்டு மன்னனிடம் போகிறான். நாங்கள் எல்லோரும் உன்னை எச்சரித்தோம், என்கிறான். இப்போது சீதையைத் திருப்பிக் கொடு.",
+    "back": "Hearing the news, he goes to the king. We all warned you, he says. Now give Sita back.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Their brother Vibhishana gave the same advice. Ravana would not listen, so Vibhishana joined Rama.",
+    "text": "அவர்கள் தம்பி விபீஷணனும் இதே ஆலோசனையைச் சொன்னான். ராவணன் கேட்கவில்லை, அதனால் விபீஷணன் ராமரோடு சேர்ந்தான்.",
+    "back": "Their younger brother Vibhishana also gave this same advice. Ravana did not listen, so Vibhishana joined with Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Ravana is angry. If I made mistakes, this is no time to blame me. Brother, help me put them right.",
+    "text": "ராவணனுக்குக் கோபம் வருகிறது. நான் தவறுகள் செய்திருந்தாலும், குறை சொல்ல இது நேரமில்லை. தம்பி, அவற்றைச் சரிசெய்ய எனக்கு உதவு.",
+    "back": "Anger comes to Ravana. Even if I have made mistakes, this is not the time to blame. Younger brother, help me to correct them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "குறை சொல்ல",
+        "issue": "in English the object 'me' is present in 'blame me' but the Tamil drops it"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Kumbhakarna calms him. Forget the past, he says. I would fight the gods themselves for you.",
+    "text": "கும்பகர்ணன் அவனை அமைதிப்படுத்துகிறான். நடந்ததை மறந்துவிடு, என்கிறான். உனக்காகத் தேவர்களோடும் போரிடுவேன்.",
+    "back": "Kumbhakarna calms him. Forget what happened, he says. I will fight even with the gods for you.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "தேவர்களோடும்",
+        "issue": "in English it says 'the gods themselves' but the Tamil says 'even with the gods', which changes the emphasis"
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Rama's soldiers run from him in terror. He fights on until he meets Rama, and Rama kills him.",
+    "text": "ராமரின் வீரர்கள் அவனைக் கண்டு பயந்து ஓடுகிறார்கள். ராமரை எதிர்கொள்ளும்வரை போரிடுகிறான், ராமர் அவனைக் கொல்கிறார்.",
+    "back": "Rama's soldiers see him and run away in fear. He fights until he faces Rama, and Rama kills him.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is he a better brother than Vibhishana?",
+    "text": "அவன் விபீஷணனைவிட நல்ல சகோதரனா?",
+    "back": "Is he a better brother than Vibhishana?",
+    "problems": []
+  }
+]

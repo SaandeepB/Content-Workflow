@@ -1,0 +1,103 @@
+[
+  {
+    "line": "hook",
+    "english": "A hermit who never lies tells one truth. People die for it, and he goes to hell.",
+    "text": "कभी झूठ न बोलने वाला एक तपस्वी एक सच बोलता है। उससे लोग मारे जाते हैं, और वह नरक पहुँचता है।",
+    "back": "A hermit who never lies speaks one truth. From that, people are killed, and he reaches hell.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "In the middle of a war, Arjuna draws his sword on his own brother, King Yudhishthira.",
+    "text": "युद्ध के बीच, अर्जुन अपने ही भाई, राजा युधिष्ठिर पर तलवार खींच लेता है।",
+    "back": "In the middle of war, Arjuna draws sword on his own brother, King Yudhishthira.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Arjuna has a secret vow. Whoever tells him to give away his bow must die. His brother just said it.",
+    "text": "अर्जुन की एक गुप्त प्रतिज्ञा है। जो उसे अपना धनुष किसी और को देने को कहे, उसे मरना होगा। उसके भाई ने अभी यही कहा है।",
+    "back": "Arjuna has a secret vow. Whoever tells him to give his bow to someone else, he must die. His brother just said this very thing.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Krishna stops him with a story. A hermit named Kaushika vowed always to speak the truth. He became famous for it.",
+    "text": "कृष्ण उसे एक कहानी से रोकते हैं। कौशिक नाम के तपस्वी ने हमेशा सच बोलने का व्रत लिया था। इसी से वह प्रसिद्ध हो गया।",
+    "back": "Krishna stops him with a story. A hermit named Kaushika took a vow to always speak the truth. He became famous for this very thing.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "One day, people hide in his forest from robbers. The robbers ask him, in the name of truth, where they went.",
+    "text": "एक दिन कुछ लोग डाकुओं से बचकर उसके वन में छिपते हैं। डाकू सत्य के नाम पर उससे पूछते हैं कि वे कहाँ गए।",
+    "back": "One day, some people hide in his forest from robbers. Robbers ask him in the name of truth where they went.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "कुछ लोग",
+        "issue": "The English says 'people', but the Hindi adds 'some' (कुछ), making it 'some people'."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Kaushika does not lie. They are in the forest, he says. The robbers find them and kill them all.",
+    "text": "कौशिक झूठ नहीं बोलता। वे वन में हैं, वह कहता है। डाकू उन्हें ढूँढकर सबको मार डालते हैं।",
+    "back": "Kaushika does not lie. They are in the forest, he says. Robbers find them and kill everyone.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "And for those true words, he falls into hell.",
+    "text": "और उन्हीं सच्चे शब्दों के कारण, वह नरक में गिरता है।",
+    "back": "And for those very true words, he falls into hell.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Nothing is higher than truth, Krishna says. But when a life is in danger, a lie can be right, and the truth can be wrong.",
+    "text": "सत्य से ऊँचा कुछ नहीं, कृष्ण कहते हैं। पर जब किसी की जान ख़तरे में हो, तो झूठ सही हो सकता है, और सच ग़लत।",
+    "back": "Nothing is higher than truth, Krishna says. But when someone's life is in danger, a lie can be right, and truth wrong.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "सच ग़लत",
+        "issue": "The English says 'the truth can be wrong', but the Hindi omits the modal 'can be', leaving only 'truth wrong'."
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Arjuna listens. He asks Krishna for a way to let his brother live.",
+    "text": "अर्जुन उनकी बात सुनता है। वह कृष्ण से ऐसा रास्ता पूछता है जिससे उसका भाई जीवित रहे।",
+    "back": "Arjuna listens to their talk. He asks Krishna for such a way that his brother remains alive.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Can the truth be a sin?",
+    "text": "क्या सच भी पाप हो सकता है?",
+    "back": "Can truth also be a sin?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "भी",
+        "issue": "The English does not include 'also', but the Hindi adds 'भी'."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a duel for a whole kingdom, won with a foul blow.",
+    "text": "अगली कहानी: पूरे राज्य के लिए एक द्वंद्व, जो एक अनुचित वार से जीता जाता है।",
+    "back": "Next story: a duel for the whole kingdom, which is won with an unfair blow.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "अगली कहानी",
+        "issue": "The English label is 'Next:', but the Hindi adds 'story' (कहानी)."
+      }
+    ]
+  }
+]

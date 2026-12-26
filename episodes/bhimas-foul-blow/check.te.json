@@ -1,0 +1,102 @@
+[
+  {
+    "line": "hook",
+    "english": "A duel for a whole kingdom. And it ends with a foul blow.",
+    "text": "మొత్తం రాజ్యం కోసం ఒక పోరు. అది అధర్మ దెబ్బతో ముగుస్తుంది.",
+    "back": "A fight for the whole kingdom. It ends with an unrighteous blow.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Duryodhana has lost the war. His troops are dead, and he has fled into a lake.",
+    "text": "దుర్యోధనుడు యుద్ధం ఓడిపోయాడు. సైనికులు చనిపోయారు, అతను పారిపోయి ఒక సరస్సులోకి వెళ్ళాడు.",
+    "back": "Duryodhana has lost the war. Soldiers have died, and he has fled and gone into a lake.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Yudhishthira makes him an offer. Fight one of us, with any weapon. Win, and you are king.",
+    "text": "యుధిష్ఠిరుడు అతనికి ఒక అవకాశం ఇస్తాడు. ఏ ఆయుధంతోనైనా మాలో ఒకరితో పోరాడు. గెలిస్తే, నువ్వే రాజు.",
+    "back": "Yudhishthira gives him an opportunity. Fight with any weapon with one of us. If you win, you are the king.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He picks the mace and faces Bhima. Bhima is stronger, but Duryodhana has more skill, and thirteen years of practice.",
+    "text": "అతను గద ఎంచుకుని భీముడికి ఎదురు నిలుస్తాడు. భీముడికి బలం ఎక్కువ, కానీ దుర్యోధనుడికి నేర్పు, పదమూడేళ్ళ సాధన ఎక్కువ.",
+    "back": "He picks the mace and stands opposite to Bhima. Bhima has more strength, but Duryodhana has more skill, thirteen years of practice more.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "పదమూడేళ్ళ సాధన ఎక్కువ",
+        "issue": "in English but Duryodhana has more skill, and thirteen years of practice."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "In a fair fight, Bhima will lose, Krishna warns. So Arjuna strikes his own thigh, where Bhima can see.",
+    "text": "న్యాయంగా పోరాడితే భీముడు ఓడిపోతాడు, అని కృష్ణుడు హెచ్చరిస్తాడు. దాంతో అర్జునుడు భీముడికి కనిపించేలా తొడ కొట్టుకుంటాడు.",
+    "back": "If fought fairly, Bhima will lose, thus Krishna warns. With that, Arjuna hits his thigh so that Bhima can see.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Bhima understands. Duryodhana once bared his thigh at their wife, Draupadi. Bhima swore to break it.",
+    "text": "భీముడికి అర్థమవుతుంది. ఒకప్పుడు దుర్యోధనుడు వాళ్ళ భార్య ద్రౌపదికి తొడ చూపించాడు. దాన్ని విరగ్గొడతానని భీముడు శపథం చేశాడు.",
+    "back": "Bhima understands. Once Duryodhana showed his thigh to their wife Draupadi. Bhima swore to break it.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Duryodhana jumps. Bhima's mace breaks his thighs. But the rules forbid any blow below the navel.",
+    "text": "దుర్యోధనుడు పైకి ఎగురుతాడు. భీముడి గద అతని తొడలను విరగ్గొడుతుంది. కానీ నాభి కింద కొట్టడం నిషేధం.",
+    "back": "Duryodhana jumps up. Bhima's mace breaks his thighs. But below the navel hitting is forbidden.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "నాభి కింద కొట్టడం నిషేధం",
+        "issue": "in English But the rules forbid any blow below the navel."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Krishna's brother Balarama runs at Bhima in fury. Krishna holds him back. Bhima only kept his vow, he says.",
+    "text": "కృష్ణుడి అన్న బలరాముడు కోపంతో భీముడిపైకి దూసుకెళ్తాడు. కృష్ణుడు ఆపుతాడు. భీముడు తన శపథం నిలబెట్టుకున్నాడు, అంతే, అంటాడు.",
+    "back": "Krishna's elder brother Balarama rushes at Bhima in anger. Krishna stops him. Bhima has kept his vow, that's all, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Balarama is not convinced. The world will call Bhima a crooked fighter, he says, and leaves.",
+    "text": "బలరాముడు ఒప్పుకోడు. లోకం భీముడిని కపట యోధుడు అంటుంది, అని వెళ్ళిపోతాడు.",
+    "back": "Balarama does not agree. The world calls Bhima a crooked fighter, thus he leaves.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "అంటుంది",
+        "issue": "in English The world will call Bhima a crooked fighter"
+      },
+      {
+        "kind": "language",
+        "words": "భీముడిని కపట యోధుడు అంటుంది",
+        "issue": "in English The world will call Bhima a crooked fighter"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Does a foul blow spoil a just win?",
+    "text": "ఒక అధర్మ దెబ్బ న్యాయమైన గెలుపును పాడు చేస్తుందా?",
+    "back": "Does an unrighteous blow spoil a just win?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the winners fall asleep, and one man creeps into their camp.",
+    "text": "తర్వాతి కథ: గెలిచినవాళ్ళు నిద్రపోతారు, ఒకడు రహస్యంగా వాళ్ళ శిబిరంలోకి వెళ్తాడు.",
+    "back": "Next story: the winners sleep, one man secretly goes into their camp.",
+    "problems": []
+  }
+]

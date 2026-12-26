@@ -1,0 +1,81 @@
+{
+  "hook": {
+    "text": "A duel for a whole kingdom. And it ends with a foul blow.",
+    "passage_ids": [
+      "MB-09-032-004",
+      "MB-09-058-002a",
+      "MB-09-058-002f",
+      "MB-09-058-002g",
+      "MB-09-060-002a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Duryodhana has lost the war. His troops are dead, and he has fled into a lake.",
+      "passage_ids": [
+        "MB-09-058-002c"
+      ]
+    },
+    {
+      "text": "Yudhishthira makes him an offer. Fight one of us, with any weapon. Win, and you are king.",
+      "passage_ids": [
+        "MB-09-032-004"
+      ]
+    },
+    {
+      "text": "He picks the mace and faces Bhima. Bhima is stronger, but Duryodhana has more skill, and thirteen years of practice.",
+      "passage_ids": [
+        "MB-09-032-005",
+        "MB-09-055-003c",
+        "MB-09-058-002a",
+        "MB-09-058-002c"
+      ]
+    },
+    {
+      "text": "In a fair fight, Bhima will lose, Krishna warns. So Arjuna strikes his own thigh, where Bhima can see.",
+      "passage_ids": [
+        "MB-09-058-002a",
+        "MB-09-058-002d"
+      ]
+    },
+    {
+      "text": "Bhima understands. Duryodhana once bared his thigh at their wife, Draupadi. Bhima swore to break it.",
+      "passage_ids": [
+        "MB-09-058-002d",
+        "MB-02-070-003a",
+        "MB-09-060-002c"
+      ]
+    },
+    {
+      "text": "Duryodhana jumps. Bhima's mace breaks his thighs. But the rules forbid any blow below the navel.",
+      "passage_ids": [
+        "MB-09-058-002g",
+        "MB-09-060-002a"
+      ]
+    },
+    {
+      "text": "Krishna's brother Balarama runs at Bhima in fury. Krishna holds him back. Bhima only kept his vow, he says.",
+      "passage_ids": [
+        "MB-09-060-002a",
+        "MB-09-060-002b",
+        "MB-09-060-002c",
+        "MB-09-060-002d"
+      ]
+    },
+    {
+      "text": "Balarama is not convinced. The world will call Bhima a crooked fighter, he says, and leaves.",
+      "passage_ids": [
+        "MB-09-060-003a"
+      ]
+    }
+  ],
+  "closing_question": "Does a foul blow spoil a just win?",
+  "teaser": {
+    "text": "Next: the winners fall asleep, and one man creeps into their camp.",
+    "passage_ids": [
+      "MB-10-008-003a",
+      "MB-10-008-021"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

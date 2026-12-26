@@ -1,0 +1,91 @@
+{
+  "hook": {
+    "text": "The war is won. The winners are asleep. And one man creeps into their camp.",
+    "passage_ids": [
+      "MB-10-008-003a",
+      "MB-10-008-018",
+      "MB-10-008-021",
+      "MB-10-010-003a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "He is Ashwatthama. His side has lost. Only he and two friends are left.",
+      "passage_ids": [
+        "MB-10-001-011b",
+        "MB-10-001-006",
+        "MB-10-009-001a"
+      ]
+    },
+    {
+      "text": "His father was killed after laying down his weapons. His king fell to a foul blow.",
+      "passage_ids": [
+        "MB-10-005-004a",
+        "MB-10-009-003a"
+      ]
+    },
+    {
+      "text": "He cannot sleep. He sees an owl kill crows as they sleep. That owl is my teacher, he thinks.",
+      "passage_ids": [
+        "MB-10-001-007a",
+        "MB-10-001-007b",
+        "MB-10-001-008a"
+      ]
+    },
+    {
+      "text": "His uncle Kripa begs him to stop. It is wrong to kill people in their sleep. Fight them in the morning.",
+      "passage_ids": [
+        "MB-10-001-010",
+        "MB-10-004-001b",
+        "MB-10-005-002",
+        "MB-10-005-003a"
+      ]
+    },
+    {
+      "text": "You have never done wrong, says Kripa. This would be a red stain on a white sheet.",
+      "passage_ids": [
+        "MB-10-005-003a",
+        "MB-10-005-003b"
+      ]
+    },
+    {
+      "text": "They broke every rule first, says Ashwatthama. Why do you not blame them?",
+      "passage_ids": [
+        "MB-10-005-004a",
+        "MB-10-005-004b"
+      ]
+    },
+    {
+      "text": "That night he kills his father's killer, and almost everyone in the camp. Kripa guards the gate, and lets no one out.",
+      "passage_ids": [
+        "MB-10-005-005a",
+        "MB-10-008-004a",
+        "MB-10-008-012",
+        "MB-10-008-015",
+        "MB-10-010-002"
+      ]
+    },
+    {
+      "text": "The five Pandava brothers were away. But their five sons by Draupadi are dead.",
+      "passage_ids": [
+        "MB-10-008-007b",
+        "MB-10-008-007c",
+        "MB-10-008-021",
+        "MB-10-010-002",
+        "MB-10-010-003a",
+        "MB-10-010-008"
+      ]
+    }
+  ],
+  "closing_question": "If they broke the rules first, can you?",
+  "teaser": {
+    "text": "Next: a prince shoots at a sound in the dark, and hits a boy.",
+    "passage_ids": [
+      "RM-02-063-001e",
+      "RM-02-063-001j",
+      "RM-02-063-001k",
+      "RM-02-063-001m"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

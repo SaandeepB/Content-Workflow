@@ -1,0 +1,79 @@
+[
+  {
+    "line": "hook",
+    "english": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
+    "text": "मेरी मदद करो, तो मर सकते हो। मना करो, तो आज ही मरोगे। राजा का यही प्रस्ताव है।",
+    "back": "Help me, and you may die. Refuse, and you will die today. This is the king's offer.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The king is Ravana. He wants to steal Rama's wife, Sita. He needs Maricha, who can change his shape.",
+    "text": "राजा है रावण। वह राम की पत्नी सीता को चुराना चाहता है। उसे मारीच चाहिए, जो रूप बदल सकता है।",
+    "back": "The king is Ravana. He wants to steal Rama's wife Sita. He needs Maricha, who can change his shape.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Maricha used to kill holy men. Twice, Rama's arrows nearly killed him. Now he lives as a humble hermit.",
+    "text": "मारीच कभी ऋषियों को मारता था। दो बार वह राम के बाणों से मरते-मरते बचा। अब वह एक विनम्र तपस्वी की तरह रहता है।",
+    "back": "Maricha used to kill holy men. Twice he escaped dying by Rama's arrows. Now he lives like a humble hermit.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He is so afraid that he sees Rama in every tree.",
+    "text": "वह इतना डरा हुआ है कि उसे हर पेड़ में राम दिखते हैं।",
+    "back": "He is so afraid that he sees Rama in every tree.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Do not do it, he begs. Taking another man's wife is the worst of sins. Your city will burn.",
+    "text": "ऐसा मत कीजिए, वह विनती करता है। पराई पत्नी को उठा लाना सबसे बड़ा पाप है। आपका नगर जल जाएगा।",
+    "back": "Do not do it, he begs. Abducting another man's wife is the biggest sin. Your city will burn.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "I did not ask for advice, says Ravana. Obey, and half my kingdom is yours. Refuse, and die.",
+    "text": "मैंने सलाह नहीं माँगी, रावण कहता है। बात मानो, तो मेरा आधा राज्य तुम्हारा। मना करो, तो मरो।",
+    "back": "I did not ask for advice, Ravana says. Obey, and my half kingdom is yours. Refuse, and die.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Then I am dead either way, says Maricha. I would rather Rama killed me than you.",
+    "text": "तब तो मैं दोनों तरह से मरूँगा, मारीच कहता है। आपके हाथों मरने से अच्छा है कि राम मुझे मारें।",
+    "back": "Then I will die in both ways, Maricha says. It is better that Rama kill me than dying by your hands.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "He becomes a golden deer, shining with jewels. Sita wants it. Rama follows it, and shoots.",
+    "text": "वह रत्नों से चमकता सोने का हिरण बन जाता है। सीता को वह चाहिए। राम उसके पीछे जाते हैं, और बाण चलाते हैं।",
+    "back": "He becomes a golden deer shining with jewels. Sita wants it. Rama goes behind it, and shoots arrows.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Dying, Maricha still obeys. He cries for help in Rama's voice, so that Sita will be left alone.",
+    "text": "मरते हुए भी मारीच हुक्म मानता है। वह राम की आवाज़ में मदद के लिए पुकारता है, ताकि सीता अकेली रह जाएँ।",
+    "back": "Even while dying, Maricha obeys the order. He cries for help in Rama's voice, so that Sita may remain alone.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it still your crime if you were forced?",
+    "text": "अगर तुम्हें मजबूर किया गया, तो क्या अपराध फिर भी तुम्हारा है?",
+    "back": "If you were forced, then is the crime still yours?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: he knows his brother is wrong. He goes to war for him anyway.",
+    "text": "अगली कहानी: वह जानता है कि उसका भाई ग़लत है। फिर भी वह उसके लिए युद्ध में जाता है।",
+    "back": "Next story: he knows that his brother is wrong. Still he goes to war for him.",
+    "problems": []
+  }
+]

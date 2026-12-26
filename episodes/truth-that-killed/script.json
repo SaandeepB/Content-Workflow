@@ -1,0 +1,74 @@
+{
+  "hook": {
+    "text": "A hermit who never lies tells one truth. People die for it, and he goes to hell.",
+    "passage_ids": [
+      "MB-08-069-004b",
+      "MB-08-069-004c"
+    ]
+  },
+  "beats": [
+    {
+      "text": "In the middle of a war, Arjuna draws his sword on his own brother, King Yudhishthira.",
+      "passage_ids": [
+        "MB-08-069-001a",
+        "MB-08-069-001b",
+        "MB-08-069-002b"
+      ]
+    },
+    {
+      "text": "Arjuna has a secret vow. Whoever tells him to give away his bow must die. His brother just said it.",
+      "passage_ids": [
+        "MB-08-069-001b",
+        "MB-08-069-004d"
+      ]
+    },
+    {
+      "text": "Krishna stops him with a story. A hermit named Kaushika vowed always to speak the truth. He became famous for it.",
+      "passage_ids": [
+        "MB-08-069-004a",
+        "MB-08-069-004b"
+      ]
+    },
+    {
+      "text": "One day, people hide in his forest from robbers. The robbers ask him, in the name of truth, where they went.",
+      "passage_ids": [
+        "MB-08-069-004b"
+      ]
+    },
+    {
+      "text": "Kaushika does not lie. They are in the forest, he says. The robbers find them and kill them all.",
+      "passage_ids": [
+        "MB-08-069-004c"
+      ]
+    },
+    {
+      "text": "And for those true words, he falls into hell.",
+      "passage_ids": [
+        "MB-08-069-004c"
+      ]
+    },
+    {
+      "text": "Nothing is higher than truth, Krishna says. But when a life is in danger, a lie can be right, and the truth can be wrong.",
+      "passage_ids": [
+        "MB-08-069-002c"
+      ]
+    },
+    {
+      "text": "Arjuna listens. He asks Krishna for a way to let his brother live.",
+      "passage_ids": [
+        "MB-08-069-004d",
+        "MB-08-069-004e"
+      ]
+    }
+  ],
+  "closing_question": "Can the truth be a sin?",
+  "teaser": {
+    "text": "Next: a duel for a whole kingdom, won with a foul blow.",
+    "passage_ids": [
+      "MB-09-032-004",
+      "MB-09-058-002g",
+      "MB-09-060-002a"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

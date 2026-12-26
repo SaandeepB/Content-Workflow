@@ -1,0 +1,321 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.",
+      "passage_ids": [
+        "MB-06-108-001b",
+        "MB-06-108-003a",
+        "MB-06-108-003b",
+        "MB-06-108-003d",
+        "MB-06-108-005b"
+      ],
+      "claims": [
+        {
+          "claim": "The Pandavas come to his tent",
+          "evidence": "entering then his tent, they all bowed to him",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "They come at night",
+          "evidence": "Night then set in, that deprives all creatures of their senses",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "They ask how to kill him",
+          "evidence": "Tell me, O grandsire, the means by which we may vanquish thee in battle",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Bhishma tells them",
+          "evidence": "If, therefore, ye desire victory in the battle, smite me down without delay",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Bhishma fights for Duryodhana, against the orphans he raised: the Pandavas. No one can defeat him.",
+      "passage_ids": [
+        "MB-06-108-001c",
+        "MB-06-108-002a",
+        "MB-06-108-002b",
+        "MB-06-108-005a"
+      ],
+      "claims": [
+        {
+          "claim": "Bhishma fights for Duryodhana",
+          "evidence": "since I shall have to fight for Duryodhana's sake",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Bhishma fights against the Pandavas",
+          "evidence": "having vanquished the Pandavas and the Srinjayas in battle",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "The Pandavas are the orphans he raised",
+          "evidence": "We were children and orphans. By him were we reared",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "No one can defeat him",
+          "evidence": "I am incapable of being defeated by the very gods and the Asuras with Indra at their head",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "They take off their armour, enter his tent and bow. What can I do for you, he asks.",
+      "passage_ids": [
+        "MB-06-108-003a",
+        "MB-06-108-003b"
+      ],
+      "claims": [
+        {
+          "claim": "They take off their armour",
+          "evidence": "casting aside their coats of mail and weapons",
+          "verdict": "supported",
+          "reason": "The passage states they cast aside their coats of mail and weapons."
+        },
+        {
+          "claim": "They enter his tent",
+          "evidence": "entering then his tent",
+          "verdict": "supported",
+          "reason": "The passage states they enter his tent."
+        },
+        {
+          "claim": "They bow",
+          "evidence": "they all bowed to him, bending their heads.",
+          "verdict": "supported",
+          "reason": "The passage states they bowed to him."
+        },
+        {
+          "claim": "He asks what he can do for them",
+          "evidence": "What am I to do now for enhancing your joy?",
+          "verdict": "supported",
+          "reason": "The passage records Bhishma asking what he is to do for enhancing their joy."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "How can you die, asks Yudhishthira. While I live, you cannot win, he says. Strike me down.",
+      "passage_ids": [
+        "MB-06-108-003b",
+        "MB-06-108-003d"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira asks for the means of Bhishma's death",
+          "evidence": "Tell us the means of thy own death.",
+          "verdict": "supported",
+          "reason": "The passage records Yudhishthira requesting the means of Bhishma's death."
+        },
+        {
+          "claim": "Bhishma says that as long as he lives the Pandavas cannot win",
+          "evidence": "As long as I am alive, O son of Kunti, victory cannot be yours in battle",
+          "verdict": "supported",
+          "reason": "Bhishma states that while he is alive, victory cannot belong to the Pandavas."
+        },
+        {
+          "claim": "Bhishma tells the Pandavas to strike him down",
+          "evidence": "smite me down without delay",
+          "verdict": "supported",
+          "reason": "Bhishma gives permission to smite him down."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "But I will never fight Shikhandi, who was born a girl. Put Shikhandi in front, and let Arjuna shoot.",
+      "passage_ids": [
+        "MB-06-108-005a",
+        "MB-06-108-005b",
+        "MB-05-195-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Bhishma will never fight Shikhandi",
+          "evidence": "I will never seek, though armed with bow and arrow, to strike him.",
+          "verdict": "supported",
+          "reason": "The passage states Bhishma will not seek to strike Shikhandin when he is in front."
+        },
+        {
+          "claim": "Shikhandi was born a girl",
+          "evidence": "having first been born a female, subsequently became a person of the other sex",
+          "verdict": "supported",
+          "reason": "The passage states Sikhandin was first born a female."
+        },
+        {
+          "claim": "Shikhandi should be put in front",
+          "evidence": "let Arjuna, keeping Sikhandin before him, attack me with his sharp shafts",
+          "verdict": "supported",
+          "reason": "The passage instructs to keep Sikhandin before him."
+        },
+        {
+          "claim": "Arjuna should shoot at Bhishma",
+          "evidence": "let Dhananjaya the son of Pandu quickly pierce me on every side with his shafts",
+          "verdict": "supported",
+          "reason": "The passage instructs Dhananjaya to pierce Bhishma with shafts."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Shikhandi was Amba, reborn. Bhishma once carried her off, and she swore to kill him.",
+      "passage_ids": [
+        "MB-05-195-003b",
+        "MB-05-174-002c",
+        "MB-05-189-001b",
+        "MB-05-190-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Shikhandi was Amba, reborn.",
+          "evidence": "celebrated by the name of Amva, who was, O bull of Bharata's race, born in Drupada's line as Sikhandin.",
+          "verdict": "supported",
+          "reason": "The passage states that the eldest daughter of the ruler of Kasi celebrated by the name of Amva was born in Drupada's line as Sikhandin, establishing Shikhandi as Amba reborn."
+        },
+        {
+          "claim": "Bhishma once carried her off.",
+          "evidence": "Bhishma, the son of Santanu, is carrying away by force these maidens.",
+          "verdict": "supported",
+          "reason": "The passage describes Bhishma carrying away the maidens by force, which includes Amba (Amva)."
+        },
+        {
+          "claim": "she swore to kill him.",
+          "evidence": "My observance of this vow is for his destruction and not for the sake of regions of bliss,",
+          "verdict": "supported",
+          "reason": "The passage records the maiden making a vow for Bhishma's destruction."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Arjuna is filled with grief and shame. As a child I climbed into his lap. I called him father. How can I kill him?",
+      "passage_ids": [
+        "MB-06-108-006a"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna is filled with grief and shame.",
+          "evidence": "Arjuna. burning with grief and his face suffused in shame",
+          "verdict": "supported",
+          "reason": "The passage states that Arjuna is burning with grief and his face suffused in shame."
+        },
+        {
+          "claim": "As a child, Arjuna climbed into Bhishma's lap.",
+          "evidence": "childhood, O Vasudeva, I used to smear the body of this high-souled and illustrious one with dust by climbing on his lap",
+          "verdict": "supported",
+          "reason": "The passage describes Arjuna climbing on his lap while referring to days of childhood."
+        },
+        {
+          "claim": "Arjuna called Bhishma father as a child.",
+          "evidence": "While a child, climbing on the lap of this high-souled one I once called him father",
+          "verdict": "supported",
+          "reason": "The passage records that Arjuna once called him father while a child."
+        },
+        {
+          "claim": "Arjuna asks how he can kill Bhishma.",
+          "evidence": "Oh, how can he be slain by me.",
+          "verdict": "supported",
+          "reason": "The passage contains Arjuna questioning how Bhishma can be slain by him."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "In battle, Shikhandi goes first. Bhishma will not shoot him. Arjuna's arrows cover his body.",
+      "passage_ids": [
+        "MB-06-109-002c",
+        "MB-06-109-004c",
+        "MB-06-119-003e",
+        "MB-06-120-001i",
+        "MB-06-120-001m"
+      ],
+      "claims": [
+        {
+          "claim": "In battle, Shikhandi goes first.",
+          "evidence": "Then Sikhandin, taking up a mighty weapon and protected by Kiritin, rushed impetuously towards Bhishma alone.",
+          "verdict": "supported",
+          "reason": "The passage states Sikhandin rushed towards Bhishma alone, indicating he went first in the attack."
+        },
+        {
+          "claim": "Bhishma will not shoot him.",
+          "evidence": "he aimed not a single arrow at him, recollecting his femininity.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Bhishma aimed not a single arrow at Sikhandin."
+        },
+        {
+          "claim": "Arjuna's arrows cover his body.",
+          "evidence": "Thus was thy sire mangled with arrows of keen points by Phalguni in that battle.",
+          "verdict": "supported",
+          "reason": "Phalguni is Arjuna, and the passage says he mangled Bhishma with arrows, implying they cover his body."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "He falls on a bed of arrows. Even then, he chooses when to die.",
+      "passage_ids": [
+        "MB-06-120-001e",
+        "MB-06-120-001m",
+        "MB-06-120-001n",
+        "MB-06-120-001o"
+      ],
+      "claims": [
+        {
+          "claim": "He falls on a bed of arrows",
+          "evidence": "lying on a bed of arrows",
+          "verdict": "supported",
+          "reason": "The passage states Bhishma fell and was lying on a bed of arrows after being pierced by them."
+        },
+        {
+          "claim": "He chooses when to die",
+          "evidence": "my death should depend on my own choice",
+          "verdict": "supported",
+          "reason": "The passage states Bhishma has a boon that his death depends on his own choice and he resolves to hold his life until the northern solstice."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a hermit who never lies tells one truth, and lands in hell.",
+      "passage_ids": [
+        "MB-08-069-004b",
+        "MB-08-069-004c"
+      ],
+      "claims": [
+        {
+          "claim": "A hermit never lies.",
+          "evidence": "He made a vow, saying, 'I must always speak the truth.' He then became celebrated, O Dhananjaya, as a speaker of truth.",
+          "verdict": "supported",
+          "reason": "The passage states the ascetic made a vow to always speak the truth and was celebrated as a speaker of truth."
+        },
+        {
+          "claim": "The hermit tells one truth.",
+          "evidence": "Thus adjured, Kausika told them the truth, saying, 'Those men have entered this wood crowded with many trees and creepers and plants'.",
+          "verdict": "supported",
+          "reason": "The passage records Kausika telling the truth about the men entering the wood."
+        },
+        {
+          "claim": "The hermit lands in hell.",
+          "evidence": "In consequence of that great sin consisting in the words spoken, Kausika, ignorant of the subtilities of morality, fell into a grievous hell",
+          "verdict": "supported",
+          "reason": "The passage states that Kausika fell into a grievous hell as a consequence of the words spoken."
+        }
+      ]
+    }
+  ]
+}

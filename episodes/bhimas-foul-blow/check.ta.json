@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "A duel for a whole kingdom. And it ends with a foul blow.",
+    "text": "ஒரு முழு ராஜ்யத்துக்கான சண்டை. அது விதியை மீறிய ஓர் அடியில் முடிகிறது.",
+    "back": "A fight for a whole kingdom. It ends with a blow that violates the rules.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Duryodhana has lost the war. His troops are dead, and he has fled into a lake.",
+    "text": "துரியோதனன் போரில் தோற்றுவிட்டான். வீரர்கள் இறந்துவிட்டார்கள், அவன் ஓர் ஏரிக்குள் ஓடிவிட்டான்.",
+    "back": "Duryodhana has lost in the war. The soldiers have died, and he has run into a lake.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Yudhishthira makes him an offer. Fight one of us, with any weapon. Win, and you are king.",
+    "text": "யுதிஷ்டிரர் ஒரு வாய்ப்புத் தருகிறார். எந்த ஆயுதத்தோடும் எங்களில் ஒருவரோடு போரிடு. வென்றால், நீயே மன்னன்.",
+    "back": "Yudhishthira gives an offer. Fight with any weapon with one of us. If you win, you yourself are king.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He picks the mace and faces Bhima. Bhima is stronger, but Duryodhana has more skill, and thirteen years of practice.",
+    "text": "அவன் கதாயுதத்தை எடுத்துப் பீமனை எதிர்கொள்கிறான். பீமனுக்கு வலிமை அதிகம், ஆனால் துரியோதனனுக்குத் திறமையும், பதின்மூன்று ஆண்டுப் பயிற்சியும் அதிகம்.",
+    "back": "He picks the mace and faces Bhima. To Bhima strength is more, but to Duryodhana skill and thirteen year practice is more.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "பதின்மூன்று ஆண்டுப் பயிற்சியும்",
+        "issue": "A native speaker would more naturally say 'பதின்மூன்று ஆண்டு காலப் பயிற்சி' or 'பதின்மூன்று வருடப் பயிற்சி' for 'thirteen years of practice'."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "In a fair fight, Bhima will lose, Krishna warns. So Arjuna strikes his own thigh, where Bhima can see.",
+    "text": "நேர்மையாகப் போரிட்டால் பீமன் தோற்பான், என்று கிருஷ்ணர் எச்சரிக்கிறார். அதனால் அர்ஜுனன் பீமன் பார்க்கும்படி தன் தொடையில் தட்டுகிறான்.",
+    "back": "If fought fairly, Bhima will lose, thus Krishna warns. Therefore Arjuna taps on his thigh so that Bhima can see.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Bhima understands. Duryodhana once bared his thigh at their wife, Draupadi. Bhima swore to break it.",
+    "text": "பீமனுக்குப் புரிகிறது. துரியோதனன் ஒருமுறை அவர்கள் மனைவி திரௌபதியிடம் தன் தொடையைக் காட்டினான். அதை உடைப்பேன் என்று பீமன் சபதம் செய்தான்.",
+    "back": "To Bhima it is understood. Duryodhana once showed his thigh to their wife Draupadi. That I will break, thus Bhima vowed.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Duryodhana jumps. Bhima's mace breaks his thighs. But the rules forbid any blow below the navel.",
+    "text": "துரியோதனன் துள்ளுகிறான். பீமனின் கதாயுதம் அவன் தொடைகளை உடைக்கிறது. ஆனால் தொப்புளுக்குக் கீழே அடிப்பது விதிமீறல்.",
+    "back": "Duryodhana jumps. Bhima's mace breaks his thighs. But below the navel hitting is a rule violation.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Krishna's brother Balarama runs at Bhima in fury. Krishna holds him back. Bhima only kept his vow, he says.",
+    "text": "கிருஷ்ணரின் அண்ணன் பலராமர் கோபத்தோடு பீமன்மீது பாய்கிறார். கிருஷ்ணர் தடுக்கிறார். பீமன் தன் சபதத்தைத்தான் காத்தான், என்கிறார்.",
+    "back": "Krishna's elder brother Balarama with anger pounces on Bhima. Krishna stops [him]. Bhima protected only his vow, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Balarama is not convinced. The world will call Bhima a crooked fighter, he says, and leaves.",
+    "text": "பலராமர் ஏற்கவில்லை. உலகம் பீமனை வஞ்சக வீரன் என்று அழைக்கும், என்று சொல்லிப் போகிறார்.",
+    "back": "Balarama did not agree. The world will call Bhima a crooked fighter, saying so, he goes.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "பலராமர் ஏற்கவில்லை",
+        "issue": "The English says 'Balarama is not convinced', but the Tamil says 'Balarama did not agree/accept', which changes the meaning from a state of disbelief to a refusal."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Does a foul blow spoil a just win?",
+    "text": "விதியை மீறிய ஓர் அடி நியாயமான வெற்றியைக் கெடுக்குமா?",
+    "back": "Does a blow that violates the rules spoil a just win?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the winners fall asleep, and one man creeps into their camp.",
+    "text": "அடுத்த கதை: வென்றவர்கள் தூங்குகிறார்கள், ஒருவன் ரகசியமாக அவர்கள் முகாமுக்குள் நுழைகிறான்.",
+    "back": "Next story: the winners are sleeping, a man secretly enters their camp.",
+    "problems": []
+  }
+]

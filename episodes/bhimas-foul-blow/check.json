@@ -1,0 +1,314 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "A duel for a whole kingdom. And it ends with a foul blow.",
+      "passage_ids": [
+        "MB-09-032-004",
+        "MB-09-058-002a",
+        "MB-09-058-002f",
+        "MB-09-058-002g",
+        "MB-09-060-002a"
+      ],
+      "claims": [
+        {
+          "claim": "A duel takes place between two warriors.",
+          "evidence": "Those two heroic and mighty warriors struck each other equally in that battle.",
+          "verdict": "supported",
+          "reason": "The passage describes a battle between two warriors."
+        },
+        {
+          "claim": "The duel is for a whole kingdom, with the winner becoming king.",
+          "evidence": "if thou slayest any of us, thou shalt then become king!",
+          "verdict": "supported",
+          "reason": "The passage states that slaying one of the Pandavas will make the victor king."
+        },
+        {
+          "claim": "The duel ends with a foul blow struck below the waist.",
+          "evidence": "in such a fair fight a blow hath been struck below the navel!",
+          "verdict": "supported",
+          "reason": "The passage describes a blow below the navel in a fair fight as a foul act that ends the encounter."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Duryodhana has lost the war. His troops are dead, and he has fled into a lake.",
+      "passage_ids": [
+        "MB-09-058-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana has lost the war.",
+          "evidence": "He had been defeated and, therefore, he had desired to retire into the woods, having become hopeless of retaining his kingdom.",
+          "verdict": "supported",
+          "reason": "The passage states he was defeated and hopeless of retaining his kingdom."
+        },
+        {
+          "claim": "His troops are dead.",
+          "evidence": "All his troops had been killed.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says all his troops had been killed."
+        },
+        {
+          "claim": "He has fled into a lake.",
+          "evidence": "This Suyodhana had broken and fled. He had entered the depths of a lake.",
+          "verdict": "supported",
+          "reason": "The passage states that Suyodhana had broken and fled and had entered the depths of a lake."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Yudhishthira makes him an offer. Fight one of us, with any weapon. Win, and you are king.",
+      "passage_ids": [
+        "MB-09-032-004"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira makes an offer to Duryodhana.",
+          "evidence": "Yudhishthira said, \\\"By good luck, O Suyodhana,",
+          "verdict": "supported",
+          "reason": "The passage shows Yudhishthira speaking to O Suyodhana (Duryodhana) and setting conditions."
+        },
+        {
+          "claim": "The offer is to fight one of the Pandavas.",
+          "evidence": "Fight any one of us",
+          "verdict": "supported",
+          "reason": "The passage explicitly instructs to fight any one of us."
+        },
+        {
+          "claim": "The offer allows the use of any weapon.",
+          "evidence": "taking whatever weapon thou likest",
+          "verdict": "supported",
+          "reason": "The passage states the combatant may take whatever weapon he likes."
+        },
+        {
+          "claim": "The offer states that if he wins, he will become king.",
+          "evidence": "if thou slayest any of us, thou shalt then become king!",
+          "verdict": "supported",
+          "reason": "The passage directly links slaying any of the Pandavas to becoming king."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "He picks the mace and faces Bhima. Bhima is stronger, but Duryodhana has more skill, and thirteen years of practice.",
+      "passage_ids": [
+        "MB-09-032-005",
+        "MB-09-055-003c",
+        "MB-09-058-002a",
+        "MB-09-058-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana picks the mace",
+          "evidence": "this mace that I hold in my hand is the weapon that I select!",
+          "verdict": "supported",
+          "reason": "The passage records Duryodhana selecting the mace as his chosen weapon."
+        },
+        {
+          "claim": "Duryodhana faces Bhima",
+          "evidence": "casting his glances on Bhimasena, challenged him to the encounter",
+          "verdict": "supported",
+          "reason": "The passage describes Duryodhana looking at Bhima and challenging him to the encounter."
+        },
+        {
+          "claim": "Bhima is stronger",
+          "evidence": "Bhima, however, is possessed of greater might",
+          "verdict": "supported",
+          "reason": "The passage states Bhima is possessed of greater might."
+        },
+        {
+          "claim": "Duryodhana has more skill",
+          "evidence": "while the son of Dhritarashtra is possessed of greater skill",
+          "verdict": "supported",
+          "reason": "The passage states the son of Dhritarashtra is possessed of greater skill."
+        },
+        {
+          "claim": "Duryodhana has thirteen years of practice",
+          "evidence": "For full thirteen years he practised with the mace with great resolution",
+          "verdict": "supported",
+          "reason": "The passage states he practised with the mace for full thirteen years."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "In a fair fight, Bhima will lose, Krishna warns. So Arjuna strikes his own thigh, where Bhima can see.",
+      "passage_ids": [
+        "MB-09-058-002a",
+        "MB-09-058-002d"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna warns that in a fair fight Bhima will lose",
+          "evidence": "If he were to fight fairly, Bhimasena will never succeed in winning the victory",
+          "verdict": "supported",
+          "reason": "The passage records Vasudeva (identified as Krishna in the script context) stating that if Bhima fights fairly he will never succeed in winning the victory."
+        },
+        {
+          "claim": "Arjuna strikes his own thigh",
+          "evidence": "Dhananjaya struck his own left thigh before the eyes of Bhimasena",
+          "verdict": "supported",
+          "reason": "The passage states that Dhananjaya (Arjuna) struck his own left thigh."
+        },
+        {
+          "claim": "Bhima can see the strike",
+          "evidence": "before the eyes of Bhimasena",
+          "verdict": "supported",
+          "reason": "The passage says the strike was made before the eyes of Bhimasena, meaning Bhima could see it."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Bhima understands. Duryodhana once bared his thigh at their wife, Draupadi. Bhima swore to break it.",
+      "passage_ids": [
+        "MB-09-058-002d",
+        "MB-02-070-003a",
+        "MB-09-060-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Bhima understands the sign from Arjuna.",
+          "evidence": "Understanding that sign, Bhima began to career with his uplifted mace",
+          "verdict": "supported",
+          "reason": "The passage states that Bhima understood the sign when Arjuna struck his thigh."
+        },
+        {
+          "claim": "Duryodhana uncovered his left thigh.",
+          "evidence": "quickly uncovered his left thigh",
+          "verdict": "supported",
+          "reason": "The passage records that Duryodhana uncovered his left thigh."
+        },
+        {
+          "claim": "He showed it to Draupadi.",
+          "evidence": "showed it to Draupadi in her very sight",
+          "verdict": "supported",
+          "reason": "The passage states he showed the thigh to Draupadi in her very sight."
+        },
+        {
+          "claim": "Bhima vowed to break Duryodhana's thighs with his mace.",
+          "evidence": "Formerly Bhima had vowed in the midst of the assembly that he would in great battle break with his mace the thighs of Duryodhana",
+          "verdict": "supported",
+          "reason": "The passage records Bhima's vow to break Duryodhana's thighs with his mace."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Duryodhana jumps. Bhima's mace breaks his thighs. But the rules forbid any blow below the navel.",
+      "passage_ids": [
+        "MB-09-058-002g",
+        "MB-09-060-002a"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana jumps upwards to baffle Bhima's blow",
+          "evidence": "He, therefore, desired to jump upwards, O monarch, for beguiling Vrikodara.",
+          "verdict": "supported",
+          "reason": "The passage states Duryodhana desired to jump upwards to beguile Vrikodara."
+        },
+        {
+          "claim": "Bhima hurls his mace at the thighs of Duryodhana",
+          "evidence": "he fiercely hurled his mace at the thighs of the Kuru king as the latter had jumped up for baffling the first aim.",
+          "verdict": "supported",
+          "reason": "The passage describes Bhima hurling his mace at the Kuru king's thighs as he jumped."
+        },
+        {
+          "claim": "The mace fractures Duryodhana's thighs",
+          "evidence": "fractured the two handsome thighs of Duryodhana.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says the mace fractured the two handsome thighs of Duryodhana."
+        },
+        {
+          "claim": "The rules forbid any blow below the navel",
+          "evidence": "No limb below the navel should be struck. This is the precept laid down in treatises!",
+          "verdict": "supported",
+          "reason": "Balarama states in the passage that no limb below the navel should be struck and cites treatises."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Krishna's brother Balarama runs at Bhima in fury. Krishna holds him back. Bhima only kept his vow, he says.",
+      "passage_ids": [
+        "MB-09-060-002a",
+        "MB-09-060-002b",
+        "MB-09-060-002c",
+        "MB-09-060-002d"
+      ],
+      "claims": [
+        {
+          "claim": "Baladeva runs at Bhima in fury",
+          "evidence": "The mighty Baladeva then, uplifting his plough, rushed towards Bhimasena!",
+          "verdict": "supported",
+          "reason": "The passage states that Baladeva became exceedingly angry and rushed towards Bhimasena."
+        },
+        {
+          "claim": "Keshava holds him back",
+          "evidence": "The mighty Keshava, however, ever bending with humanity, seized the rushing Rama encircling him with his massive and well-rounded arms.",
+          "verdict": "supported",
+          "reason": "The passage describes Keshava seizing the rushing Rama to hold him back."
+        },
+        {
+          "claim": "Someone says that Bhima only kept his vow",
+          "evidence": "Let, therefore, the son of Pandu be regarded to have paid off the debt he owed to his hostility and to have fulfilled his vow!",
+          "verdict": "supported",
+          "reason": "The passage records Keshava stating that the son of Pandu fulfilled his vow."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Balarama is not convinced. The world will call Bhima a crooked fighter, he says, and leaves.",
+      "passage_ids": [
+        "MB-09-060-003a"
+      ],
+      "claims": [
+        {
+          "claim": "Balarama is not convinced",
+          "evidence": "Rama failed to dispel his wrath",
+          "verdict": "supported",
+          "reason": "The passage states that Rama (Balarama) failed to dispel his wrath after hearing Krishna's discourse, showing he is not convinced."
+        },
+        {
+          "claim": "Balarama says the world will call Bhima a crooked fighter",
+          "evidence": "Having unfairly slain king Suyodhana of righteous soul, the son of Pandu shall be reputed in the world as a crooked warrior!",
+          "verdict": "supported",
+          "reason": "The passage records Balarama (Rama) stating in the assembly that the son of Pandu will be reputed in the world as a crooked warrior, and the script identifies Bhima as the son of Pandu."
+        },
+        {
+          "claim": "Balarama leaves",
+          "evidence": "ascended his car and proceeded towards Dwaraka",
+          "verdict": "supported",
+          "reason": "The passage states that after speaking, the valiant son of Rohini ascended his car and proceeded towards Dwaraka."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: the winners fall asleep, and one man creeps into their camp.",
+      "passage_ids": [
+        "MB-10-008-003a",
+        "MB-10-008-021"
+      ],
+      "claims": [
+        {
+          "claim": "the winners fall asleep",
+          "evidence": "They were sleeping in confidence, assembled together, and by the side of one another.",
+          "verdict": "supported",
+          "reason": "The passages state that the Pancalas, who are part of the winning side, were sleeping."
+        },
+        {
+          "claim": "one man creeps into their camp",
+          "evidence": "he penetrated into it by a spot where there was no door.",
+          "verdict": "supported",
+          "reason": "Ashvatthama entered the camp secretly by a spot with no door."
+        }
+      ]
+    }
+  ]
+}

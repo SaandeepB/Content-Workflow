@@ -1,0 +1,109 @@
+[
+  {
+    "line": "hook",
+    "english": "A duel for a whole kingdom. And it ends with a foul blow.",
+    "text": "पूरे राज्य के लिए एक द्वंद्व। और उसका अंत एक अनुचित वार से।",
+    "back": "A duel for the whole kingdom. And its end with an unfair blow.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "और उसका अंत एक अनुचित वार से",
+        "issue": "in English the line is a complete sentence 'And it ends with a foul blow', but the Hindi is a fragment lacking a verb like 'is' or 'ends'"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "Duryodhana has lost the war. His troops are dead, and he has fled into a lake.",
+    "text": "दुर्योधन युद्ध हार चुका है। उसके सैनिक मारे गए हैं, और वह भागकर सरोवर में चला गया है।",
+    "back": "Duryodhana has lost the war. His soldiers are killed, and he has fled into a lake.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "उसके सैनिक मारे गए हैं",
+        "issue": "in English the troops are described as 'dead', but the Hindi says they 'are killed', implying they were killed by someone rather than just being dead"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "Yudhishthira makes him an offer. Fight one of us, with any weapon. Win, and you are king.",
+    "text": "युधिष्ठिर उसे एक मौका देते हैं। हममें से किसी एक से लड़ो, किसी भी हथियार से। जीते, तो राजा तुम।",
+    "back": "Yudhishthira gives him a chance. Fight with any one of us, with any weapon. Win, then you are king.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He picks the mace and faces Bhima. Bhima is stronger, but Duryodhana has more skill, and thirteen years of practice.",
+    "text": "वह गदा चुनकर भीम के सामने आता है। भीम ज़्यादा बलवान है, पर दुर्योधन में कौशल ज़्यादा है, और तेरह साल का अभ्यास।",
+    "back": "He picks the mace and comes in front of Bhima. Bhima is more strong, but Duryodhana has more skill, and thirteen years of practice.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "In a fair fight, Bhima will lose, Krishna warns. So Arjuna strikes his own thigh, where Bhima can see.",
+    "text": "नियम से लड़ा, तो भीम हारेगा, कृष्ण चेताते हैं। तब अर्जुन भीम को दिखाकर अपनी जाँघ पर हाथ मारता है।",
+    "back": "If fought with rules, then Bhima will lose, Krishna warns. Then Arjuna, showing to Bhima, hits his own thigh.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "तब अर्जुन भीम को दिखाकर अपनी जाँघ पर हाथ मारता है",
+        "issue": "in English Arjuna strikes his own thigh in a place where Bhima can see, but the Hindi says Arjuna shows the thigh to Bhima, adding an act of showing"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Bhima understands. Duryodhana once bared his thigh at their wife, Draupadi. Bhima swore to break it.",
+    "text": "भीम समझ जाता है। दुर्योधन ने कभी उनकी पत्नी द्रौपदी को अपनी जाँघ दिखाई थी। भीम ने उसे तोड़ने की कसम खाई थी।",
+    "back": "Bhima understands. Duryodhana had once shown his thigh to their wife Draupadi. Bhima had taken a vow to break it.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Duryodhana jumps. Bhima's mace breaks his thighs. But the rules forbid any blow below the navel.",
+    "text": "दुर्योधन उछलता है। भीम की गदा उसकी जाँघें तोड़ देती है। पर नियम से नाभि के नीचे वार मना है।",
+    "back": "Duryodhana jumps. Bhima's mace breaks his thighs. But with rules, a blow below the navel is forbidden.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Krishna's brother Balarama runs at Bhima in fury. Krishna holds him back. Bhima only kept his vow, he says.",
+    "text": "कृष्ण के भाई बलराम क्रोध में भीम पर झपटते हैं। कृष्ण उन्हें रोक लेते हैं। भीम ने बस अपनी कसम निभाई, वे कहते हैं।",
+    "back": "Krishna's brother Balarama pounce on Bhima in anger. Krishna holds them back. Bhima just fulfilled his vow, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "कृष्ण के भाई बलराम क्रोध में भीम पर झपटते हैं",
+        "issue": "in English Balarama runs at Bhima, but the Hindi says he pounces on Bhima, which is a stronger and different action"
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Balarama is not convinced. The world will call Bhima a crooked fighter, he says, and leaves.",
+    "text": "बलराम नहीं मानते। दुनिया भीम को कपटी योद्धा कहेगी, वे कहते हैं, और चले जाते हैं।",
+    "back": "Balarama does not believe. The world will call Bhima a deceitful warrior, he says, and leaves.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "बलराम नहीं मानते",
+        "issue": "in English the subject is singular 'Balarama is not convinced', but the Hindi uses a bare verb 'नहीं मानते' without the auxiliary 'हैं', which is ungrammatical; a native speaker would say 'बलराम नहीं मानते हैं'"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Does a foul blow spoil a just win?",
+    "text": "क्या एक अनुचित वार न्याय की जीत को बिगाड़ देता है?",
+    "back": "Does an unfair blow spoil a just win?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the winners fall asleep, and one man creeps into their camp.",
+    "text": "अगली कहानी: विजेता सो जाते हैं, और एक आदमी चुपके से उनके शिविर में घुसता है।",
+    "back": "Next story: the winners fall asleep, and a man secretly enters their camp.",
+    "problems": []
+  }
+]

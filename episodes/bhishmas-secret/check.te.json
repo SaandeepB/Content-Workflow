@@ -1,0 +1,114 @@
+[
+  {
+    "line": "hook",
+    "english": "His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.",
+    "text": "రాత్రి శత్రువులు అతని గుడారానికి వస్తారు. మిమ్మల్ని ఎలా చంపాలి, అని అడుగుతారు. భీష్ముడు చెప్పేస్తాడు.",
+    "back": "At night enemies come to his tent. How to kill you, they ask. Bhishma tells them.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Bhishma fights for Duryodhana, against the orphans he raised: the Pandavas. No one can defeat him.",
+    "text": "భీష్ముడు దుర్యోధనుడి పక్షాన, తాను పెంచిన అనాథలతోనే పోరాడుతున్నాడు: పాండవులతో. అతన్ని ఎవరూ ఓడించలేరు.",
+    "back": "Bhishma fights on Duryodhana's side, with the orphans he raised: with the Pandavas. No one can defeat him.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "They take off their armour, enter his tent and bow. What can I do for you, he asks.",
+    "text": "పాండవులు కవచాలు తీసేసి, గుడారంలోకి వెళ్ళి నమస్కరిస్తారు. మీ కోసం ఏం చేయాలి, అంటాడు భీష్ముడు.",
+    "back": "Pandavas take off armors, enter the tent and bow. What should I do for you, says Bhishma.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మీ కోసం ఏం చేయాలి",
+        "issue": "English says 'What can I do for you', but Telugu says 'What should I do for you'"
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "How can you die, asks Yudhishthira. While I live, you cannot win, he says. Strike me down.",
+    "text": "మీరు ఎలా చనిపోతారు, అంటాడు యుధిష్ఠిరుడు. నేను బతికుండగా మీరు గెలవలేరు, అంటాడు. నన్ను పడగొట్టండి.",
+    "back": "How will you die, says Yudhishthira. While I am alive, you cannot win, says. Strike me down.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మీరు ఎలా చనిపోతారు",
+        "issue": "in English, the line says 'How can you die', but the Telugu uses future tense 'will die' instead of ability 'can die'"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "But I will never fight Shikhandi, who was born a girl. Put Shikhandi in front, and let Arjuna shoot.",
+    "text": "కానీ ఆడపిల్లగా పుట్టిన శిఖండితో నేను ఎప్పుడూ పోరాడను. శిఖండిని ముందు ఉంచి, అర్జునుడిని బాణాలు వేయనివ్వండి.",
+    "back": "But I will never fight with Shikhandi who was born a girl. Put Shikhandi in front, and let Arjuna shoot arrows.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "శిఖండితో నేను ఎప్పుడూ పోరాడను",
+        "issue": "English says 'fight Shikhandi', but Telugu says 'fight with Shikhandi'"
+      },
+      {
+        "kind": "meaning",
+        "words": "బాణాలు వేయనివ్వండి",
+        "issue": "English says 'let Arjuna shoot', but Telugu adds 'arrows'"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Shikhandi was Amba, reborn. Bhishma once carried her off, and she swore to kill him.",
+    "text": "శిఖండి మళ్ళీ పుట్టిన అంబ. భీష్ముడు ఒకప్పుడు ఆమెను ఎత్తుకెళ్ళాడు, అతన్ని చంపుతానని ఆమె శపథం చేసింది.",
+    "back": "Shikhandi reborn Amba. Bhishma once carried her off, to kill him she took a vow.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Arjuna is filled with grief and shame. As a child I climbed into his lap. I called him father. How can I kill him?",
+    "text": "అర్జునుడు బాధతో, సిగ్గుతో కుమిలిపోతాడు. చిన్నప్పుడు ఆయన ఒడిలోకి ఎక్కాను. ఆయన్ని నాన్నా అని పిలిచాను. ఆయన్ని ఎలా చంపను?",
+    "back": "Arjuna is writhing with grief and shame. As a child I climbed into his lap. I called him father. How can I kill him?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "కుమిలిపోతాడు",
+        "issue": "The Telugu says Arjuna is writhing in agony with grief and shame, which is stronger than the English 'filled with grief and shame'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "In battle, Shikhandi goes first. Bhishma will not shoot him. Arjuna's arrows cover his body.",
+    "text": "యుద్ధంలో శిఖండి ముందు వెళ్తాడు. భీష్ముడు అతనిపై బాణం వేయడు. అర్జునుడి బాణాలు భీష్ముడి శరీరాన్ని కప్పేస్తాయి.",
+    "back": "In battle Shikhandi goes first. Bhishma will not shoot arrow on him. Arjuna's arrows cover Bhishma's body.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "బాణం వేయడు",
+        "issue": "English says 'will not shoot him', but Telugu says 'will not shoot arrow on him'"
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "He falls on a bed of arrows. Even then, he chooses when to die.",
+    "text": "అతను బాణాల శయ్యపై పడతాడు. అప్పుడు కూడా, ఎప్పుడు చనిపోవాలో అతనే ఎంచుకుంటాడు.",
+    "back": "He falls on a bed of arrows. Even then, he himself chooses when to die.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was it honour, or betrayal of his own side?",
+    "text": "ఇది గౌరవమా, సొంత పక్షానికి ద్రోహమా?",
+    "back": "Is this honor, or betrayal to own side?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a hermit who never lies tells one truth, and lands in hell.",
+    "text": "తర్వాతి కథ: ఎప్పుడూ అబద్ధమాడని ముని ఒక నిజం చెప్పి, నరకానికి వెళ్తాడు.",
+    "back": "Next story: a sage who never lies tells one truth, and goes to hell.",
+    "problems": []
+  }
+]

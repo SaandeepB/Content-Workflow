@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
+    "text": "எனக்கு உதவினால், நீ இறக்கலாம். மறுத்தால், இன்றே இறப்பாய். இதுதான் மன்னன் தரும் வாய்ப்பு.",
+    "back": "If you help me, you may die. If you refuse, you will die today. This is the opportunity the king gives.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The king is Ravana. He wants to steal Rama's wife, Sita. He needs Maricha, who can change his shape.",
+    "text": "அந்த மன்னன் ராவணன். ராமரின் மனைவி சீதையைக் கவர நினைக்கிறான். அதற்கு உருவம் மாறக்கூடிய மாரீசன் தேவை.",
+    "back": "That king is Ravana. He wants to abduct Rama's wife Sita. For that, Maricha who can change shape is needed.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Maricha used to kill holy men. Twice, Rama's arrows nearly killed him. Now he lives as a humble hermit.",
+    "text": "மாரீசன் முன்பு முனிவர்களைக் கொன்றுவந்தான். இரண்டு முறை ராமரின் அம்புகளால் சாவின் விளிம்புக்குப் போனான். இப்போது பணிவான முனிவனாக வாழ்கிறான்.",
+    "back": "Maricha previously used to kill sages. Two times, by Rama's arrows he went to the edge of death. Now he lives as a humble sage.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He is so afraid that he sees Rama in every tree.",
+    "text": "ஒவ்வொரு மரத்திலும் ராமரே தெரியும் அளவுக்கு அவனுக்குப் பயம்.",
+    "back": "He is so afraid that Rama himself is seen in every tree.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Do not do it, he begs. Taking another man's wife is the worst of sins. Your city will burn.",
+    "text": "வேண்டாம், என்று கெஞ்சுகிறான். பிறர் மனைவியைக் கவர்வது பாவங்களிலேயே பெரியது. உங்கள் நகரம் எரிந்துபோகும்.",
+    "back": "He begs saying \"No.\" Stealing another's wife is the biggest of sins. Your city will burn.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "I did not ask for advice, says Ravana. Obey, and half my kingdom is yours. Refuse, and die.",
+    "text": "நான் ஆலோசனை கேட்கவில்லை, என்கிறான் ராவணன். கீழ்ப்படிந்தால், என் ராஜ்யத்தில் பாதி உனக்கு. மறுத்தால், சாவு.",
+    "back": "I did not ask for advice, says Ravana. If you obey, half of my kingdom is yours. If you refuse, death.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Then I am dead either way, says Maricha. I would rather Rama killed me than you.",
+    "text": "அப்படியென்றால் எனக்கு எப்படியும் சாவுதான், என்கிறான் மாரீசன். உங்கள் கையால் இறப்பதைவிட, ராமர் கையால் இறப்பது மேல்.",
+    "back": "If that is so, then death is anyway for me, says Maricha. Rather than dying by your hand, dying by Rama's hand is better.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "He becomes a golden deer, shining with jewels. Sita wants it. Rama follows it, and shoots.",
+    "text": "அவன் ரத்தினங்கள் மின்னும் பொன்மானாக மாறுகிறான். சீதை அதை விரும்புகிறாள். ராமர் அதைத் தொடர்ந்து சென்று, அம்பு எய்கிறார்.",
+    "back": "He becomes a golden deer shining with jewels. Sita desires it. Rama follows it and shoots an arrow.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Dying, Maricha still obeys. He cries for help in Rama's voice, so that Sita will be left alone.",
+    "text": "இறக்கும்போதும் மாரீசன் கீழ்ப்படிகிறான். சீதை தனியாக இருக்க வேண்டும் என்று, ராமரின் குரலில் உதவி கேட்டுக் கத்துகிறான்.",
+    "back": "Even while dying, Maricha obeys. In order that Sita may be alone, he cries out asking for help in Rama's voice.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it still your crime if you were forced?",
+    "text": "கட்டாயப்படுத்தப்பட்டாலும், அது உன் குற்றம்தானா?",
+    "back": "Even if forced, is it your crime?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: he knows his brother is wrong. He goes to war for him anyway.",
+    "text": "அடுத்த கதை: தன் அண்ணன் செய்வது தவறு என்று அவனுக்குத் தெரியும். ஆனாலும் அண்ணனுக்காகப் போருக்குப் போகிறான்.",
+    "back": "Next story: He knows that what his elder brother does is wrong. Still, for his elder brother he goes to war.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "தன் அண்ணன் செய்வது தவறு என்று அவனுக்குத் தெரியும்.",
+        "issue": "The English says 'his brother is wrong', which drops the elder relationship and the focus on the brother's actions."
+      }
+    ]
+  }
+]
