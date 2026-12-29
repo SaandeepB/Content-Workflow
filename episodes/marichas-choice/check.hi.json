@@ -1,9 +1,9 @@
 [
   {
     "line": "hook",
-    "english": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
-    "text": "मेरी मदद करो, तो मर सकते हो। मना करो, तो आज ही मरोगे। राजा का यही प्रस्ताव है।",
-    "back": "Help me, and you may die. Refuse, and you will die today. This is the king's offer.",
+    "english": "Help the king steal Sita, or die today.",
+    "text": "सीता को चुराने में राजा की मदद करो, या आज मरो।",
+    "back": "Help the king in stealing Sita, or die today.",
     "problems": []
   },
   {

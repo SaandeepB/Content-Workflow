@@ -1,14 +1,14 @@
 # अँधेरे में चला बाण
 
-वाल्मीकि कृत रामायण | धर्म का मूल्य | 209 words
+वाल्मीकि कृत रामायण | धर्म का मूल्य | 197 words
 
 ## Hook
 
-**अँधेरे में आवाज़ सुनकर एक राजकुमार सोचता है, यह हाथी है। वह बाण चलाता है। तभी एक इंसान चीख़ उठता है।**
+**अंधेरे में एक तीर। एक लड़का गिर पड़ता है।**
 
-A prince thinks he hears an elephant in the dark. He shoots. Then a human voice cries out.
+An arrow in the dark. A boy falls.
 
-Passages: `RM-02-063-001e`, `RM-02-063-001j`, `RM-02-063-001k`, `RM-02-063-001l`
+Passages: `RM-02-063-001j`, `RM-02-063-001k`, `RM-02-063-001l`, `RM-02-063-002b`
 
 ## Beat 1
 

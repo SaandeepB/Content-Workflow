@@ -1,14 +1,14 @@
 # भीष्म की मृत्यु का राज़
 
-व्यास कृत महाभारत | धर्म का मूल्य | 199 words
+व्यास कृत महाभारत | धर्म का मूल्य | 185 words
 
 ## Hook
 
-**रात में दुश्मन उनके तंबू में आते हैं। आपको कैसे मारें, वे पूछते हैं। और भीष्म बता देते हैं।**
+**भीष्म, हम आपको कैसे मारें?**
 
-His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.
+Bhishma, how do we kill you?
 
-Passages: `MB-06-108-001b`, `MB-06-108-003a`, `MB-06-108-003b`, `MB-06-108-003d`, `MB-06-108-005b`
+Passages: `MB-06-108-003a`, `MB-06-108-003b`
 
 ## Beat 1
 

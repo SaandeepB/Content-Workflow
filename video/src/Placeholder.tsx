@@ -1,9 +1,11 @@
 // The painted sheet every drawn scene sits on. Each episode has its own file in scenes/.
+import { BLOCK, Inks } from "./Block";
 import { Cut } from "./Paper";
 import { SCROLL } from "./Scroll";
 import { amba } from "./scenes/amba";
 import { ashwatthamaIsDead } from "./scenes/ashwatthama-is-dead";
 import { bharatasRefusal } from "./scenes/bharatas-refusal";
+import { bhishmasSecret } from "./scenes/bhishmas-secret";
 import { bhishmasVow } from "./scenes/bhishmas-vow";
 import { draupadisQuestion } from "./scenes/draupadis-question";
 import { ekalavyaThumb } from "./scenes/ekalavya-thumb";
@@ -34,6 +36,7 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "shalyas-promise": shalyasPromise,
   "kumbhakarna-fights": kumbhakarnaFights,
   "bharatas-refusal": bharatasRefusal,
+  "bhishmas-secret": bhishmasSecret,
 };
 
 // Shadow puppets on a lit cloth. The cloth, curtain and stage are in Puppet.tsx and stand still while the scenes slide.
@@ -71,6 +74,11 @@ export const ScrollScene: React.FC<P & { id: string }> = ({ id, ...p }) => (
 
 // Cut from paper. The hall behind is in Paper.tsx.
 export const PaperScene: React.FC<P & { id: string }> = ({ id, ...p }) => <svg viewBox="0 0 1080 1920" width="100%" height="100%"><defs><Cut /></defs>{art[id]?.[p.index]?.(p)}</svg>;
+
+// Printed from a carved block. The paper and the worn ink are in Block.tsx.
+export const BlockScene: React.FC<P & { id: string }> = ({ id, ...p }) => (
+  <svg className="block" viewBox="0 0 1080 1920" width="100%" height="100%"><Inks /><g filter="url(#carve)"><g clipPath="url(#plate)">{art[id]?.[p.index]?.(p)}</g><rect x={36} y={566} width={1008} height={1322} fill="none" stroke={BLOCK.ink} strokeWidth={20} /></g></svg>
+);
 
 export const Placeholder: React.FC<P & { id: string }> = ({ id, ...p }) => (
   <svg viewBox="0 0 1080 1920" width="100%" height="100%">

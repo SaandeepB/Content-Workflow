@@ -1,10 +1,16 @@
 [
   {
     "line": "hook",
-    "english": "A prince gives up his throne, and all hope of children, so his father can marry.",
-    "text": "தந்தை திருமணம் செய்துகொள்ள, ஓர் இளவரசன் அரியணையையும், பிள்ளை பெறும் நம்பிக்கையையும் துறக்கிறான்.",
-    "back": "So that the father can marry, a prince gives up the throne and the hope of having children.",
-    "problems": []
+    "english": "The king falls in love. His son pays.",
+    "text": "அரசர் காதலில் விழுகிறார். அதற்கான விலையை அவர் மகன் கொடுக்கிறான்.",
+    "back": "The king falls in love. His son pays the price for that.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "அவர் மகன்",
+        "issue": "A native speaker would typically use a genitive form such as 'அவருடைய மகன்' rather than placing the bare pronoun 'அவர்' directly before the noun."
+      }
+    ]
   },
   {
     "line": "beat 1",

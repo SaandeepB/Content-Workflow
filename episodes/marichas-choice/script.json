@@ -1,7 +1,8 @@
 {
   "hook": {
-    "text": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
+    "text": "Help the king steal Sita, or die today.",
     "passage_ids": [
+      "RM-03-040-002h",
       "RM-03-040-002l",
       "RM-03-040-002m"
     ]

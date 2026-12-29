@@ -3,32 +3,22 @@
   "lines": [
     {
       "line": "hook",
-      "text": "A duel for a whole kingdom. And it ends with a foul blow.",
+      "text": "Win this duel, and you are king.",
       "passage_ids": [
-        "MB-09-032-004",
-        "MB-09-058-002a",
-        "MB-09-058-002f",
-        "MB-09-058-002g",
-        "MB-09-060-002a"
+        "MB-09-032-004"
       ],
       "claims": [
         {
-          "claim": "A duel takes place between two warriors.",
-          "evidence": "Those two heroic and mighty warriors struck each other equally in that battle.",
+          "claim": "Yudhishthira says to Duryodhana that if he wins a duel he will become king",
+          "evidence": "I grant thee also, O hero, this (other) wish of thy heart, that if thou slayest any of us, thou shalt then become king!",
           "verdict": "supported",
-          "reason": "The passage describes a battle between two warriors."
+          "reason": "The passage records Yudhishthira offering Duryodhana the kingship upon defeating one of the Pandavas."
         },
         {
-          "claim": "The duel is for a whole kingdom, with the winner becoming king.",
-          "evidence": "if thou slayest any of us, thou shalt then become king!",
+          "claim": "The duel is a one-on-one fight against one of the Pandavas",
+          "evidence": "Fight any one of us, taking whatever weapon thou likest!",
           "verdict": "supported",
-          "reason": "The passage states that slaying one of the Pandavas will make the victor king."
-        },
-        {
-          "claim": "The duel ends with a foul blow struck below the waist.",
-          "evidence": "in such a fair fight a blow hath been struck below the navel!",
-          "verdict": "supported",
-          "reason": "The passage describes a blow below the navel in a fair fight as a foul act that ends the encounter."
+          "reason": "The passage explicitly states the offer is to fight any one of the Pandavas."
         }
       ]
     },

@@ -1,5 +1,6 @@
 import { interpolate } from "remotion";
 import { Arrow, Crown, Cry, GOLD, Ground, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Strait, Sun, TenHeads, Tree, Vanara, Vision } from "./parts";
+import { shotFromHiding } from "./openings";
 
 // Leaves low to the ground, to hide behind.
 const Bush: React.FC<{ x: number; y: number; s: number; o?: number }> = ({ x, y, s, o = 1 }) => (
@@ -31,15 +32,7 @@ const Woods: React.FC<{ o?: number }> = ({ o = 1 }) => <g opacity={o}><Tree x={3
 
 // Frame numbers follow the narration.
 export const ramaShootsVali: ((p: P) => React.ReactNode)[] = [
-  // Hook: an arrow out of the leaves
-  (p) => {
-    const f = p.frame, t = ramp(f, 30, 44), hit = ramp(f, 44, 58), seen = ramp(f, 84, 104);
-    return <><Sun x={600} y={450} r={210} frame={f} red={0.55 * hit} /><Hills /><Ground y={1085} /><Tree x={1010} y={1105} h={820} />
-      <Person x={215} y={1090} h={570} who="rama" bare pose={f < 92 ? "draw" : "slung"} draw={f < 30 ? 0.3 + 0.7 * ramp(f, 0, 24) : 0} />
-      <g opacity={1 - 0.88 * seen}><Tree x={70} y={1125} h={1040} /><Bush x={215} y={1155} s={2.05} /></g>
-      {t > 0 && t < 1 ? <Arrow x={440 + 270 * t} y={695 + 30 * t} len={180} angle={6} trail={0.7 * t} /> : null}
-      <Vanara x={790} y={1108} h={600} who="vali" flip kneel={f > 56} bend={f > 56 ? interpolate(f, [56, 80, 90, 104], [-16, 14, 14, 4], held) : -14 * hit} pose={f > 92 ? "ask" : "stand"} struck={f >= 44 ? 1 : 0} /></>;
-  },
+  shotFromHiding,
   // A king, a challenge, a plea
   (p) => {
     const f = p.frame, foe = ramp(f, 86, 106), plea = ramp(f, 190, 208), stamp = f > 110 && f < 190 ? Math.abs(Math.sin(f / 5)) * 10 : 0;

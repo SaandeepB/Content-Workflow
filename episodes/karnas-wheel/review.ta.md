@@ -1,14 +1,16 @@
 # கர்ணனின் சிக்கிய சக்கரம்
 
-வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 133 words
+வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 127 words
 
 ## Hook
 
-**விதிகளின்படி போரிடும்படி கர்ணன் எதிரியைக் கேட்கிறான். கிருஷ்ணர் அவனிடம் கேட்கிறார்: உன் விதிகள் எங்கே போயின?**
+**கர்ணனின் சக்கரம் சிக்கிக்கொண்டது. நீங்கள் அம்பு எய்வீர்களா?**
 
-Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?
+Karna's wheel is stuck. Do you shoot?
 
-Passages: `MB-08-090-002l`, `MB-08-090-002m`, `MB-08-091-001a`, `MB-08-091-001c`
+> FLAG: meaning: The English says 'Do you shoot?' without specifying an arrow, but the Tamil adds the word for arrow. (அம்பு எய்வீர்களா)
+
+Passages: `MB-08-090-002k`, `MB-08-090-002l`, `MB-08-091-002d`
 
 ## Beat 1
 

@@ -1,13 +1,10 @@
 {
   "hook": {
-    "text": "War is coming. The king's own brother walks out, and joins the enemy.",
+    "text": "Your brother the king is wrong. Betray him?",
     "passage_ids": [
       "RM-06-014-002a",
-      "RM-06-016-003",
-      "RM-06-016-004a",
-      "RM-06-017-001a",
-      "RM-06-017-003a",
-      "RM-06-019-008a"
+      "RM-06-014-002c",
+      "RM-06-017-003a"
     ]
   },
   "beats": [

@@ -1,14 +1,16 @@
 # भीष्म की प्रतिज्ञा
 
-व्यास कृत महाभारत | धर्म का मूल्य | 199 words
+व्यास कृत महाभारत | धर्म का मूल्य | 192 words
 
 ## Hook
 
-**एक राजकुमार सिंहासन और संतान की हर उम्मीद छोड़ देता है, ताकि उसके पिता शादी कर सकें।**
+**राजा को प्रेम हो जाता है। कीमत बेटा चुकाता है।**
 
-A prince gives up his throne, and all hope of children, so his father can marry.
+The king falls in love. His son pays.
 
-Passages: `MB-01-100-004b`, `MB-01-100-008a`, `MB-01-100-009a`, `MB-01-100-010`, `MB-01-100-011`
+> FLAG: meaning: The English says 'His son pays' without specifying what is paid, but the Hindi adds the word 'price' (कीमत), making the object of payment explicit. (कीमत)
+
+Passages: `MB-01-100-005a`, `MB-01-100-009a`, `MB-01-100-010`
 
 ## Beat 1
 

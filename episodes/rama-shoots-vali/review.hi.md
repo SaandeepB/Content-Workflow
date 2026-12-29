@@ -1,14 +1,16 @@
 # राम ने छिपकर बाण चलाया
 
-वाल्मीकि कृत रामायण | धर्म का मूल्य | 207 words
+वाल्मीकि कृत रामायण | धर्म का मूल्य | 195 words
 
 ## Hook
 
-**राम एक ऐसे राजा पर बाण चलाते हैं, जो उन्हें देख नहीं सकता। मरता हुआ राजा उनसे पूछता है, क्यों?**
+**राम, आपने छिपकर मुझ पर तीर क्यों चलाया?**
 
-Rama shoots a king who cannot see him. Dying, the king asks him why.
+Rama, why did you shoot me from hiding?
 
-Passages: `RM-04-016-004f`, `RM-04-017-004a`, `RM-04-017-004d`, `RM-04-017-004p`, `RM-04-018-004b`
+> FLAG: meaning: The English does not mention an arrow; it only says 'shoot me'. (तीर)
+
+Passages: `RM-04-016-004f`, `RM-04-017-004d`, `RM-04-017-004p`
 
 ## Beat 1
 

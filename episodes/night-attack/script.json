@@ -1,10 +1,10 @@
 {
   "hook": {
-    "text": "The war is won. The winners are asleep. And one man creeps into their camp.",
+    "text": "The winners are asleep. One man creeps in.",
     "passage_ids": [
+      "MB-10-008-002",
       "MB-10-008-003a",
       "MB-10-008-018",
-      "MB-10-008-021",
       "MB-10-010-003a"
     ]
   },

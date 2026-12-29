@@ -1,12 +1,16 @@
 # The attack on the sleeping camp
 
-Vyasa's Mahabharata | 173 words, about 72 seconds | 28 claims checked | 1 flags to look at
+Vyasa's Mahabharata | 166 words, about 69 seconds | 27 claims checked | 1 flags to look at
 
 To approve: set `status` to `approved` for `night-attack` in topics.json.
 
 ## Hook
 
-**The war is won. The winners are asleep. And one man creeps into their camp.**
+**The winners are asleep. One man creeps in.**
+
+`MB-10-008-002` (Sauptika Parva, section 8, line 827 of maha10.txt)
+
+> Sanjaya said, "When the high-souled son of Drona proceeded towards the camp, Kripa and Kritavarma waited at the gate. Beholding them ready to exert themselves, Ashvatthama became filled with joy, and addressing them whisperingly, O king, said, "If you two exert, you are competent to exterminate all the kshatriyas! What need I say, therefore, of this remnant of the (Pandava) army, particularly when it is buried in sleep? I shall enter the camp and career like Yama. I am sure that you two will act in such way that no man may escape you with life."
 
 `MB-10-008-003a` (Sauptika Parva, section 8, line 836 of maha10.txt)
 
@@ -15,10 +19,6 @@ To approve: set `status` to `approved` for `night-attack` in topics.json.
 `MB-10-008-018` (Sauptika Parva, section 8, line 1131 of maha10.txt)
 
 > When morning dawned, Ashvatthama desired to leave the camp. He was then bathed in human blood and the hilt of his sword so firmly adhered in his grasp that his hand and sword, O king, became one! Having walked in that path that is never trod (by good warriors), Ashvatthama, after that slaughter, looked like the blazing fire at the end of the yuga after it has consumed all creatures into ashes. Having perpetrated that feat agreeably to his vow, and having trod in that untrodden way, Drona's son, O lord, forgot his grief for the slaughter of his sire. The Pandava camp, in consequence of the sleep in which all within it were buried, was perfectly still when Drona's son had entered it in the night.
-
-`MB-10-008-021` (Sauptika Parva, section 8, line 1159 of maha10.txt)
-
-> Sanjaya said, "Through fear of the Parthas, O son of Kuru's race, Ashvatthama could not achieve such a feat then. It was owing to the absence of the Parthas and the intelligent Keshava as also of Satyaki, that Drona's son could accomplish it. Who is there, the lord Indra unexcepted, that is competent to slay them in the presence of these heroes? Besides, O king, Ashvatthama succeeded in accomplishing the feat only because the men were all asleep. Having caused that vast slaughter of the Pandava forces, those three great car-warriors (Ashvatthama, Kripa and Kritavarma), meeting together, exclaimed, "Good luck!" His two companions congratulated Ashvatthama, and the latter was also embraced by them. In great joy the latter uttered these words: "All the Pancalas have been slain, as also all the sons of Draupadi! All the Somakas also, as well as all that remained of the Matsyas, have been slaughtered by me! Crowned with success, let us without delay go there where the king is! If the king be still alive, we will give him this joyful intelligence!"
 
 `MB-10-010-003a` (Sauptika Parva, section 10, line 1345 of maha10.txt)
 
@@ -92,7 +92,7 @@ To approve: set `status` to `approved` for `night-attack` in topics.json.
 
 **You have never done wrong, says Kripa. This would be a red stain on a white sheet.**
 
-> FLAG: changed: Kripa says the act would be a red stain on a white sheet. The source uses 'red spot' while the line says 'red stain'.
+> FLAG: changed: Kripa says this would be a red stain on a white sheet. The passage uses 'red spot' and 'will look like' rather than 'red stain' and 'would be', so the wording differs.
 
 `MB-10-005-003a` (Sauptika Parva, section 5, line 478 of maha10.txt)
 

@@ -1,28 +1,24 @@
 # Karna's stuck wheel
 
-Vyasa's Mahabharata | 178 words, about 74 seconds | 28 claims checked | 1 flags to look at
+Vyasa's Mahabharata | 170 words, about 71 seconds | 27 claims checked | 1 flags to look at
 
 To approve: set `status` to `approved` for `karnas-wheel` in topics.json.
 
 ## Hook
 
-**Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?**
+**Karna's wheel is stuck. Do you shoot?**
+
+`MB-08-090-002k` (Karna Parva, section 90, line 11305 of maha08.txt)
+
+> At that time, O king, the earth swallowed up one of wheels of Karna's car. Quickly alighting then from his vehicle, he seized his sunken wheel with his two arms and endeavoured to lift it up with a great effort. Drawn up with force by Karna, the earth, which had swallowed up his wheel, rose up to a height of four fingers' breadth, with her seven islands and her hills and waters and forests. Seeing his wheel swallowed, the son of Radha shed tears from wrath, and beholding Arjuna, filled with rage he said these words, "O Partha, O Partha, wait for a moment, that is, till I lift this sunken wheel. Beholding, O Partha, the left wheel of my car swallowed through accident by the earth, abandon (instead of cherishing) this purpose (of striking and slaying me) that is capable of being harboured by only a coward.
 
 `MB-08-090-002l` (Karna Parva, section 90, line 11305 of maha08.txt)
 
 > Brave warriors that are observant of the practices of the righteous, never shoot their weapons at persons with dishevelled hair, or at those that have turned their faces from battle, or at a Brahmana, or at him who joins his palms, or at him who yields himself up or beggeth for quarter or at one who has put up his weapon, or at one whose arrows are exhausted, or at one whose armour is displaced, or at one whose weapon has fallen off or been broken! Thou art the bravest of men in the world. Thou art also of righteous behaviour, O son of Pandu! Thou art well-acquainted with the rules of battle. For these reasons, excuse me for a moment, that is, till I extricate my wheel, O Dhananjaya, from the earth. Thyself staying on thy car and myself standing weak and languid on the earth, it behoveth thee not to slay me now. Neither Vasudeva, nor thou, O son of Pandu, inspirest me with the slightest fear. Thou art born in the Kshatriya order.
 
-`MB-08-090-002m` (Karna Parva, section 90, line 11305 of maha08.txt)
+`MB-08-091-002d` (Karna Parva, section 91, line 11521 of maha08.txt)
 
-> Thou art the perpetuator of a high race. Recollecting the teachings of righteousness, excuse me for a moment, O son of Pandu!"'"
-
-`MB-08-091-001a` (Karna Parva, section 91, line 11479 of maha08.txt)
-
-> "Sanjaya said, 'Then Vasudeva, stationed on the car, addressed Karna, saying, "By good luck it is, O son of Radha, that thou rememberest virtue! It is generally seen that they that are mean, when they sink into distress, rail at Providence but never at their own misdeeds. Thyself and Suyodhana and Duhshasana and Shakuni, the son of Subala, had caused Draupadi, clad in a single piece of raiment, to be brought into the midst of the assembly. On that occasion, O Karna, this virtue of thine did not manifest itself. When at the assembly Shakuni, an adept in dice, vanquished Kunti's son Yudhishthira who was unacquainted with it, whither had this virtue of thine gone? When the Kuru king (Duryodhana), acting under thy counsels, treated Bhimasena in that way with the aid of snakes and poisoned food, whither had this virtue of thine then gone? When the period of exile into the woods was over as also the thirteenth year, thou didst not make over to the Pandavas their kingdom. Whither had this virtue of thine then gone?
-
-`MB-08-091-001c` (Karna Parva, section 91, line 11479 of maha08.txt)
-
-> When many mighty car-warriors, encompassing the boy Abhimanyu in battle, slew him, whither had this virtue of thine then gone? If this virtue that thou now invokest was nowhere on those occasions, what is the use then of parching thy palate now, by uttering that word? Thou art now for the practice of virtue, O Suta, but thou shalt not escape with life. Like Nala who was defeated by Pushkara with the aid of dice but who regained his kingdom by prowess, the Pandavas, who are free from cupidity, will recover their kingdom by the prowess of their arms, aided with all their friends. Having slain in battle their powerful foes, they, with the Somakas, will recover their kingdom. The Dhartarashtras will meet with destruction at the hands of those lions among men (viz., the sons of Pandu), that are always protected by virtue!'"
+> Then Vasudeva, addressing Partha, said, "Cut off with thy arrow the head of this enemy of thine, viz., Vrisha, before he succeeds in getting upon his car." Applauding those words of the lord Vasudeva, and while the wheel of his enemy was still sunk, the mighty car-warrior Arjuna took up a razor-headed arrow of blazing effulgence and struck the standard (of Karna) bearing the elephant's rope and bright as the spotless sun. That standard bearing the device of the costly elephant's rope, was adorned with gold and pearls and gems and diamonds, and forged with care by foremost of artists excelling in knowledge, and possessed of great beauty, and variegated with pure gold. That standard always used to fill thy troops with high courage and the enemy with fear. Its form commanded applause. Celebrated over the whole world, it resembled the sun in splendour. Indeed, its effulgence was like that of fire or the sun or the moon.
 
 ## Beat 1
 
@@ -56,7 +52,7 @@ To approve: set `status` to `approved` for `karnas-wheel` in topics.json.
 
 **Wait a moment, he calls to Arjuna. Good warriors never shoot a man who has put away his weapon.**
 
-> FLAG: unproven: He states that good warriors never shoot a man who has put away his weapon.. The quote given is not in the source: "never shoot their weapons at one who has put up his weapon"
+> FLAG: unproven: Good warriors never shoot a man who has put away his weapon.. The quote given is not in the source: "Brave warriors that are observant of the practices of the righteous, never shoot their weapons at one who has put up his weapon,"
 
 `MB-08-090-002k` (Karna Parva, section 90, line 11305 of maha08.txt)
 

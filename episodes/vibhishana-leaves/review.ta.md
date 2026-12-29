@@ -4,11 +4,15 @@
 
 ## Hook
 
-**போர் வரப்போகிறது. மன்னனின் சொந்தத் தம்பியே வெளியேறி, எதிரியோடு சேருகிறான்.**
+**அரசனான உங்கள் அண்ணன் செய்வது தவறு. அவனுக்குத் துரோகம் செய்வீர்களா?**
 
-War is coming. The king's own brother walks out, and joins the enemy.
+Your brother the king is wrong. Betray him?
 
-Passages: `RM-06-014-002a`, `RM-06-016-003`, `RM-06-016-004a`, `RM-06-017-001a`, `RM-06-017-003a`, `RM-06-019-008a`
+> FLAG: meaning: The English says 'brother' but the Tamil specifies 'elder brother'. (அண்ணன்)
+
+> FLAG: meaning: The English says the brother himself is wrong, but the Tamil says his actions are wrong. (செய்வது தவறு)
+
+Passages: `RM-06-014-002a`, `RM-06-014-002c`, `RM-06-017-003a`
 
 ## Beat 1
 

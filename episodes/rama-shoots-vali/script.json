@@ -1,12 +1,10 @@
 {
   "hook": {
-    "text": "Rama shoots a king who cannot see him. Dying, the king asks him why.",
+    "text": "Rama, why did you shoot me from hiding?",
     "passage_ids": [
       "RM-04-016-004f",
-      "RM-04-017-004a",
       "RM-04-017-004d",
-      "RM-04-017-004p",
-      "RM-04-018-004b"
+      "RM-04-017-004p"
     ]
   },
   "beats": [

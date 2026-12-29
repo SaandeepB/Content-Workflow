@@ -1,14 +1,14 @@
 # राम का वनवास
 
-वाल्मीकि कृत रामायण |  | 195 words
+वाल्मीकि कृत रामायण | धर्म का मूल्य | 185 words
 
 ## Hook
 
-**जिस दिन राम का राजतिलक होना है, उसी दिन उन्हें वन में रहने को कहा जाता है। वे मान जाते हैं।**
+**आज राम को राजा बनना था। पर उन्हें वनवास मिलता है।**
 
-On the day he should be crowned, Rama is told to go and live in the forest. He agrees.
+Rama should be king today. He's banished instead.
 
-Passages: `RM-02-018-004b`, `RM-02-018-004c`, `RM-02-018-004d`, `RM-02-019-002e`, `RM-02-019-005b`
+Passages: `RM-02-018-004b`, `RM-02-018-004c`, `RM-02-018-004d`
 
 ## Beat 1
 

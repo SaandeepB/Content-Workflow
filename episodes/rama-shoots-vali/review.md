@@ -1,12 +1,12 @@
 # Rama shoots Vali from hiding
 
-Valmiki's Ramayana | 176 words, about 73 seconds | 31 claims checked | 3 flags to look at
+Valmiki's Ramayana | 170 words, about 71 seconds | 31 claims checked | 3 flags to look at
 
 To approve: set `status` to `approved` for `rama-shoots-vali` in topics.json.
 
 ## Hook
 
-**Rama shoots a king who cannot see him. Dying, the king asks him why.**
+**Rama, why did you shoot me from hiding?**
 
 `RM-04-016-004f` (Kishkindha Kanda, section 16, line 40036 of pg24869.txt)
 
@@ -20,21 +20,6 @@ To approve: set `status` to `approved` for `rama-shoots-vali` in topics.json.
 > The mighty Vánar reeled and fell,
 > As earthward Indra’s flag they pull
 > When Aśvíní’s fair moon is full.
-
-`RM-04-017-004a` (Kishkindha Kanda, section 17, line 40144 of pg24869.txt)
-
-> “What fame, from one thou hast not slain
-> In front of battle, canst thou gain,
-> Whose secret hand has laid me low
-> When madly fighting with my foe?
-> From every tongue thy glory rings,
-> A scion of a line of kings,
-> True to thy vows, of noblest race,
-> With every gentle gift and grace:
-> Whose tender heart for woe can feel,
-> And joy in every creature’s weal:
-> Whose breast with high ambition swells,
-> Knows duty’s claim and ne’er rebels.
 
 `RM-04-017-004d` (Kishkindha Kanda, section 17, line 40144 of pg24869.txt)
 
@@ -58,26 +43,13 @@ To approve: set `status` to `approved` for `rama-shoots-vali` in topics.json.
 > Thus bites a snake, for sins of yore,
 > A sleeping man who wakes no more.
 
-`RM-04-018-004b` (Kishkindha Kanda, section 18, line 40512 of pg24869.txt)
-
-> Spare him, O son of Raghu, spare
-> The child entrusted to thy care.
-> My Angad and Sugríva treat
-> E’en as thy heart considers meet,
-> For thou, O chief of men, art strong
-> To guard the right and punish wrong.
-> O, if thou wilt thine ear incline
-> To hear these dying words of mine,
-> He and Sugríva will to thee
-> As Bharat and as Lakshmaṇ be.
-
 ## Beat 1
 
 **Vali is king of the forest Vanars. His brother Sugriva challenges him to fight. Vali's wife, Tara, begs him to stay.**
 
-> FLAG: changed: He is king of the forest Vanars.. The passage calls him 'The Vánar king' but does not mention the forest.
+> FLAG: missing: Vali is king of the forest Vanars.. The passages do not state that Bāli is king of the forest Vanars.
 
-> FLAG: missing: Vali's wife, Tara, begs him to stay.. The passage says Tárá gives counsel and he spurns it, but does not say she begs him to stay.
+> FLAG: missing: Vali's wife Tara begs him to stay.. The passages describe Tara giving counsel and prayers, but do not say she begs him to stay.
 
 `RM-04-016-001a` (Kishkindha Kanda, section 16, line 39959 of pg24869.txt)
 
@@ -170,7 +142,7 @@ To approve: set `status` to `approved` for `rama-shoots-vali` in topics.json.
 
 **The brothers fight with fists, stones and trees. Sugriva grows weak, and looks all around him. Then Rama shoots Vali in the chest.**
 
-> FLAG: changed: The brothers fight with fists.. The passage states they warred with feet, arms, and knees, but does not mention fists.
+> FLAG: missing: The brothers fight with fists.. The passage states they warred with feet and arms and knees, not fists.
 
 `RM-04-016-003c` (Kishkindha Kanda, section 16, line 40005 of pg24869.txt)
 

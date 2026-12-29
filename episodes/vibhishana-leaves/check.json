@@ -2,43 +2,38 @@
   "flags": [
     {
       "line": "beat 2",
-      "problem": "missing: The warning says to lose your life. The passage does not mention losing life; it mentions thy people and thy friends, and elsewhere not saving thy soul alive, but not the exact claim of losing life."
+      "problem": "changed: The warning includes losing the city. The passage says the city will be enclosed by unsparing foes, not that it will be lost."
+    },
+    {
+      "line": "beat 2",
+      "problem": "missing: The warning includes losing his life. The passage does not mention losing his life; it mentions the soul not being saved alive and ruin to town, people, and friends."
     },
     {
       "line": "beat 8",
-      "problem": "missing: The crowning happens while Ravana is still alive.. The passages do not state the timing of Ravana's life relative to the crowning."
+      "problem": "missing: Ravana is still alive at the time of the crowning.. The passages do not state whether Ravana is alive or dead at the time of the crowning; they only predict his future death."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "War is coming. The king's own brother walks out, and joins the enemy.",
+      "text": "Your brother the king is wrong. Betray him?",
       "passage_ids": [
         "RM-06-014-002a",
-        "RM-06-016-003",
-        "RM-06-016-004a",
-        "RM-06-017-001a",
-        "RM-06-017-003a",
-        "RM-06-019-008a"
+        "RM-06-014-002c",
+        "RM-06-017-003a"
       ],
       "claims": [
         {
-          "claim": "War is coming.",
-          "evidence": "Those warriors of the woodlands, vast As mountain peaks, approaching fast, Armed with fierce teeth and claws, enclose Thy city with unsparing foes.",
+          "claim": "The king is the addressee's brother.",
+          "evidence": "From Rávaṇ, lord of giants, I His brother, named Vibhishaṇ, fly.",
           "verdict": "supported",
-          "reason": "The passage describes approaching warriors and foes enclosing the city, indicating that war is imminent."
+          "reason": "The passage states that Vibhishana is the brother of Rávana, the king."
         },
         {
-          "claim": "The king's own brother walks out.",
-          "evidence": "Soon as his bitter words were said, To Raghu’s sons Vibhishaṇ fled.",
+          "claim": "The king is wrong.",
+          "evidence": "O King, the Maithil dame restore To Raghu’s matchless son before",
           "verdict": "supported",
-          "reason": "The passage states that Vibhishana fled to Raghu's sons after speaking, which corresponds to walking out."
-        },
-        {
-          "claim": "The king's own brother joins the enemy.",
-          "evidence": "Thy conquering army will I guide To storm the city of the foe, And aid the tyrant’s overthrow.",
-          "verdict": "supported",
-          "reason": "The passage shows Vibhishana offering to guide Rama's army against the foe, indicating he joins the enemy."
+          "reason": "Vibhishana urges the king to restore Sita, which implies the king's current action is wrong."
         }
       ]
     },
@@ -85,40 +80,40 @@
       ],
       "claims": [
         {
-          "claim": "Vibhishana is the king's brother",
-          "evidence": "His brother, named Vibhishaṇ",
+          "claim": "Vibhishana is the brother of the king",
+          "evidence": "From Rávaṇ, lord of giants, I His brother, named Vibhishaṇ, fly.",
           "verdict": "supported",
-          "reason": "The passage identifies Vibhishana as the king's brother."
+          "reason": "The passage explicitly identifies Vibhishana as the king's brother."
         },
         {
           "claim": "Vibhishana warns the king",
           "evidence": "Vibhishaṇ ill at ease Addressed the king in words like these",
           "verdict": "supported",
-          "reason": "The passage states Vibhishana addressed the king in words that constitute a warning."
+          "reason": "The passage states that Vibhishana addressed the king in words of warning."
         },
         {
-          "claim": "The warning is to give Sita back",
-          "evidence": "To Raghu’s son the dame restore",
+          "claim": "The warning includes giving Sita back",
+          "evidence": "To Raghu’s son the dame restore.",
           "verdict": "supported",
-          "reason": "The passage explicitly commands restoring the Maithil dame to Raghu's son."
+          "reason": "The passage instructs to restore the dame to Raghu's son."
         },
         {
-          "claim": "The warning says to lose your city",
-          "evidence": "Those warriors of the woodlands, vast As mountain peaks, approaching fast, Armed with fierce teeth and claws, enclose Thy city with unsparing foes",
+          "claim": "The warning includes losing the city",
+          "evidence": "enclose Thy city with unsparing foes.",
+          "verdict": "changed",
+          "reason": "The passage says the city will be enclosed by unsparing foes, not that it will be lost."
+        },
+        {
+          "claim": "The warning includes losing the people",
+          "evidence": "Thy people, and thy friends",
           "verdict": "supported",
-          "reason": "The passage says the approaching warriors will enclose thy city with unsparing foes."
+          "reason": "The passage mentions the people in the context of impending ruin."
         },
         {
-          "claim": "The warning says to lose your people",
-          "evidence": "Save from the ruin that impends Thy town, thy people, and thy friends",
-          "verdict": "supported",
-          "reason": "The passage mentions thy people as part of the ruin to be saved from."
-        },
-        {
-          "claim": "The warning says to lose your life",
+          "claim": "The warning includes losing his life",
           "evidence": "",
           "verdict": "missing",
-          "reason": "The passage does not mention losing life; it mentions thy people and thy friends, and elsewhere not saving thy soul alive, but not the exact claim of losing life."
+          "reason": "The passage does not mention losing his life; it mentions the soul not being saved alive and ruin to town, people, and friends."
         }
       ]
     },
@@ -288,27 +283,21 @@
       "claims": [
         {
           "claim": "Vibhishana offers to guide Rama's army against his own city.",
-          "evidence": "Thy conquering army will I guide To storm the city of the foe",
+          "evidence": "Thy conquering army will I guide To storm the city of the foe And aid the tyrant’s overthrow.",
           "verdict": "supported",
-          "reason": "The passage records Vibhishana offering to guide the conquering army to storm the city of the foe."
+          "reason": "The passage records Vibhishana offering to guide the conquering army to storm the city of the foe, which is Lanka (his own city)."
         },
         {
-          "claim": "Rama crowns him king.",
-          "evidence": "And cried to Lakshmaṇ: “Haste and bring Sea-water for the new-made king.”",
+          "claim": "Rama crowns him king of Lanka.",
+          "evidence": "The consecrating drops were shed Mid shouts that hailed with one accord The giants’ king and Lanká’s lord.",
           "verdict": "supported",
-          "reason": "Rama commands Lakshmana to bring sea-water for the new-made king, indicating the crowning."
+          "reason": "The passage describes the consecrating drops being shed over Vibhishana and him being hailed as the king of Lanka after Rama orders sea-water for the new-made king."
         },
         {
-          "claim": "He is crowned king of Lanka.",
-          "evidence": "The giants’ king and Lanká’s lord",
-          "verdict": "supported",
-          "reason": "The passage hails him as the giants' king and Lanká's lord after the consecration."
-        },
-        {
-          "claim": "The crowning happens while Ravana is still alive.",
+          "claim": "Ravana is still alive at the time of the crowning.",
           "evidence": "",
           "verdict": "missing",
-          "reason": "The passages do not state the timing of Ravana's life relative to the crowning."
+          "reason": "The passages do not state whether Ravana is alive or dead at the time of the crowning; they only predict his future death."
         }
       ]
     }

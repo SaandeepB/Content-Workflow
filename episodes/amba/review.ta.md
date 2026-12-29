@@ -1,14 +1,18 @@
 # அம்பையைக் கவர்ந்த பீஷ்மர்
 
-வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 130 words
+வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 123 words
 
 ## Hook
 
-**ஒருவர் அவளைக் கட்டாயமாகத் தூக்கிச் செல்கிறார். அவள் நேசித்தவன் அவளைத் துரத்துகிறான். அவர்களில் ஒருவரைப் பழிவாங்க அவள் சபதம் செய்கிறாள்.**
+**பீஷ்மர் உன்னைக் கவர்ந்து சென்றார். இனி நீ எனக்கு வேண்டாம்.**
 
-One man takes her by force. The man she loves turns her away. She swears revenge on one of them.
+Bhishma took you. I don't want you now.
 
-Passages: `MB-05-174-002c`, `MB-05-176-001d`, `MB-05-176-002`, `MB-05-177-001b`, `MB-05-190-001b`
+> FLAG: meaning: The Tamil adds the sense of 'away' or 'off', so it says 'took you away' rather than just 'took you'. (கவர்ந்து சென்றார்)
+
+> FLAG: meaning: The Tamil uses 'henceforth' or 'from now on' instead of 'now', shifting the time reference. (இனி)
+
+Passages: `MB-05-176-001b`, `MB-05-176-002`
 
 ## Beat 1
 

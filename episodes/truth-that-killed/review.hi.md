@@ -1,12 +1,14 @@
 # कभी झूठ न बोलने वाला तपस्वी
 
-व्यास कृत महाभारत | धर्म का मूल्य | 204 words
+व्यास कृत महाभारत | धर्म का मूल्य | 195 words
 
 ## Hook
 
-**कभी झूठ न बोलने वाला एक तपस्वी एक सच बोलता है। उससे लोग मारे जाते हैं, और वह नरक पहुँचता है।**
+**हत्यारे पूछते हैं कि वे कहाँ छिपे हैं। क्या आप झूठ बोलेंगे?**
 
-A hermit who never lies tells one truth. People die for it, and he goes to hell.
+Killers ask where they're hiding. Do you lie?
+
+> FLAG: meaning: The Hindi uses future tense 'बोलेंगे' (will you lie), while the English uses present tense 'Do you lie?' (क्या आप झूठ बोलेंगे?)
 
 Passages: `MB-08-069-004b`, `MB-08-069-004c`
 

@@ -1,5 +1,6 @@
 import { interpolate } from "remotion";
 import { Arrow, Bow, Chariot, Dog, GOLD, Ground, held, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Tree, Wheel } from "./parts";
+import { wheelStuck } from "./openings";
 
 const BLUE = "#2c55b8";
 
@@ -28,14 +29,7 @@ const Pillars: React.FC = () => (
 
 // Frame numbers follow the narration.
 export const karnasWheel: ((p: P) => React.ReactNode)[] = [
-  // Hook: a raised palm, a drawn bow, and Krishna's question
-  (p) => {
-    const k = ramp(p.frame, 92, 108);
-    return <><Sun x={540} y={450} r={220} frame={p.frame} red={0.35} /><Wheel x={95} y={1030} r={135} turn={14} /><Ground y={1085} />
-      <Person x={265} y={1108} h={610} who="karna" pose="refuse" />
-      <Person x={910} y={1100} h={560} who="arjuna" pose="draw" flip draw={0.55 + 0.4 * ramp(p.frame, 0, 60)} o={1 - 0.45 * k} />
-      <Person x={660 + 40 * (1 - k)} y={1112} h={640} who="krishna" pose="ask" flip o={k} /></>;
-  },
+  wheelStuck,
   // The last duel; the earth takes the wheel
   (p) => {
     const f = p.frame, b = ramp(f, 96, 108), sink = ramp(f, 128, 194);

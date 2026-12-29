@@ -1,10 +1,16 @@
 [
   {
     "line": "hook",
-    "english": "Rama shoots a king who cannot see him. Dying, the king asks him why.",
-    "text": "తనను చూడలేని ఒక రాజుపై రాముడు బాణం వేస్తాడు. చనిపోతూ ఆ రాజు అడుగుతాడు, ఎందుకు?",
-    "back": "Rama shoots an arrow at a king who cannot see him. Dying, that king asks why.",
-    "problems": []
+    "english": "Rama, why did you shoot me from hiding?",
+    "text": "రామా, నా మీద చాటు నుంచి బాణం ఎందుకు వేశావు?",
+    "back": "Rama, why did you shoot an arrow at me from hiding?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "బాణం",
+        "issue": "The English does not mention an arrow; it only says shoot me."
+      }
+    ]
   },
   {
     "line": "beat 1",

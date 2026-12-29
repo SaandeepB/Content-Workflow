@@ -1,14 +1,16 @@
 # மாரீசனின் முடிவு
 
-வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 126 words
+வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 122 words
 
 ## Hook
 
-**எனக்கு உதவினால், நீ இறக்கலாம். மறுத்தால், இன்றே இறப்பாய். இதுதான் மன்னன் தரும் வாய்ப்பு.**
+**சீதையைக் கவர அரசனுக்கு உதவு, இல்லையென்றால் இன்றே சாவாய்.**
 
-Help me, and you may die. Refuse, and you die today. That is the king's offer.
+Help the king steal Sita, or die today.
 
-Passages: `RM-03-040-002l`, `RM-03-040-002m`
+> FLAG: meaning: in English the clause is an imperative command 'or die today', but the Tamil uses a second-person future form meaning 'you will die today', which changes the tone from a direct command to a statement of consequence. (இல்லையென்றால் இன்றே சாவாய்)
+
+Passages: `RM-03-040-002h`, `RM-03-040-002l`, `RM-03-040-002m`
 
 ## Beat 1
 

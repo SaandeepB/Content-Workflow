@@ -1,5 +1,6 @@
 import { interpolate } from "remotion";
 import { City, Crown, Flame, GOLD, Ground, Hall, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Strait, Sun, TenHeads, Throne, Vanara, Vision } from "./parts";
+import { brotherOrRight } from "./openings";
 
 const RED = "#7a1626";
 
@@ -43,13 +44,7 @@ const bob = (f: number) => Math.sin(f / 13) * 7;
 
 // Frame numbers follow the narration.
 export const vibhishanaLeaves: ((p: P) => React.ReactNode)[] = [
-  // Hook: a brother crosses the line
-  (p) => {
-    const f = p.frame, go = ramp(f, 48, 116), step = go > 0 && go < 1 ? Math.abs(Math.sin(f / 4.5)) * 9 : 0;
-    return <><Sides frame={f} war={ramp(f, 0, 30)} /><TenHeads x={225} y={1100} h={560} pose={go > 0.3 ? "ask" : "refuse"} />
-      <Vanara x={1015} y={1085} h={330} who="vanar" flip pose="refuse" /><Person x={905} y={1105} h={570} who="rama" bare flip pose={f > 124 ? "ask" : "slung"} />
-      <Person x={interpolate(go, [0, 1], [438, 660])} y={1112 - step} h={420} who="vibhishana" bare pose={f > 122 ? "pray" : "stand"} bend={go > 0 && go < 1 ? 7 : f > 122 ? 8 : 0} /></>;
-  },
+  brotherOrRight,
   // Ravana, his captive, and the army on its way
   (p) => {
     const f = p.frame, sita = ramp(f, 70, 86), come = ramp(f, 118, 172), march = come > 0 && come < 1 ? 1 : 0.25;

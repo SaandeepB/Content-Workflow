@@ -1,5 +1,6 @@
 import { interpolate } from "remotion";
 import { Arrow, Chariot, City, Cry, held, INK, type P, Person, Puppets, ramp, Umbrella, Vision, type Who } from "./parts";
+import { notNow } from "./openings";
 
 // Shadow puppets: figures come up from behind the stage and drop out of sight again.
 const FEET = 1122;
@@ -63,15 +64,7 @@ const KINGS: [Who, number][] = [["dhrishtadyumna", 745], ["dussasana", 900]];
 
 // Frame numbers follow the narration.
 export const amba: ((p: P) => React.ReactNode)[] = [
-  // Hook: seized, turned away, sworn to revenge
-  (p) => {
-    const f = p.frame, pull = 70 * Math.sin(Math.PI * ramp(f, 0, 52)), end = f > 126;
-    return <Closer><Wrath x={540} y={680} r={560} o={ramp(f, 134, 156)} frame={f} />
-      {end ? null : <Person x={345 - pull} y={FEET + pop(f, -20, 50)} h={650} who="devavrata" bare pose="ask" bend={-7} />}
-      <Person x={interpolate(f, [0, 26, 52, 66, 124, 138], [690, 690 - pull, 640, 320, 320, 540], held)} y={FEET} h={interpolate(f, [124, 142], [560, 720], held)} who="amba" flip={f < 58} pose={f < 118 ? "ask" : f < 136 ? "stand" : "refuse"} bend={interpolate(f, [0, 20, 52, 62, 96, 112, 126, 136], [-8, -14, -14, 4, 4, 12, 12, 0], held)} />
-      <Person x={780} y={FEET + pop(f, 54, 122)} h={630} who="salwa" flip pose={f > 70 ? "refuse" : "stand"} />
-      <g opacity={0.9}><Person x={185} y={FEET + pop(f, 142)} h={500} who="devavrata" bare flip /><Person x={895} y={FEET + pop(f, 150)} h={500} who="salwa" /></g></Closer>;
-  },
+  notNow,
   // Choosing a husband; carried off with her sisters; the brother they are meant for
   (p) => {
     const f = p.frame, tree = ramp(f, 78, 92), x = interpolate(f, [74, 136], [-560, 300], { ...held, easing: (t) => 1 - (1 - t) ** 2 }), gone = f > 104;

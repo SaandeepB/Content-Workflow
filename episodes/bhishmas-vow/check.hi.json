@@ -1,10 +1,16 @@
 [
   {
     "line": "hook",
-    "english": "A prince gives up his throne, and all hope of children, so his father can marry.",
-    "text": "एक राजकुमार सिंहासन और संतान की हर उम्मीद छोड़ देता है, ताकि उसके पिता शादी कर सकें।",
-    "back": "A prince gives up the throne and every hope of children, so that his father can marry.",
-    "problems": []
+    "english": "The king falls in love. His son pays.",
+    "text": "राजा को प्रेम हो जाता है। कीमत बेटा चुकाता है।",
+    "back": "The king falls in love. The son pays the price.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "कीमत",
+        "issue": "The English says 'His son pays' without specifying what is paid, but the Hindi adds the word 'price' (कीमत), making the object of payment explicit."
+      }
+    ]
   },
   {
     "line": "beat 1",

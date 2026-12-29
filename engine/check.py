@@ -17,7 +17,8 @@ from .sarvam import BadReply, OverBudget, Run
 from .search import connect, load_topics, topic_passages
 
 MIN_WORDS, MAX_WORDS, MAX_COPIED = 110, 180, 7
-HOOKS_FROM, HOOK_WORDS, SHORT_WORDS = 20, 8, 145  # from this episode on: a short hook, and 45 to 60 seconds in all
+HOOKS_FROM, HOOK_WORDS = 6, 8  # from this episode on: a short hook, all of it on screen from the first frame
+SHORT_FROM, SHORT_WORDS = 20, 145  # from this episode on: 45 to 60 seconds in all
 HOOK_TYPES = ("shock", "you-dilemma", "cold-dialogue", "impossible-choice", "broken-expectation", "high-stakes", "object-first")
 BANNED_OPENINGS = ("once upon a time", "long ago", "have you ever wondered", "in the mahabharata")
 VERIFY = """You are a strict fact checker for a retelling of an Indian epic. Judge only from the passages given, never from other knowledge of the epic.
@@ -67,7 +68,7 @@ def hook_flags(topic, script, topics):
     if number < HOOKS_FROM:
         return []
     flags, n = [], sum(len(t.split()) for _, t, _ in lines_of(script))
-    if n > SHORT_WORDS:
+    if number >= SHORT_FROM and n > SHORT_WORDS:
         flags.append(("script", "It is %d words; the most is %d, to stay under 60 seconds" % (n, SHORT_WORDS)))
     if len(hook.split()) > HOOK_WORDS:
         flags.append(("hook", "It is %d words; the most is %d" % (len(hook.split()), HOOK_WORDS)))

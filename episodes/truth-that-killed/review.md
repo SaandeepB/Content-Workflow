@@ -1,12 +1,12 @@
 # The hermit who never lied
 
-Vyasa's Mahabharata | 179 words, about 75 seconds | 32 claims checked | 2 flags to look at
+Vyasa's Mahabharata | 170 words, about 71 seconds | 29 claims checked | 1 flags to look at
 
 To approve: set `status` to `approved` for `truth-that-killed` in topics.json.
 
 ## Hook
 
-**A hermit who never lies tells one truth. People die for it, and he goes to hell.**
+**Killers ask where they're hiding. Do you lie?**
 
 `MB-08-069-004b` (Karna Parva, section 69, line 8094 of maha08.txt)
 
@@ -48,9 +48,7 @@ To approve: set `status` to `approved` for `truth-that-killed` in topics.json.
 
 **Krishna stops him with a story. A hermit named Kaushika vowed always to speak the truth. He became famous for it.**
 
-> FLAG: missing: Krishna stops Arjuna with a story. The passages do not state that Krishna stops Arjuna with a story.
-
-> FLAG: changed: A hermit named Kaushika vowed always to speak the truth. The passage names the hermit Kausika, not Kaushika.
+> FLAG: missing: Krishna stops Arjuna with a story. The provided passages do not contain any statement that Krishna stops Arjuna with a story. Passage [003] shows Arjuna asking for a story, and [004a] begins the story told by Vasudeva, but there is no mention of Krishna stopping him.
 
 `MB-08-069-004a` (Karna Parva, section 69, line 8094 of maha08.txt)
 

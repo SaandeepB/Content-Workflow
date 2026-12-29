@@ -1,10 +1,16 @@
 [
   {
     "line": "hook",
-    "english": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
-    "text": "எனக்கு உதவினால், நீ இறக்கலாம். மறுத்தால், இன்றே இறப்பாய். இதுதான் மன்னன் தரும் வாய்ப்பு.",
-    "back": "If you help me, you may die. If you refuse, you will die today. This is the opportunity the king gives.",
-    "problems": []
+    "english": "Help the king steal Sita, or die today.",
+    "text": "சீதையைக் கவர அரசனுக்கு உதவு, இல்லையென்றால் இன்றே சாவாய்.",
+    "back": "Help the king to steal Sita, or you will die today.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "இல்லையென்றால் இன்றே சாவாய்",
+        "issue": "in English the clause is an imperative command 'or die today', but the Tamil uses a second-person future form meaning 'you will die today', which changes the tone from a direct command to a statement of consequence."
+      }
+    ]
   },
   {
     "line": "beat 1",

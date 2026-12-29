@@ -1,10 +1,21 @@
 [
   {
     "line": "hook",
-    "english": "War is coming. The king's own brother walks out, and joins the enemy.",
-    "text": "போர் வரப்போகிறது. மன்னனின் சொந்தத் தம்பியே வெளியேறி, எதிரியோடு சேருகிறான்.",
-    "back": "War is about to come. The king's own younger brother goes out, and joins with the enemy.",
-    "problems": []
+    "english": "Your brother the king is wrong. Betray him?",
+    "text": "அரசனான உங்கள் அண்ணன் செய்வது தவறு. அவனுக்குத் துரோகம் செய்வீர்களா?",
+    "back": "Your elder brother who is a king, what he does is wrong. Will you betray him?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அண்ணன்",
+        "issue": "The English says 'brother' but the Tamil specifies 'elder brother'."
+      },
+      {
+        "kind": "meaning",
+        "words": "செய்வது தவறு",
+        "issue": "The English says the brother himself is wrong, but the Tamil says his actions are wrong."
+      }
+    ]
   },
   {
     "line": "beat 1",

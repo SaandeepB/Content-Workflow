@@ -1,21 +1,10 @@
 [
   {
     "line": "hook",
-    "english": "Yudhishthira is offered heaven, on one condition: he must leave a dog behind.",
-    "text": "யுதிஷ்டிரருக்குச் சொர்க்கம் தருவதாகச் சொல்கிறார்கள், ஆனால் ஒரு நிபந்தனை: ஒரு நாயை விட்டுவிட வேண்டும்.",
-    "back": "They say that heaven will be given to Yudhishthira, but one condition: a dog must be left behind.",
-    "problems": [
-      {
-        "kind": "meaning",
-        "words": "சொற்கிறார்கள்",
-        "issue": "The English states a passive offer without specifying who offers; the Tamil adds an unspecified 'they say' and changes the condition to passive, omitting Yudhishthira as the agent who must leave the dog."
-      },
-      {
-        "kind": "meaning",
-        "words": "ஒரு நாயை விட்டுவிட வேண்டும்",
-        "issue": "The English says 'he must leave a dog behind,' but the Tamil uses a passive construction that omits the agent."
-      }
-    ]
+    "english": "Heaven, or your dog? You can't have both.",
+    "text": "சொர்க்கமா, உங்கள் நாயா? இரண்டும் கிடைக்காது.",
+    "back": "Heaven, or your dog? Both will not be obtained.",
+    "problems": []
   },
   {
     "line": "beat 1",

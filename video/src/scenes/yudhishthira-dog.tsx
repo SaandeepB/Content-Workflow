@@ -1,5 +1,6 @@
 import { interpolate, random } from "remotion";
 import { Chariot, City, Crown, Gate, GOLD, Ground, held, INK, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Tree, Umbrella } from "./parts";
+import { heavenOrDog } from "./openings";
 
 const TAN = "#c0925a", BROWN = "#7a5230";
 
@@ -56,13 +57,7 @@ const PARTY = ["draupadi", "twin", "nakula", "arjuna", "bhima"] as const; // las
 
 // Frame numbers follow the narration. The travellers have put off their ornaments (MB-17-001-006a), so no crowns.
 export const yudhishthiraDog: ((p: P) => React.ReactNode)[] = [
-  // Hook: heaven for him, not for the dog
-  (p) => {
-    const f = p.frame, no = ramp(f, 103, 122);
-    return <><Sky {...p} moon={[540, -900, 10]} /><Peaks /><Heaven x={600} y={455} s={0.8} o={ramp(f, 0, 34)} frame={f} /><Ground y={1085} />
-      <circle cx={330} cy={800} r={390} fill="url(#halo)" opacity={ramp(f, 20, 50)} />
-      <Person x={300} y={1105} h={550} who="yudhishthira" bare /><Hound x={690} y={1112} s={2.7} frame={f} sit flip up={0.7} o={1 - 0.55 * no} /></>;
-  },
+  heavenOrDog,
   // They leave the city; a dog comes after them
   (p) => {
     const f = p.frame, go = ramp(f, 112, 211), off = ramp(f, 58, 108);

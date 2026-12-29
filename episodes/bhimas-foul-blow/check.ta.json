@@ -1,9 +1,9 @@
 [
   {
     "line": "hook",
-    "english": "A duel for a whole kingdom. And it ends with a foul blow.",
-    "text": "ஒரு முழு ராஜ்யத்துக்கான சண்டை. அது விதியை மீறிய ஓர் அடியில் முடிகிறது.",
-    "back": "A fight for a whole kingdom. It ends with a blow that violates the rules.",
+    "english": "Win this duel, and you are king.",
+    "text": "இந்தச் சண்டையில் ஜெயித்தால், நீதான் அரசன்.",
+    "back": "If you win in this fight, you are the king.",
     "problems": []
   },
   {

@@ -1,20 +1,16 @@
 # Bhishma's vow
 
-Vyasa's Mahabharata | 174 words, about 72 seconds | 32 claims checked | 2 flags to look at
+Vyasa's Mahabharata | 166 words, about 69 seconds | 30 claims checked | 1 flags to look at
 
 To approve: set `status` to `approved` for `bhishmas-vow` in topics.json.
 
 ## Hook
 
-**A prince gives up his throne, and all hope of children, so his father can marry.**
+**The king falls in love. His son pays.**
 
-`MB-01-100-004b` (Adi Parva, section 100, line 10543 of maha01.txt)
+`MB-01-100-005a` (Adi Parva, section 100, line 10574 of maha01.txt)
 
-> And so is he the master of all those Sastras that the son of Angiras (Vrihaspati) adored by the gods and the Asuras, knoweth. And all the weapons known to the powerful and invincible Rama, the son of Jamadagni are known to this thy illustrious son of mighty arms. O king of superior courage, take this thy own heroic child given unto thee by me. He is a mighty bowman and conversant with the interpretation of all treatises on the duties of a king.' Thus commanded by Ganga, Santanu took his child resembling the Sun himself in glory and returned to his capital. And having reached his city that was like unto the celestial capital, that monarch of Puru's line regarded himself greatly fortunate. And having summoned all the Pauravas together, for the protection of his kingdom he installed his son as his heir-apparent. And O bull of Bharata's race, the prince soon gratified by his behaviour his father and the other members of the Paurava race: in fact, all the subjects of the kingdom.
-
-`MB-01-100-008a` (Adi Parva, section 100, line 10638 of maha01.txt)
-
-> "Vaisampayana continued, 'Devavrata who was endued with great intelligence, having ascertained all this from the king, reflected within himself for a while. He then went to the old minister devoted to his father's welfare and asked him about the cause of the king's grief. O bull of Bharata's race, when the prince questioned the minister, the latter told him about the boon that was demanded by the chief of the fishermen in respect of his daughter Gandhavati. Then Devavrata, accompanied by many Kshatriya chiefs of venerable age, personally repaired to the chief of the fishermen and begged of him his daughter on behalf of the king. The chief of the fishermen received him with due adorations, and, O thou of Bharata's race, when the prince took his seat in the court of the chief, the latter addressed him and said, 'O bull among the Bharatas, thou art the first of all wielders of weapons and the only son of Santanu. Thy power is great. But I have something to tell thee.
+> "Four years had thus passed away, when the king one day went into the woods on the bank of the Yamuna. And while the king was rambling there, he perceived a sweet scent coming from an unknown direction. And the monarch, impelled by the desire of ascertaining the cause, wandered hither and thither. And in course of his ramble, he beheld a black-eyed maiden of celestial beauty, the daughter of a fisherman. The king addressing her, said, 'Who art thou, and whose daughter? What dost thou do here, O timid one?' She answered, 'Blest be thou! I am the daughter of the chief of the fishermen. At his command, I am engaged for religious merit, in rowing passengers across this river in my boat.' And Santanu, beholding that maiden of celestial form endued with beauty, amiableness, and such fragrance, desired her for his wife. And repairing unto her father, the king solicited his consent to the proposed match.
 
 `MB-01-100-009a` (Adi Parva, section 100, line 10668 of maha01.txt)
 
@@ -24,15 +20,11 @@ To approve: set `status` to `approved` for `bhishmas-vow` in topics.json.
 
 > "Vaisampayana continued, 'O king, the son of Ganga, devoted to truth, having ascertained the scruples of the chief of the fishermen, then said, moved thereto by the desire of benefiting his father, 'Chief of fishermen, thou best of men, listen to what I say in the presence of these assembled kings. Ye kings, I have already relinquished my right to the throne, I shall now settle the matter of my children. O fisherman, from this day I adopt the vow of Brahmacharya (study and meditation in celibacy). If I die sonless, I shall yet attain to regions of perennial bliss in heaven!'
 
-`MB-01-100-011` (Adi Parva, section 100, line 10698 of maha01.txt)
-
-> "Vaisampayana continued, 'Upon these words of the son of Ganga, the hair on the fisherman's body stood on end from glee, and he replied, 'I bestow my daughter!' Immediately after, the Apsaras and the gods with diverse tribes of Rishis began to rain down flowers from the firmament upon the head of Devavrata and exclaimed, 'This one is Bhishma (the terrible).' Bhishma then, to serve his father, addressed the illustrious damsel and said, 'O mother, ascend this chariot, and let us go unto our house.'
-
 ## Beat 1
 
 **King Shantanu wants to marry a fisherman's daughter.**
 
-> FLAG: changed: The actor is named Shantanu.. The passage names the king as Santanu, not Shantanu.
+> FLAG: changed: The actor is King Shantanu. The passage names the king Santanu, not Shantanu.
 
 `MB-01-100-005a` (Adi Parva, section 100, line 10574 of maha01.txt)
 
@@ -101,8 +93,6 @@ To approve: set `status` to `approved` for `bhishmas-vow` in topics.json.
 ## Beat 6
 
 **But what about your children? So the prince makes a second vow: from today, a life of celibacy.**
-
-> FLAG: changed: The chief of fishermen says, "But what about your children?". The passage records the chief of fishermen saying "But I have my doubts in respect of the children thou mayst beget," not the exact words in the line.
 
 `MB-01-100-009a` (Adi Parva, section 100, line 10668 of maha01.txt)
 

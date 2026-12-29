@@ -1,14 +1,14 @@
 # भीष्म ने अंबा का हरण किया
 
-व्यास कृत महाभारत | धर्म का मूल्य | 204 words
+व्यास कृत महाभारत | धर्म का मूल्य | 191 words
 
 ## Hook
 
-**एक आदमी उसे ज़बरदस्ती उठा ले जाता है। उसका प्रेमी उसे ठुकरा देता है। वह एक से बदला लेने की कसम खाती है।**
+**भीष्म तुम्हें उठा ले गए। अब मुझे तुम नहीं चाहिए।**
 
-One man takes her by force. The man she loves turns her away. She swears revenge on one of them.
+Bhishma took you. I don't want you now.
 
-Passages: `MB-05-174-002c`, `MB-05-176-001d`, `MB-05-176-002`, `MB-05-177-001b`, `MB-05-190-001b`
+Passages: `MB-05-176-001b`, `MB-05-176-002`
 
 ## Beat 1
 

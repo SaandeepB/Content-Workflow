@@ -1,12 +1,9 @@
 {
   "hook": {
-    "text": "One man takes her by force. The man she loves turns her away. She swears revenge on one of them.",
+    "text": "Bhishma took you. I don't want you now.",
     "passage_ids": [
-      "MB-05-174-002c",
-      "MB-05-176-001d",
-      "MB-05-176-002",
-      "MB-05-177-001b",
-      "MB-05-190-001b"
+      "MB-05-176-001b",
+      "MB-05-176-002"
     ]
   },
   "beats": [

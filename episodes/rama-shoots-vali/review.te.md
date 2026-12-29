@@ -1,14 +1,16 @@
 # చాటు నుంచి వాలిపై బాణం
 
-వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 132 words
+వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 128 words
 
 ## Hook
 
-**తనను చూడలేని ఒక రాజుపై రాముడు బాణం వేస్తాడు. చనిపోతూ ఆ రాజు అడుగుతాడు, ఎందుకు?**
+**రామా, నా మీద చాటు నుంచి బాణం ఎందుకు వేశావు?**
 
-Rama shoots a king who cannot see him. Dying, the king asks him why.
+Rama, why did you shoot me from hiding?
 
-Passages: `RM-04-016-004f`, `RM-04-017-004a`, `RM-04-017-004d`, `RM-04-017-004p`, `RM-04-018-004b`
+> FLAG: meaning: The English does not mention an arrow; it only says shoot me. (బాణం)
+
+Passages: `RM-04-016-004f`, `RM-04-017-004d`, `RM-04-017-004p`
 
 ## Beat 1
 

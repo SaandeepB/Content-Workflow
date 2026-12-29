@@ -1,14 +1,16 @@
 # பீஷ்மரின் சபதம்
 
-வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 129 words
+வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 127 words
 
 ## Hook
 
-**தந்தை திருமணம் செய்துகொள்ள, ஓர் இளவரசன் அரியணையையும், பிள்ளை பெறும் நம்பிக்கையையும் துறக்கிறான்.**
+**அரசர் காதலில் விழுகிறார். அதற்கான விலையை அவர் மகன் கொடுக்கிறான்.**
 
-A prince gives up his throne, and all hope of children, so his father can marry.
+The king falls in love. His son pays.
 
-Passages: `MB-01-100-004b`, `MB-01-100-008a`, `MB-01-100-009a`, `MB-01-100-010`, `MB-01-100-011`
+> FLAG: language: A native speaker would typically use a genitive form such as 'அவருடைய மகன்' rather than placing the bare pronoun 'அவர்' directly before the noun. (அவர் மகன்)
+
+Passages: `MB-01-100-005a`, `MB-01-100-009a`, `MB-01-100-010`
 
 ## Beat 1
 

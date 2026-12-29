@@ -1,10 +1,8 @@
 {
   "hook": {
-    "text": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
+    "text": "Break your promise, or fight your nephews?",
     "passage_ids": [
       "MB-05-008-001a",
-      "MB-05-008-001b",
-      "MB-05-008-001c",
       "MB-05-008-002",
       "MB-05-008-003a",
       "MB-05-008-003b"

@@ -1,14 +1,14 @@
 # मारीच का फ़ैसला
 
-वाल्मीकि कृत रामायण | धर्म का मूल्य | 209 words
+वाल्मीकि कृत रामायण | धर्म का मूल्य | 202 words
 
 ## Hook
 
-**मेरी मदद करो, तो मर सकते हो। मना करो, तो आज ही मरोगे। राजा का यही प्रस्ताव है।**
+**सीता को चुराने में राजा की मदद करो, या आज मरो।**
 
-Help me, and you may die. Refuse, and you die today. That is the king's offer.
+Help the king steal Sita, or die today.
 
-Passages: `RM-03-040-002l`, `RM-03-040-002m`
+Passages: `RM-03-040-002h`, `RM-03-040-002l`, `RM-03-040-002m`
 
 ## Beat 1
 

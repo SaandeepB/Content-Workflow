@@ -1,9 +1,9 @@
 [
   {
     "line": "hook",
-    "english": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
-    "text": "एक राजा अपने भांजों की मदद को निकलता है। एक दावत के बाद, वह उनके दुश्मन की सेना संभालने का वचन दे देता है।",
-    "back": "A king sets out to help his nephews. After one feast, he gives a promise to take charge of their enemy's army.",
+    "english": "Break your promise, or fight your nephews?",
+    "text": "अपना वचन तोड़ेंगे, या अपने भांजों से लड़ेंगे?",
+    "back": "Will you break your promise, or will you fight with your nephews?",
     "problems": []
   },
   {

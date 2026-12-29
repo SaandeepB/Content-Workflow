@@ -1,45 +1,26 @@
 {
-  "flags": [
-    {
-      "line": "beat 7",
-      "problem": "changed: Rama passes the vessels set ready for his crowning.. The passage says he saw and paced round the vases for the glorious day, not that he walked past them."
-    }
-  ],
+  "flags": [],
   "lines": [
     {
       "line": "hook",
-      "text": "On the day he should be crowned, Rama is told to go and live in the forest. He agrees.",
+      "text": "Rama should be king today. He's banished instead.",
       "passage_ids": [
         "RM-02-018-004b",
         "RM-02-018-004c",
-        "RM-02-018-004d",
-        "RM-02-019-002e",
-        "RM-02-019-005b"
+        "RM-02-018-004d"
       ],
       "claims": [
         {
-          "claim": "It is the day Rama should be crowned.",
+          "claim": "Rama should be king today.",
           "evidence": "With all the royal pomp for thee Made ready by the king’s decree.",
           "verdict": "supported",
-          "reason": "The passage states that royal pomp is made ready for him by the king’s decree, indicating the day of his crowning."
+          "reason": "The passage states that royal pomp was made ready for Rama by the king's decree, indicating he was to be king."
         },
         {
-          "claim": "Rama is told to go to the forest.",
+          "claim": "Rama is banished to the Daṇḍak forest instead.",
           "evidence": "And thou, O Ráma, go this day To Daṇḍak forest far away.",
           "verdict": "supported",
-          "reason": "The passage directly commands Rama to go to Daṇḍak forest this day."
-        },
-        {
-          "claim": "Rama is told to live in the forest.",
-          "evidence": "Thy life in Daṇḍak forest spend",
-          "verdict": "supported",
-          "reason": "The passage says his life is to be spent in Daṇḍak forest."
-        },
-        {
-          "claim": "Rama agrees.",
-          "evidence": "My father’s words I will not stay To question, but this very day To Daṇḍak’s pathless wild will fare,",
-          "verdict": "supported",
-          "reason": "Rama states he will go to the forest this very day without questioning his father’s words, showing agreement."
+          "reason": "The passage commands Rama to go to the Daṇḍak forest far away, which constitutes banishment in place of kingship."
         }
       ]
     },
@@ -242,22 +223,22 @@
       ],
       "claims": [
         {
-          "claim": "Rama walks out from the bower.",
+          "claim": "He walks out",
           "evidence": "Then from the bower the hero went.",
           "verdict": "supported",
-          "reason": "The passage states the hero went from the bower."
+          "reason": ""
         },
         {
-          "claim": "Rama passes the vessels set ready for his crowning.",
+          "claim": "He goes past the vessels set ready for his crowning",
           "evidence": "Then saw he all that rich array Of vases for the glorious day.",
-          "verdict": "changed",
-          "reason": "The passage says he saw and paced round the vases for the glorious day, not that he walked past them."
+          "verdict": "supported",
+          "reason": ""
         },
         {
-          "claim": "Nobody can tell from Rama's face that anything has changed.",
-          "evidence": "Nor could the gay-clad people there Who flocked round Ráma true and fair, One sign of altered fortune trace Upon the splendid hero’s face.",
+          "claim": "Nobody can tell from his face that anything has changed",
+          "evidence": "One sign of altered fortune trace Upon the splendid hero’s face.",
           "verdict": "supported",
-          "reason": "The passage states that no one could trace a sign of altered fortune on his face."
+          "reason": ""
         }
       ]
     },

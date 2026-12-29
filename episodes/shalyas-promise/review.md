@@ -1,24 +1,18 @@
 # Shalya is tricked into a promise
 
-Vyasa's Mahabharata | 171 words, about 71 seconds | 26 claims checked | no flags
+Vyasa's Mahabharata | 160 words, about 67 seconds | 28 claims checked | 1 flags to look at
 
 To approve: set `status` to `approved` for `shalyas-promise` in topics.json.
 
 ## Hook
 
-**A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.**
+**Break your promise, or fight your nephews?**
+
+> FLAG: missing: The source presents a choice between breaking the promise and fighting the nephews.. The passages describe the events in sequence but do not frame them as a dilemma or an either/or choice for Shalya.
 
 `MB-05-008-001a` (Udyoga Parva, section 8, line 468 of maha05.txt)
 
 > "Vaisampayana said, 'O king, having learnt the news from the messengers, Salya, accompanied by a large body of troops and by his sons, all of whom were mighty in battle, was coming to the Pandavas. His encampment covered an area of one and a half yojana, so large was the force owned by that best of men. He was the master, O king, of an Akshauhini and had great prowess and valour. And there were in his army heroes bearing armour of various colours, with diverse kinds of banners and bows and ornaments and cars and animals, all wearing excellent garlands, and various robes and ornaments. And hundreds and thousands of foremost of Kshatriyas were the leaders of his troops, dressed and decorated in the manner of their native land. And he proceeded by slow marches, giving rest to his troops, towards the place where the Pandava was. And the creatures of the earth felt oppressed and the earth trembled under the tread of his troops.
-
-`MB-05-008-001b` (Udyoga Parva, section 8, line 468 of maha05.txt)
-
-> And king Duryodhana, hearing that magnanimous and mighty hero was on his way, hastened towards him and paid him honours, O best of the Bharata race and caused finely decorated places of entertainment to be constructed at different spots for his reception, on beautiful sites, and whither many artists were directed to entertain the guests. And those pavilions contained garlands and meat and the choicest viands and drinks, and wells of various forms, capable of refreshing the heart, and tanks of various forms, and edibles, and roomy apartments. And arriving at those pavilions, and waited upon like a very god by the servants of Duryodhana located at different spots, Salya reached another house of entertainment resplendent as a retreat of the celestials. And there, greeted with choice creature-comforts fit for beings superior to man, he deemed himself superior even to the lord himself of the gods and thought meanly of Indra as compared with himself. And that foremost of Kshatriyas, well-pleased, asked the servants, saying, 'Where are those men of Yudhishthira, who have prepared these places of refreshment?
-
-`MB-05-008-001c` (Udyoga Parva, section 8, line 468 of maha05.txt)
-
-> Let those men who made these be brought to me. I deem them worthy of being rewarded by me. I must reward them, let it so please the son of Kunti!' The servants, surprised, submitted the whole matter to Duryodhana. And when Salya was exceedingly pleased and ready to grant even his life, Duryodhana, who had remained concealed, came forward and showed himself to his maternal uncle. And the kind of the Madras saw him and understood that it was Duryodhana who had taken all the trouble to receive him. And Salya embraced Duryodhana and said, 'Accept something that you may desire.'
 
 `MB-05-008-002` (Udyoga Parva, section 8, line 507 of maha05.txt)
 

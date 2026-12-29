@@ -1,9 +1,9 @@
 [
   {
     "line": "hook",
-    "english": "The war is won. The winners are asleep. And one man creeps into their camp.",
-    "text": "युद्ध जीता जा चुका है। विजेता सो रहे हैं। और एक आदमी चुपके से उनके शिविर में घुसता है।",
-    "back": "The war has been won. The winners are sleeping. And one man sneaks into their camp.",
+    "english": "The winners are asleep. One man creeps in.",
+    "text": "जीतने वाले सो रहे हैं। एक आदमी चुपके से घुस आता है।",
+    "back": "The winners are sleeping. One man secretly enters.",
     "problems": []
   },
   {

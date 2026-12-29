@@ -1,10 +1,16 @@
 [
   {
     "line": "hook",
-    "english": "Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?",
-    "text": "விதிகளின்படி போரிடும்படி கர்ணன் எதிரியைக் கேட்கிறான். கிருஷ்ணர் அவனிடம் கேட்கிறார்: உன் விதிகள் எங்கே போயின?",
-    "back": "Karna asks the enemy to fight according to the rules. Krishna asks him: where did your rules go?",
-    "problems": []
+    "english": "Karna's wheel is stuck. Do you shoot?",
+    "text": "கர்ணனின் சக்கரம் சிக்கிக்கொண்டது. நீங்கள் அம்பு எய்வீர்களா?",
+    "back": "Karna's wheel got stuck. Will you shoot an arrow?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அம்பு எய்வீர்களா",
+        "issue": "The English says 'Do you shoot?' without specifying an arrow, but the Tamil adds the word for arrow."
+      }
+    ]
   },
   {
     "line": "beat 1",

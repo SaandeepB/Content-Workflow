@@ -1,14 +1,18 @@
 # युधिष्ठिर और कुत्ता
 
-व्यास कृत महाभारत | धर्म का मूल्य | 195 words
+व्यास कृत महाभारत | धर्म का मूल्य | 186 words
 
 ## Hook
 
-**युधिष्ठिर को स्वर्ग मिल रहा है, पर एक शर्त पर: उन्हें एक कुत्ते को छोड़ना होगा।**
+**स्वर्ग, या आपका कुत्ता? दोनों नहीं मिलेंगे।**
 
-Yudhishthira is offered heaven, on one condition: he must leave a dog behind.
+Heaven, or your dog? You can't have both.
 
-Passages: `MB-17-003-004`, `MB-17-003-006`
+> FLAG: meaning: The Hindi means 'Both will not be found/gotten', which is weaker than 'You can't have both' and omits the second-person subject. (दोनों नहीं मिलेंगे)
+
+> FLAG: language: The verb 'मिलेगा' is singular masculine but the subject 'दोनों' is plural, so it should be a plural form like 'मिलेंगे'. (मिलेगा)
+
+Passages: `MB-17-003-004`, `MB-17-003-006`, `MB-17-003-008`
 
 ## Beat 1
 

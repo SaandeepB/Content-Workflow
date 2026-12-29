@@ -2,37 +2,31 @@
   "flags": [
     {
       "line": "beat 5",
-      "problem": "changed: Kripa says the act would be a red stain on a white sheet. The source uses 'red spot' while the line says 'red stain'."
+      "problem": "changed: Kripa says this would be a red stain on a white sheet. The passage uses 'red spot' and 'will look like' rather than 'red stain' and 'would be', so the wording differs."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "The war is won. The winners are asleep. And one man creeps into their camp.",
+      "text": "The winners are asleep. One man creeps in.",
       "passage_ids": [
+        "MB-10-008-002",
         "MB-10-008-003a",
         "MB-10-008-018",
-        "MB-10-008-021",
         "MB-10-010-003a"
       ],
       "claims": [
         {
-          "claim": "The war is won.",
-          "evidence": "Having won the victory",
-          "verdict": "supported",
-          "reason": "The passage states the Pandava side has won the victory."
-        },
-        {
           "claim": "The winners are asleep.",
-          "evidence": "the men were all asleep",
+          "evidence": "in consequence of the sleep in which all within it were buried",
           "verdict": "supported",
-          "reason": "The passage states the men in the camp were all asleep."
+          "reason": "The passage states the Pandava camp was perfectly still because all within it were buried in sleep."
         },
         {
-          "claim": "One man creeps into their camp.",
+          "claim": "One man creeps in.",
           "evidence": "he penetrated into it by a spot where there was no door",
           "verdict": "supported",
-          "reason": "The passage describes the son of Drona entering the camp by a secret spot, indicating a stealthy entry by one man."
+          "reason": "The passage describes the son of Drona entering the camp by a spot where there was no door, which corresponds to creeping in."
         }
       ]
     },
@@ -164,13 +158,13 @@
           "claim": "Kripa says the addressee has never done wrong",
           "evidence": "Thou hast not as yet committed even a minute trespass.",
           "verdict": "supported",
-          "reason": "The source passage states the addressee has not committed even a minute trespass, matching the claim."
+          "reason": "The passage states the addressee has not committed even a minute trespass, which directly supports the claim that he has never done wrong."
         },
         {
-          "claim": "Kripa says the act would be a red stain on a white sheet",
+          "claim": "Kripa says this would be a red stain on a white sheet",
           "evidence": "This censurable deed, so impossible in one like thee, will look like a red spot on a white sheet.",
           "verdict": "changed",
-          "reason": "The source uses 'red spot' while the line says 'red stain'."
+          "reason": "The passage uses 'red spot' and 'will look like' rather than 'red stain' and 'would be', so the wording differs."
         }
       ]
     },

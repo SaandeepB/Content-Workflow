@@ -1,16 +1,10 @@
 [
   {
     "line": "hook",
-    "english": "A duel for a whole kingdom. And it ends with a foul blow.",
-    "text": "पूरे राज्य के लिए एक द्वंद्व। और उसका अंत एक अनुचित वार से।",
-    "back": "A duel for the whole kingdom. And its end with an unfair blow.",
-    "problems": [
-      {
-        "kind": "language",
-        "words": "और उसका अंत एक अनुचित वार से",
-        "issue": "in English the line is a complete sentence 'And it ends with a foul blow', but the Hindi is a fragment lacking a verb like 'is' or 'ends'"
-      }
-    ]
+    "english": "Win this duel, and you are king.",
+    "text": "यह द्वंद्व जीतो, और तुम राजा हो।",
+    "back": "Win this duel, and you are king.",
+    "problems": []
   },
   {
     "line": "beat 1",

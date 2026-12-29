@@ -1,23 +1,12 @@
 # The arrow in the dark
 
-Valmiki's Ramayana | 179 words, about 75 seconds | 36 claims checked | 3 flags to look at
+Valmiki's Ramayana | 169 words, about 70 seconds | 37 claims checked | 2 flags to look at
 
 To approve: set `status` to `approved` for `arrow-in-the-dark` in topics.json.
 
 ## Hook
 
-**A prince thinks he hears an elephant in the dark. He shoots. Then a human voice cries out.**
-
-`RM-02-063-001e` (Ayodhya Kanda, section 63, line 19311 of pg24869.txt)
-
-> Kauśalyá, in my youthful prime
-> Armed with my bow I wrought the crime,
-> Proud of my skill, my name renowned,
-> An archer prince who shoots by sound.
-> The deed this hand unwitting wrought
-> This misery on my soul has brought,
-> As children seize the deadly cup
-> And blindly drink the poison up.
+**An arrow in the dark. A boy falls.**
 
 `RM-02-063-001j` (Ayodhya Kanda, section 63, line 19311 of pg24869.txt)
 
@@ -52,13 +41,24 @@ To approve: set `status` to `approved` for `arrow-in-the-dark` in topics.json.
 > Ah, who this deadly shaft has shot?
 > Whom have I wronged, and knew it not?
 
+`RM-02-063-002b` (Ayodhya Kanda, section 63, line 19435 of pg24869.txt)
+
+> His matted hair was all unbound,
+> His pitcher empty on the ground,
+> And by the fatal arrow pained,
+> He lay with dust and gore distained.
+> I stood confounded and amazed:
+> His dying eyes to mine he raised,
+> And spoke this speech in accents stern,
+> As though his light my soul would burn:
+> “How have I wronged thee, King, that I
+> Struck by thy mortal arrow die?
+
 ## Beat 1
 
 **He is Dasaratha, long before his son Rama is born. He is proud that he can shoot by sound alone.**
 
-> FLAG: missing: It is long before his son Rama is born. The passages do not specify when the old crime occurred relative to Rama's birth.
-
-> FLAG: changed: He is proud that he can shoot by sound alone. The passage states he is proud and shoots by sound, but does not include the word 'alone'.
+> FLAG: missing: The event takes place long before his son Rama is born.. The passages describe the crime in his youthful prime and later Rama being sent to the woods, but do not state the timing relative to Rama's birth.
 
 `RM-02-063-001a` (Ayodhya Kanda, section 63, line 19311 of pg24869.txt)
 
@@ -354,7 +354,7 @@ To approve: set `status` to `approved` for `arrow-in-the-dark` in topics.json.
 
 **Years later, Rama is sent to the forest. Dasaratha remembers what he did.**
 
-> FLAG: changed: A period of years has passed since a previous event. The passage states 'Ere yet the sixth long night was spent', which indicates less than six nights, not years.
+> FLAG: changed: Years later. The passage states 'Ere yet the sixth long night was spent', indicating less than six nights had passed since Rama was sent to the woods, not years.
 
 `RM-02-063-001b` (Ayodhya Kanda, section 63, line 19311 of pg24869.txt)
 

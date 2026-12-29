@@ -1,12 +1,10 @@
 {
   "hook": {
-    "text": "A prince gives up his throne, and all hope of children, so his father can marry.",
+    "text": "The king falls in love. His son pays.",
     "passage_ids": [
-      "MB-01-100-004b",
-      "MB-01-100-008a",
+      "MB-01-100-005a",
       "MB-01-100-009a",
-      "MB-01-100-010",
-      "MB-01-100-011"
+      "MB-01-100-010"
     ]
   },
   "beats": [

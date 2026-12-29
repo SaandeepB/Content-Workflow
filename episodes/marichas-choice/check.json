@@ -3,29 +3,30 @@
   "lines": [
     {
       "line": "hook",
-      "text": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
+      "text": "Help the king steal Sita, or die today.",
       "passage_ids": [
+        "RM-03-040-002h",
         "RM-03-040-002l",
         "RM-03-040-002m"
       ],
       "claims": [
         {
-          "claim": "The king (Ravana) says to Maricha that if Maricha helps him, Maricha's life is in jeopardy.",
-          "evidence": "Thy life, if thou the task assay, In jeopardy may stand;",
+          "claim": "The king wants to steal Sita.",
+          "evidence": "And win without a blow the prize;",
           "verdict": "supported",
-          "reason": "The passage states that if the addressee undertakes the task, his life is in jeopardy, which corresponds to the offer that helping may result in death."
+          "reason": "The passage describes the king's venture to win the prize, which is Rama's consort."
         },
         {
-          "claim": "The king says to Maricha that if Maricha refuses to aid him, the king will kill him today.",
-          "evidence": "Oppose me, and this very day Thou diest by this hand.",
+          "claim": "The addressee is told to help the king steal Sita.",
+          "evidence": "How thou canst aid my venture well.",
           "verdict": "supported",
-          "reason": "The passage states that if the addressee opposes the speaker, he will die by the speaker's hand this very day, matching the refusal clause."
+          "reason": "The passage directly tells the addressee to aid the king's venture."
         },
         {
-          "claim": "The offer is the king's.",
-          "evidence": "With half my realm I thee endow",
+          "claim": "The addressee is threatened with death today if he refuses.",
+          "evidence": "My hand this day thy blood shall spill.",
           "verdict": "supported",
-          "reason": "The script context identifies the speaker as the king (Ravana), and the passage shows the speaker offering half his realm, confirming the offer belongs to the king."
+          "reason": "The passage explicitly threatens to spill the addressee's blood this day if he does not aid the king."
         }
       ]
     },

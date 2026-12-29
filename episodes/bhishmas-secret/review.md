@@ -1,16 +1,12 @@
 # Bhishma tells his enemies how to kill him
 
-Vyasa's Mahabharata | 179 words, about 75 seconds | 34 claims checked | no flags
+Vyasa's Mahabharata | 166 words, about 69 seconds | 33 claims checked | no flags
 
 To approve: set `status` to `approved` for `bhishmas-secret` in topics.json.
 
 ## Hook
 
-**His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.**
-
-`MB-06-108-001b` (Bhishma Parva, section 108, line 11318 of maha06.txt)
-
-> Bhishma also, having vanquished the Pandavas and the Srinjayas in battle, was worshipped by thy sons and glorified by them, O Bharata. Accompanied by the rejoicing Kurus, he then entered his tent. Night then set in, that deprives all creatures of their senses. Then in that fierce hour of night, the Pandavas, the Vrishnis and the invincible Srinjayas sat down for a consultation. All those mighty persons, skilled in arriving at conclusions in council, coolly deliberated about that which was beneficial for them in view of their immediate circumstances. Then king Yudhishthira, having reflected for a long while, said these words, casting his eyes on Vasudeva, 'Behold, O Krishna, the high-souled Bhishma of fierce prowess. He crusheth my troops like an elephant crushing a forest of reeds. We dare not even look at that high-souled warrior. Like a raging conflagration he licketh up my troops. The valiant Bhishma of keen weapons, when excited with wrath in battle and bow in hand shooting his shafts, becometh as fierce as the mighty Naga Takshaka of virulent poison.
+**Bhishma, how do we kill you?**
 
 `MB-06-108-003a` (Bhishma Parva, section 108, line 11427 of maha06.txt)
 
@@ -19,14 +15,6 @@ To approve: set `status` to `approved` for `bhishmas-secret` in topics.json.
 `MB-06-108-003b` (Bhishma Parva, section 108, line 11427 of maha06.txt)
 
 > And the sons of Pandu, O king, worshipping that bull of Bharata's race, and bowing unto him with their heads, sought his protection. The Kuru grandsire, the mighty-armed Bhishma, then addressed them, saying, 'Welcome art thou, O thou of Vrishni's race. Welcome art thou, O Dhananjaya. Welcome to thee, O king Yudhishthira the just, Ad to thee, O Bhima. Welcome to you also, ye twins. What am I to do now for enhancing your joy? Even if it be exceedingly difficult of achievement, I will yet do it with all my soul. Unto the son of Ganga who thus repeatedly spoke unto them with such affection, king Yudhishthira, with a cheerful heart, lovingly said, these words, 'O thou that art conversant with everything, how shall we obtain victory, and how shall we acquire sovereignty? How also may this destruction of creatures be stopped? Say all these unto me, O lord. Tell us the means of thy own death. How, O hero, shall we be able to bear thee in battle?
-
-`MB-06-108-003d` (Bhishma Parva, section 108, line 11427 of maha06.txt)
-
-> Hearing these words, Santanu's son, O elder brother of Pandu, said unto the son of Pandu, 'As long as I am alive, O son of Kunti, victory cannot be yours in battle, O thou of great wisdom. Truly do I say this unto thee. After, however, I am vanquished in fight, ye may have victory in battle, ye sons of Pandu. If, therefore, ye desire victory in the battle, smite me down without delay. I give you permission, ye sons of Pritha, strike me as ye please. I am thus known to you in what I regard to be a fortunate circumstance. After I am slain, all the rest will be slain. Therefore, do as I bid'.
-
-`MB-06-108-005b` (Bhishma Parva, section 108, line 11481 of maha06.txt)
-
-> That mighty car-warrior, the son of Drupada, O king, whom thou hast in thy army, who is known by the name of Sikhandin, who is wrathful in battle, brave, and ever victorious, was a female before but subsequently obtained manhood. How all this took place, ye all know it truly. Brave in battle and clad in mail, let Arjuna, keeping Sikhandin before him, attack me with his sharp shafts. When that inauspicious omen will be there, especially in the form of one that was a female before, I will never seek, though armed with bow and arrow, to strike him. Obtaining that opportunity, let Dhananjaya the son of Pandu quickly pierce me on every side with his shafts, O bull of Bharata's race. Except the highly blessed Krishna, and Dhananjaya the son of Pandu, I do not behold the person in the three worlds who is able to slay me while exerting myself in battle.
 
 ## Beat 1
 

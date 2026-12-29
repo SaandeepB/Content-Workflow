@@ -1,12 +1,12 @@
 # Vibhishana leaves Ravana
 
-Valmiki's Ramayana | 176 words, about 73 seconds | 32 claims checked | 2 flags to look at
+Valmiki's Ramayana | 171 words, about 71 seconds | 30 claims checked | 3 flags to look at
 
 To approve: set `status` to `approved` for `vibhishana-leaves` in topics.json.
 
 ## Hook
 
-**War is coming. The king's own brother walks out, and joins the enemy.**
+**Your brother the king is wrong. Betray him?**
 
 `RM-06-014-002a` (Yuddha Kanda, section 14, line 50000 of pg24869.txt)
 
@@ -21,40 +21,16 @@ To approve: set `status` to `approved` for `vibhishana-leaves` in topics.json.
 > Armed with fierce teeth and claws, enclose
 > Thy city with unsparing foes.
 
-`RM-06-016-003` (Yuddha Kanda, section 16, line 50186 of pg24869.txt)
+`RM-06-014-002c` (Yuddha Kanda, section 14, line 50000 of pg24869.txt)
 
-> Then just Vibhishaṇ in the heat
-> Of anger started from his seat,
-> And with four captains of the band
-> Sprang forward with his mace in hand;
-> Then, fury flashing from his eye,
-> Looked on the king and made reply:
-
-`RM-06-016-004a` (Yuddha Kanda, section 16, line 50193 of pg24869.txt)
-
-> “Thy rights, O Rávaṇ, I allow:
-> My brother and mine elder thou.
-> Such, though from duty’s path they stray,
-> We love like fathers and obey,
-> But still too bitter to be borne
-> Is thy harsh speech of cruel scorn.
-> The rash like thee, who spurn control,
-> Nor check one longing of the soul,
-> Urged by malignant fate repel
-> The faithful friend who counsels well.
-
-`RM-06-017-001a` (Yuddha Kanda, section 17, line 50224 of pg24869.txt)
-
-> Soon as his bitter words were said,
-> To Raghu’s sons Vibhishaṇ fled.
-> Their eyes the Vánar leaders raised
-> And on the air-borne Rákhshas gazed,
-> Bright as a thunderbolt, in size
-> Like Meru’s peak that cleaves the skies.
-> In gorgeous panoply arrayed
-> Like Indra’s self he stood displayed,
-> And four attendants brave and bold
-> Shone by their chief in mail and gold.
+> In vain with Ráma wilt thou strive:
+> Thou wilt not save thy soul alive
+> Though guarded by the Lord of Day
+> And Storm-Gods’ terrible array,
+> In vain to Indra wilt thou fly,
+> Or seek protection in the sky,
+> In Yáma’s gloomy mansion dwell,
+> Or hide thee in the depths of hell.”
 
 `RM-06-017-003a` (Yuddha Kanda, section 17, line 50252 of pg24869.txt)
 
@@ -68,17 +44,6 @@ To approve: set `status` to `approved` for `vibhishana-leaves` in topics.json.
 > Of Janak by his art beguiled,
 > And in his palace locked and barred
 > Surrounds her with a Rákshas guard.
-
-`RM-06-019-008a` (Yuddha Kanda, section 19, line 50555 of pg24869.txt)
-
-> Vibhishaṇ bowed his head and cried:
-> “Thy conquering army will I guide
-> To storm the city of the foe,
-> And aid the tyrant’s overthrow.”
-> Thus spake Vibhishaṇ: Ráma pressed
-> The Rákshas chieftain to his breast,
-> And cried to Lakshmaṇ: “Haste and bring
-> Sea-water for the new-made king.”
 
 ## Beat 1
 
@@ -134,7 +99,9 @@ To approve: set `status` to `approved` for `vibhishana-leaves` in topics.json.
 
 **His brother Vibhishana warns him. Give Sita back, or lose your city, your people and your life.**
 
-> FLAG: missing: The warning says to lose your life. The passage does not mention losing life; it mentions thy people and thy friends, and elsewhere not saving thy soul alive, but not the exact claim of losing life.
+> FLAG: changed: The warning includes losing the city. The passage says the city will be enclosed by unsparing foes, not that it will be lost.
+
+> FLAG: missing: The warning includes losing his life. The passage does not mention losing his life; it mentions the soul not being saved alive and ruin to town, people, and friends.
 
 `RM-06-014-001` (Yuddha Kanda, section 14, line 49997 of pg24869.txt)
 
@@ -401,7 +368,7 @@ To approve: set `status` to `approved` for `vibhishana-leaves` in topics.json.
 
 **Vibhishana offers to guide Rama's army against his own city. And while Ravana is still alive, Rama crowns him king of Lanka.**
 
-> FLAG: missing: The crowning happens while Ravana is still alive.. The passages do not state the timing of Ravana's life relative to the crowning.
+> FLAG: missing: Ravana is still alive at the time of the crowning.. The passages do not state whether Ravana is alive or dead at the time of the crowning; they only predict his future death.
 
 `RM-06-019-002` (Yuddha Kanda, section 19, line 50499 of pg24869.txt)
 

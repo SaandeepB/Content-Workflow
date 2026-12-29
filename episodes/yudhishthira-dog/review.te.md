@@ -1,14 +1,14 @@
 # యుధిష్ఠిరుడు, కుక్క
 
-వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 128 words
+వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 123 words
 
 ## Hook
 
-**యుధిష్ఠిరుడికి స్వర్గం ఇస్తామంటారు, కానీ ఒక షరతు: ఒక కుక్కను వదిలేసి రావాలి.**
+**స్వర్గమా, మీ కుక్కా? రెండూ దొరకవు.**
 
-Yudhishthira is offered heaven, on one condition: he must leave a dog behind.
+Heaven, or your dog? You can't have both.
 
-Passages: `MB-17-003-004`, `MB-17-003-006`
+Passages: `MB-17-003-004`, `MB-17-003-006`, `MB-17-003-008`
 
 ## Beat 1
 

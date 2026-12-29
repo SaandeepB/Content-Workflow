@@ -1,11 +1,10 @@
 {
   "hook": {
-    "text": "Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?",
+    "text": "Karna's wheel is stuck. Do you shoot?",
     "passage_ids": [
+      "MB-08-090-002k",
       "MB-08-090-002l",
-      "MB-08-090-002m",
-      "MB-08-091-001a",
-      "MB-08-091-001c"
+      "MB-08-091-002d"
     ]
   },
   "beats": [

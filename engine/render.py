@@ -190,11 +190,11 @@ def prepare(topic, script, voice, folder):
         h = lines[0]
         scenes[0]["captions"] = [{"text": h["text"], "start": 0, "end": round(lines[1]["start"], 3), "hook": [round(h["start"] + t, 3) for t in sentence_starts(h["text"], h["end"] - h["start"], pauses(voice / "00.wav"))[:-1]]}]
     sound = topic.get("first_sound")
-    if sound:
+    if sound in SOUNDS:  # "silence" is the third choice: only the voice
         SOUNDS[sound](folder / (sound + ".wav"))
     series = topic.get("series")
     props = {"id": topic["id"], "telling": script["telling"], "series": "%s \u00b7 %d" % (series["name"], series["number"]) if series else None,
-             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "look": topic.get("look"), "sounds": [sound + ".wav"] if sound else [], "scenes": scenes}
+             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "look": topic.get("look"), "sounds": [sound + ".wav"] if sound in SOUNDS else [], "scenes": scenes}
     (folder / "props.json").write_text(json.dumps(props, indent=2))
     return props
 

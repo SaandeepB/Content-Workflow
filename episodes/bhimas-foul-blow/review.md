@@ -1,32 +1,16 @@
 # Bhima's foul blow
 
-Vyasa's Mahabharata | 172 words, about 72 seconds | 34 claims checked | no flags
+Vyasa's Mahabharata | 166 words, about 69 seconds | 33 claims checked | no flags
 
 To approve: set `status` to `approved` for `bhimas-foul-blow` in topics.json.
 
 ## Hook
 
-**A duel for a whole kingdom. And it ends with a foul blow.**
+**Win this duel, and you are king.**
 
 `MB-09-032-004` (Shalya Parva, section 32, line 4108 of maha09.txt)
 
 > "'Yudhishthira said, "By good luck, O Suyodhana, thou knowest the duties of a Kshatriya! By good luck, O thou of mighty arms, thy heart inclineth to battle! By good luck, thou art a hero, O thou of Kuru's race, and, by good luck, thou art conversant with battle, since, single-handed, thou wishest to meet all of us in battle! Fight any one of us, taking whatever weapon thou likest! All of us will stand as spectators here! I grant thee also, O hero, this (other) wish of thy heart, that if thou slayest any of us, thou shalt then become king! Otherwise, slain by us, go to heaven!"
-
-`MB-09-058-002a` (Shalya Parva, section 58, line 7257 of maha09.txt)
-
-> "'Vasudeva said, "The instruction received by them hath been equal. Bhima, however, is possessed of greater might, while the son of Dhritarashtra is possessed of greater skill and hath laboured more. If he were to fight fairly, Bhimasena will never succeed in winning the victory. If, however, he fights unfairly he will be surely able to slay Duryodhana. The Asuras were vanquished by the gods with the aid of deception. We have heard this. Virochana was vanquished by Shakra with the aid of deception. The slayer of Vala deprived Vritra of his energy by an act of deception. Therefore, let Bhimasena put forth his prowess, aided by deception! At the time of the gambling, O Dhananjaya, Bhima vowed to break the thighs of Suyodhana with his mace in battle. Let this crusher of foes, therefore, accomplish that vow of his. Let him with deception, slay the Kuru king who is full of deception. If Bhima, depending upon his might alone, were to fight fairly, king Yudhishthira will have to incur great danger.
-
-`MB-09-058-002f` (Shalya Parva, section 58, line 7257 of maha09.txt)
-
-> During the progress of the encounter, when, Vrikodara (as a ruse) seemed to give Duryodhana an opportunity, the latter, smiling a little, advanced forward. Well-skilled in battle, the mighty Vrikodara, beholding his adversary come up, suddenly hurled his mace at him. Seeing the mace hurled at him, thy son, O monarch, moved away from that spot at which the weapon fell down baffled on the earth. Having warded off that blow, thy son, that foremost one of Kuru's race, quickly struck Bhimasena with his weapon. In consequence of the large quantity of blood drawn by that blow, as also owing to the violence itself of the blow, Bhimasena of immeasurable energy seemed to be stupefied. Duryodhana, however, knew not that the son of Pandu was so afflicted at that moment. Though deeply afflicted, Bhima sustained himself, summoning all his patience. Duryodhana, therefore, regarded him to be unmoved and ready to return the blow. It was for this that thy son did not then strike him again.
-
-`MB-09-058-002g` (Shalya Parva, section 58, line 7257 of maha09.txt)
-
-> Having rested for a little while, the valiant Bhimasena rushed furiously, O king, at Duryodhana who was standing near. Beholding Bhimasena of immeasurable energy filled with rage and rushing towards him, thy high-souled son, O bull of Bharata's race, desiring to baffle his blow, set his heart on the manoeuvre called Avasthana. He, therefore, desired to jump upwards, O monarch, for beguiling Vrikodara. Bhimasena fully understood the intentions of his adversary. Rushing, therefore, at him, with a loud leonine roar, he fiercely hurled his mace at the thighs of the Kuru king as the latter had jumped up for baffling the first aim. That mace, endued with the force of the thunder and hurled by Bhima of terrible feats, fractured the two handsome thighs of Duryodhana. That tiger among men, thy son, after his thighs had been broken by Bhimasena, fell down, causing the earth to echo with his fall. Fierce winds began to blow, with loud sounds at repeated intervals. Showers of dust fell. The earth, with her trees and plants and mountains, began to tremble.
-
-`MB-09-060-002a` (Shalya Parva, section 60, line 7469 of maha09.txt)
-
-> "Sanjaya said, 'Beholding thy son struck at the thighs, the mighty Rama, that foremost of smiters, became exceedingly angry. Raising his arms aloft the hero having the plough for his weapon, in a voice of deep sorrow, said in the midst of those kings, "Oh, fie on Bhima, fie on Bhima! Oh, fie, that in such a fair fight a blow hath been struck below the navel! Never before hath such an act as Vrikodara hath done been witnessed in an encounter with the mace! No limb below the navel should be struck. This is the precept laid down in treatises! This Bhima, however, is an ignorant wretch, unacquainted with the truths of treatises! He, therefore, acteth as he likes!" While uttering these words, Rama gave way to great wrath. The mighty Baladeva then, uplifting his plough, rushed towards Bhimasena! The form of that high-souled warrior of uplifted arms then became like that of the gigantic mountains of Kailasa variegated with diverse kinds of metals.
 
 ## Beat 1
 

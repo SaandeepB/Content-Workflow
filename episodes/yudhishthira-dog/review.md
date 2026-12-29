@@ -1,12 +1,12 @@
 # Yudhishthira and the dog
 
-Vyasa's Mahabharata | 174 words, about 72 seconds | 34 claims checked | 5 flags to look at
+Vyasa's Mahabharata | 169 words, about 70 seconds | 35 claims checked | 3 flags to look at
 
 To approve: set `status` to `approved` for `yudhishthira-dog` in topics.json.
 
 ## Hook
 
-**Yudhishthira is offered heaven, on one condition: he must leave a dog behind.**
+**Heaven, or your dog? You can't have both.**
 
 `MB-17-003-004` (Mahaprasthanika Parva, section 3, line 244 of maha17.txt)
 
@@ -15,6 +15,10 @@ To approve: set `status` to `approved` for `yudhishthira-dog` in topics.json.
 `MB-17-003-006` (Mahaprasthanika Parva, section 3, line 255 of maha17.txt)
 
 > "Indra said, There is no place in Heaven for persons with dogs. Besides, the (deities called) Krodhavasas take away all the merits of such persons. Reflecting on this, act, O king Yudhishthira the just. Do thou abandon this dog. There is no cruelty in this.
+
+`MB-17-003-008` (Mahaprasthanika Parva, section 3, line 270 of maha17.txt)
+
+> "Indra said, Whatever gifts, or sacrifices spread out, or libations poured on the sacred fire, are seen by a dog, are taken away by the Krodhavasas. Do thou, therefore, abandon this dog. By abandoning this dog thou wilt attain to the region of the deities. Having abandoned thy brothers and Krishna, thou hast, O hero, acquired a region of felicity by thy own deeds. Why art thou so stupefied? Thou hast renounced everything. Why then dost thou not renounce this dog? "Yudhishthira said, This is well known in all the worlds that there is neither friendship nor enmity with those that are dead. When my brothers and Krishna died, I was unable to revive them. Hence it was that I abandoned them. I did not, however, abandon them as long as they were alive. To frighten one that has sought protection, the slaying of a woman, the theft of what belongs to a Brahmana, and injuring a friend, each of these four, O Shakra, is I think equal to the abandonment of one that is devoted."
 
 ## Beat 1
 
@@ -68,9 +72,7 @@ To approve: set `status` to `approved` for `yudhishthira-dog` in topics.json.
 
 **Then Indra, lord of the gods, comes with a chariot to take him to heaven, alive.**
 
-> FLAG: changed: Indra, lord of the gods, comes with a chariot.. The passage names the deity as Shakra and does not use the name Indra or the exact title lord of the gods.
-
-> FLAG: missing: He comes to take him to heaven.. The passage describes the deity coming on a car and asking Yudhishthira to ascend it, but does not state the purpose is to take him to heaven.
+> FLAG: changed: The actor is Indra, lord of the gods.. The passage names the deity Shakra, not Indra, and while Yudhishthira addresses him as 'lord of all the deities,' the passage does not state that Shakra is lord of the gods as a fact.
 
 `MB-17-003-001` (Mahaprasthanika Parva, section 3, line 224 of maha17.txt)
 
@@ -83,8 +85,6 @@ To approve: set `status` to `approved` for `yudhishthira-dog` in topics.json.
 ## Beat 4
 
 **This dog is devoted to me, says Yudhishthira. He should come too.**
-
-> FLAG: changed: Yudhishthira says the dog is devoted to him.. The passage states the dog is 'exceedingly devoted' to him, which is stronger than the line's 'devoted'.
 
 `MB-17-003-003` (Mahaprasthanika Parva, section 3, line 240 of maha17.txt)
 
@@ -136,7 +136,7 @@ To approve: set `status` to `approved` for `yudhishthira-dog` in topics.json.
 
 **Next, from the Ramayana: Rama is told to give up his throne for fourteen years in the forest.**
 
-> FLAG: missing: The text is from the Ramayana.. The passage text does not contain the word 'Ramayana'; the label RM is not the full name.
+> FLAG: missing: The passage is from the Ramayana.. The provided passage text does not contain the word Ramayana.
 
 `RM-02-018-004b` (Ayodhya Kanda, section 18, line 12807 of pg24869.txt)
 

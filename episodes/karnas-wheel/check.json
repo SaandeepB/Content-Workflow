@@ -2,31 +2,24 @@
   "flags": [
     {
       "line": "beat 3",
-      "problem": "unproven: He states that good warriors never shoot a man who has put away his weapon.. The quote given is not in the source: \"never shoot their weapons at one who has put up his weapon\""
+      "problem": "unproven: Good warriors never shoot a man who has put away his weapon.. The quote given is not in the source: \"Brave warriors that are observant of the practices of the righteous, never shoot their weapons at one who has put up his weapon,\""
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?",
+      "text": "Karna's wheel is stuck. Do you shoot?",
       "passage_ids": [
+        "MB-08-090-002k",
         "MB-08-090-002l",
-        "MB-08-090-002m",
-        "MB-08-091-001a",
-        "MB-08-091-001c"
+        "MB-08-091-002d"
       ],
       "claims": [
         {
-          "claim": "Karna asks his enemy to fight by the rules.",
-          "evidence": "For these reasons, excuse me for a moment, that is, till I extricate my wheel, O Dhananjaya, from the earth.",
+          "claim": "Karna's wheel is stuck",
+          "evidence": "the earth swallowed up one of wheels of Karna's car",
           "verdict": "supported",
-          "reason": "The passage records Karna requesting Arjuna to wait while he extricates his wheel, invoking the practices of righteous warriors and the rules of battle."
-        },
-        {
-          "claim": "Krishna asks him where were yours.",
-          "evidence": "whither had this virtue of thine gone?",
-          "verdict": "supported",
-          "reason": "The passage records Vasudeva (Krishna) questioning Karna about where his virtue was during past misdeeds, directly corresponding to the claim."
+          "reason": "The passage states the earth swallowed a wheel of Karna's car and that he fails to lift it, confirming the wheel is stuck."
         }
       ]
     },
@@ -103,21 +96,21 @@
       "claims": [
         {
           "claim": "He calls to Arjuna.",
-          "evidence": "beholding Arjuna, filled with rage he said these words",
+          "evidence": "beholding Arjuna, filled with rage he said these words, 'O Partha, O Partha, wait for a moment",
           "verdict": "supported",
-          "reason": "The passage states he said these words while beholding Arjuna."
+          "reason": "The passage records him speaking to Arjuna while beholding him."
         },
         {
-          "claim": "The call includes the words Wait a moment.",
-          "evidence": "wait for a moment",
+          "claim": "He tells Arjuna to wait a moment.",
+          "evidence": "O Partha, O Partha, wait for a moment, that is, till I lift this sunken wheel.",
           "verdict": "supported",
-          "reason": "The passage contains the exact phrase wait for a moment."
+          "reason": "The passage contains the exact words instructing Arjuna to wait a moment."
         },
         {
-          "claim": "He states that good warriors never shoot a man who has put away his weapon.",
-          "evidence": "never shoot their weapons at one who has put up his weapon",
+          "claim": "Good warriors never shoot a man who has put away his weapon.",
+          "evidence": "Brave warriors that are observant of the practices of the righteous, never shoot their weapons at one who has put up his weapon,",
           "verdict": "supported",
-          "reason": "The passage lists this as a rule of righteous warriors, paraphrased as put away."
+          "reason": "The passage states that brave warriors do not shoot at one who has put up his weapon, which is a paraphrase of the general rule in the line."
         }
       ]
     },

@@ -1,18 +1,14 @@
 # யுதிஷ்டிரரும் நாயும்
 
-வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 123 words
+வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 117 words
 
 ## Hook
 
-**யுதிஷ்டிரருக்குச் சொர்க்கம் தருவதாகச் சொல்கிறார்கள், ஆனால் ஒரு நிபந்தனை: ஒரு நாயை விட்டுவிட வேண்டும்.**
+**சொர்க்கமா, உங்கள் நாயா? இரண்டும் கிடைக்காது.**
 
-Yudhishthira is offered heaven, on one condition: he must leave a dog behind.
+Heaven, or your dog? You can't have both.
 
-> FLAG: meaning: The English states a passive offer without specifying who offers; the Tamil adds an unspecified 'they say' and changes the condition to passive, omitting Yudhishthira as the agent who must leave the dog. (சொற்கிறார்கள்)
-
-> FLAG: meaning: The English says 'he must leave a dog behind,' but the Tamil uses a passive construction that omits the agent. (ஒரு நாயை விட்டுவிட வேண்டும்)
-
-Passages: `MB-17-003-004`, `MB-17-003-006`
+Passages: `MB-17-003-004`, `MB-17-003-006`, `MB-17-003-008`
 
 ## Beat 1
 

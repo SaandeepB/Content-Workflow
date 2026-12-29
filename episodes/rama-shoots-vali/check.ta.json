@@ -1,21 +1,10 @@
 [
   {
     "line": "hook",
-    "english": "Rama shoots a king who cannot see him. Dying, the king asks him why.",
-    "text": "தன்னைப் பார்க்க முடியாத ஒரு மன்னன் மீது ராமர் அம்பு எய்கிறார். இறக்கும் மன்னன் கேட்கிறான், ஏன்?",
-    "back": "Rama shoots an arrow at a king who cannot see him. The dying king asks why.",
-    "problems": [
-      {
-        "kind": "meaning",
-        "words": "தன்னைப் பார்க்க முடியாத",
-        "issue": "The English says the king cannot see him (Rama), but the Tamil uses a reflexive meaning 'himself'."
-      },
-      {
-        "kind": "meaning",
-        "words": "அம்பு எய்கிறார்",
-        "issue": "The English says 'shoots a king' but the Tamil adds 'arrow'."
-      }
-    ]
+    "english": "Rama, why did you shoot me from hiding?",
+    "text": "ராமா, ஏன் மறைந்திருந்து என்மேல் அம்பு எய்தாய்?",
+    "back": "Rama, why did you shoot an arrow at me from hiding?",
+    "problems": []
   },
   {
     "line": "beat 1",

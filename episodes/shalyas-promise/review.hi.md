@@ -1,14 +1,14 @@
 # शल्य के साथ छल
 
-व्यास कृत महाभारत | धर्म का मूल्य | 196 words
+व्यास कृत महाभारत | धर्म का मूल्य | 180 words
 
 ## Hook
 
-**एक राजा अपने भांजों की मदद को निकलता है। एक दावत के बाद, वह उनके दुश्मन की सेना संभालने का वचन दे देता है।**
+**अपना वचन तोड़ेंगे, या अपने भांजों से लड़ेंगे?**
 
-A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.
+Break your promise, or fight your nephews?
 
-Passages: `MB-05-008-001a`, `MB-05-008-001b`, `MB-05-008-001c`, `MB-05-008-002`, `MB-05-008-003a`, `MB-05-008-003b`
+Passages: `MB-05-008-001a`, `MB-05-008-002`, `MB-05-008-003a`, `MB-05-008-003b`
 
 ## Beat 1
 

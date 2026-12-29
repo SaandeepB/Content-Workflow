@@ -1,16 +1,14 @@
 # विभीषण ने रावण को छोड़ा
 
-वाल्मीकि कृत रामायण | धर्म का मूल्य | 217 words
+वाल्मीकि कृत रामायण | धर्म का मूल्य | 212 words
 
 ## Hook
 
-**युद्ध सिर पर है। राजा का सगा भाई उसे छोड़कर दुश्मन से जा मिलता है।**
+**आपका राजा भाई गलत है। क्या आप उसे धोखा देंगे?**
 
-War is coming. The king's own brother walks out, and joins the enemy.
+Your brother the king is wrong. Betray him?
 
-> FLAG: language: in English, the phrase is unidiomatic; a native speaker would say 'मिल जाता है' or 'शामिल हो जाता है' (दुश्मन से जा मिलता है)
-
-Passages: `RM-06-014-002a`, `RM-06-016-003`, `RM-06-016-004a`, `RM-06-017-001a`, `RM-06-017-003a`, `RM-06-019-008a`
+Passages: `RM-06-014-002a`, `RM-06-014-002c`, `RM-06-017-003a`
 
 ## Beat 1
 

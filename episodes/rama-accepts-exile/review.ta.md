@@ -1,14 +1,16 @@
 # ராமரின் வனவாசம்
 
-வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 125 words
+வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 123 words
 
 ## Hook
 
-**முடிசூட வேண்டிய நாளிலேயே, காட்டுக்குச் சென்று வாழும்படி ராமரிடம் சொல்கிறார்கள். அவர் சம்மதிக்கிறார்.**
+**இன்று ராமர் அரசராக வேண்டும். ஆனால் அவரைக் காட்டுக்கு அனுப்புகிறார்கள்.**
 
-On the day he should be crowned, Rama is told to go and live in the forest. He agrees.
+Rama should be king today. He's banished instead.
 
-Passages: `RM-02-018-004b`, `RM-02-018-004c`, `RM-02-018-004d`, `RM-02-019-002e`, `RM-02-019-005b`
+> FLAG: meaning: The English says 'banished' without specifying a destination, but the Tamil adds 'to the forest'. (காட்டுக்கு)
+
+Passages: `RM-02-018-004b`, `RM-02-018-004c`, `RM-02-018-004d`
 
 ## Beat 1
 

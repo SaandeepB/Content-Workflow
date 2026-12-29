@@ -2,15 +2,7 @@
   "flags": [
     {
       "line": "beat 3",
-      "problem": "changed: Indra, lord of the gods, comes with a chariot.. The passage names the deity as Shakra and does not use the name Indra or the exact title lord of the gods."
-    },
-    {
-      "line": "beat 3",
-      "problem": "missing: He comes to take him to heaven.. The passage describes the deity coming on a car and asking Yudhishthira to ascend it, but does not state the purpose is to take him to heaven."
-    },
-    {
-      "line": "beat 4",
-      "problem": "changed: Yudhishthira says the dog is devoted to him.. The passage states the dog is 'exceedingly devoted' to him, which is stronger than the line's 'devoted'."
+      "problem": "changed: The actor is Indra, lord of the gods.. The passage names the deity Shakra, not Indra, and while Yudhishthira addresses him as 'lord of all the deities,' the passage does not state that Shakra is lord of the gods as a fact."
     },
     {
       "line": "beat 5",
@@ -18,35 +10,30 @@
     },
     {
       "line": "teaser",
-      "problem": "missing: The text is from the Ramayana.. The passage text does not contain the word 'Ramayana'; the label RM is not the full name."
+      "problem": "missing: The passage is from the Ramayana.. The provided passage text does not contain the word Ramayana."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "Yudhishthira is offered heaven, on one condition: he must leave a dog behind.",
+      "text": "Heaven, or your dog? You can't have both.",
       "passage_ids": [
         "MB-17-003-004",
-        "MB-17-003-006"
+        "MB-17-003-006",
+        "MB-17-003-008"
       ],
       "claims": [
         {
-          "claim": "Yudhishthira is offered heaven.",
-          "evidence": "all the felicities of Heaven, thou hast won today",
+          "claim": "The text asserts that it is impossible to have both heaven and a dog.",
+          "evidence": "There is no place in Heaven for persons with dogs.",
           "verdict": "supported",
-          "reason": "The passage states he has won the felicities of Heaven."
+          "reason": "The passage directly states that there is no place in Heaven for persons with dogs, which supports the claim that one cannot have both."
         },
         {
-          "claim": "The offer is on a condition.",
-          "evidence": "a condition equal to mine",
+          "claim": "The dog is devoted to Yudhishthira.",
+          "evidence": "This dog, O lord of the Past and the Present, is exceedingly devoted to me.",
           "verdict": "supported",
-          "reason": "The passage mentions a condition equal to the speaker's."
-        },
-        {
-          "claim": "The condition is that he must leave a dog behind.",
-          "evidence": "Do thou cast off this dog.",
-          "verdict": "supported",
-          "reason": "The passage commands him to cast off the dog."
+          "reason": "The passage explicitly states the dog is devoted to the speaker, Yudhishthira."
         }
       ]
     },
@@ -145,28 +132,34 @@
       ],
       "claims": [
         {
-          "claim": "Indra, lord of the gods, comes with a chariot.",
+          "claim": "The actor is Indra, lord of the gods.",
           "evidence": "",
           "verdict": "changed",
-          "reason": "The passage names the deity as Shakra and does not use the name Indra or the exact title lord of the gods."
+          "reason": "The passage names the deity Shakra, not Indra, and while Yudhishthira addresses him as 'lord of all the deities,' the passage does not state that Shakra is lord of the gods as a fact."
         },
         {
-          "claim": "He comes to take the son of Pritha.",
-          "evidence": "came to the son of Pritha on a car and asked him to ascend it",
+          "claim": "He comes with a chariot.",
+          "evidence": "came to the son of Pritha on a car",
           "verdict": "supported",
-          "reason": "The passage states the deity came to the son of Pritha and asked him to ascend the car."
+          "reason": "The passage states he came to the son of Pritha on a car."
         },
         {
-          "claim": "He comes to take him to heaven.",
-          "evidence": "",
-          "verdict": "missing",
-          "reason": "The passage describes the deity coming on a car and asking Yudhishthira to ascend it, but does not state the purpose is to take him to heaven."
+          "claim": "He comes to take Yudhishthira.",
+          "evidence": "and asked him to ascend it",
+          "verdict": "supported",
+          "reason": "The passage says he asked Yudhishthira to ascend the car, indicating he is to be taken."
         },
         {
-          "claim": "He is alive.",
+          "claim": "The destination is heaven.",
+          "evidence": "thou shalt go thither",
+          "verdict": "supported",
+          "reason": "The passage says he shall go thither, referring to heaven."
+        },
+        {
+          "claim": "Yudhishthira is taken alive.",
           "evidence": "in this very body of thine",
           "verdict": "supported",
-          "reason": "The passage says Yudhishthira will go in this very body, indicating he is alive."
+          "reason": "The passage says he will go in this very body of his, meaning alive."
         }
       ]
     },
@@ -178,16 +171,16 @@
       ],
       "claims": [
         {
-          "claim": "Yudhishthira says the dog is devoted to him.",
-          "evidence": "Yudhishthira said, This dog, O lord of the Past and the Present, is exceedingly devoted to me.",
-          "verdict": "changed",
-          "reason": "The passage states the dog is 'exceedingly devoted' to him, which is stronger than the line's 'devoted'."
+          "claim": "Yudhishthira says the dog is devoted to him",
+          "evidence": "Yudhishthira said, This dog, O lord of the Past and the Present, is exceedingly devoted to me",
+          "verdict": "supported",
+          "reason": "The passage directly records Yudhishthira stating that the dog is devoted to him."
         },
         {
-          "claim": "Yudhishthira says the dog should come too.",
-          "evidence": "He should go with me.",
+          "claim": "Yudhishthira says the dog should come with him",
+          "evidence": "He should go with me",
           "verdict": "supported",
-          "reason": "The passage records Yudhishthira saying the dog should go with him, paraphrased as 'come too'."
+          "reason": "The passage directly records Yudhishthira saying the dog should go with him, which matches the claim that it should come too."
         }
       ]
     },
@@ -200,28 +193,28 @@
       ],
       "claims": [
         {
-          "claim": "Indra tells Yudhishthira to abandon the dog",
+          "claim": "Indra refuses to let the dog into heaven",
           "evidence": "Do thou abandon this dog.",
           "verdict": "supported",
-          "reason": "Indra explicitly commands Yudhishthira to abandon the dog in the passage."
+          "reason": "Indra commands Yudhishthira to abandon the dog, which constitutes a refusal to allow the dog into heaven."
         },
         {
           "claim": "Heaven has no place for people with dogs",
           "evidence": "There is no place in Heaven for persons with dogs.",
           "verdict": "supported",
-          "reason": "The passage directly states that there is no place in Heaven for persons with dogs."
+          "reason": "Exact wording in the passage."
         },
         {
           "claim": "Yudhishthira left his brothers behind",
           "evidence": "By abandoning thy brothers and Krishna, thou hast, O hero, acquired a region of felicity by thy own deeds.",
           "verdict": "supported",
-          "reason": "Indra references that Yudhishthira abandoned his brothers and Krishna."
+          "reason": "The passage states Yudhishthira abandoned his brothers."
         },
         {
-          "claim": "Yudhishthira has not renounced the dog",
+          "claim": "Indra questions why Yudhishthira does not renounce the dog",
           "evidence": "Why then dost thou not renounce this dog?",
           "verdict": "supported",
-          "reason": "Indra questions why Yudhishthira has not renounced the dog."
+          "reason": "The passage contains this question from Indra."
         }
       ]
     },
@@ -297,28 +290,34 @@
       ],
       "claims": [
         {
-          "claim": "The text is from the Ramayana.",
-          "evidence": "",
-          "verdict": "missing",
-          "reason": "The passage text does not contain the word 'Ramayana'; the label RM is not the full name."
+          "claim": "Rama is told to go to the forest.",
+          "evidence": "And thou, O Ráma, go this day To Daṇḍak forest far away.",
+          "verdict": "supported",
+          "reason": "The passage directly commands Rama to go to Daṇḍak forest."
         },
         {
           "claim": "Rama is told to give up his throne.",
-          "evidence": "Seek Daṇḍak forest and resign Rites that would make the empire thine",
+          "evidence": "resign Rites that would make the empire thine,",
           "verdict": "supported",
-          "reason": "The passage explicitly instructs Rama to resign the rites that would make the empire his."
+          "reason": "The passage instructs Rama to resign the rites that would make him emperor."
         },
         {
           "claim": "The exile lasts fourteen years.",
-          "evidence": "Till nine long years and five shall end",
+          "evidence": "For twice seven years of exile wear",
           "verdict": "supported",
-          "reason": "Nine long years and five equals fourteen years, matching the claim."
+          "reason": "Twice seven equals fourteen years as stated in the passage."
         },
         {
           "claim": "The place is the forest.",
-          "evidence": "go this day To Daṇḍak forest far away",
+          "evidence": "Thy life in Daṇḍak forest spend",
           "verdict": "supported",
-          "reason": "The passage names Daṇḍak forest as the destination."
+          "reason": "The passage names Daṇḍak forest as the location of the exile."
+        },
+        {
+          "claim": "The passage is from the Ramayana.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The provided passage text does not contain the word Ramayana."
         }
       ]
     }

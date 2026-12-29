@@ -1,9 +1,9 @@
 [
   {
     "line": "hook",
-    "english": "Help me, and you may die. Refuse, and you die today. That is the king's offer.",
-    "text": "నాకు సాయం చేస్తే, నువ్వు చనిపోవచ్చు. కాదంటే, ఈ రోజే చస్తావు. ఇదే రాజు ఇచ్చే అవకాశం.",
-    "back": "If you help me, you may die. If not, you will die today. This is the offer given by the king.",
+    "english": "Help the king steal Sita, or die today.",
+    "text": "సీతను ఎత్తుకెళ్ళడానికి రాజుకు సాయం చెయ్యి, లేదా ఈరోజే చావు.",
+    "back": "Help the king to kidnap Sita, or die today.",
     "problems": []
   },
   {

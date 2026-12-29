@@ -1,5 +1,6 @@
 import { interpolate } from "remotion";
 import { Arrow, Chariot, City, Crown, Cry, GOLD, Ground, Hall, held, LIGHT, type P, Person, ramp, SHADE, Sky, Sun, Tree, Umbrella, Vanara } from "./parts";
+import { crownGone } from "./openings";
 
 const LEAF = ["#e8893a", "#e9b531"];
 
@@ -30,15 +31,7 @@ const Wish: React.FC<{ x: number; y: number; r: number; o?: number }> = ({ x, y,
 
 // Frame numbers follow the narration.
 export const ramaAcceptsExile: ((p: P) => React.ReactNode)[] = [
-  // Hook: the crown comes down, and lifts away
-  (p) => {
-    const f = p.frame, off = ramp(f, 52, 84), wood = ramp(f, 84, 124);
-    return <><Sun x={540} y={450} r={215} frame={f} red={0.3 * off} /><City y={1010} lit={1 - 0.9 * off} /><Umbrella x={540} y={1040} h={830} o={1 - off} /><Ground y={1040} />
-      <g opacity={1 - 0.75 * off}><Garland x={30} y={300} w={330} drop={70} /><Garland x={720} y={300} w={330} drop={70} />{[110, 260, 820, 970].map((x) => <Kalash key={x} x={x} y={1100} s={1.15} />)}</g>
-      <Wood t={wood} /><Wood t={wood} from={-1} />
-      <Person x={540} y={1108} h={640} who="rama" bare pose={f > 130 ? "pray" : "stand"} bend={interpolate(f, [130, 146], [0, 7], held)} />
-      <g transform={`translate(540 ${interpolate(f, [0, 46], [430, 492], held) - 230 * off}) scale(6.2)`} opacity={1 - off} filter="url(#glow)"><Crown /></g></>;
-  },
+  crownGone,
   // The king in tears
   (p) => {
     const f = p.frame, reach = f > 92 && f < 150, sob = Math.sin(f / 5) * 1.6;

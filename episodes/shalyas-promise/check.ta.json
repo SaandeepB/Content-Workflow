@@ -1,21 +1,10 @@
 [
   {
     "line": "hook",
-    "english": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
-    "text": "ஒரு மன்னர் சகோதரியின் மகன்களுக்கு உதவப் புறப்படுகிறார். ஒரே விருந்தில், அவர்கள் எதிரியின் படைக்குத் தலைமை தாங்க வாக்குத் தருகிறார்.",
-    "back": "A king sets out to help his sister's sons. In a single feast, they promise to lead their enemy's army.",
-    "problems": [
-      {
-        "kind": "language",
-        "words": "அவர்கள்",
-        "issue": "in English the subject is the king (he), not 'they', and the verb is singular so it mismatches"
-      },
-      {
-        "kind": "meaning",
-        "words": "ஒரே விருந்தில்",
-        "issue": "in English it says 'One feast later', but the Tamil says 'In a single feast' which omits the temporal sequence"
-      }
-    ]
+    "english": "Break your promise, or fight your nephews?",
+    "text": "வாக்கை மீறுவீர்களா, அல்லது உங்கள் மருமகன்களை எதிர்த்துப் போரிடுவீர்களா?",
+    "back": "Will you break the promise, or will you fight against your nephews?",
+    "problems": []
   },
   {
     "line": "beat 1",

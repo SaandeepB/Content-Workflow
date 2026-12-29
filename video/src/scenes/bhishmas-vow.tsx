@@ -1,5 +1,6 @@
 import { interpolate, random } from "remotion";
 import { Chariot, City, Crown, GOLD, Ground, Hall, held, INK, LIGHT, type P, Person, ramp, River, Sky, Throne, Umbrella, Vision } from "./parts";
+import { sonPays } from "./openings";
 
 const bob = (f: number, k = 0) => Math.sin(f / 13 + k) * 6;
 
@@ -41,15 +42,7 @@ const Unborn: React.FC<{ at: [number, number][]; h: number; o: number; gone: (i:
 
 // Frame numbers follow the narration.
 export const bhishmasVow: ((p: P) => React.ReactNode)[] = [
-  // Hook: the crown goes, the children go, and the father has his bride
-  (p) => {
-    const f = p.frame, off = ramp(f, 16, 54), wed = ramp(f, 104, 122);
-    return <><Sky {...p} moon={[540, 345, 205]} /><Ground y={1080} />
-      <Person x={478} y={535} h={290} who="shantanu" pose="ask" o={wed} /><Person x={612} y={535} h={262} who="satyavati" flip o={wed} />
-      <Unborn at={[[215, 1105], [345, 1112], [765, 1112], [890, 1105]]} h={270} o={ramp(f, 40, 56)} gone={(i) => ramp(f, 70 + i * 7, 92 + i * 7)} frame={f} />
-      <Person x={540} y={1110} h={560} who="devavrata" bare pose={f > 58 && f < 104 ? "pray" : "stand"} bend={interpolate(f, [60, 76, 104, 118], [0, 7, 7, 3], held)} />
-      <Loose x={interpolate(off, [0, 1], [540, 800])} y={592 - 210 * Math.sin(Math.PI * off * 0.6)} s={5.6} turn={30 * off} o={1 - ramp(f, 44, 60)} /></>;
-  },
+  sonPays,
   // The king on the bank, the fisherman's daughter in her boat
   (p) => {
     const f = p.frame, near = ramp(f, 0, 80), k = near * (2 - near);

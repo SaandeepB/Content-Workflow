@@ -1,14 +1,16 @@
 # భీష్ముడి ప్రతిజ్ఞ
 
-వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 133 words
+వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 129 words
 
 ## Hook
 
-**తండ్రి పెళ్ళి కోసం, ఒక రాకుమారుడు సింహాసనాన్ని, పిల్లలు పుట్టే ఆశను వదులుకుంటాడు.**
+**రాజు ప్రేమలో పడతాడు. మూల్యం కొడుకు చెల్లిస్తాడు.**
 
-A prince gives up his throne, and all hope of children, so his father can marry.
+The king falls in love. His son pays.
 
-Passages: `MB-01-100-004b`, `MB-01-100-008a`, `MB-01-100-009a`, `MB-01-100-010`, `MB-01-100-011`
+> FLAG: meaning: The English second sentence is 'His son pays.' but the Telugu adds the word 'price' (మూల్యం), making it 'The son pays the price.' (మూల్యం)
+
+Passages: `MB-01-100-005a`, `MB-01-100-009a`, `MB-01-100-010`
 
 ## Beat 1
 

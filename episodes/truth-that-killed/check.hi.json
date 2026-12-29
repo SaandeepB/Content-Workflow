@@ -1,10 +1,16 @@
 [
   {
     "line": "hook",
-    "english": "A hermit who never lies tells one truth. People die for it, and he goes to hell.",
-    "text": "कभी झूठ न बोलने वाला एक तपस्वी एक सच बोलता है। उससे लोग मारे जाते हैं, और वह नरक पहुँचता है।",
-    "back": "A hermit who never lies speaks one truth. From that, people are killed, and he reaches hell.",
-    "problems": []
+    "english": "Killers ask where they're hiding. Do you lie?",
+    "text": "हत्यारे पूछते हैं कि वे कहाँ छिपे हैं। क्या आप झूठ बोलेंगे?",
+    "back": "Killers ask where they are hidden. Will you lie?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "क्या आप झूठ बोलेंगे?",
+        "issue": "The Hindi uses future tense 'बोलेंगे' (will you lie), while the English uses present tense 'Do you lie?'"
+      }
+    ]
   },
   {
     "line": "beat 1",

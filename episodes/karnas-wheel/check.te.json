@@ -1,9 +1,9 @@
 [
   {
     "line": "hook",
-    "english": "Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?",
-    "text": "నియమాల ప్రకారం పోరాడమని కర్ణుడు శత్రువును అడుగుతాడు. కృష్ణుడు అతన్ని అడుగుతాడు: మరి నీ నియమాలు ఎక్కడికి పోయాయి?",
-    "back": "According to the rules, Karna asks the enemy to fight. Krishna asks him: so where did your rules go?",
+    "english": "Karna's wheel is stuck. Do you shoot?",
+    "text": "కర్ణుడి చక్రం ఇరుక్కుపోయింది. మీరు బాణం వేస్తారా?",
+    "back": "Karna's wheel is stuck. Will you shoot an arrow?",
     "problems": []
   },
   {

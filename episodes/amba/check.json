@@ -3,32 +3,23 @@
   "lines": [
     {
       "line": "hook",
-      "text": "One man takes her by force. The man she loves turns her away. She swears revenge on one of them.",
+      "text": "Bhishma took you. I don't want you now.",
       "passage_ids": [
-        "MB-05-174-002c",
-        "MB-05-176-001d",
-        "MB-05-176-002",
-        "MB-05-177-001b",
-        "MB-05-190-001b"
+        "MB-05-176-001b",
+        "MB-05-176-002"
       ],
       "claims": [
         {
-          "claim": "One man takes her by force.",
-          "evidence": "Bhishma, the son of Santanu, is carrying away by force these maidens.",
+          "claim": "Bhishma took Amba.",
+          "evidence": "when Bhishma, having vanquished the kings, took thee away",
           "verdict": "supported",
-          "reason": "The passage states Bhishma is carrying away the maidens by force."
+          "reason": "The passage states that Bhishma took her away after vanquishing the kings."
         },
         {
-          "claim": "The man she loves turns her away.",
-          "evidence": "Salwa, however, O chief of the Bharatas, rejected that daughter of the ruler of Kasi, like a snake casting off his slough.",
+          "claim": "The lord of the Salwas says he no longer wants her.",
+          "evidence": "I no longer desire thee that was forcibly ravished by Bhishma",
           "verdict": "supported",
-          "reason": "The passage states Salwa rejected the daughter of the ruler of Kasi."
-        },
-        {
-          "claim": "She swears revenge on one of them.",
-          "evidence": "My observance of this vow is for his destruction",
-          "verdict": "supported",
-          "reason": "The passage states the maiden's vow is for the destruction of Bhishma."
+          "reason": "The passage records the lord of the Salwas saying he no longer desires her."
         }
       ]
     },

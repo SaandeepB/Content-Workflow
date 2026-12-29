@@ -2,45 +2,23 @@
   "flags": [
     {
       "line": "beat 3",
-      "problem": "missing: Krishna stops Arjuna with a story. The passages do not state that Krishna stops Arjuna with a story."
-    },
-    {
-      "line": "beat 3",
-      "problem": "changed: A hermit named Kaushika vowed always to speak the truth. The passage names the hermit Kausika, not Kaushika."
+      "problem": "missing: Krishna stops Arjuna with a story. The provided passages do not contain any statement that Krishna stops Arjuna with a story. Passage [003] shows Arjuna asking for a story, and [004a] begins the story told by Vasudeva, but there is no mention of Krishna stopping him."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "A hermit who never lies tells one truth. People die for it, and he goes to hell.",
+      "text": "Killers ask where they're hiding. Do you lie?",
       "passage_ids": [
         "MB-08-069-004b",
         "MB-08-069-004c"
       ],
       "claims": [
         {
-          "claim": "The hermit made a vow to always speak the truth.",
-          "evidence": "He made a vow, saying, 'I must always speak the truth.'",
+          "claim": "The killers want to know by which path the men went",
+          "evidence": "they asked him saying, 'O holy one, by which path have a multitude of men gone a little while before?",
           "verdict": "supported",
-          "reason": "The passage states the hermit Kausika made a vow to always speak the truth."
-        },
-        {
-          "claim": "The hermit told the truth about where hidden people were.",
-          "evidence": "Thus adjured, Kausika told them the truth, saying, 'Those men have entered this wood crowded with many trees and creepers and plants'.",
-          "verdict": "supported",
-          "reason": "The passage records Kausika telling the truth about the men's location in the wood."
-        },
-        {
-          "claim": "People died because of that truth.",
-          "evidence": "Then those cruel men, it is heard, finding out the persons they sought, slew them all.",
-          "verdict": "supported",
-          "reason": "The passage says the robbers found and slew the persons after the truth was told."
-        },
-        {
-          "claim": "The hermit went to hell.",
-          "evidence": "In consequence of that great sin consisting in the words spoken, Kausika, ignorant of the subtilities of morality, fell into a grievous hell",
-          "verdict": "supported",
-          "reason": "The passage explicitly states Kausika fell into a grievous hell because of his words."
+          "reason": "The passage records the robbers asking Kausika by which path the men went, which corresponds to the line's assertion that killers ask where the hidden men are."
         }
       ]
     },
@@ -119,19 +97,19 @@
           "claim": "Krishna stops Arjuna with a story",
           "evidence": "",
           "verdict": "missing",
-          "reason": "The passages do not state that Krishna stops Arjuna with a story."
+          "reason": "The provided passages do not contain any statement that Krishna stops Arjuna with a story. Passage [003] shows Arjuna asking for a story, and [004a] begins the story told by Vasudeva, but there is no mention of Krishna stopping him."
         },
         {
           "claim": "A hermit named Kaushika vowed always to speak the truth",
           "evidence": "an ascetic of the name of Kausika without much knowledge of the scriptures. He made a vow, saying, 'I must always speak the truth.'",
-          "verdict": "changed",
-          "reason": "The passage names the hermit Kausika, not Kaushika."
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Kausika made a vow to always speak the truth."
         },
         {
-          "claim": "He became famous for it",
+          "claim": "He (Kaushika) became famous for it",
           "evidence": "He then became celebrated, O Dhananjaya, as a speaker of truth.",
           "verdict": "supported",
-          "reason": "The passage states he became celebrated as a speaker of truth."
+          "reason": "The passage states that he became celebrated as a speaker of truth."
         }
       ]
     },

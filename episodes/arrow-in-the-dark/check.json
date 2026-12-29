@@ -2,45 +2,47 @@
   "flags": [
     {
       "line": "beat 1",
-      "problem": "missing: It is long before his son Rama is born. The passages do not specify when the old crime occurred relative to Rama's birth."
-    },
-    {
-      "line": "beat 1",
-      "problem": "changed: He is proud that he can shoot by sound alone. The passage states he is proud and shoots by sound, but does not include the word 'alone'."
+      "problem": "missing: The event takes place long before his son Rama is born.. The passages describe the crime in his youthful prime and later Rama being sent to the woods, but do not state the timing relative to Rama's birth."
     },
     {
       "line": "beat 7",
-      "problem": "changed: A period of years has passed since a previous event. The passage states 'Ere yet the sixth long night was spent', which indicates less than six nights, not years."
+      "problem": "changed: Years later. The passage states 'Ere yet the sixth long night was spent', indicating less than six nights had passed since Rama was sent to the woods, not years."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "A prince thinks he hears an elephant in the dark. He shoots. Then a human voice cries out.",
+      "text": "An arrow in the dark. A boy falls.",
       "passage_ids": [
-        "RM-02-063-001e",
         "RM-02-063-001j",
         "RM-02-063-001k",
-        "RM-02-063-001l"
+        "RM-02-063-001l",
+        "RM-02-063-002b"
       ],
       "claims": [
         {
-          "claim": "A prince thinks he hears an elephant in the dark.",
-          "evidence": "When all around was dark and still, I heard a pitcher slowly fill, And thought, obscured in deepest shade, An elephant the sound had made.",
-          "verdict": "supported",
-          "reason": ""
-        },
-        {
-          "claim": "The prince shoots an arrow.",
+          "claim": "The speaker shoots an arrow.",
           "evidence": "And to the mark my arrow sped.",
           "verdict": "supported",
-          "reason": ""
+          "reason": "The passage states the arrow sped to the mark after the speaker drew a shaft."
         },
         {
-          "claim": "A human voice cries out after the shooting.",
-          "evidence": "I heard a human voice that cried:",
+          "claim": "The shooting occurs in the dark.",
+          "evidence": "When all around was dark and still, I heard a pitcher slowly fill, And thought, obscured in deepest shade, An elephant the sound had made.",
           "verdict": "supported",
-          "reason": ""
+          "reason": "The passage describes the dark and still setting when the sound was heard, which directly precedes the shot."
+        },
+        {
+          "claim": "The victim is a boy.",
+          "evidence": "Why should a boy so harmless feel The vengeance of the winged steel?",
+          "verdict": "supported",
+          "reason": "The passage refers to a boy as the one feeling the vengeance of the steel."
+        },
+        {
+          "claim": "The boy falls.",
+          "evidence": "he cried, and sank, Pierced by my arrow, on the bank.",
+          "verdict": "supported",
+          "reason": "The passage states the boy sank after being pierced by the arrow on the bank."
         }
       ]
     },
@@ -56,22 +58,22 @@
       ],
       "claims": [
         {
-          "claim": "He is Dasaratha",
-          "evidence": "A warrior, Daśaratha styled.",
+          "claim": "The person is Dasaratha.",
+          "evidence": "On Daśaratha, good and great",
           "verdict": "supported",
-          "reason": "The passage explicitly names the speaker as Daśaratha."
+          "reason": "The passage identifies the character as Daśaratha."
         },
         {
-          "claim": "It is long before his son Rama is born",
+          "claim": "The event takes place long before his son Rama is born.",
           "evidence": "",
           "verdict": "missing",
-          "reason": "The passages do not specify when the old crime occurred relative to Rama's birth."
+          "reason": "The passages describe the crime in his youthful prime and later Rama being sent to the woods, but do not state the timing relative to Rama's birth."
         },
         {
-          "claim": "He is proud that he can shoot by sound alone",
+          "claim": "He is proud of his ability to shoot by sound.",
           "evidence": "Proud of my skill, my name renowned, An archer prince who shoots by sound.",
-          "verdict": "changed",
-          "reason": "The passage states he is proud and shoots by sound, but does not include the word 'alone'."
+          "verdict": "supported",
+          "reason": "The passage explicitly states he is proud of his skill and is an archer who shoots by sound."
         }
       ]
     },
@@ -257,22 +259,22 @@
       ],
       "claims": [
         {
-          "claim": "A period of years has passed since a previous event",
+          "claim": "Years later",
           "evidence": "",
           "verdict": "changed",
-          "reason": "The passage states 'Ere yet the sixth long night was spent', which indicates less than six nights, not years."
+          "reason": "The passage states 'Ere yet the sixth long night was spent', indicating less than six nights had passed since Rama was sent to the woods, not years."
         },
         {
           "claim": "Rama is sent to the forest",
           "evidence": "Since Ráma to the woods was sent",
           "verdict": "supported",
-          "reason": "The passage explicitly states that Rama was sent to the woods."
+          "reason": "The passage explicitly states that Rama to the woods was sent."
         },
         {
           "claim": "Dasaratha remembers what he did",
           "evidence": "The king at midnight sadly thought Of the old crime his hand had wrought",
           "verdict": "supported",
-          "reason": "The passage says the king thought of the old crime his hand had wrought."
+          "reason": "The passage states the king thought of the old crime his hand had wrought, and the script identifies the king as Dasaratha."
         }
       ]
     },

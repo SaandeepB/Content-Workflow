@@ -1,14 +1,14 @@
 # कर्ण का फँसा पहिया
 
-व्यास कृत महाभारत | धर्म का मूल्य | 215 words
+व्यास कृत महाभारत | धर्म का मूल्य | 208 words
 
 ## Hook
 
-**कर्ण दुश्मन से कहता है कि नियमों से लड़ो। कृष्ण उससे पूछते हैं: तुम्हारे नियम कहाँ थे?**
+**कर्ण का पहिया फँस गया है। क्या आप तीर चलाएँगे?**
 
-Karna asks his enemy to fight by the rules. Krishna asks him: where were yours?
+Karna's wheel is stuck. Do you shoot?
 
-Passages: `MB-08-090-002l`, `MB-08-090-002m`, `MB-08-091-001a`, `MB-08-091-001c`
+Passages: `MB-08-090-002k`, `MB-08-090-002l`, `MB-08-091-002d`
 
 ## Beat 1
 

@@ -2,52 +2,50 @@
   "flags": [
     {
       "line": "beat 1",
-      "problem": "changed: He is king of the forest Vanars.. The passage calls him 'The Vánar king' but does not mention the forest."
+      "problem": "missing: Vali is king of the forest Vanars.. The passages do not state that Bāli is king of the forest Vanars."
     },
     {
       "line": "beat 1",
-      "problem": "missing: Vali's wife, Tara, begs him to stay.. The passage says Tárá gives counsel and he spurns it, but does not say she begs him to stay."
+      "problem": "missing: Vali's wife Tara begs him to stay.. The passages describe Tara giving counsel and prayers, but do not say she begs him to stay."
     },
     {
       "line": "beat 3",
-      "problem": "changed: The brothers fight with fists.. The passage states they warred with feet, arms, and knees, but does not mention fists."
+      "problem": "missing: The brothers fight with fists.. The passage states they warred with feet and arms and knees, not fists."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "Rama shoots a king who cannot see him. Dying, the king asks him why.",
+      "text": "Rama, why did you shoot me from hiding?",
       "passage_ids": [
         "RM-04-016-004f",
-        "RM-04-017-004a",
         "RM-04-017-004d",
-        "RM-04-017-004p",
-        "RM-04-018-004b"
+        "RM-04-017-004p"
       ],
       "claims": [
         {
-          "claim": "Rama shoots a king.",
-          "evidence": "In vain I strove, and struck by thee Fell by a hand I could not see.",
+          "claim": "Rama shot Vali",
+          "evidence": "I held that thou wouldst surely scorn To strike me as I fought my foe",
           "verdict": "supported",
-          "reason": "The king states he was struck by thee (Rama)."
+          "reason": "The passage states that Vali expected Rama (thou) would not strike him as he fought his foe, implying Rama shot him."
         },
         {
-          "claim": "The king cannot see him.",
-          "evidence": "In vain I strove, and struck by thee Fell by a hand I could not see.",
+          "claim": "Vali is the one who was shot",
+          "evidence": "Pierced Báli’s breast, and quivered there.",
           "verdict": "supported",
-          "reason": "The king says he fell by a hand he could not see."
+          "reason": "The passage states the arrow pierced Bali's breast."
         },
         {
-          "claim": "The king is dying.",
-          "evidence": "To hear these dying words of mine,",
+          "claim": "The shooting was done from hiding",
+          "evidence": "Fell by a hand I could not see.",
           "verdict": "supported",
-          "reason": "The king refers to his words as dying words."
+          "reason": "The passage states Vali fell by a hand he could not see, indicating concealment."
         },
         {
-          "claim": "The king asks him why.",
-          "evidence": "Then wherefore is the guiltless slain?",
+          "claim": "Vali is speaking to Rama after being shot",
+          "evidence": "O Ráma, till this fatal morn I held that thou wouldst surely scorn",
           "verdict": "supported",
-          "reason": "The king questions why he was slain."
+          "reason": "The passage is Vali's direct address to Rama following the arrow strike."
         }
       ]
     },
@@ -64,28 +62,28 @@
       ],
       "claims": [
         {
-          "claim": "Vali is king.",
+          "claim": "Vali is a king.",
           "evidence": "King Báli from the city passed.",
           "verdict": "supported",
-          "reason": "The passage refers to him as 'King Báli'."
+          "reason": "The passage refers to Bāli as King."
         },
         {
-          "claim": "He is king of the forest Vanars.",
-          "evidence": "The Vánar king in turn reproved:",
-          "verdict": "changed",
-          "reason": "The passage calls him 'The Vánar king' but does not mention the forest."
+          "claim": "Vali is king of the forest Vanars.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not state that Bāli is king of the forest Vanars."
         },
         {
           "claim": "His brother Sugriva challenges him to fight.",
           "evidence": "My brother, yea my foe, comes nigh And dares me forth with shout and cry.",
           "verdict": "supported",
-          "reason": "The passage records Báli stating his brother comes nigh and dares him forth."
+          "reason": "Bāli states his brother comes nigh and dares him forth."
         },
         {
-          "claim": "Vali's wife, Tara, begs him to stay.",
-          "evidence": "Her counsel gave with burning sighs.",
+          "claim": "Vali's wife Tara begs him to stay.",
+          "evidence": "",
           "verdict": "missing",
-          "reason": "The passage says Tárá gives counsel and he spurns it, but does not say she begs him to stay."
+          "reason": "The passages describe Tara giving counsel and prayers, but do not say she begs him to stay."
         }
       ]
     },
@@ -129,33 +127,33 @@
       "claims": [
         {
           "claim": "The brothers fight with fists.",
-          "evidence": "They warred with feet and arms and knees,",
-          "verdict": "changed",
-          "reason": "The passage states they warred with feet, arms, and knees, but does not mention fists."
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passage states they warred with feet and arms and knees, not fists."
         },
         {
           "claim": "The brothers fight with stones and trees.",
-          "evidence": "With nails and stones and boughs and trees,",
+          "evidence": "With nails and stones and boughs and trees",
           "verdict": "supported",
           "reason": "The passage explicitly says they warred with stones and boughs and trees."
         },
         {
           "claim": "Sugriva grows weak.",
-          "evidence": "Marked his worn strength grow weak and fail.",
+          "evidence": "Marked his worn strength grow weak and fail",
           "verdict": "supported",
-          "reason": "The passage directly states his worn strength grows weak and fails."
+          "reason": "The passage directly states his worn strength grow weak and fail."
         },
         {
           "claim": "Sugriva looks all around him.",
-          "evidence": "Saw how he turned his wistful eye To every quarter of the sky.",
+          "evidence": "Saw how he turned his wistful eye To every quarter of the sky",
           "verdict": "supported",
           "reason": "The passage describes him turning his eye to every quarter of the sky."
         },
         {
           "claim": "Rama shoots Vali in the chest.",
-          "evidence": "It flew unerring to its aim, And, hissing murder through the air, Pierced Báli’s breast, and quivered there.",
+          "evidence": "Pierced Báli’s breast, and quivered there",
           "verdict": "supported",
-          "reason": "The arrow pierces Báli's breast, confirming the shot to the chest."
+          "reason": "The passage describes the arrow piercing Báli's breast, occurring after Sugriva weakens and looks around."
         }
       ]
     },

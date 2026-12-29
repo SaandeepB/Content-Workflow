@@ -1,32 +1,20 @@
 # Bhishma carries off Amba
 
-Vyasa's Mahabharata | 179 words, about 75 seconds | 35 claims checked | no flags
+Vyasa's Mahabharata | 167 words, about 70 seconds | 34 claims checked | no flags
 
 To approve: set `status` to `approved` for `amba` in topics.json.
 
 ## Hook
 
-**One man takes her by force. The man she loves turns her away. She swears revenge on one of them.**
+**Bhishma took you. I don't want you now.**
 
-`MB-05-174-002c` (Udyoga Parva, section 174, line 15095 of maha05.txt)
+`MB-05-176-001b` (Udyoga Parva, section 176, line 15170 of maha05.txt)
 
-> By force do I take them away, ye bulls among men, making you spectators of my act!--At these words of mine those rulers of the earth sprang up with weapons unsheathed. And they angrily urged the drivers of their cars, saying, 'Make ready the cars,--Make ready the cars.' And those monarchs sprang up to the rescue, with weapons unsheathed; car-warriors on their cars resembling masses of clouds, those fighting from elephants, on their elephants, and others on their stout and plump steeds. Then all those kings, O monarch, surrounded me on all sides with a multitudinous number of cars. With a shower of arrows, I stopped their onrush on all sides and vanquished them like the chief of celestials vanquishing hordes of Danavas. Laughingly, with easiness I cut down the variegated standards, decked with gold, of the advancing kings, with blazing shafts, O bull of Bharata's race! In that combat I overthrew their steeds and elephants and car-drivers, each with a single arrow. Beholding that lightness (of hand) of mine, they desisted (from the fight) and broke.
-
-`MB-05-176-001d` (Udyoga Parva, section 176, line 15170 of maha05.txt)
-
-> Take me, O thou of large eyes, me--a maiden come to thee of her own accord--one unbetrothed to another, one desirous of thy grace!' Although she spoke in this strain, Salwa, however, O chief of the Bharatas, rejected that daughter of the ruler of Kasi, like a snake casting off his slough. Indeed, although that king was earnestly solicited with diverse expressions such as these, the lord of the Salwas still did not, O bull of the Bharata race, manifest any inclination for accepting the girl. Then the eldest daughter of the ruler of Kasi, filled with anger, and her eyes bathed in tears, said these words with a voice choked with tears and grief, 'Cast off, O king, by thee, whithersoever I may go, the righteous will be my protectors, for truth is indestructible!'
+> Indeed, when Bhishma, having vanquished the kings, took thee away, thou didst go with him cheerfully. When having humiliated and vanquished all the kings of the earth, Bhishma took thee away, I no longer desire thee, O thou of the fairest complexion, for a wife,--thee that was to have been wedded to another! How can a king like myself, who is acquainted with all branches of knowledge and who lays down laws for the guidance of others, admit (into his abode) a woman who was to have been wedded to another? O blessed lady, go whithersoever thou wishest, without spending thy time in vain!' Hearing these words of his, Amva then, O king, afflicted with the arrows of the god of love, addressed Salwa, saying, 'Say not so, O lord of the earth, for it is not so! O grinder of foes, cheerful I was not when taken away by Bhishma! He took me away by force, having routed all the kings, and I was weeping all the while.
 
 `MB-05-176-002` (Udyoga Parva, section 176, line 15221 of maha05.txt)
 
 > "It thus, O thou of Kuru's race, that the lord of the Salwas rejected that maiden who addressed him in language such as this and who was sobbing in grief so tenderly. Go, go,--were the words that Salwa said unto her repeatedly. I am in terror of Bhishma, O thou of fair hips, thou art Bhishma's capture! Thus addressed by Salwa destitute of foresight, that maiden issued out of his city sorrowfully and wailing like a she-osprey.'"
-
-`MB-05-177-001b` (Udyoga Parva, section 177, line 15233 of maha05.txt)
-
-> Cursed be they through whose fault such great misery hath been mine! Human beings always suffer what is destined for them. The cause, however, of my present affliction is Bhishma, the son of Santanu; I, therefore, see that at present my vengeance should fall upon him, either through ascetic austerities or by battle, for he is the cause of my woe! But what king is there that would venture to vanquish Bhishma in battle? Having settled this, she issued out of the city for repairing to an asylum of the high-souled ascetics of virtuous deeds. The night she stayed there, surrounded by those ascetics. And that lady of sweet smiles told those ascetics, O Bharata, all that had happened to herself with the minutest details, O mighty-armed one, about her abduction, and her rejection by Salwa.'
-
-`MB-05-190-001b` (Udyoga Parva, section 190, line 16329 of maha05.txt)
-
-> Even this that I have said is the purpose that is in my heart. As a woman, I have no longer any desire. I am, however, resolved to obtain manhood, for I will be revenged upon Bhishma. I should not, therefore, be dissuaded by you.' Unto them she said these words repeatedly. Soon, the divine lord of Uma, bearing the trident, showed himself in his own form unto that female ascetic in the midst of those great Rishis. Being asked to solicit the boon she wished, she begged of the deity my defeat. Thou shalt slay him,--were the words the god said unto that lady of great force of mind. Thus assured, the maiden, however, once more said unto Rudra, 'How can it happen, O god, that being a woman I shall yet be able to achieve victory in battle. O lord of Uma, as a woman, my heart is quite stilled. Thou hast, however, promised me, O lord of creatures, the defeat of Bhishma.
 
 ## Beat 1
 

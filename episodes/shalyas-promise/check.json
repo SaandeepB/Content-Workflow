@@ -1,29 +1,44 @@
 {
-  "flags": [],
+  "flags": [
+    {
+      "line": "hook",
+      "problem": "missing: The source presents a choice between breaking the promise and fighting the nephews.. The passages describe the events in sequence but do not frame them as a dilemma or an either/or choice for Shalya."
+    }
+  ],
   "lines": [
     {
       "line": "hook",
-      "text": "A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.",
+      "text": "Break your promise, or fight your nephews?",
       "passage_ids": [
         "MB-05-008-001a",
-        "MB-05-008-001b",
-        "MB-05-008-001c",
         "MB-05-008-002",
         "MB-05-008-003a",
         "MB-05-008-003b"
       ],
       "claims": [
         {
-          "claim": "A king marches to help his nephews.",
-          "evidence": "was coming to the Pandavas.",
+          "claim": "Shalya has made a promise.",
+          "evidence": "Remember the boon that thou hast granted me.",
           "verdict": "supported",
-          "reason": "The passage states Salya was coming to the Pandavas with a large army, and the text identifies the Pandavas as his sister's sons (nephews)."
+          "reason": "The passage records Duryodhana reminding Shalya of a boon he had granted."
         },
         {
-          "claim": "He has promised to lead their enemy's army.",
-          "evidence": "Be it so! What else is to be done?",
+          "claim": "Shalya has nephews who are the sons of his sister.",
+          "evidence": "the sons of his sister the two twin-brothers",
           "verdict": "supported",
-          "reason": "This is Salya's agreement to Duryodhana's preceding request to be the leader of all his army, which is the enemy of the Pandavas."
+          "reason": "The passage explicitly identifies the nephews as the sons of his sister."
+        },
+        {
+          "claim": "The nephews are the Pandavas (the sons of Panda).",
+          "evidence": "embraced Yudhishthira, and Bhima, and Arjuna, and the sons of his sister the two twin-brothers",
+          "verdict": "supported",
+          "reason": "The passage shows Shalya embracing the sons of Panda along with the sons of his sister."
+        },
+        {
+          "claim": "The source presents a choice between breaking the promise and fighting the nephews.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages describe the events in sequence but do not frame them as a dilemma or an either/or choice for Shalya."
         }
       ]
     },

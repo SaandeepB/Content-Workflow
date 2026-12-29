@@ -3,38 +3,29 @@
   "lines": [
     {
       "line": "hook",
-      "text": "His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.",
+      "text": "Bhishma, how do we kill you?",
       "passage_ids": [
-        "MB-06-108-001b",
         "MB-06-108-003a",
-        "MB-06-108-003b",
-        "MB-06-108-003d",
-        "MB-06-108-005b"
+        "MB-06-108-003b"
       ],
       "claims": [
         {
-          "claim": "The Pandavas come to his tent",
-          "evidence": "entering then his tent, they all bowed to him",
+          "claim": "The speaker seeks the means of Bhishma's death.",
+          "evidence": "Tell us the means of thy own death.",
           "verdict": "supported",
-          "reason": ""
+          "reason": "The passage records Yudhishthira requesting the means of Bhishma's own death."
         },
         {
-          "claim": "They come at night",
-          "evidence": "Night then set in, that deprives all creatures of their senses",
+          "claim": "The speaker includes themselves in the group using 'we'.",
+          "evidence": "all of us accompanied by thee",
           "verdict": "supported",
-          "reason": ""
+          "reason": "The passage uses 'all of us' to refer to the Pandavas and Krishna approaching Bhishma."
         },
         {
-          "claim": "They ask how to kill him",
-          "evidence": "Tell me, O grandsire, the means by which we may vanquish thee in battle",
+          "claim": "The addressee is Bhishma.",
+          "evidence": "Bhishma, otherwise called Devavrata",
           "verdict": "supported",
-          "reason": ""
-        },
-        {
-          "claim": "Bhishma tells them",
-          "evidence": "If, therefore, ye desire victory in the battle, smite me down without delay",
-          "verdict": "supported",
-          "reason": ""
+          "reason": "The passage explicitly names Bhishma as the Kuru grandsire they go to for counsel."
         }
       ]
     },

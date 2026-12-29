@@ -1,10 +1,21 @@
 [
   {
     "line": "hook",
-    "english": "One man takes her by force. The man she loves turns her away. She swears revenge on one of them.",
-    "text": "ஒருவர் அவளைக் கட்டாயமாகத் தூக்கிச் செல்கிறார். அவள் நேசித்தவன் அவளைத் துரத்துகிறான். அவர்களில் ஒருவரைப் பழிவாங்க அவள் சபதம் செய்கிறாள்.",
-    "back": "One man takes her by force. The man she loved turns her away. She vows to take revenge on one of them.",
-    "problems": []
+    "english": "Bhishma took you. I don't want you now.",
+    "text": "பீஷ்மர் உன்னைக் கவர்ந்து சென்றார். இனி நீ எனக்கு வேண்டாம்.",
+    "back": "Bhishma took you away. You are not wanted by me from now on.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "கவர்ந்து சென்றார்",
+        "issue": "The Tamil adds the sense of 'away' or 'off', so it says 'took you away' rather than just 'took you'."
+      },
+      {
+        "kind": "meaning",
+        "words": "இனி",
+        "issue": "The Tamil uses 'henceforth' or 'from now on' instead of 'now', shifting the time reference."
+      }
+    ]
   },
   {
     "line": "beat 1",

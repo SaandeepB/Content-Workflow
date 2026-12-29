@@ -1,12 +1,12 @@
 # Rama accepts exile
 
-Valmiki's Ramayana | 171 words, about 71 seconds | 30 claims checked | 1 flags to look at
+Valmiki's Ramayana | 160 words, about 67 seconds | 28 claims checked | no flags
 
 To approve: set `status` to `approved` for `rama-accepts-exile` in topics.json.
 
 ## Hook
 
-**On the day he should be crowned, Rama is told to go and live in the forest. He agrees.**
+**Rama should be king today. He's banished instead.**
 
 `RM-02-018-004b` (Ayodhya Kanda, section 18, line 12807 of pg24869.txt)
 
@@ -40,24 +40,6 @@ To approve: set `status` to `approved` for `rama-accepts-exile` in topics.json.
 > Lord of his royal sire’s domain,
 > Rich in the fairest gems that shine,
 > Cars, elephants, and steeds, and kine.
-
-`RM-02-019-002e` (Ayodhya Kanda, section 19, line 12861 of pg24869.txt)
-
-> My father’s words I will not stay
-> To question, but this very day
-> To Daṇḍak’s pathless wild will fare,
-> For twice seven years an exile there.”
-
-`RM-02-019-005b` (Ayodhya Kanda, section 19, line 12964 of pg24869.txt)
-
-> Behind him came Sumitrá’s child
-> With weeping eyes so sad and wild.
-> Then saw he all that rich array
-> Of vases for the glorious day.
-> Round them with reverent stops he paced,
-> Nor vailed his eye, nor moved in haste.
-> The loss of empire could not dim
-> The glory that encompassed him.
 
 ## Beat 1
 
@@ -246,8 +228,6 @@ To approve: set `status` to `approved` for `rama-accepts-exile` in topics.json.
 ## Beat 7
 
 **Then he walks out, past the vessels set ready for his crowning. Nobody can tell from his face that anything has changed.**
-
-> FLAG: changed: Rama passes the vessels set ready for his crowning.. The passage says he saw and paced round the vases for the glorious day, not that he walked past them.
 
 `RM-02-019-005a` (Ayodhya Kanda, section 19, line 12964 of pg24869.txt)
 

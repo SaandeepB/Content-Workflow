@@ -371,3 +371,108 @@ date,step,what,inr_before_gst,basis
 2026-12-29,voice,heaven-without-them (11 calls),1.44,computed from API usage
 2026-12-29,check,karna-refuses-krishna Kannada (1 calls),0.28,computed from API usage
 2026-12-29,voice,karna-refuses-krishna Kannada samples (6 calls),1.07,computed from API usage
+2026-12-29,check,amba (1 calls),0.19,computed from API usage
+2026-12-29,check,shalyas-promise (1 calls),0.25,computed from API usage
+2026-12-29,check,bhishmas-secret (1 calls),0.23,computed from API usage
+2026-12-29,check,arrow-in-the-dark (3 calls),0.56,computed from API usage
+2026-12-29,check,truth-that-killed (2 calls),0.45,computed from API usage
+2026-12-29,check,yudhishthira-dog (3 calls),0.64,computed from API usage
+2026-12-29,check,bhishmas-vow (3 calls),0.65,computed from API usage
+2026-12-29,check,karnas-wheel (2 calls),0.35,computed from API usage
+2026-12-29,check,night-attack (2 calls),0.50,computed from API usage
+2026-12-29,check,rama-shoots-vali (3 calls),0.80,computed from API usage
+2026-12-29,check,vibhishana-leaves (3 calls),0.83,computed from API usage
+2026-12-29,check,marichas-choice (2 calls),0.53,computed from API usage
+2026-12-29,check,rama-accepts-exile (3 calls),0.80,computed from API usage
+2026-12-29,check,bhimas-foul-blow (2 calls),0.52,computed from API usage
+2026-12-29,check,rama-accepts-exile (2 calls),0.33,computed from API usage
+2026-12-29,check,arrow-in-the-dark (4 calls),0.90,computed from API usage
+2026-12-29,check,night-attack (2 calls),0.30,computed from API usage
+2026-12-29,check,shalyas-promise (2 calls),0.65,computed from API usage
+2026-12-29,check,yudhishthira-dog (3 calls),0.71,computed from API usage
+2026-12-29,check,vibhishana-leaves (2 calls),0.57,computed from API usage
+2026-12-29,check,rama-shoots-vali (3 calls),0.91,computed from API usage
+2026-12-29,check,shalyas-promise (1 calls),0.26,computed from API usage
+2026-12-29,voice,karnas-wheel (1 calls),0.07,computed from API usage
+2026-12-29,voice,yudhishthira-dog (1 calls),0.08,computed from API usage
+2026-12-29,voice,rama-accepts-exile (1 calls),0.10,computed from API usage
+2026-12-29,voice,rama-shoots-vali (1 calls),0.08,computed from API usage
+2026-12-29,voice,vibhishana-leaves (1 calls),0.09,computed from API usage
+2026-12-29,voice,bhishmas-vow (1 calls),0.07,computed from API usage
+2026-12-29,voice,amba (1 calls),0.08,computed from API usage
+2026-12-29,voice,shalyas-promise (1 calls),0.08,computed from API usage
+2026-12-29,voice,bhishmas-secret (1 calls),0.06,computed from API usage
+2026-12-29,voice,truth-that-killed (1 calls),0.09,computed from API usage
+2026-12-29,voice,bhimas-foul-blow (1 calls),0.06,computed from API usage
+2026-12-29,voice,night-attack (1 calls),0.08,computed from API usage
+2026-12-29,voice,arrow-in-the-dark (1 calls),0.07,computed from API usage
+2026-12-29,voice,marichas-choice (1 calls),0.08,computed from API usage
+2026-12-29,check,marichas-choice Hindi (1 calls),0.07,computed from API usage
+2026-12-29,check,bhishmas-secret Hindi (1 calls),0.06,computed from API usage
+2026-12-29,check,amba Hindi (1 calls),0.08,computed from API usage
+2026-12-29,check,karnas-wheel Hindi (1 calls),0.08,computed from API usage
+2026-12-29,check,bhishmas-vow Hindi (1 calls),0.09,computed from API usage
+2026-12-29,check,yudhishthira-dog Hindi (1 calls),0.07,computed from API usage
+2026-12-29,check,arrow-in-the-dark Hindi (1 calls),0.09,computed from API usage
+2026-12-29,check,bhimas-foul-blow Hindi (1 calls),0.08,computed from API usage
+2026-12-29,check,rama-shoots-vali Hindi (1 calls),0.10,computed from API usage
+2026-12-29,check,rama-accepts-exile Hindi (1 calls),0.10,computed from API usage
+2026-12-29,check,vibhishana-leaves Hindi (1 calls),0.08,computed from API usage
+2026-12-29,check,truth-that-killed Hindi (1 calls),0.09,computed from API usage
+2026-12-29,check,shalyas-promise Hindi (1 calls),0.09,computed from API usage
+2026-12-29,check,night-attack Hindi (1 calls),0.11,computed from API usage
+2026-12-29,check,bhishmas-secret Telugu (1 calls),0.05,computed from API usage
+2026-12-29,check,arrow-in-the-dark Telugu (1 calls),0.06,computed from API usage
+2026-12-29,check,bhishmas-vow Telugu (1 calls),0.08,computed from API usage
+2026-12-29,check,rama-shoots-vali Telugu (1 calls),0.08,computed from API usage
+2026-12-29,check,shalyas-promise Telugu (1 calls),0.08,computed from API usage
+2026-12-29,check,yudhishthira-dog Telugu (1 calls),0.10,computed from API usage
+2026-12-29,check,karnas-wheel Telugu (1 calls),0.09,computed from API usage
+2026-12-29,check,truth-that-killed Telugu (1 calls),0.11,computed from API usage
+2026-12-29,check,marichas-choice Telugu (1 calls),0.11,computed from API usage
+2026-12-29,check,night-attack Telugu (1 calls),0.08,computed from API usage
+2026-12-29,check,vibhishana-leaves Telugu (1 calls),0.09,computed from API usage
+2026-12-29,check,rama-accepts-exile Telugu (1 calls),0.09,computed from API usage
+2026-12-29,check,amba Telugu (1 calls),0.11,computed from API usage
+2026-12-29,check,bhimas-foul-blow Telugu (1 calls),0.13,computed from API usage
+2026-12-29,check,bhishmas-secret Tamil (1 calls),0.04,computed from API usage
+2026-12-29,check,rama-shoots-vali Tamil (1 calls),0.05,computed from API usage
+2026-12-29,check,bhishmas-vow Tamil (1 calls),0.06,computed from API usage
+2026-12-29,check,yudhishthira-dog Tamil (1 calls),0.07,computed from API usage
+2026-12-29,check,night-attack Tamil (1 calls),0.07,computed from API usage
+2026-12-29,check,arrow-in-the-dark Tamil (1 calls),0.07,computed from API usage
+2026-12-29,check,vibhishana-leaves Tamil (1 calls),0.08,computed from API usage
+2026-12-29,check,rama-accepts-exile Tamil (1 calls),0.09,computed from API usage
+2026-12-29,check,bhimas-foul-blow Tamil (1 calls),0.08,computed from API usage
+2026-12-29,check,marichas-choice Tamil (1 calls),0.09,computed from API usage
+2026-12-29,check,shalyas-promise Tamil (1 calls),0.10,computed from API usage
+2026-12-29,check,amba Tamil (1 calls),0.10,computed from API usage
+2026-12-29,check,truth-that-killed Tamil (1 calls),0.11,computed from API usage
+2026-12-29,check,karnas-wheel Tamil (1 calls),0.14,computed from API usage
+2026-12-29,check,vibhishana-leaves Telugu (1 calls),0.07,computed from API usage
+2026-12-29,check,amba Telugu (1 calls),0.10,computed from API usage
+2026-12-29,check,bhishmas-vow Tamil (1 calls),0.10,computed from API usage
+2026-12-29,voice,karnas-wheel Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,karnas-wheel Telugu (1 calls),0.10,computed from API usage
+2026-12-29,voice,karnas-wheel Tamil (1 calls),0.12,computed from API usage
+2026-12-29,voice,yudhishthira-dog Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,yudhishthira-dog Telugu (1 calls),0.07,computed from API usage
+2026-12-29,voice,yudhishthira-dog Tamil (1 calls),0.09,computed from API usage
+2026-12-29,voice,rama-accepts-exile Hindi (1 calls),0.10,computed from API usage
+2026-12-29,voice,rama-accepts-exile Telugu (1 calls),0.11,computed from API usage
+2026-12-29,voice,rama-accepts-exile Tamil (1 calls),0.14,computed from API usage
+2026-12-29,voice,rama-shoots-vali Hindi (1 calls),0.08,computed from API usage
+2026-12-29,voice,rama-shoots-vali Telugu (1 calls),0.09,computed from API usage
+2026-12-29,voice,rama-shoots-vali Tamil (1 calls),0.09,computed from API usage
+2026-12-29,voice,vibhishana-leaves Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,vibhishana-leaves Telugu (1 calls),0.11,computed from API usage
+2026-12-29,voice,vibhishana-leaves Tamil (1 calls),0.13,computed from API usage
+2026-12-29,voice,bhishmas-vow Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,bhishmas-vow Telugu (1 calls),0.10,computed from API usage
+2026-12-29,voice,bhishmas-vow Tamil (1 calls),0.13,computed from API usage
+2026-12-29,voice,amba Hindi (1 calls),0.10,computed from API usage
+2026-12-29,voice,amba Telugu (1 calls),0.11,computed from API usage
+2026-12-29,voice,amba Tamil (1 calls),0.12,computed from API usage
+2026-12-29,voice,shalyas-promise Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,shalyas-promise Telugu (1 calls),0.10,computed from API usage
+2026-12-29,voice,shalyas-promise Tamil (1 calls),0.14,computed from API usage

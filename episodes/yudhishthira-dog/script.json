@@ -1,9 +1,10 @@
 {
   "hook": {
-    "text": "Yudhishthira is offered heaven, on one condition: he must leave a dog behind.",
+    "text": "Heaven, or your dog? You can't have both.",
     "passage_ids": [
       "MB-17-003-004",
-      "MB-17-003-006"
+      "MB-17-003-006",
+      "MB-17-003-008"
     ]
   },
   "beats": [

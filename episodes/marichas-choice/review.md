@@ -1,12 +1,23 @@
 # Maricha's choice
 
-Valmiki's Ramayana | 175 words, about 73 seconds | 33 claims checked | no flags
+Valmiki's Ramayana | 167 words, about 70 seconds | 33 claims checked | no flags
 
 To approve: set `status` to `approved` for `marichas-choice` in topics.json.
 
 ## Hook
 
-**Help me, and you may die. Refuse, and you die today. That is the king's offer.**
+**Help the king steal Sita, or die today.**
+
+`RM-03-040-002h` (Aranya Kanda, section 40, line 32078 of pg24869.txt)
+
+> Hear me again, and I will tell
+> How thou canst aid my venture well.
+> In semblance of a golden deer
+> Adorned with silver drops, appear:
+> And near the cottage in the way
+> Of Ráma and his consort stray.
+> Draw nigh, and wandering through the brake
+> With thy strange form her fancy take.
 
 `RM-03-040-002l` (Aranya Kanda, section 40, line 32078 of pg24869.txt)
 

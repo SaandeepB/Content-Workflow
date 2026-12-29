@@ -1,9 +1,9 @@
 [
   {
     "line": "hook",
-    "english": "The war is won. The winners are asleep. And one man creeps into their camp.",
-    "text": "యుద్ధంలో గెలుపు వచ్చింది. గెలిచినవాళ్ళు నిద్రపోతున్నారు. ఒకడు రహస్యంగా వాళ్ళ శిబిరంలోకి వెళ్తాడు.",
-    "back": "In the war victory has come. The winners are sleeping. One man secretly goes into their camp.",
+    "english": "The winners are asleep. One man creeps in.",
+    "text": "గెలిచినవాళ్ళు నిద్రపోతున్నారు. ఒక మనిషి దొంగచాటుగా లోపలికి వస్తాడు.",
+    "back": "The winners are sleeping. One man comes inside stealthily.",
     "problems": []
   },
   {

@@ -1,12 +1,9 @@
 {
   "hook": {
-    "text": "His enemies come to his tent at night. How do we kill you, they ask. And Bhishma tells them.",
+    "text": "Bhishma, how do we kill you?",
     "passage_ids": [
-      "MB-06-108-001b",
       "MB-06-108-003a",
-      "MB-06-108-003b",
-      "MB-06-108-003d",
-      "MB-06-108-005b"
+      "MB-06-108-003b"
     ]
   },
   "beats": [

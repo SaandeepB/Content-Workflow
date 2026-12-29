@@ -1,5 +1,6 @@
 import { interpolate } from "remotion";
 import { Arrow, Chariot, Cry, Elephant, held, type P, Person, ramp, Throne, Umbrella, Vision, type Who } from "./parts";
+import { promiseOrNephews } from "./openings";
 
 const INKED = "#2b1a12", RED = "#a8321f", BLUE = "#28456b", GOLDEN = "#dba033", LEAF = "#6f7d3a", PLUM = "#5d2c78", PALE = "#fff3d2";
 const FEET = 1122;
@@ -65,14 +66,7 @@ const Car: React.FC<{ x: number; frame: number; moving: boolean; s?: number; fla
 
 // Frame numbers follow the narration.
 export const shalyasPromise: ((p: P) => React.ReactNode)[] = [
-  // Hook: on the road to his nephews, then a feast, then the wrong army
-  (p) => {
-    const f = p.frame, off = smooth(ramp(f, 58, 84)), eat = ramp(f, 74, 88) * (1 - ramp(f, 112, 122)), lead = ramp(f, 116, 130);
-    return <><Road gone={f * 6} o={1 - ramp(f, 66, 82)} />
-      {off < 1 ? <Car x={330 + f * 0.8 + 1100 * off} frame={f} moving><Shalya x={-10} y={-108} h={520} pose={f > 30 ? "ask" : "stand"} /></Car> : null}
-      <g opacity={eat}><RestHouse x={540} s={1.24} frame={f} /><Shalya x={420} h={560} kneel pose="ask" bend={4 * Math.sin(f / 5)} /><Feast x={700} s={1.25} /></g>
-      <g opacity={lead}><Row y={560} h={130} frame={f} coat={PLUM} flag={PLUM} /><Row y={790} h={150} frame={f + 40} coat={PLUM} flag={RED} from={80} gap={170} /><circle cx={540} cy={740} r={380} fill="url(#halo)" /><Umbrella x={505} y={FEET} h={790} /><Shalya x={540} h={650} pose="refuse" /><Person x={880} y={FEET} h={500} who="duryodhana" flip pose="ask" /></g></>;
-  },
+  promiseOrNephews,
   // The army in three rows, and the two nephews
   (p) => {
     const f = p.frame, kin = ramp(f, 124, 140);

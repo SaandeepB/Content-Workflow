@@ -1,14 +1,14 @@
 # రాముడి వనవాసం
 
-వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 125 words
+వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 123 words
 
 ## Hook
 
-**పట్టాభిషేకం జరగాల్సిన రోజునే, అడవికి వెళ్ళి ఉండమని రాముడికి చెబుతారు. అతను ఒప్పుకుంటాడు.**
+**ఈరోజు రాముడు రాజు కావాలి. కానీ అతన్ని అడవికి పంపేస్తారు.**
 
-On the day he should be crowned, Rama is told to go and live in the forest. He agrees.
+Rama should be king today. He's banished instead.
 
-Passages: `RM-02-018-004b`, `RM-02-018-004c`, `RM-02-018-004d`, `RM-02-019-002e`, `RM-02-019-005b`
+Passages: `RM-02-018-004b`, `RM-02-018-004c`, `RM-02-018-004d`
 
 ## Beat 1
 

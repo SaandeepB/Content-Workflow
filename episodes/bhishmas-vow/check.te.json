@@ -1,10 +1,16 @@
 [
   {
     "line": "hook",
-    "english": "A prince gives up his throne, and all hope of children, so his father can marry.",
-    "text": "తండ్రి పెళ్ళి కోసం, ఒక రాకుమారుడు సింహాసనాన్ని, పిల్లలు పుట్టే ఆశను వదులుకుంటాడు.",
-    "back": "For the father's marriage, a prince gives up the throne and the hope of having children.",
-    "problems": []
+    "english": "The king falls in love. His son pays.",
+    "text": "రాజు ప్రేమలో పడతాడు. మూల్యం కొడుకు చెల్లిస్తాడు.",
+    "back": "The king falls in love. The son pays the price.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మూల్యం",
+        "issue": "The English second sentence is 'His son pays.' but the Telugu adds the word 'price' (మూల్యం), making it 'The son pays the price.'"
+      }
+    ]
   },
   {
     "line": "beat 1",

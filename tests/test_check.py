@@ -109,7 +109,7 @@ class Hooks(unittest.TestCase):
         self.assertIn("the most is 145", self.flags(n=2))
 
     def test_older_episodes_are_left_alone(self):
-        self.assertEqual(self.flags(number=19, hook="Long ago there was a king who never ever slept.", kind=None, n=2), "")
+        self.assertEqual(self.flags(number=5, hook="Long ago there was a king who never ever slept.", kind=None, n=2), "")
 
 
 if __name__ == "__main__":

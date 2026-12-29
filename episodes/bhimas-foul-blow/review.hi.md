@@ -1,16 +1,14 @@
 # भीम का अनुचित वार
 
-व्यास कृत महाभारत | धर्म का मूल्य | 204 words
+व्यास कृत महाभारत | धर्म का मूल्य | 198 words
 
 ## Hook
 
-**पूरे राज्य के लिए एक द्वंद्व। और उसका अंत एक अनुचित वार से।**
+**यह द्वंद्व जीतो, और तुम राजा हो।**
 
-A duel for a whole kingdom. And it ends with a foul blow.
+Win this duel, and you are king.
 
-> FLAG: language: in English the line is a complete sentence 'And it ends with a foul blow', but the Hindi is a fragment lacking a verb like 'is' or 'ends' (और उसका अंत एक अनुचित वार से)
-
-Passages: `MB-09-032-004`, `MB-09-058-002a`, `MB-09-058-002f`, `MB-09-058-002g`, `MB-09-060-002a`
+Passages: `MB-09-032-004`
 
 ## Beat 1
 

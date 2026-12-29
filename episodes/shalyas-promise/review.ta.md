@@ -1,18 +1,14 @@
 # சல்லியரை ஏமாற்றிய விருந்து
 
-வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 125 words
+வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 117 words
 
 ## Hook
 
-**ஒரு மன்னர் சகோதரியின் மகன்களுக்கு உதவப் புறப்படுகிறார். ஒரே விருந்தில், அவர்கள் எதிரியின் படைக்குத் தலைமை தாங்க வாக்குத் தருகிறார்.**
+**வாக்கை மீறுவீர்களா, அல்லது உங்கள் மருமகன்களை எதிர்த்துப் போரிடுவீர்களா?**
 
-A king marches to help his nephews. One feast later, he has promised to lead their enemy's army.
+Break your promise, or fight your nephews?
 
-> FLAG: language: in English the subject is the king (he), not 'they', and the verb is singular so it mismatches (அவர்கள்)
-
-> FLAG: meaning: in English it says 'One feast later', but the Tamil says 'In a single feast' which omits the temporal sequence (ஒரே விருந்தில்)
-
-Passages: `MB-05-008-001a`, `MB-05-008-001b`, `MB-05-008-001c`, `MB-05-008-002`, `MB-05-008-003a`, `MB-05-008-003b`
+Passages: `MB-05-008-001a`, `MB-05-008-002`, `MB-05-008-003a`, `MB-05-008-003b`
 
 ## Beat 1
 

@@ -1,9 +1,9 @@
 [
   {
     "line": "hook",
-    "english": "War is coming. The king's own brother walks out, and joins the enemy.",
-    "text": "యుద్ధం రాబోతోంది. రాజు తమ్ముడే వెళ్ళి శత్రువుతో చేరతాడు.",
-    "back": "War is coming. The king's own brother goes and joins the enemy.",
+    "english": "Your brother the king is wrong. Betray him?",
+    "text": "రాజైన మీ అన్న తప్పు చేస్తున్నాడు. అతనికి ద్రోహం చేస్తారా?",
+    "back": "Your brother who is king is doing wrong. Will you betray him?",
     "problems": []
   },
   {

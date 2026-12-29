@@ -1,10 +1,16 @@
 [
   {
     "line": "hook",
-    "english": "On the day he should be crowned, Rama is told to go and live in the forest. He agrees.",
-    "text": "முடிசூட வேண்டிய நாளிலேயே, காட்டுக்குச் சென்று வாழும்படி ராமரிடம் சொல்கிறார்கள். அவர் சம்மதிக்கிறார்.",
-    "back": "On the very day he should be crowned, they tell Rama to go and live in the forest. He agrees.",
-    "problems": []
+    "english": "Rama should be king today. He's banished instead.",
+    "text": "இன்று ராமர் அரசராக வேண்டும். ஆனால் அவரைக் காட்டுக்கு அனுப்புகிறார்கள்.",
+    "back": "Today Rama should become king. But they are sending him to the forest.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "காட்டுக்கு",
+        "issue": "The English says 'banished' without specifying a destination, but the Tamil adds 'to the forest'."
+      }
+    ]
   },
   {
     "line": "beat 1",

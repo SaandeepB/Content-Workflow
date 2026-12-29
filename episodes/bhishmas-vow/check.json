@@ -2,48 +2,30 @@
   "flags": [
     {
       "line": "beat 1",
-      "problem": "changed: The actor is named Shantanu.. The passage names the king as Santanu, not Shantanu."
-    },
-    {
-      "line": "beat 6",
-      "problem": "changed: The chief of fishermen says, \"But what about your children?\". The passage records the chief of fishermen saying \"But I have my doubts in respect of the children thou mayst beget,\" not the exact words in the line."
+      "problem": "changed: The actor is King Shantanu. The passage names the king Santanu, not Shantanu."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "A prince gives up his throne, and all hope of children, so his father can marry.",
+      "text": "The king falls in love. His son pays.",
       "passage_ids": [
-        "MB-01-100-004b",
-        "MB-01-100-008a",
+        "MB-01-100-005a",
         "MB-01-100-009a",
-        "MB-01-100-010",
-        "MB-01-100-011"
+        "MB-01-100-010"
       ],
       "claims": [
         {
-          "claim": "A prince gives up his throne.",
-          "evidence": "I have already relinquished my right to the throne",
+          "claim": "The king falls in love.",
+          "evidence": "And Santanu, beholding that maiden of celestial form endued with beauty, amiableness, and such fragrance, desired her for his wife.",
           "verdict": "supported",
-          "reason": "The passage states Devavrata relinquished his right to the throne."
+          "reason": "The passage states the king desired the maiden for his wife after beholding her, which directly indicates he fell in love."
         },
         {
-          "claim": "The prince gives up all hope of children.",
-          "evidence": "from this day I adopt the vow of Brahmacharya (study and meditation in celibacy). If I die sonless",
+          "claim": "His son pays.",
+          "evidence": "I have already relinquished my right to the throne, I shall now settle the matter of my children.",
           "verdict": "supported",
-          "reason": "The passage states he adopts celibacy and will die sonless."
-        },
-        {
-          "claim": "The father can marry.",
-          "evidence": "personally repaired to the chief of the fishermen and begged of him his daughter on behalf of the king",
-          "verdict": "supported",
-          "reason": "The passage shows the king sought the fisherman's daughter in marriage."
-        },
-        {
-          "claim": "The prince does this so his father can marry.",
-          "evidence": "moved thereto by the desire of benefiting his father",
-          "verdict": "supported",
-          "reason": "The passage indicates the act was motivated by benefiting his father, who desired to marry."
+          "reason": "The passage records the son relinquishing his right to the throne and settling the matter of his children, constituting a payment for his father's desire."
         }
       ]
     },
@@ -55,22 +37,22 @@
       ],
       "claims": [
         {
-          "claim": "The actor is named Shantanu.",
-          "evidence": "",
+          "claim": "The actor is King Shantanu",
+          "evidence": "And Santanu, beholding that maiden of celestial form endued with beauty, amiableness, and such fragrance, desired her for his wife.",
           "verdict": "changed",
-          "reason": "The passage names the king as Santanu, not Shantanu."
+          "reason": "The passage names the king Santanu, not Shantanu."
         },
         {
-          "claim": "The actor wants to marry.",
+          "claim": "The king wants to marry",
           "evidence": "desired her for his wife",
           "verdict": "supported",
-          "reason": "The passage states that Santanu desired the maiden for his wife and solicited her father's consent."
+          "reason": "The passage states the king desired the maiden for his wife."
         },
         {
-          "claim": "The person to be married is a fisherman's daughter.",
+          "claim": "The person to be married is a fisherman's daughter",
           "evidence": "the daughter of a fisherman",
           "verdict": "supported",
-          "reason": "The passage describes the maiden as the daughter of a fisherman."
+          "reason": "The passage identifies the maiden as the daughter of a fisherman."
         }
       ]
     },
@@ -193,22 +175,22 @@
       ],
       "claims": [
         {
-          "claim": "The chief of fishermen says, \"But what about your children?\"",
+          "claim": "The fisherman asks about the prince's children",
           "evidence": "But I have my doubts in respect of the children thou mayst beget.",
-          "verdict": "changed",
-          "reason": "The passage records the chief of fishermen saying \"But I have my doubts in respect of the children thou mayst beget,\" not the exact words in the line."
+          "verdict": "supported",
+          "reason": "The passage records the fisherman raising doubt about the children the prince may beget."
         },
         {
-          "claim": "The prince makes a second vow.",
+          "claim": "The prince makes a second vow",
           "evidence": "I have already relinquished my right to the throne, I shall now settle the matter of my children.",
           "verdict": "supported",
-          "reason": "The passage shows the prince had already relinquished his right to the throne and then says he shall now settle the matter of his children, indicating a second vow after the first."
+          "reason": "The passage shows the prince first relinquishing his right to the throne and then settling the matter of his children, indicating a second vow."
         },
         {
-          "claim": "The vow is a life of celibacy from today.",
-          "evidence": "from this day I adopt the vow of Brahmacharya (study and meditation in celibacy).",
+          "claim": "The vow is a life of celibacy from today",
+          "evidence": "from this day I adopt the vow of Brahmacharya (study and meditation in celibacy)",
           "verdict": "supported",
-          "reason": "The passage explicitly states the prince adopts the vow of Brahmacharya (celibacy) from this day."
+          "reason": "The passage explicitly states the prince adopts the vow of Brahmacharya from this day, which is a life of celibacy."
         }
       ]
     },

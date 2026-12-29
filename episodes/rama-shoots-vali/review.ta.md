@@ -1,18 +1,14 @@
 # மறைந்திருந்து வாலியை எய்த ராமர்
 
-வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 131 words
+வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 124 words
 
 ## Hook
 
-**தன்னைப் பார்க்க முடியாத ஒரு மன்னன் மீது ராமர் அம்பு எய்கிறார். இறக்கும் மன்னன் கேட்கிறான், ஏன்?**
+**ராமா, ஏன் மறைந்திருந்து என்மேல் அம்பு எய்தாய்?**
 
-Rama shoots a king who cannot see him. Dying, the king asks him why.
+Rama, why did you shoot me from hiding?
 
-> FLAG: meaning: The English says the king cannot see him (Rama), but the Tamil uses a reflexive meaning 'himself'. (தன்னைப் பார்க்க முடியாத)
-
-> FLAG: meaning: The English says 'shoots a king' but the Tamil adds 'arrow'. (அம்பு எய்கிறார்)
-
-Passages: `RM-04-016-004f`, `RM-04-017-004a`, `RM-04-017-004d`, `RM-04-017-004p`, `RM-04-018-004b`
+Passages: `RM-04-016-004f`, `RM-04-017-004d`, `RM-04-017-004p`
 
 ## Beat 1
 
