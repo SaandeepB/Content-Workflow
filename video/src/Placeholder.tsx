@@ -3,8 +3,10 @@ import { BLOCK, Inks } from "./Block";
 import { Cut } from "./Paper";
 import { SCROLL } from "./Scroll";
 import { amba } from "./scenes/amba";
+import { arrowInTheDark } from "./scenes/arrow-in-the-dark";
 import { ashwatthamaIsDead } from "./scenes/ashwatthama-is-dead";
 import { bharatasRefusal } from "./scenes/bharatas-refusal";
+import { bhimasFoulBlow } from "./scenes/bhimas-foul-blow";
 import { bhishmasSecret } from "./scenes/bhishmas-secret";
 import { bhishmasVow } from "./scenes/bhishmas-vow";
 import { draupadisQuestion } from "./scenes/draupadis-question";
@@ -12,9 +14,12 @@ import { ekalavyaThumb } from "./scenes/ekalavya-thumb";
 import { karnaRefusesKrishna } from "./scenes/karna-refuses-krishna";
 import { karnasWheel } from "./scenes/karnas-wheel";
 import { kumbhakarnaFights } from "./scenes/kumbhakarna-fights";
+import { marichasChoice } from "./scenes/marichas-choice";
+import { nightAttack } from "./scenes/night-attack";
 import { ramaAcceptsExile } from "./scenes/rama-accepts-exile";
 import { ramaShootsVali } from "./scenes/rama-shoots-vali";
 import { shalyasPromise } from "./scenes/shalyas-promise";
+import { truthThatKilled } from "./scenes/truth-that-killed";
 import { vibhishanaLeaves } from "./scenes/vibhishana-leaves";
 import { yakshaAtTheLake } from "./scenes/yaksha-at-the-lake";
 import { yudhishthiraDog } from "./scenes/yudhishthira-dog";
@@ -37,6 +42,11 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "kumbhakarna-fights": kumbhakarnaFights,
   "bharatas-refusal": bharatasRefusal,
   "bhishmas-secret": bhishmasSecret,
+  "truth-that-killed": truthThatKilled,
+  "bhimas-foul-blow": bhimasFoulBlow,
+  "night-attack": nightAttack,
+  "arrow-in-the-dark": arrowInTheDark,
+  "marichas-choice": marichasChoice,
 };
 
 // Shadow puppets on a lit cloth. The cloth, curtain and stage are in Puppet.tsx and stand still while the scenes slide.

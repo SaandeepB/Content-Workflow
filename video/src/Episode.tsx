@@ -116,7 +116,7 @@ const HOOKS: Record<Look | "first", { font: () => string; weight: number; top: n
   first: { font: () => body, weight: 800, top: 304, height: 350, color: "#fffaf0", big: "#ffcf5c", shadow: "0 4px 0 #060b1f, 0 0 26px rgba(4,8,24,.95), 0 0 60px rgba(4,8,24,.8)" },
   puppet: { font: LOOKS.puppet.font, weight: 600, top: 276, height: 262, color: LOOKS.puppet.color, big: LOOKS.puppet.big, shadow: LOOKS.puppet.shadow },
   scroll: { font: LOOKS.scroll.font, weight: 400, top: 1244, height: 300, color: LOOKS.scroll.color, big: LOOKS.scroll.big, shadow: LOOKS.scroll.shadow },
-  block: { font: LOOKS.block.font, weight: 400, top: 226, height: 330, color: LOOKS.block.color, big: LOOKS.block.big, shadow: "none" },
+  block: { font: LOOKS.block.font, weight: 400, top: 238, height: 300, color: LOOKS.block.color, big: LOOKS.block.big, shadow: "none" },
   paper: { font: LOOKS.paper.font, weight: 800, top: 236, height: 350, color: LOOKS.paper.color, big: LOOKS.paper.big, shadow: LOOKS.paper.shadow },
 };
 // The largest size at which every sentence fits: [average letter width, line height] for each script.

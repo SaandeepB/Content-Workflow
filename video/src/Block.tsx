@@ -4,9 +4,9 @@ const { ink, paper, red } = BLOCK;
 
 // The paper-cut figures are reused here: their colours are swapped for the two inks and bare paper.
 const SWAP: [string, string[]][] = [
-  [ink, ["#07242b", "#0c3a43", "#14606a", "#34132e", "#7a3b22"]], // night, deep, teal, plum, bark
-  [red, ["#dc5a3a", "#a93626", "#2f9695"]], // coral, brick, sea
-  [paper, ["#fff3da", "#ffd98c", "#ef805a", "#f5ac3d", "#c4824c", "#a4602f", "#8a4a2a", "#e3a06a"]], // cream, glow, blush, gold and every skin
+  [ink, ["#07242b", "#0c3a43", "#14606a", "#34132e", "#7a3b22", "#5d7b84"]], // night, deep, teal, plum, bark, an elephant's shade
+  [red, ["#dc5a3a", "#a93626", "#2f9695", "#4f9468"]], // coral, brick, sea, leaves
+  [paper, ["#fff3da", "#ffd98c", "#ef805a", "#f5ac3d", "#c4824c", "#a4602f", "#8a4a2a", "#e3a06a", "#a8683a", "#c9b08c", "#7d9aa0", "#79b884"]], // cream, glow, blush, gold, every skin and hide
 ];
 const css = SWAP.flatMap(([to, from]) => from.map((c) => `.block [fill="${c}"]{fill:${to}} .block [stroke="${c}"]{stroke:${c === "#f5ac3d" ? red : to}}`)).join(" ");
 
