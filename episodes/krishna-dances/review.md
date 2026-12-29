@@ -1,16 +1,12 @@
 # Why Krishna danced
 
-Vyasa's Mahabharata | 179 words, about 75 seconds | 35 claims checked | 2 flags to look at
+Vyasa's Mahabharata | 144 words, about 60 seconds | 28 claims checked | no flags
 
 To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Hook
 
-**Bhima's son is dead. His family is weeping. And Krishna is dancing for joy.**
-
-`MB-07-179-004i` (Drona Parva, section 179, line 18635 of maha07.txt)
-
-> Indeed, having assumed that terrible and awful form, Bhimasena's son of frightful deeds fell down. When dying, O king, he fell upon a portion of thy army and pressed those troops down by the weight of his own body. Quickly falling down, the Rakshasa with his gigantic and still increasing body, desirous of benefiting the Pandavas, slew a full Akshauhini of thy troops while he himself breathed his last. Then a loud uproar arose there made up of leonine shouts and blare of conchs and the beat of drums and cymbals. The Kauravas indeed, beholding the illusion of the Rakshasa destroyed and the Rakshasa himself slain uttered loud shouts of joy. Then Karna, worshipped by the Kurus as Sakra had been by the Maruts upon the slaughter of Vritra, ascended behind the car of thy son, and becoming the observed of all, entered the Kuru host.'"
+**His friends are weeping. Krishna is dancing.**
 
 `MB-07-180-001a` (Drona Parva, section 180, line 18764 of maha07.txt)
 
@@ -18,29 +14,27 @@ To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Beat 1
 
-**The son is Ghatotkacha, a giant. He came to fight for his father's family, the Pandavas.**
+**Bhima's son Ghatotkacha has just been killed. He was a giant, fighting for the Pandavas, his father's family.**
 
-> FLAG: changed: He is a giant.. The passage describes him as a Rakshasa, not a giant.
+`MB-07-179-004i` (Drona Parva, section 179, line 18635 of maha07.txt)
+
+> Indeed, having assumed that terrible and awful form, Bhimasena's son of frightful deeds fell down. When dying, O king, he fell upon a portion of thy army and pressed those troops down by the weight of his own body. Quickly falling down, the Rakshasa with his gigantic and still increasing body, desirous of benefiting the Pandavas, slew a full Akshauhini of thy troops while he himself breathed his last. Then a loud uproar arose there made up of leonine shouts and blare of conchs and the beat of drums and cymbals. The Kauravas indeed, beholding the illusion of the Rakshasa destroyed and the Rakshasa himself slain uttered loud shouts of joy. Then Karna, worshipped by the Kurus as Sakra had been by the Maruts upon the slaughter of Vritra, ascended behind the car of thy son, and becoming the observed of all, entered the Kuru host.'"
 
 `MB-07-173-002a` (Drona Parva, section 173, line 17913 of maha07.txt)
 
 > "Vasudeva said, 'I behold Karna, O son of Kunti, that tiger among men, that warrior of superhuman prowess, careering in battle like the chief of the celestials himself. O Dhananjaya, there is none else capable of advancing against him in battle, save thee, O tiger among men, and the Rakshasa Ghatotkacha. I do not, however, O sinless one, regard the time to have come, O mighty-armed one, for thee to encounter the Suta's son in battle. The blazing dart, resembling a mighty meteor, given him by Vasava, is still with him, O thou of mighty arms, kept for thee with care, by the Suta's son. He keepeth that dart by him, and hath now assumed a terrible form. As regards Ghatotkacha, he is always devoted to you and desirous of your good. Let the mighty Ghatotkacha proceed against the son of Radha. Endued with the prowess of a celestial, he has been begotten by the mighty Bhima. With him are celestial weapons as also those used by Rakshasa.
 
-`MB-07-173-002b` (Drona Parva, section 173, line 17913 of maha07.txt)
+`MB-07-180-001a` (Drona Parva, section 180, line 18764 of maha07.txt)
 
-> The latter soon came before him, clad in mail, and armed, O king, with sword arrow, and bow. Saluting Krishna and also Dhananjaya, the son of Pandu, he proudly said, 'Here I am, command me.' Then he of Dasarha's race, addressed Hidimva's son, that Rakshasa of blazing mouth and fiery eyes and body of the hue of clouds, and said these words, 'Listen, O Ghatotkacha, attend to what I say. The time is come for the display of thy prowess, and not of anybody else. Be thou the raft in this battle to the sinking Pandavas. Thou hast diverse weapons, and many kinds of Rakshasa illusion. Behold, O son of Hidimva, the army of the Pandavas is being beaten by Karna on the field of battle, like a herd of kine by the herdsman. Yonder, the mighty bowman Karna, endued with great intelligence and steady prowess, is scorching the foremost of Kshatriyas among the divisions of the Pandava host.
+> "Sanjaya said, 'Beholding Hidimva's son slain and lying like a riven mountain, all the Pandavas became filled with grief and began to shed copious tears. Only Vasudeva filled with transports of delight, began to utter leonine shouts, grieving the Pandavas. Indeed, uttering loud shouts he embraced Arjuna. Tying the steeds and uttering loud roars, he began to dance in a transport of joy, like a tree shaken by a tempest. Then embracing Arjuna once more, and repeatedly slapping his own armpits, Achyuta endued with great intelligence once more began to shout, standing on the terrace of the car. Beholding those tokens of delight that Kesava manifested, Dhananjaya, O king, with heart in grief, addressed him, saying, 'O slayer of Madhu, thou showest great joy at a time scarcely fit for it, indeed on an occasion for sorrow caused by the death of Hidimva's son. Our troops are flying away, beholding Ghatotkacha slain. We also are filled with anxiety in consequence of the fall of Hidimva's son.
 
 ## Beat 2
 
-**Their enemy Karna has a spear from the god Indra. It can kill one person. He is saving it for Arjuna.**
+**Their enemy Karna had a spear from the god Indra. It could kill one person. He was saving it for Arjuna.**
 
 `MB-07-173-002a` (Drona Parva, section 173, line 17913 of maha07.txt)
 
 > "Vasudeva said, 'I behold Karna, O son of Kunti, that tiger among men, that warrior of superhuman prowess, careering in battle like the chief of the celestials himself. O Dhananjaya, there is none else capable of advancing against him in battle, save thee, O tiger among men, and the Rakshasa Ghatotkacha. I do not, however, O sinless one, regard the time to have come, O mighty-armed one, for thee to encounter the Suta's son in battle. The blazing dart, resembling a mighty meteor, given him by Vasava, is still with him, O thou of mighty arms, kept for thee with care, by the Suta's son. He keepeth that dart by him, and hath now assumed a terrible form. As regards Ghatotkacha, he is always devoted to you and desirous of your good. Let the mighty Ghatotkacha proceed against the son of Radha. Endued with the prowess of a celestial, he has been begotten by the mighty Bhima. With him are celestial weapons as also those used by Rakshasa.
-
-`MB-07-173-002b` (Drona Parva, section 173, line 17913 of maha07.txt)
-
-> The latter soon came before him, clad in mail, and armed, O king, with sword arrow, and bow. Saluting Krishna and also Dhananjaya, the son of Pandu, he proudly said, 'Here I am, command me.' Then he of Dasarha's race, addressed Hidimva's son, that Rakshasa of blazing mouth and fiery eyes and body of the hue of clouds, and said these words, 'Listen, O Ghatotkacha, attend to what I say. The time is come for the display of thy prowess, and not of anybody else. Be thou the raft in this battle to the sinking Pandavas. Thou hast diverse weapons, and many kinds of Rakshasa illusion. Behold, O son of Hidimva, the army of the Pandavas is being beaten by Karna on the field of battle, like a herd of kine by the herdsman. Yonder, the mighty bowman Karna, endued with great intelligence and steady prowess, is scorching the foremost of Kshatriyas among the divisions of the Pandava host.
 
 `MB-03-308-004a` (Vana Parva, section 308, line 28084 of maha03.txt)
 
@@ -48,7 +42,7 @@ To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Beat 3
 
-**So Krishna will not let Arjuna face him. He sends for Ghatotkacha. Here I am, says Ghatotkacha. Command me.**
+**Krishna kept Arjuna away from him, and sent Ghatotkacha.**
 
 `MB-07-173-002a` (Drona Parva, section 173, line 17913 of maha07.txt)
 
@@ -60,9 +54,7 @@ To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Beat 4
 
-**He fights so fiercely that Karna's side runs away. Use the spear, they cry, or he will kill us all.**
-
-> FLAG: changed: The group cries out to Karna to use the spear. The passage refers to a 'dart' given by Vasava, not a 'spear'.
+**In the dead of night, the giant broke Karna's army. Use the spear, they cried, or we all die.**
 
 `MB-07-179-004f` (Drona Parva, section 179, line 18635 of maha07.txt)
 
@@ -70,7 +62,7 @@ To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Beat 5
 
-**Karna throws it. Ghatotkacha falls, and even as he dies, his huge body crushes part of their army.**
+**So Karna threw it. Ghatotkacha fell, and crushed part of their army as he died.**
 
 `MB-07-179-004g` (Drona Parva, section 179, line 18635 of maha07.txt)
 
@@ -86,7 +78,7 @@ To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Beat 6
 
-**The Pandavas are in tears. But Krishna shouts, hugs Arjuna and dances. Arjuna asks him why.**
+**Now Krishna shouts for joy, and hugs Arjuna. Why, asks Arjuna.**
 
 `MB-07-180-001a` (Drona Parva, section 180, line 18764 of maha07.txt)
 
@@ -98,7 +90,7 @@ To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Beat 7
 
-**The spear is gone, says Krishna. With it, Karna could not be beaten. Now he is like any other man.**
+**The spear is gone, says Krishna. Now Karna is only a man.**
 
 `MB-07-180-002a` (Drona Parva, section 180, line 18786 of maha07.txt)
 
@@ -110,11 +102,7 @@ To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Beat 8
 
-**Krishna had planned it. He sent Ghatotkacha so that Karna would waste the spear, and Arjuna would live.**
-
-`MB-07-173-002a` (Drona Parva, section 173, line 17913 of maha07.txt)
-
-> "Vasudeva said, 'I behold Karna, O son of Kunti, that tiger among men, that warrior of superhuman prowess, careering in battle like the chief of the celestials himself. O Dhananjaya, there is none else capable of advancing against him in battle, save thee, O tiger among men, and the Rakshasa Ghatotkacha. I do not, however, O sinless one, regard the time to have come, O mighty-armed one, for thee to encounter the Suta's son in battle. The blazing dart, resembling a mighty meteor, given him by Vasava, is still with him, O thou of mighty arms, kept for thee with care, by the Suta's son. He keepeth that dart by him, and hath now assumed a terrible form. As regards Ghatotkacha, he is always devoted to you and desirous of your good. Let the mighty Ghatotkacha proceed against the son of Radha. Endued with the prowess of a celestial, he has been begotten by the mighty Bhima. With him are celestial weapons as also those used by Rakshasa.
+**That was his plan. He sent the giant to use up the spear, and Arjuna lived.**
 
 `MB-07-182-002` (Drona Parva, section 182, line 18953 of maha07.txt)
 
@@ -126,12 +114,12 @@ To approve: set `status` to `approved` for `krishna-dances` in topics.json.
 
 ## Teaser
 
-**Next: Draupadi's sons are dead. She wants their killer's life.**
+**Next: Draupadi's sons are dead, and she wants justice.**
+
+`MB-10-011-002` (Sauptika Parva, section 11, line 1440 of maha10.txt)
+
+> At that time, Nakula, skilled in executing errands, arrived there on his car of solar effulgence, accompanied by the princess Krishna in great affliction. She had been residing at Upaplavya. Having received that heartrending intelligence about the slaughter of all her sons, she became exceedingly agitated. Trembling like a plantain tree shaken by the wind, the princess Krishna, arrived at the presence of Yudhishthira, fell down, afflicted by grief. Her face, adorned with eyes resembling a couple of full-blown lotuses, seemed to be darkened by grief like the Sun himself when enveloped in darkness.
 
 `MB-10-011-003b` (Sauptika Parva, section 11, line 1450 of maha10.txt)
 
 > If Drona's son be not made to reap the fruit of that sinful deed of his, if, putting forth your prowess in battle, thou dost not take the life of that wretch of sinful deeds, along with the lives of all his followers, then listen to me, ye Pandavas, I shall sit here in praya!"
-
-`MB-10-010-008` (Sauptika Parva, section 10, line 1412 of maha10.txt)
-
-> Having in deep affliction indulged in these lamentations, that king of Kuru's race then addressed Nakula, saying, Go and bring the unfortunate princess Draupadi here along with all her maternal relations.' Obediently accepting that command of the king who equalled Yama himself in righteousness, Nakula speedily proceeded on his car to the quarters of Draupadi where that princess resided with all the wives of the Pancala king. Having despatched the son of Madri, Yudhishthira, crushed by grief, proceeded with tears in his eyes accompanied by those friends of his, to the field on which his sons had battled and which still teemed with diverse kinds of creatures. Having entered that cursed field abounding with fierce sights, the king saw his sons, well-wishers, and friends, all lying on the ground, covered with blood, their bodies mangled, and heads separated from their trunks. Beholding them in that plight, Yudhishthira, that foremost of righteous men, became deeply afflicted. That chief of the Kurus then began to weep aloud and fell down on the earth, deprived of his senses, along with all his followers."

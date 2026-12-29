@@ -1,12 +1,38 @@
 # The boy in the middle
 
-Valmiki's Ramayana | 180 words, about 75 seconds | 32 claims checked | 2 flags to look at
+Valmiki's Ramayana | 145 words, about 60 seconds | 35 claims checked | 6 flags to look at
 
 To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 
 ## Hook
 
-**Father will not sell the eldest. Mother will not give up the youngest. So the middle son says, take me.**
+**Which of your children would you sell?**
+
+> FLAG: missing: The addressee is the one who would sell.. The passages do not contain the hook or any address to the viewer about selling children.
+
+> FLAG: missing: The children are the ones to be sold.. The passages discuss a king requesting a son as a victim in a rite, not a general question about selling children.
+
+> FLAG: missing: The act of selling a child is proposed.. The source passages contain no mention of the act of selling in the context of the hook.
+
+> FLAG: missing: The line implies more than one child is available to be chosen from.. The passages mention eldest, youngest, and middle son, but do not contain the hook's question about which child to sell.
+
+`RM-01-061-005a` (Bala Kanda, section 61, line 7937 of pg24869.txt)
+
+> The mighty lord drew near, assayed
+> To win his grace, and reverence paid;
+> And then the sainted king addressed
+> The Bráhman saint with this request:
+> “Bought with a hundred thousand kine,
+> Give me, O Sage, a son of thine
+> To be a victim in the rite,
+> And thanks the favour shall requite.
+
+`RM-01-061-005b` (Bala Kanda, section 61, line 7937 of pg24869.txt)
+
+> For I have roamed all countries round,
+> Nor sacrificial victim found.
+> Then, gentle Hermit, deign to spare
+> One child amid the number there.”
 
 `RM-01-061-006a` (Bala Kanda, section 61, line 7950 of pg24869.txt)
 
@@ -21,33 +47,9 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 > “My lord, the saint, has spoken well:
 > His eldest child he will not sell.
 
-`RM-01-061-006b` (Bala Kanda, section 61, line 7950 of pg24869.txt)
-
-> And know, great Monarch, that above
-> The rest my youngest born I love.
-> ’Tis ever thus: the father’s joy
-> Is centred in his eldest boy.
-> The mother loves her darling best
-> Whom last she rocked upon her breast:
-> My youngest I will ne’er forsake.”
-
-`RM-01-061-007` (Bala Kanda, section 61, line 7968 of pg24869.txt)
-
-> As thus the sire and mother spake,
-> Young Śunahśepha, of the three
-> The midmost, cried unurged and free:
-> “My sire withholds his eldest son,
-> My mother keeps her youngest one:
-> Then take me with thee, King: I ween
-> The son is sold who comes between.”
-> The king with joy his home resought,
-> And took the prize his kine had bought.
-> He bade the youth his car ascend,
-> And hastened back the rites to end.
-
 ## Beat 1
 
-**The god Indra steals a king's sacrificial horse. Bring back the horse, says the priest, or bring a man to die instead.**
+**A god stole a king's sacrificial horse. Now a man must die in its place, says the priest.**
 
 `RM-01-061-003a` (Bala Kanda, section 61, line 7907 of pg24869.txt)
 
@@ -73,20 +75,7 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 
 ## Beat 2
 
-**The king searches many lands. At last he offers a hermit a hundred thousand cows for one son.**
-
-> FLAG: missing: The offer is made to a hermit.. The passage calls the recipient a 'Bráhman saint' and 'O Sage', not a hermit.
-
-`RM-01-061-004a` (Bala Kanda, section 61, line 7924 of pg24869.txt)
-
-> The glory of Ikshváku’s line
-> Made offer of a thousand kine,
-> And sought to buy at lordly price
-> A victim for the sacrifice.
-> To many a distant land he drove,
-> To many a people, town, and grove,
-> And holy shades where hermits rest,
-> Pursuing still his eager quest.
+**The king offers a hermit a hundred thousand cows for one son.**
 
 `RM-01-061-004b` (Bala Kanda, section 61, line 7924 of pg24869.txt)
 
@@ -115,7 +104,7 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 
 ## Beat 3
 
-**The middle boy is Shunahshepa. No one forces him. The son in between, he says, is the one they sell.**
+**Never my eldest, says the father. Not my youngest, says the mother.**
 
 `RM-01-061-006a` (Bala Kanda, section 61, line 7950 of pg24869.txt)
 
@@ -140,23 +129,9 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 > Whom last she rocked upon her breast:
 > My youngest I will ne’er forsake.”
 
-`RM-01-061-007` (Bala Kanda, section 61, line 7968 of pg24869.txt)
-
-> As thus the sire and mother spake,
-> Young Śunahśepha, of the three
-> The midmost, cried unurged and free:
-> “My sire withholds his eldest son,
-> My mother keeps her youngest one:
-> Then take me with thee, King: I ween
-> The son is sold who comes between.”
-> The king with joy his home resought,
-> And took the prize his kine had bought.
-> He bade the youth his car ascend,
-> And hastened back the rites to end.
-
 ## Beat 4
 
-**The king takes him away. When they stop to rest, he sees his uncle, the sage Vishvamitra.**
+**So the middle son speaks. Then I am the one you sell. Take me.**
 
 `RM-01-061-007` (Bala Kanda, section 61, line 7968 of pg24869.txt)
 
@@ -171,6 +146,14 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 > And took the prize his kine had bought.
 > He bade the youth his car ascend,
 > And hastened back the rites to end.
+
+## Beat 5
+
+**On the road, he sees his uncle, a sage, and runs to him, weeping.**
+
+> FLAG: changed: The place is on the road.. The passage places the event upon the bank of Pushkar's lake, not on the road.
+
+> FLAG: changed: The uncle is a sage.. The passage calls Viśvámitra a 'saint', not a 'sage'.
 
 `RM-01-062-001` (Bala Kanda, section 62, line 7986 of pg24869.txt)
 
@@ -185,9 +168,31 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 > With many a hermit ’neath the trees
 > Engaged in stern austerities.
 
-## Beat 5
+`RM-01-062-002a` (Bala Kanda, section 62, line 7997 of pg24869.txt)
 
-**The boy runs into his arms. I have no father, he says, and no mother. Save me.**
+> Distracted with the toil and thirst,
+> With woeful mien, away he burst,
+> Swift to the hermit’s breast he flew,
+> And weeping thus began to sue:
+> “No sire have I, no mother dear,
+> No kith or kin my heart to cheer:
+> As justice bids, O Hermit, deign
+> To save me from the threatened pain.
+
+`RM-01-062-003a` (Bala Kanda, section 62, line 8016 of pg24869.txt)
+
+> When Viśvámitra, glorious saint,
+> Had heard the boy’s heart-rending plaint.
+> He soothed his grief, his tears he dried,
+> Then called his sons to him, and cried:
+> “The time is come for you to show
+> The duty and the aid bestow
+> For which, regarding future life,
+> A man gives children to his wife.
+
+## Beat 6
+
+**I have no father, he says, and no mother. Save me.**
 
 `RM-01-062-002a` (Bala Kanda, section 62, line 7997 of pg24869.txt)
 
@@ -200,11 +205,9 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 > As justice bids, O Hermit, deign
 > To save me from the threatened pain.
 
-## Beat 6
+## Beat 7
 
-**Vishvamitra asks his own sons to die instead. They mock him. Would you save another man's son, and not your own?**
-
-> FLAG: changed: The sons ask whether he would save another man's son and not his own.. The passage contains a different wording for the sons' rhetorical question.
+**The sage tells his own sons to die in the boy's place. They mock him. He curses them.**
 
 `RM-01-062-003a` (Bala Kanda, section 62, line 8016 of pg24869.txt)
 
@@ -237,10 +240,6 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 > To us it seems a horrid deed,
 > As ’twere on one’s own flesh to feed.”
 
-## Beat 7
-
-**He curses them. Then he teaches the boy two hymns for the sacrifice.**
-
 `RM-01-062-005` (Bala Kanda, section 62, line 8044 of pg24869.txt)
 
 > The hermit heard his sons’ reply,
@@ -253,6 +252,10 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 > Shall make the flesh of dogs your food
 > A thousand years in many a birth,
 > And punished thus shall dwell on earth.”
+
+## Beat 8
+
+**Then he teaches the boy two hymns.**
 
 `RM-01-062-006` (Bala Kanda, section 62, line 8055 of pg24869.txt)
 
@@ -268,9 +271,9 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 > In the king’s rite, and thou shalt be
 > Lord of thy wish, preserved, and free.”
 
-## Beat 8
+## Beat 9
 
-**The boy is tied to the post. He sings. The gods are pleased, and let him live.**
+**Tied to the post, he sings. And the gods let him live.**
 
 `RM-01-062-008a` (Bala Kanda, section 62, line 8074 of pg24869.txt)
 
@@ -296,11 +299,11 @@ To approve: set `status` to `approved` for `the-middle-son` in topics.json.
 
 ## Closing question
 
-**Who failed him most?**
+**Who failed him more: his father, or his mother?**
 
 ## Teaser
 
-**Next: Karna lies to his teacher, to learn a secret weapon.**
+**Next: Karna lies to his teacher, to learn a forbidden weapon.**
 
 `MB-12-002-002b` (Shanti Parva, section 2, line 154 of maha12.txt)
 

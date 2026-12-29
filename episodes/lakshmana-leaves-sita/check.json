@@ -1,76 +1,70 @@
 {
   "flags": [
     {
-      "line": "beat 2",
-      "problem": "changed: A cry comes from the forest. The passages mention a cry in the wood, not from the forest."
+      "line": "beat 1",
+      "problem": "missing: The brother is named Lakshmana.. The name Lakshmana does not appear in any of the provided passages."
     },
     {
       "line": "beat 8",
-      "problem": "missing: Ravana is the king of the giants. The passages refer to Rávaṇ as ten necked, the monster, and the fiend, but never as king of the giants."
+      "problem": "missing: He is king of the giants.. The passage identifies him as Rāvaṇ but does not call him king of the giants."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "He was told not to leave her. Now she is ordering him to go.",
+      "text": "Save your brother, or obey him?",
       "passage_ids": [
         "RM-03-043-005k",
-        "RM-03-043-005l",
-        "RM-03-045-001b"
+        "RM-03-045-001b",
+        "RM-03-045-005d"
       ],
       "claims": [
         {
-          "claim": "He was told not to leave her.",
-          "evidence": "To guard the Maithil lady stand, With watchful eye and thoughtful breast Keeping each word of my behest",
+          "claim": "A person is urged to save their brother.",
+          "evidence": "save thy brother in his need",
           "verdict": "supported",
-          "reason": "The passage records Rama commanding Lakshmana to guard the Maithil lady and keep his behest, which means he was told not to leave her."
+          "reason": "The passage contains the exact phrase urging the addressee to save the brother."
         },
         {
-          "claim": "She is ordering him to go.",
-          "evidence": "Haste to the wood with all thy speed And save thy brother in his need.",
+          "claim": "A person is urged to obey the brother.",
+          "evidence": "Keeping each word of my behest",
           "verdict": "supported",
-          "reason": "The passage records Sita commanding him to haste to the wood, which is an order for him to go."
+          "reason": "The passage records the brother giving a command that the addressee must follow."
         }
       ]
     },
     {
       "line": "beat 1",
-      "text": "He is Lakshmana. His brother Rama is hunting a golden deer, and asked him to guard his wife, Sita.",
+      "text": "Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.",
       "passage_ids": [
-        "RM-03-043-003a",
         "RM-03-043-005k",
-        "RM-03-043-005l"
+        "RM-03-043-005l",
+        "RM-03-044-001a"
       ],
       "claims": [
         {
-          "claim": "He is Lakshmana.",
-          "evidence": "Turned Lakshmaṇ’s prudent speech aside",
+          "claim": "Rama has gone hunting.",
+          "evidence": "I go, and hunting through the brake",
           "verdict": "supported",
-          "reason": "The passage names the person as Lakshmana."
+          "reason": "The passage states Rama is going hunting through the brake."
         },
         {
-          "claim": "His brother Rama is hunting a deer.",
-          "evidence": "I go, and hunting through the brake / This wondrous deer will bring or take",
+          "claim": "Rama told his brother to guard the Maithil lady.",
+          "evidence": "To guard the Maithil lady stand",
           "verdict": "supported",
-          "reason": "The passage states Rama will go hunting a deer."
+          "reason": "The passage records the instruction to guard the Maithil lady."
         },
         {
-          "claim": "The deer is golden.",
-          "evidence": "No deer, O Ráma, e’er was seen / Thus decked with gold and jewels’ sheen",
-          "verdict": "supported",
-          "reason": "The passage describes the deer as decked with gold."
-        },
-        {
-          "claim": "Rama asked him to guard his wife, Sita.",
-          "evidence": "To guard the Maithil lady stand, / With watchful eye and thoughtful breast",
-          "verdict": "supported",
-          "reason": "The passage contains Rama's command to guard the Maithil lady, who is Sita."
+          "claim": "The brother is named Lakshmana.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The name Lakshmana does not appear in any of the provided passages."
         }
       ]
     },
     {
       "line": "beat 2",
-      "text": "Then a cry comes from the forest, in Rama's voice. Run, says Sita. Save your brother.",
+      "text": "Then a cry comes, in Rama's voice. Run, says Sita. Save him.",
       "passage_ids": [
         "RM-03-044-001h",
         "RM-03-045-001a",
@@ -78,28 +72,22 @@
       ],
       "claims": [
         {
-          "claim": "A cry comes from the forest",
-          "evidence": "",
-          "verdict": "changed",
-          "reason": "The passages mention a cry in the wood, not from the forest."
-        },
-        {
-          "claim": "The cry is in Rama's voice",
-          "evidence": "He borrowed was like Ráma’s own",
+          "claim": "A cry comes in Rama's voice",
+          "evidence": "and the tone He borrowed was like Ráma’s own",
           "verdict": "supported",
-          "reason": "The monster borrowed a tone like Rama's own."
+          "reason": "The monster called aloud with a cry in a tone like Rama's own, and Sita hears her husband's cry."
         },
         {
           "claim": "Sita says 'Run'",
           "evidence": "Called to her guardian, “Lakshmaṇ, run",
           "verdict": "supported",
-          "reason": "Sita called to her guardian to run."
+          "reason": "Sita called to her guardian, 'Lakshmaṇ, run'."
         },
         {
-          "claim": "Sita says 'Save your brother'",
+          "claim": "Sita says to save him",
           "evidence": "And save thy brother in his need",
           "verdict": "supported",
-          "reason": "Sita urges to save the brother."
+          "reason": "Sita's words include 'And save thy brother in his need.'"
         }
       ]
     },
@@ -134,36 +122,29 @@
     },
     {
       "line": "beat 4",
-      "text": "It is a giant's trick. Rama left you in my care. I cannot go.",
+      "text": "It is a giant's trick. He left you in my care.",
       "passage_ids": [
-        "RM-03-045-005b",
         "RM-03-045-005c",
         "RM-03-045-005d"
       ],
       "claims": [
         {
-          "claim": "It is a giant's trick.",
-          "evidence": "Some giant’s art was busy there And framed a castle based on air.",
+          "claim": "The speaker says it is a giant's trick",
+          "evidence": "Some giant’s art was busy there",
           "verdict": "supported",
-          "reason": "The passage states that some giant's art was busy there and framed a castle based on air, indicating a giant's trick."
+          "reason": "The passage states that some giant's art was busy there, supporting the claim of a giant's trick."
         },
         {
-          "claim": "Rama left you in my care.",
-          "evidence": "A precious pledge art thou, consigned To me by him of noblest mind,",
+          "claim": "The speaker says he left you in my care",
+          "evidence": "A precious pledge art thou, consigned To me by him of noblest mind",
           "verdict": "supported",
-          "reason": "The passage says Sita is a precious pledge consigned to Lakshmana by Rama, and that Rama bade him take the pledge."
-        },
-        {
-          "claim": "I cannot go.",
-          "evidence": "I will not, cannot leave thee here In the wild wood till he be near.",
-          "verdict": "supported",
-          "reason": "The passage says Lakshmana will not, cannot leave Sita here in the wild wood till Rama is near, meaning he cannot go."
+          "reason": "The passage states that the woman was consigned to the speaker by Rama, supporting the claim that he left her in his care."
         }
       ]
     },
     {
       "line": "beat 5",
-      "text": "Sita is shaking with fear. You want your brother dead, she says, so that you can have me.",
+      "text": "Sita is shaking with fear. You want him dead, she says, so that you can have me.",
       "passage_ids": [
         "RM-03-045-003a",
         "RM-03-045-004",
@@ -174,125 +155,111 @@
           "claim": "Sita is shaking with fear.",
           "evidence": "Still trembling like a captured doe",
           "verdict": "supported",
-          "reason": "The passage describes the lady as 'Still trembling like a captured doe' and 'sad with fear', which directly supports that she is shaking with fear."
+          "reason": "The passage describes the lady as still trembling like a captured doe and sad with fear."
         },
         {
-          "claim": "Sita says to Lakshmana that he wants his brother dead.",
+          "claim": "Lakshmana wants his brother dead.",
           "evidence": "Thy brother’s death thou fain wouldst see",
           "verdict": "supported",
-          "reason": "The quoted speech in the passage states 'Thy brother’s death thou fain wouldst see', which directly supports that she accuses him of wanting his brother dead."
+          "reason": "The passage records Sita stating that Lakshmana would fain see his brother's death."
         },
         {
-          "claim": "She says the reason is so that he can have her.",
+          "claim": "The motive is to have Sita.",
           "evidence": "smit with love of me",
           "verdict": "supported",
-          "reason": "The passage includes 'smit with love of me', indicating the motive she attributes is his love for her, which corresponds to the claim that she says it is so that he can have her."
+          "reason": "The passage states that Lakshmana is smit with love of her, giving the motive for wanting his brother dead."
         }
       ]
     },
     {
       "line": "beat 6",
-      "text": "If Rama dies, I will not live, she says. She weeps, and will not speak to him.",
+      "text": "Her words burn him like boiling water. He begs the gods of the forest to keep her safe.",
       "passage_ids": [
-        "RM-03-045-006d",
-        "RM-03-045-009",
-        "RM-03-045-010b"
+        "RM-03-045-008b",
+        "RM-03-045-008c"
       ],
       "claims": [
         {
-          "claim": "She says that if Rama dies, she will not live",
-          "evidence": "Before thine eyes will quit this life, And not a moment will she stay If her dear lord have passed away.",
+          "claim": "Her words burn him like boiling water",
+          "evidence": "Thy words intolerably keen. Mine ears thy fierce reproaches pain As boiling water seethes the brain",
           "verdict": "supported",
-          "reason": "The passage records Sita stating that if her dear lord has passed away, she will quit this life and not stay a moment."
+          "reason": "The passage states that her words and reproaches pain as boiling water seethes the brain, which directly supports the claim."
         },
         {
-          "claim": "She weeps",
-          "evidence": "And the hot tear-drops down her cheek,",
+          "claim": "He begs the gods of the forest to keep her safe",
+          "evidence": "May all attendant wood-gods screen Thy head from harm, O large-eyed Queen!",
           "verdict": "supported",
-          "reason": "The passage describes hot tear-drops running down her cheek, indicating she weeps."
-        },
-        {
-          "claim": "She will not speak to him",
-          "evidence": "But to the brother of her lord She spoke no word again.",
-          "verdict": "supported",
-          "reason": "The passage states that she spoke no word again to the brother of her lord, meaning she did not speak to him."
+          "reason": "The passage has him praying that the wood-gods screen her head from harm, which is a direct paraphrase of begging the forest gods to keep her safe."
         }
       ]
     },
     {
       "line": "beat 7",
-      "text": "Her words burn him like boiling water. He asks the gods of the forest to keep her safe. Then he bows, and goes.",
+      "text": "Then he bows, and goes.",
       "passage_ids": [
-        "RM-03-045-008b",
-        "RM-03-045-008c",
         "RM-03-045-010b"
       ],
       "claims": [
         {
-          "claim": "Her words burn him like boiling water.",
-          "evidence": "As boiling water seethes the brain.",
+          "claim": "Lakshmana bows",
+          "evidence": "His head he slightly bent",
           "verdict": "supported",
-          "reason": "The passage compares the pain of her reproaches to boiling water seething the brain."
+          "reason": "The passage describes him slightly bending his head, which corresponds to bowing."
         },
         {
-          "claim": "He asks the gods of the forest to keep her safe.",
-          "evidence": "May all attendant wood-gods screen Thy head from harm, O large-eyed Queen!",
+          "claim": "Lakshmana goes toward Rama",
+          "evidence": "And then toward Ráma went",
           "verdict": "supported",
-          "reason": "He calls upon the wood-gods to screen her head from harm."
-        },
-        {
-          "claim": "He bows.",
-          "evidence": "His head he slightly bent,",
-          "verdict": "supported",
-          "reason": "The passage states he slightly bent his head."
-        },
-        {
-          "claim": "He goes.",
-          "evidence": "To Ráma’s side he quickly pressed.",
-          "verdict": "supported",
-          "reason": "The passage states he quickly pressed to Rama's side."
+          "reason": "The passage states that he went toward Rama."
         }
       ]
     },
     {
       "line": "beat 8",
-      "text": "He was right. It was a trick. Now Ravana, the king of the giants, comes to her, dressed as a holy man.",
+      "text": "But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.",
       "passage_ids": [
         "RM-03-044-001g",
         "RM-03-044-001h",
         "RM-03-046-002a",
-        "RM-03-046-002d"
+        "RM-03-046-002d",
+        "RM-03-051-001k"
       ],
       "claims": [
         {
-          "claim": "He (Lakshmana) was right",
-          "evidence": "the wise words that Lakshmaṇ said, That this was false Márícha’s art",
+          "claim": "He (Lakshmana) was right.",
+          "evidence": "And the wise words that Lakshmaṇ said, That this was false Márícha’s art, Returned again upon his heart.",
           "verdict": "supported",
-          "reason": "The passage states that Lakshmana's wise words that it was false Márícha's art returned to Rama's heart, confirming Lakshmana was right."
+          "reason": "The passage states that Lakshmana's wise words that it was false Márícha's art returned to Rama's heart, confirming he was right."
         },
         {
-          "claim": "It was a trick",
+          "claim": "It was a trick.",
           "evidence": "and the tone He borrowed was like Ráma’s own",
           "verdict": "supported",
-          "reason": "The passage describes the monster borrowing Rama's voice, indicating the cry was a trick."
+          "reason": "The passage says the tone was borrowed like Rama's own, indicating the cry was deceptive."
         },
         {
-          "claim": "Ravana comes to her",
-          "evidence": "A mendicant in guise he came And stood before the Maithil dame",
+          "claim": "A holy man walks up to her.",
+          "evidence": "A mendicant in guise he came And stood before the Maithil dame.",
           "verdict": "supported",
-          "reason": "The passage states that Rávaṇ came as a mendicant and stood before the Maithil dame."
+          "reason": "The passage describes a mendicant coming and standing before the Maithil dame."
         },
         {
-          "claim": "Ravana is the king of the giants",
+          "claim": "He is Rāvaṇ.",
+          "evidence": "Then ten necked Rávaṇ saw the time",
+          "verdict": "supported",
+          "reason": "The passage names Rāvaṇ as the one who came in mendicant guise."
+        },
+        {
+          "claim": "He is king of the giants.",
           "evidence": "",
           "verdict": "missing",
-          "reason": "The passages refer to Rávaṇ as ten necked, the monster, and the fiend, but never as king of the giants."
+          "reason": "The passage identifies him as Rāvaṇ but does not call him king of the giants."
         },
         {
-          "claim": "He is dressed as a holy man",
+          "claim": "He is in disguise.",
           "evidence": "In mendicant’s apparel dressed",
           "verdict": "supported",
-          "reason": "The passage describes Rávaṇ in mendicant's apparel and holy guise."
+          "reason": "The passage says he was dressed in mendicant's apparel, i.e., in disguise."
         }
       ]
     },

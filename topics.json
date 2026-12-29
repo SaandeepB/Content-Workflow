@@ -109,7 +109,8 @@
     "status": "rendered",
     "status_hi": "rendered",
     "status_te": "rendered",
-    "status_ta": "rendered"
+    "status_ta": "rendered",
+    "status_kn": "script_review"
   },
   {
     "id": "ashwatthama-is-dead",
@@ -980,12 +981,12 @@
       "number": 22
     },
     "title": "Lakshmana leaves Sita alone",
-    "question": "Should he have stayed?",
+    "question": "Would you have gone?",
     "source_refs": [
       {
         "work": "Ramayana",
-        "book": 3,
-        "section": 42,
+        "book": 1,
+        "section": 61,
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       },
       {
@@ -1014,19 +1015,22 @@
       },
       {
         "work": "Ramayana",
-        "book": 1,
-        "section": 61,
+        "book": 3,
+        "section": 51,
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       }
     ],
-    "canon_notes": "Follows episode 19 from the other side. There is no 'line' drawn on the ground in this book: do not mention or draw one. Leave out what Lakshmana says about women in general (045-008a). Sita speaks of ways to die (045-009); say only that she will not live without Rama. Do not show or name them.",
+    "canon_notes": "Follows episode 19 from the other side. There is no 'line' drawn on the ground in this book: do not mention or draw one. Leave out what Lakshmana says about women in general (045-008a). Sita speaks of ways to die (045-009); say only that she will not live without Rama. Do not show or name them. New script on 2026-12-29 under the hook rules.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "script_review",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
-    "look": "paper"
+    "status": "approved",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "look": "paper",
+    "hook_type": "impossible-choice",
+    "hook_text": "Save your brother, or obey him?",
+    "first_sound": "silence"
   },
   {
     "id": "the-middle-son",
@@ -1036,7 +1040,7 @@
       "number": 23
     },
     "title": "The boy in the middle",
-    "question": "Who failed him most?",
+    "question": "Who failed him more: his father, or his mother?",
     "source_refs": [
       {
         "work": "Ramayana",
@@ -1063,14 +1067,17 @@
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "Griffith spells him Sunahsepha. The text does not say how many children there are, only an eldest, a youngest and 'of the three the midmost' (061-007). He offers himself 'unurged and free'. The hymns are to Agni, Indra and Upendra; Vishnu and Indra are both named at the end (062-008b), so the script says 'the gods'. No picture of a knife or fire near the boy.",
+    "canon_notes": "Griffith spells him Sunahsepha. The text does not say how many children there are, only an eldest, a youngest and 'of the three the midmost' (061-007). He offers himself 'unurged and free'. The hymns are to Agni, Indra and Upendra; Vishnu and Indra are both named at the end (062-008b), so the script says 'the gods'. No picture of a knife or fire near the boy. The script leaves out his name to keep names few; put it in the title and description. 'Which of your children would you sell?' is a question to the viewer, so the checker finds no passage for it.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "script_review",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
-    "look": "paper"
+    "status": "approved",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "look": "paper",
+    "hook_type": "you-dilemma",
+    "hook_text": "Which of your children would you sell?",
+    "first_sound": "bell"
   },
   {
     "id": "karnas-lie",
@@ -1084,14 +1091,8 @@
     "source_refs": [
       {
         "work": "Mahabharata",
-        "book": 12,
-        "section": 2,
-        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
-      },
-      {
-        "work": "Mahabharata",
-        "book": 12,
-        "section": 3,
+        "book": 3,
+        "section": 298,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       },
       {
@@ -1103,23 +1104,32 @@
       {
         "work": "Mahabharata",
         "book": 3,
-        "section": 298,
+        "section": 308,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       },
       {
         "work": "Mahabharata",
-        "book": 3,
-        "section": 308,
+        "book": 12,
+        "section": 2,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 12,
+        "section": 3,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "The text calls the teacher Rama, of Bhrigu's race, son of Jamadagni. The script says Parashurama, so nobody takes him for Rama of the Ramayana. Drona refuses partly out of favour for Arjuna and distrust of Karna (002-002b); only his stated reason is told. Leave out the cow Karna kills by accident and the second curse, on his wheel (002-002c to 002e). The teacher also says no Kshatriya will be his equal (003-001e).",
+    "canon_notes": "The text calls the teacher Rama, of Bhrigu's race, son of Jamadagni. The script says Parashurama, so nobody takes him for Rama of the Ramayana. Drona refuses partly out of favour for Arjuna and distrust of Karna (002-002b); only his stated reason is told. Leave out the cow Karna kills by accident and the second curse, on his wheel (002-002c to 002e). The teacher also says no Kshatriya will be his equal (003-001e). 'Forbidden weapon' means forbidden to him: Drona says who may learn it (002-002b).",
     "sloka": null,
     "cta_keyword": null,
-    "status": "script_review",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review"
+    "status": "approved",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "hook_type": "object-first",
+    "hook_text": "A worm bores into Karna. He won't move.",
+    "first_sound": "silence"
   },
   {
     "id": "karnas-armour",
@@ -1146,12 +1156,6 @@
       {
         "work": "Mahabharata",
         "book": 3,
-        "section": 300,
-        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
-      },
-      {
-        "work": "Mahabharata",
-        "book": 3,
         "section": 307,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       },
@@ -1164,17 +1168,26 @@
       {
         "work": "Mahabharata",
         "book": 5,
+        "section": 144,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 5,
         "section": 145,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "The sun god is Karna's father, but Karna does not know that yet (299-001b hints at a secret), so the script does not say it. Karna recognises Indra before he gives (308-003a). No gore: he cuts the armour off and smiles; Indra leaves no scar (308-004b). The text says 'dart'; the script says spear.",
+    "canon_notes": "The sun god is Karna's father, but Karna does not know that yet (299-001b hints at a secret), so the script does not say it. Karna recognises Indra before he gives (308-003a). No gore: he cuts the armour off and smiles; Indra leaves no scar (308-004b). The text says 'dart'; the script says spear. Karna first refuses the armour (308-001, 308-002), then trades it.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "script_review",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review"
+    "status": "approved",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "hook_type": "high-stakes",
+    "hook_text": "Give away this armour, Karna, and you die.",
+    "first_sound": "drum"
   },
   {
     "id": "kunti-and-karna",
@@ -1184,8 +1197,14 @@
       "number": 26
     },
     "title": "Kunti tells Karna the truth",
-    "question": "What does he owe the mother who left him?",
+    "question": "What do you owe a mother who left you?",
     "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 308,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
       {
         "work": "Mahabharata",
         "book": 5,
@@ -1207,17 +1226,20 @@
       {
         "work": "Mahabharata",
         "book": 7,
-        "section": 180,
+        "section": 173,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "A companion to episode 4, where Krishna tells Karna the same secret first (Udyoga 140-141), so do not say he is hearing it for the first time. Two of the five Pandavas are Madri's sons; the text itself says 'the number of thy sons will never be less than five' (146-002d). The river box is in Vana 307.",
+    "canon_notes": "A companion to episode 4, where Krishna tells Karna the same secret first (Udyoga 140-141), so do not say he is hearing it for the first time. Two of the five Pandavas are Madri's sons; the text itself says 'the number of thy sons will never be less than five' (146-002d). The river box is in Vana 307. 'Five sons' is Karna's own count (146-002d). The talk is 'on the eve of battle' (146-002b).",
     "sloka": null,
     "cta_keyword": null,
-    "status": "script_review",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review"
+    "status": "approved",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "hook_type": "cold-dialogue",
+    "hook_text": "Karna, you are my son. Now change sides.",
+    "first_sound": "bell"
   },
   {
     "id": "krishna-dances",
@@ -1229,6 +1251,12 @@
     "title": "Why Krishna danced",
     "question": "Can a death ever be good news?",
     "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 308,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
       {
         "work": "Mahabharata",
         "book": 7,
@@ -1255,24 +1283,21 @@
       },
       {
         "work": "Mahabharata",
-        "book": 3,
-        "section": 308,
-        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
-      },
-      {
-        "work": "Mahabharata",
         "book": 10,
         "section": 11,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "The text calls Ghatotkacha a Rakshasa; the script says giant, as in the Ramayana episodes. He frightens and kills many, so do not make him gentle. He tries to flee when he sees the spear (179-004h). Leave out Krishna's list of others he had killed (180-002d) and his harsher words in section 181.",
+    "canon_notes": "The text calls Ghatotkacha a Rakshasa; the script says giant, as in the Ramayana episodes. He frightens and kills many, so do not make him gentle. He tries to flee when he sees the spear (179-004h). Leave out Krishna's list of others he had killed (180-002d) and his harsher words in section 181. Only the Pandavas weep; Karna's side cheers (179-004i), so the hook says 'his friends'.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "script_review",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review"
+    "status": "approved",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "hook_type": "broken-expectation",
+    "hook_text": "His friends are weeping. Krishna is dancing.",
+    "first_sound": "drum"
   },
   {
     "id": "draupadis-justice",
@@ -1282,8 +1307,14 @@
       "number": 28
     },
     "title": "Draupadi and the jewel",
-    "question": "Is sparing him mercy, or injustice?",
+    "question": "Was it mercy, or injustice?",
     "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 10,
+        "section": 8,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
       {
         "work": "Mahabharata",
         "book": 10,
@@ -1299,32 +1330,32 @@
       {
         "work": "Mahabharata",
         "book": 10,
-        "section": 13,
-        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
-      },
-      {
-        "work": "Mahabharata",
-        "book": 10,
-        "section": 14,
-        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
-      },
-      {
-        "work": "Mahabharata",
-        "book": 10,
-        "section": 15,
-        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
-      },
-      {
-        "work": "Mahabharata",
-        "book": 10,
         "section": 16,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 11,
+        "section": 25,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 12,
+        "section": 27,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "Not scripted yet. Follows episode 17.",
+    "canon_notes": "Follows episode 17. Her vow is praya, sitting down to fast to death (011-003b; explained in MB-12-027-001e). He came at night (MB-10-008-008a, 009b); some of her sons woke and fought (008-007a), so do not say they died asleep. Leave out the weapon aimed at the unborn child (sections 13 to 16) and the ugly details of the curse. He is spared as a Brahmana and for his dead father, their teacher (016-009).",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "hook_type": "high-stakes",
+    "hook_text": "Draupadi will starve until her sons' killer dies.",
+    "first_sound": "silence",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog"
   },
   {
     "id": "gandharis-curse",
@@ -1338,15 +1369,39 @@
     "source_refs": [
       {
         "work": "Mahabharata",
+        "book": 10,
+        "section": 16,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
         "book": 11,
         "section": 25,
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 18,
+        "section": 1,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 18,
+        "section": 2,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "Not scripted yet.",
+    "canon_notes": "Krishna had gone to make peace and failed (025-001f). His answer is calm, with 'a faint smile' (025-004); do not make him cruel or sorry. She curses him by the merit of serving her husband (025-003a). Say 'die in the wilderness' only.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "hook_type": "cold-dialogue",
+    "hook_text": "Krishna, you could have stopped this war.",
+    "first_sound": "bell",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog"
   },
   {
     "id": "heaven-without-them",
@@ -1358,6 +1413,12 @@
     "title": "Yudhishthira stays in hell",
     "question": "Is it heaven without the people you love?",
     "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 191,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
       {
         "work": "Mahabharata",
         "book": 18,
@@ -1377,9 +1438,15 @@
         "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
       }
     ],
-    "canon_notes": "Not scripted yet. Follows episode 7.",
+    "canon_notes": "Follows episode 7, and pays off episode 5: he is shown hell for deceiving Drona about his son (18-003-002a). The gods also call it a third test (003-004) and say every king must see hell once. No gore from section 2. The last line sends viewers to episode 5, because no episode 31 is planned yet.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "backlog"
+    "status": "approved",
+    "hook_type": "broken-expectation",
+    "hook_text": "He reaches heaven. His enemy is already there.",
+    "first_sound": "silence",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog"
   }
 ]

@@ -1,292 +1,334 @@
 {
   "flags": [
     {
-      "line": "beat 2",
-      "problem": "missing: The offer is made to a hermit.. The passage calls the recipient a 'Bráhman saint' and 'O Sage', not a hermit."
+      "line": "hook",
+      "problem": "missing: The addressee is the one who would sell.. The passages do not contain the hook or any address to the viewer about selling children."
     },
     {
-      "line": "beat 6",
-      "problem": "changed: The sons ask whether he would save another man's son and not his own.. The passage contains a different wording for the sons' rhetorical question."
+      "line": "hook",
+      "problem": "missing: The children are the ones to be sold.. The passages discuss a king requesting a son as a victim in a rite, not a general question about selling children."
+    },
+    {
+      "line": "hook",
+      "problem": "missing: The act of selling a child is proposed.. The source passages contain no mention of the act of selling in the context of the hook."
+    },
+    {
+      "line": "hook",
+      "problem": "missing: The line implies more than one child is available to be chosen from.. The passages mention eldest, youngest, and middle son, but do not contain the hook's question about which child to sell."
+    },
+    {
+      "line": "beat 5",
+      "problem": "changed: The place is on the road.. The passage places the event upon the bank of Pushkar's lake, not on the road."
+    },
+    {
+      "line": "beat 5",
+      "problem": "changed: The uncle is a sage.. The passage calls Viśvámitra a 'saint', not a 'sage'."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "Father will not sell the eldest. Mother will not give up the youngest. So the middle son says, take me.",
+      "text": "Which of your children would you sell?",
       "passage_ids": [
-        "RM-01-061-006a",
-        "RM-01-061-006b",
-        "RM-01-061-007"
+        "RM-01-061-005a",
+        "RM-01-061-005b",
+        "RM-01-061-006a"
       ],
       "claims": [
         {
-          "claim": "The father will not sell the eldest son.",
-          "evidence": "Mine eldest son shall ne’er be sold.",
-          "verdict": "supported",
-          "reason": "The hermit, acting as the father, explicitly states that his eldest son shall never be sold."
+          "claim": "The addressee is the one who would sell.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not contain the hook or any address to the viewer about selling children."
         },
         {
-          "claim": "The mother will not give up the youngest son.",
-          "evidence": "My youngest I will ne’er forsake.",
-          "verdict": "supported",
-          "reason": "The mother explicitly states she will never forsake her youngest."
+          "claim": "The children are the ones to be sold.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages discuss a king requesting a son as a victim in a rite, not a general question about selling children."
         },
         {
-          "claim": "The middle son offers to be taken.",
-          "evidence": "Then take me with thee, King: I ween The son is sold who comes between.",
-          "verdict": "supported",
-          "reason": "Young Śunahśepa, the midmost of the three, cries out to take him with the king."
+          "claim": "The act of selling a child is proposed.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The source passages contain no mention of the act of selling in the context of the hook."
+        },
+        {
+          "claim": "The line implies more than one child is available to be chosen from.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages mention eldest, youngest, and middle son, but do not contain the hook's question about which child to sell."
         }
       ]
     },
     {
       "line": "beat 1",
-      "text": "The god Indra steals a king's sacrificial horse. Bring back the horse, says the priest, or bring a man to die instead.",
+      "text": "A god stole a king's sacrificial horse. Now a man must die in its place, says the priest.",
       "passage_ids": [
         "RM-01-061-003a",
         "RM-01-061-003b"
       ],
       "claims": [
         {
-          "claim": "The god Indra steals a king's sacrificial horse.",
-          "evidence": "But Indra took by force away / The charger that the king would slay.",
+          "claim": "A god stole a king's sacrificial horse.",
+          "evidence": "But Indra took by force away The charger that the king would slay.",
           "verdict": "supported",
-          "reason": "The passage states Indra took the charger by force."
+          "reason": "The passage states that Indra took the charger the king would slay."
         },
         {
-          "claim": "The priest says to bring back the horse.",
-          "evidence": "The flaw is desperate: we need / The charger, or a man to bleed.",
+          "claim": "A man must die in its place.",
+          "evidence": "The flaw is desperate: we need The charger, or a man to bleed.",
           "verdict": "supported",
-          "reason": "The Bráhman states they need the charger."
+          "reason": "The passage says a man must bleed if the charger is not available."
         },
         {
-          "claim": "The priest says to bring a man to die instead.",
-          "evidence": "Quick! bring a man if not the horse, / That so the rite may have its course.”",
+          "claim": "The priest says a man must die in its place.",
+          "evidence": "The victim lost, the Bráhman sped To Ambarísha’s side, and said:",
           "verdict": "supported",
-          "reason": "The Bráhman explicitly says to bring a man if not the horse."
+          "reason": "The Bráhman, a priest, is the one who speaks the requirement."
         }
       ]
     },
     {
       "line": "beat 2",
-      "text": "The king searches many lands. At last he offers a hermit a hundred thousand cows for one son.",
+      "text": "The king offers a hermit a hundred thousand cows for one son.",
       "passage_ids": [
-        "RM-01-061-004a",
         "RM-01-061-004b",
         "RM-01-061-005a",
         "RM-01-061-005b"
       ],
       "claims": [
         {
-          "claim": "The king searches many lands.",
-          "evidence": "To many a distant land he drove, To many a people, town, and grove, And holy shades where hermits rest, Pursuing still his eager quest.",
+          "claim": "The king makes a request to a Bráhman saint",
+          "evidence": "the sainted king addressed The Bráhman saint with this request",
           "verdict": "supported",
-          "reason": "The passage states the king drove to many distant lands and people in pursuit of a victim."
+          "reason": "The passage states the king addressed the Bráhman saint with a request."
         },
         {
-          "claim": "At last he offers a hundred thousand cows.",
-          "evidence": "The sainted king addressed The Bráhman saint with this request: “Bought with a hundred thousand kine,",
+          "claim": "The request involves a hundred thousand kine",
+          "evidence": "a hundred thousand kine",
           "verdict": "supported",
-          "reason": "The passage records the sainted king making a request bought with a hundred thousand kine."
+          "reason": "The passage states the request is bought with a hundred thousand kine."
         },
         {
-          "claim": "The offer is made to a hermit.",
-          "evidence": "",
-          "verdict": "missing",
-          "reason": "The passage calls the recipient a 'Bráhman saint' and 'O Sage', not a hermit."
-        },
-        {
-          "claim": "The offer is for one son.",
-          "evidence": "Give me, O Sage, a son of thine To be a victim in the rite",
+          "claim": "The request is for a son of the saint",
+          "evidence": "a son of thine",
           "verdict": "supported",
-          "reason": "The passage has the king ask for a son of the sage to be a victim in the rite."
+          "reason": "The passage states the king asks for a son of the saint."
         }
       ]
     },
     {
       "line": "beat 3",
-      "text": "The middle boy is Shunahshepa. No one forces him. The son in between, he says, is the one they sell.",
+      "text": "Never my eldest, says the father. Not my youngest, says the mother.",
       "passage_ids": [
         "RM-01-061-006a",
-        "RM-01-061-006b",
-        "RM-01-061-007"
+        "RM-01-061-006b"
       ],
       "claims": [
         {
-          "claim": "The middle boy is Shunahshepa",
-          "evidence": "Young Śunahśepha, of the three The midmost",
+          "claim": "The father says he will not sell his eldest son.",
+          "evidence": "Mine eldest son shall ne’er be sold.",
           "verdict": "supported",
-          "reason": "The passage identifies the midmost of the three as Śunahśepha."
+          "reason": "The passage records the hermit (the father in the script) stating his eldest son shall never be sold."
         },
         {
-          "claim": "No one forces him",
-          "evidence": "cried unurged and free",
+          "claim": "The mother says she will not sell her youngest son.",
+          "evidence": "My youngest I will ne’er forsake.",
           "verdict": "supported",
-          "reason": "The passage states he cried unurged and free, indicating he was not forced."
-        },
-        {
-          "claim": "The son in between is the one they sell",
-          "evidence": "Then take me with thee, King: I ween The son is sold who comes between.",
-          "verdict": "supported",
-          "reason": "The boy explicitly states that the son who comes between is the one sold."
+          "reason": "The passage records the mother stating she will never forsake her youngest, which corresponds to not selling him."
         }
       ]
     },
     {
       "line": "beat 4",
-      "text": "The king takes him away. When they stop to rest, he sees his uncle, the sage Vishvamitra.",
+      "text": "So the middle son speaks. Then I am the one you sell. Take me.",
       "passage_ids": [
-        "RM-01-061-007",
-        "RM-01-062-001"
+        "RM-01-061-007"
       ],
       "claims": [
         {
-          "claim": "The king takes him away.",
-          "evidence": "The king with joy his home resought, And took the prize his kine had bought.",
+          "claim": "The middle son speaks.",
+          "evidence": "Young Śunahśepha, of the three The midmost, cried unurged and free:",
           "verdict": "supported",
-          "reason": "The passage states the king took the prize (the youth) and bade him ascend the car."
+          "reason": "The passage records the midmost son crying out unurged and free, which is speaking."
         },
         {
-          "claim": "They stop to rest.",
-          "evidence": "His weary steeds at length he stayed At height of noon their rest to take Upon the bank of Pushkar’s lake.",
+          "claim": "The middle son says he is the one to be sold.",
+          "evidence": "Then take me with thee, King: I ween The son is sold who comes between.",
           "verdict": "supported",
-          "reason": "The passage states the king stayed to take rest at noon upon the bank of Pushkar’s lake."
+          "reason": "The exact words show the midmost son offering himself to the king and stating the son who comes between is sold."
         },
         {
-          "claim": "He sees his uncle, the sage Vishvamitra.",
-          "evidence": "And hasting to the water’s side His uncle Viśvámitra spied,",
+          "claim": "The middle son says 'Take me.'",
+          "evidence": "Then take me with thee, King",
           "verdict": "supported",
-          "reason": "The passage states he spied his uncle Viśvámitra by the water’s side."
+          "reason": "The exact words contain the phrase 'take me'."
+        },
+        {
+          "claim": "The middle son is the middle one of three.",
+          "evidence": "of the three The midmost,",
+          "verdict": "supported",
+          "reason": "The passage explicitly identifies him as the midmost of the three."
         }
       ]
     },
     {
       "line": "beat 5",
-      "text": "The boy runs into his arms. I have no father, he says, and no mother. Save me.",
+      "text": "On the road, he sees his uncle, a sage, and runs to him, weeping.",
       "passage_ids": [
-        "RM-01-062-002a"
+        "RM-01-062-001",
+        "RM-01-062-002a",
+        "RM-01-062-003a"
       ],
       "claims": [
         {
-          "claim": "The boy runs to the hermit.",
-          "evidence": "Swift to the hermit’s breast he flew,",
-          "verdict": "supported",
-          "reason": "The passage describes the boy flying to the hermit."
+          "claim": "The place is on the road.",
+          "evidence": "Upon the bank of Pushkar’s lake.",
+          "verdict": "changed",
+          "reason": "The passage places the event upon the bank of Pushkar's lake, not on the road."
         },
         {
-          "claim": "The boy states he has no father.",
-          "evidence": "No sire have I,",
+          "claim": "He sees his uncle.",
+          "evidence": "His uncle Viśvámitra spied",
           "verdict": "supported",
-          "reason": "The exact words 'No sire have I' indicate he has no father."
+          "reason": "The passage states the captive Śunahśepha spied his uncle Viśvámitra."
         },
         {
-          "claim": "The boy states he has no mother.",
-          "evidence": "No sire have I, no mother dear,",
-          "verdict": "supported",
-          "reason": "The exact words 'no mother dear' indicate he has no mother."
+          "claim": "The uncle is a sage.",
+          "evidence": "When Viśvámitra, glorious saint,",
+          "verdict": "changed",
+          "reason": "The passage calls Viśvámitra a 'saint', not a 'sage'."
         },
         {
-          "claim": "The boy asks to be saved.",
-          "evidence": "To save me from the threatened pain.",
+          "claim": "He runs to him.",
+          "evidence": "away he burst, Swift to the hermit’s breast he flew",
           "verdict": "supported",
-          "reason": "The passage contains a request to save the boy."
+          "reason": "The passage describes the boy bursting away and flying to the hermit's breast."
+        },
+        {
+          "claim": "He is weeping.",
+          "evidence": "And weeping thus began to sue",
+          "verdict": "supported",
+          "reason": "The passage states he began to sue weeping."
         }
       ]
     },
     {
       "line": "beat 6",
-      "text": "Vishvamitra asks his own sons to die instead. They mock him. Would you save another man's son, and not your own?",
+      "text": "I have no father, he says, and no mother. Save me.",
       "passage_ids": [
-        "RM-01-062-003a",
-        "RM-01-062-003b",
-        "RM-01-062-004"
+        "RM-01-062-002a"
       ],
       "claims": [
         {
-          "claim": "Vishvamitra tells his sons to die as victims for the sacrifice.",
-          "evidence": "Go, and as victims doomed to bleed, Die, and Lord Agni’s hunger feed.",
+          "claim": "The captive says he has no father.",
+          "evidence": "No sire have I, no mother dear,",
           "verdict": "supported",
-          "reason": "The passage records Vishvamitra instructing his sons to die as victims in place of the boy."
+          "reason": "The passage states 'No sire have I', and 'sire' means father, supporting the claim."
         },
         {
-          "claim": "The sons answer with scorn and jest.",
-          "evidence": "Answered their sire with scorn and jest:",
+          "claim": "The captive says he has no mother.",
+          "evidence": "No sire have I, no mother dear,",
           "verdict": "supported",
-          "reason": "The passage explicitly states the sons answered with scorn and jest."
+          "reason": "The passage includes the words 'no mother dear', which directly supports the claim."
         },
         {
-          "claim": "The sons ask whether he would save another man's son and not his own.",
-          "evidence": "What! aid to others’ sons afford, And leave thine own to die, my lord!",
-          "verdict": "changed",
-          "reason": "The passage contains a different wording for the sons' rhetorical question."
+          "claim": "The captive says 'Save me.'",
+          "evidence": "To save me from the threatened pain.",
+          "verdict": "supported",
+          "reason": "The passage contains the plea 'To save me from the threatened pain', which supports the claim that the captive asks to be saved."
         }
       ]
     },
     {
       "line": "beat 7",
-      "text": "He curses them. Then he teaches the boy two hymns for the sacrifice.",
+      "text": "The sage tells his own sons to die in the boy's place. They mock him. He curses them.",
       "passage_ids": [
-        "RM-01-062-005",
-        "RM-01-062-006"
+        "RM-01-062-003a",
+        "RM-01-062-003b",
+        "RM-01-062-004",
+        "RM-01-062-005"
       ],
       "claims": [
         {
-          "claim": "He curses his sons.",
+          "claim": "The sage tells his own sons to die in the boy's place.",
+          "evidence": "O sons, the friendless youth befriend, / And, pleasing me, his life defend. / Go, and as victims doomed to bleed, / Die, and Lord Agni’s hunger feed.",
+          "verdict": "supported",
+          "reason": "The passage records the sage instructing his sons to befriend the suppliant youth and to go as victims doomed to bleed and die to feed Lord Agni, which is in the boy's place."
+        },
+        {
+          "claim": "They mock him.",
+          "evidence": "Then Madhushyand and all the rest / Answered their sire with scorn and jest:",
+          "verdict": "supported",
+          "reason": "The passage states the sons answered their sire with scorn and jest, which constitutes mocking him."
+        },
+        {
+          "claim": "He curses them.",
           "evidence": "Thus on his sons his curse he laid.",
           "verdict": "supported",
-          "reason": "The passage explicitly states that he laid a curse on his sons."
-        },
-        {
-          "claim": "He teaches the boy two hymns.",
-          "evidence": "And these two hymns of holy praise Forget not, Hermit’s son, to raise",
-          "verdict": "supported",
-          "reason": "The passage instructs the boy to raise two hymns of holy praise, which follows directly from teaching them."
-        },
-        {
-          "claim": "The hymns are for the sacrifice (the king's rite).",
-          "evidence": "In the king’s rite",
-          "verdict": "supported",
-          "reason": "The passage specifies the hymns are to be raised in the king's rite."
+          "reason": "The passage explicitly states the hermit laid his curse on his sons."
         }
       ]
     },
     {
       "line": "beat 8",
-      "text": "The boy is tied to the post. He sings. The gods are pleased, and let him live.",
+      "text": "Then he teaches the boy two hymns.",
+      "passage_ids": [
+        "RM-01-062-006"
+      ],
+      "claims": [
+        {
+          "claim": "The sage teaches the boy.",
+          "evidence": "Then calmed again that youth dismayed, And blessed him with his saving aid:",
+          "verdict": "supported",
+          "reason": "The passage describes the sage calming the youth and blessing him with saving aid, which constitutes teaching the boy."
+        },
+        {
+          "claim": "The teaching involves two hymns.",
+          "evidence": "And these two hymns of holy praise",
+          "verdict": "supported",
+          "reason": "The passage explicitly mentions 'two hymns of holy praise' that the boy is to raise."
+        },
+        {
+          "claim": "The teaching occurs after the curse.",
+          "evidence": "Then calmed again that youth dismayed",
+          "verdict": "supported",
+          "reason": "The word 'Then' indicates the action follows the curse laid on the sage's sons."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "Tied to the post, he sings. And the gods let him live.",
       "passage_ids": [
         "RM-01-062-008a",
         "RM-01-062-008b"
       ],
       "claims": [
         {
-          "claim": "The boy is tied to the post.",
+          "claim": "The boy is tied to the post",
           "evidence": "Clothed in red raiment he was tied A victim at the pillar’s side.",
           "verdict": "supported",
           "reason": "The passage states he was tied at the pillar's side."
         },
         {
-          "claim": "He sings.",
+          "claim": "He sings a hymn",
           "evidence": "There bound, the Fire-God’s hymn he raised,",
           "verdict": "supported",
-          "reason": "The passage says he raised the Fire-God's hymn."
+          "reason": "The passage says he raised the Fire-God's hymn while bound."
         },
         {
-          "claim": "The gods are pleased.",
-          "evidence": "Thousand-eyed Vishṇu, pleased to hear The mystic laud, inclined his ear,",
-          "verdict": "supported",
-          "reason": "The passage says Vishnu was pleased to hear the mystic laud."
-        },
-        {
-          "claim": "The gods let him live.",
+          "claim": "The gods let him live",
           "evidence": "And won by worship, swift to save, Long life to Śunahśepha gave.",
           "verdict": "supported",
-          "reason": "The passage says long life was given to Shunahshepa."
+          "reason": "The passage says long life was given to Śunahśepha."
         }
       ]
     },
     {
       "line": "teaser",
-      "text": "Next: Karna lies to his teacher, to learn a secret weapon.",
+      "text": "Next: Karna lies to his teacher, to learn a forbidden weapon.",
       "passage_ids": [
         "MB-12-002-002b",
         "MB-12-002-002c",
@@ -297,13 +339,13 @@
           "claim": "Karna lies to his teacher",
           "evidence": "Approaching Rama, he bent his head unto him and said, 'I am a Brahmana of Bhrigu's race.'",
           "verdict": "supported",
-          "reason": "The passage records Karna approaching Rama and falsely claiming to be a Brahmana of Bhrigu's race."
+          "reason": "The passage shows Karna approaching Rama and falsely claiming to be a Brahmana of Bhrigu's race, which constitutes a lie to his teacher."
         },
         {
-          "claim": "The purpose is to learn a secret weapon",
+          "claim": "The motive for the lie is to learn a forbidden weapon",
           "evidence": "I desire to be acquainted with the Brahma weapon, with all its mantras and the power of withdrawing it, for I desire to fight Arjuna.",
           "verdict": "supported",
-          "reason": "The passage states Karna's desire to learn the Brahma weapon."
+          "reason": "The passage states Karna desired the Brahma weapon, and Drona notes it is restricted to Brahmanas, making it forbidden to him."
         }
       ]
     }

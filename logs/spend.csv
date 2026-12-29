@@ -337,3 +337,37 @@ date,step,what,inr_before_gst,basis
 2026-12-29,check,bharatas-refusal (10 calls),2.49,computed from API usage
 2026-12-29,check,bharatas-refusal (8 calls),1.82,computed from API usage
 2026-12-29,voice,bharatas-refusal (12 calls),1.55,computed from API usage
+2026-12-29,check,lakshmana-leaves-sita (9 calls),2.09,computed from API usage
+2026-12-29,check,the-middle-son (10 calls),1.97,computed from API usage
+2026-12-29,check,karnas-lie (13 calls),2.72,computed from API usage
+2026-12-29,check,karnas-armour (10 calls),2.38,computed from API usage
+2026-12-29,check,kunti-and-karna (10 calls),2.31,computed from API usage
+2026-12-29,check,krishna-dances (11 calls),2.34,computed from API usage
+2026-12-29,check,draupadis-justice (10 calls),2.23,computed from API usage
+2026-12-29,check,gandharis-curse (10 calls),1.81,computed from API usage
+2026-12-29,check,heaven-without-them (10 calls),1.60,computed from API usage
+2026-12-29,check,heaven-without-them (4 calls),0.64,computed from API usage
+2026-12-29,check,kunti-and-karna (3 calls),0.73,computed from API usage
+2026-12-29,check,the-middle-son (4 calls),0.89,computed from API usage
+2026-12-29,check,gandharis-curse (5 calls),0.90,computed from API usage
+2026-12-29,check,draupadis-justice (7 calls),1.56,computed from API usage
+2026-12-29,check,krishna-dances (6 calls),1.36,computed from API usage
+2026-12-29,check,karnas-lie (7 calls),1.70,computed from API usage
+2026-12-29,check,lakshmana-leaves-sita (4 calls),1.08,computed from API usage
+2026-12-29,check,karnas-armour (7 calls),1.95,computed from API usage
+2026-12-29,check,gandharis-curse (2 calls),0.32,computed from API usage
+2026-12-29,check,karnas-lie (3 calls),0.68,computed from API usage
+2026-12-29,check,karnas-armour (2 calls),0.51,computed from API usage
+2026-12-29,check,draupadis-justice (3 calls),0.89,computed from API usage
+2026-12-29,check,draupadis-justice (2 calls),0.55,computed from API usage
+2026-12-29,voice,lakshmana-leaves-sita (11 calls),1.36,computed from API usage
+2026-12-29,voice,the-middle-son (12 calls),1.43,computed from API usage
+2026-12-29,voice,karnas-lie (12 calls),1.50,computed from API usage
+2026-12-29,voice,karnas-armour (11 calls),1.45,computed from API usage
+2026-12-29,voice,kunti-and-karna (11 calls),1.42,computed from API usage
+2026-12-29,voice,krishna-dances (11 calls),1.53,computed from API usage
+2026-12-29,voice,draupadis-justice (12 calls),1.42,computed from API usage
+2026-12-29,voice,gandharis-curse (11 calls),1.39,computed from API usage
+2026-12-29,voice,heaven-without-them (11 calls),1.44,computed from API usage
+2026-12-29,check,karna-refuses-krishna Kannada (1 calls),0.28,computed from API usage
+2026-12-29,voice,karna-refuses-krishna Kannada samples (6 calls),1.07,computed from API usage

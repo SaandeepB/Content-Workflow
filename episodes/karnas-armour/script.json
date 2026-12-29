@@ -1,67 +1,65 @@
 {
   "hook": {
-    "text": "In this armour, no one can kill him. He cuts it off his own body, and gives it away.",
+    "text": "Give away this armour, Karna, and you die.",
     "passage_ids": [
-      "MB-03-298-002c",
-      "MB-03-308-002",
-      "MB-03-308-005a"
+      "MB-03-298-002b",
+      "MB-03-298-002c"
     ]
   },
   "beats": [
     {
-      "text": "He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.",
+      "text": "The sun god warns him in a dream. Karna was born in golden armour and earrings. With them, no one can kill him.",
       "passage_ids": [
+        "MB-03-298-002a",
+        "MB-03-298-002c",
+        "MB-03-307-001a",
+        "MB-03-308-002"
+      ]
+    },
+    {
+      "text": "But he never refuses a Brahmin. So Indra, a god who helps his enemies, will come dressed as one.",
+      "passage_ids": [
+        "MB-03-298-002a",
         "MB-03-298-002b",
-        "MB-03-298-003a",
-        "MB-03-298-003c",
-        "MB-03-307-001a"
+        "MB-03-298-003b",
+        "MB-03-307-001c"
       ]
     },
     {
-      "text": "The god Indra is helping his enemies, the Pandavas. He will come dressed as a Brahmin, and ask for the armour.",
+      "text": "I want fame, says Karna, even if it costs my life.",
       "passage_ids": [
-        "MB-03-298-002a",
-        "MB-03-298-002b"
+        "MB-03-298-003c"
       ]
     },
     {
-      "text": "The sun god warns Karna in a dream. Give it away, and you will die.",
+      "text": "Fame on a dead man, says the god, is like flowers on a corpse.",
       "passage_ids": [
-        "MB-03-298-002a",
-        "MB-03-298-002c"
-      ]
-    },
-    {
-      "text": "I will have fame, says Karna. Fame on a dead man, says the god, is like flowers on a corpse.",
-      "passage_ids": [
-        "MB-03-298-003c",
-        "MB-03-299-001a",
         "MB-03-299-001b"
       ]
     },
     {
-      "text": "Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.",
-      "passage_ids": [
-        "MB-03-300-001a",
-        "MB-03-300-002a"
-      ]
-    },
-    {
-      "text": "The stranger comes. Karna offers him gold, land, even a kingdom. He wants only the armour and the earrings.",
+      "text": "The stranger comes. Karna offers gold, land, even a kingdom. He wants only what Karna was born with.",
       "passage_ids": [
         "MB-03-308-001",
         "MB-03-308-002"
       ]
     },
     {
-      "text": "So Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.",
+      "text": "I knew who you were, says Karna. Give me a weapon in return.",
       "passage_ids": [
         "MB-03-308-003a",
         "MB-03-308-004a"
       ]
     },
     {
-      "text": "Karna smiles as he cuts the armour away. Indra smiles too. He thinks the Pandavas have already won.",
+      "text": "Indra gives him a spear that never misses. But it will kill only one enemy.",
+      "passage_ids": [
+        "MB-03-308-004a",
+        "MB-03-308-004b"
+      ]
+    },
+    {
+      "text": "Karna cuts the armour from his body, smiling.",
       "passage_ids": [
         "MB-03-308-005a"
       ]
@@ -69,10 +67,11 @@
   ],
   "closing_question": "Is it generosity, or pride?",
   "teaser": {
-    "text": "Next: Karna's mother asks him to change sides.",
+    "text": "Next: his enemies' mother comes to Karna, with a secret.",
     "passage_ids": [
-      "MB-05-145-002a",
-      "MB-05-145-002b"
+      "MB-05-144-002b",
+      "MB-05-144-002d",
+      "MB-05-145-002a"
     ]
   },
   "telling": "Vyasa's Mahabharata"

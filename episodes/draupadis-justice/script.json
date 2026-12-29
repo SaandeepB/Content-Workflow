@@ -1,0 +1,81 @@
+{
+  "hook": {
+    "text": "Draupadi will starve until her sons' killer dies.",
+    "passage_ids": [
+      "MB-10-011-003b",
+      "MB-12-027-001e"
+    ]
+  },
+  "beats": [
+    {
+      "text": "He is Ashwatthama. He killed them in their camp at night.",
+      "passage_ids": [
+        "MB-10-011-003a",
+        "MB-10-008-002",
+        "MB-10-008-007a",
+        "MB-10-008-009b"
+      ]
+    },
+    {
+      "text": "He has gone to a far forest, says her husband, the king.",
+      "passage_ids": [
+        "MB-10-011-004"
+      ]
+    },
+    {
+      "text": "He was born with a jewel on his head, she says. Kill him, and bring it to me.",
+      "passage_ids": [
+        "MB-10-011-005",
+        "MB-10-011-006"
+      ]
+    },
+    {
+      "text": "So the king's brother Bhima drives out to kill him.",
+      "passage_ids": [
+        "MB-10-011-006",
+        "MB-10-011-007",
+        "MB-10-012-001a"
+      ]
+    },
+    {
+      "text": "Bhima gives her the jewel. We beat him, he says, but we let him go.",
+      "passage_ids": [
+        "MB-10-016-006",
+        "MB-10-016-008",
+        "MB-10-016-009"
+      ]
+    },
+    {
+      "text": "He is a Brahmin, and his father was our teacher.",
+      "passage_ids": [
+        "MB-10-016-009"
+      ]
+    },
+    {
+      "text": "I only wanted the debt paid, says Draupadi. I honour him, as I honour his father.",
+      "passage_ids": [
+        "MB-10-016-010"
+      ]
+    },
+    {
+      "text": "The king puts on the jewel, and she ends her fast.",
+      "passage_ids": [
+        "MB-10-016-010"
+      ]
+    },
+    {
+      "text": "But Krishna has cursed the killer, to walk the earth alone for three thousand years.",
+      "passage_ids": [
+        "MB-10-016-002"
+      ]
+    }
+  ],
+  "closing_question": "Was it mercy, or injustice?",
+  "teaser": {
+    "text": "Next: another mother has lost her sons, and she blames Krishna.",
+    "passage_ids": [
+      "MB-11-025-002"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

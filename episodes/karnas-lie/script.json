@@ -1,6 +1,6 @@
 {
   "hook": {
-    "text": "A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.",
+    "text": "A worm bores into Karna. He won't move.",
     "passage_ids": [
       "MB-12-003-001a",
       "MB-12-003-001b"
@@ -8,55 +8,60 @@
   },
   "beats": [
     {
-      "text": "He is Karna, raised by a chariot driver. He wants a secret weapon, to fight his great rival, Arjuna.",
-      "passage_ids": [
-        "MB-03-307-001b",
-        "MB-03-307-001c",
-        "MB-12-002-002b"
-      ]
-    },
-    {
-      "text": "His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, may learn it.",
-      "passage_ids": [
-        "MB-12-002-002b"
-      ]
-    },
-    {
-      "text": "So Karna finds another teacher, Parashurama, and tells him a lie. I am a Brahmin, he says.",
-      "passage_ids": [
-        "MB-12-002-002c",
-        "MB-12-003-001d"
-      ]
-    },
-    {
-      "text": "Karna is strong, and serves him well. Parashurama grows fond of him, and teaches him the weapon.",
-      "passage_ids": [
-        "MB-12-003-001a"
-      ]
-    },
-    {
-      "text": "Then comes the worm. The pain is terrible, but Karna will not wake him. His blood touches the sleeping man.",
+      "text": "He must not wake the man asleep on his lap. This is Parashurama, his teacher.",
       "passage_ids": [
         "MB-12-003-001a",
         "MB-12-003-001b"
       ]
     },
     {
-      "text": "Parashurama wakes. No Brahmin could bear such pain, he says. Tell me the truth.",
+      "text": "Karna wants a forbidden weapon, to fight his great rival, Arjuna.",
       "passage_ids": [
-        "MB-12-003-001b",
+        "MB-12-002-002b",
+        "MB-03-307-001c"
+      ]
+    },
+    {
+      "text": "His first teacher said no: only Brahmins, or warriors who had done hard penance, may learn it.",
+      "passage_ids": [
+        "MB-12-002-002b"
+      ]
+    },
+    {
+      "text": "So Karna came here, and lied. I am a Brahmin, he said.",
+      "passage_ids": [
+        "MB-12-002-002c",
+        "MB-12-003-001d",
+        "MB-12-003-001e"
+      ]
+    },
+    {
+      "text": "Parashurama grew fond of him, and taught him the weapon.",
+      "passage_ids": [
+        "MB-12-003-001a"
+      ]
+    },
+    {
+      "text": "Now Karna's blood touches him, and he wakes.",
+      "passage_ids": [
+        "MB-12-003-001b"
+      ]
+    },
+    {
+      "text": "No Brahmin could bear such pain, he says. Tell me the truth.",
+      "passage_ids": [
         "MB-12-003-001d"
       ]
     },
     {
-      "text": "Karna bows to the ground, shaking. I lied because I wanted the weapon, he says.",
+      "text": "Karna lies on the ground, shaking. I did it to get the weapon, he says.",
       "passage_ids": [
         "MB-12-003-001d",
         "MB-12-003-001e"
       ]
     },
     {
-      "text": "Then you will forget it when you fight your equal, says his teacher. Now go. This is no place for liars.",
+      "text": "Then you will forget it, says his teacher, when you fight your equal. Go. This is no place for liars.",
       "passage_ids": [
         "MB-12-003-001e"
       ]
@@ -64,11 +69,10 @@
   ],
   "closing_question": "Does one lie cancel everything you earned?",
   "teaser": {
-    "text": "Next: Karna gives away the armour that keeps him alive.",
+    "text": "Next: a god in disguise asks for Karna's armour.",
     "passage_ids": [
-      "MB-03-298-002c",
-      "MB-03-308-002",
-      "MB-03-308-005a"
+      "MB-03-298-002b",
+      "MB-03-308-001"
     ]
   },
   "telling": "Vyasa's Mahabharata"

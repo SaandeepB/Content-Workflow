@@ -1,23 +1,23 @@
 {
   "hook": {
-    "text": "He was told not to leave her. Now she is ordering him to go.",
+    "text": "Save your brother, or obey him?",
     "passage_ids": [
       "RM-03-043-005k",
-      "RM-03-043-005l",
-      "RM-03-045-001b"
+      "RM-03-045-001b",
+      "RM-03-045-005d"
     ]
   },
   "beats": [
     {
-      "text": "He is Lakshmana. His brother Rama is hunting a golden deer, and asked him to guard his wife, Sita.",
+      "text": "Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.",
       "passage_ids": [
-        "RM-03-043-003a",
         "RM-03-043-005k",
-        "RM-03-043-005l"
+        "RM-03-043-005l",
+        "RM-03-044-001a"
       ]
     },
     {
-      "text": "Then a cry comes from the forest, in Rama's voice. Run, says Sita. Save your brother.",
+      "text": "Then a cry comes, in Rama's voice. Run, says Sita. Save him.",
       "passage_ids": [
         "RM-03-044-001h",
         "RM-03-045-001a",
@@ -33,15 +33,14 @@
       ]
     },
     {
-      "text": "It is a giant's trick. Rama left you in my care. I cannot go.",
+      "text": "It is a giant's trick. He left you in my care.",
       "passage_ids": [
-        "RM-03-045-005b",
         "RM-03-045-005c",
         "RM-03-045-005d"
       ]
     },
     {
-      "text": "Sita is shaking with fear. You want your brother dead, she says, so that you can have me.",
+      "text": "Sita is shaking with fear. You want him dead, she says, so that you can have me.",
       "passage_ids": [
         "RM-03-045-003a",
         "RM-03-045-004",
@@ -49,32 +48,30 @@
       ]
     },
     {
-      "text": "If Rama dies, I will not live, she says. She weeps, and will not speak to him.",
-      "passage_ids": [
-        "RM-03-045-006d",
-        "RM-03-045-009",
-        "RM-03-045-010b"
-      ]
-    },
-    {
-      "text": "Her words burn him like boiling water. He asks the gods of the forest to keep her safe. Then he bows, and goes.",
+      "text": "Her words burn him like boiling water. He begs the gods of the forest to keep her safe.",
       "passage_ids": [
         "RM-03-045-008b",
-        "RM-03-045-008c",
+        "RM-03-045-008c"
+      ]
+    },
+    {
+      "text": "Then he bows, and goes.",
+      "passage_ids": [
         "RM-03-045-010b"
       ]
     },
     {
-      "text": "He was right. It was a trick. Now Ravana, the king of the giants, comes to her, dressed as a holy man.",
+      "text": "But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.",
       "passage_ids": [
         "RM-03-044-001g",
         "RM-03-044-001h",
         "RM-03-046-002a",
-        "RM-03-046-002d"
+        "RM-03-046-002d",
+        "RM-03-051-001k"
       ]
     }
   ],
-  "closing_question": "Should he have stayed?",
+  "closing_question": "Would you have gone?",
   "teaser": {
     "text": "Next: a king wants to buy a boy. One son says, take me.",
     "passage_ids": [

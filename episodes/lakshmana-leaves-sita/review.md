@@ -1,12 +1,12 @@
 # Lakshmana leaves Sita alone
 
-Valmiki's Ramayana | 177 words, about 74 seconds | 33 claims checked | 2 flags to look at
+Valmiki's Ramayana | 143 words, about 60 seconds | 28 claims checked | 2 flags to look at
 
 To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.json.
 
 ## Hook
 
-**He was told not to leave her. Now she is ordering him to go.**
+**Save your brother, or obey him?**
 
 `RM-03-043-005k` (Aranya Kanda, section 43, line 32529 of pg24869.txt)
 
@@ -22,17 +22,6 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 > Keeping each word of my behest
 > I go, and hunting through the brake
 > This wondrous deer will bring or take.
-
-`RM-03-043-005l` (Aranya Kanda, section 43, line 32529 of pg24869.txt)
-
-> Yea surely I will bring the spoil
-> Returning from my hunter’s toil
-> See, Lakshmaṇ how my consort’s eyes
-> Are longing for the lovely prize.
-> This day it falls, that I may win
-> The treasure of so fair a skin.
-> Do thou and Sítá watch with care
-> Lest danger seize you unaware.
 
 `RM-03-045-001b` (Aranya Kanda, section 45, line 32756 of pg24869.txt)
 
@@ -43,20 +32,22 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 > He falls beneath some giant foe—
 > A bull whom lions overthrow.”
 
+`RM-03-045-005d` (Aranya Kanda, section 45, line 32798 of pg24869.txt)
+
+> A precious pledge art thou, consigned
+> To me by him of noblest mind,
+> Nor can I fairest dame, forsake
+> The pledge which Ráma bade me take.
+> Upon our heads, O Queen, we drew
+> The giants’ hate when Ráma slew
+> Their chieftain Khara, and the shade
+> Of Janasthán in ruin laid.
+
 ## Beat 1
 
-**He is Lakshmana. His brother Rama is hunting a golden deer, and asked him to guard his wife, Sita.**
+**Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.**
 
-`RM-03-043-003a` (Aranya Kanda, section 43, line 32465 of pg24869.txt)
-
-> But Sítá of the lovely smile,
-> A captive to the giant’s wile,
-> Turned Lakshmaṇ’s prudent speech aside
-> And thus with eager words replied:
-> “My honoured lord, this deer I see
-> With beauty rare enraptures me.
-> Go, chief of mighty arm, and bring
-> For my delight this precious thing.
+> FLAG: missing: The brother is named Lakshmana.. The name Lakshmana does not appear in any of the provided passages.
 
 `RM-03-043-005k` (Aranya Kanda, section 43, line 32529 of pg24869.txt)
 
@@ -84,11 +75,22 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 > Do thou and Sítá watch with care
 > Lest danger seize you unaware.
 
+`RM-03-044-001a` (Aranya Kanda, section 44, line 32650 of pg24869.txt)
+
+> Thus having warned his brother bold
+> He grasped his sword with haft of gold,
+> And bow with triple flexure bent,
+> His own delight and ornament;
+> Then bound two quivers to his side,
+> And hurried forth with eager stride.
+> Soon as the antlered monarch saw
+> The lord of monarchs near him draw,
+> A while with trembling heart he fled,
+> Then turned and showed his stately head.
+
 ## Beat 2
 
-**Then a cry comes from the forest, in Rama's voice. Run, says Sita. Save your brother.**
-
-> FLAG: changed: A cry comes from the forest. The passages mention a cry in the wood, not from the forest.
+**Then a cry comes, in Rama's voice. Run, says Sita. Save him.**
 
 `RM-03-044-001h` (Aranya Kanda, section 44, line 32650 of pg24869.txt)
 
@@ -158,18 +160,7 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 
 ## Beat 4
 
-**It is a giant's trick. Rama left you in my care. I cannot go.**
-
-`RM-03-045-005b` (Aranya Kanda, section 45, line 32798 of pg24869.txt)
-
-> Such idle words thou must not say
-> Thy Ráma lives whom none may slay.
-> I will not, cannot leave thee here
-> In the wild wood till he be near.
-> The mightiest strength can ne’er withstand
-> His eager force, his vigorous hand.
-> No, not the triple world allied
-> With all the immortal Gods beside.
+**It is a giant's trick. He left you in my care.**
 
 `RM-03-045-005c` (Aranya Kanda, section 45, line 32798 of pg24869.txt)
 
@@ -195,7 +186,7 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 
 ## Beat 5
 
-**Sita is shaking with fear. You want your brother dead, she says, so that you can have me.**
+**Sita is shaking with fear. You want him dead, she says, so that you can have me.**
 
 `RM-03-045-003a` (Aranya Kanda, section 45, line 32776 of pg24869.txt)
 
@@ -228,44 +219,7 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 
 ## Beat 6
 
-**If Rama dies, I will not live, she says. She weeps, and will not speak to him.**
-
-`RM-03-045-006d` (Aranya Kanda, section 45, line 32841 of pg24869.txt)
-
-> Believe me, Lakshmaṇ, Ráma’s wife
-> Before thine eyes will quit this life,
-> And not a moment will she stay
-> If her dear lord have passed away.”
-
-`RM-03-045-009` (Aranya Kanda, section 45, line 32904 of pg24869.txt)
-
-> The child of Janak heard him speak,
-> And the hot tear-drops down her cheek,
-> Increasing to a torrent, ran,
-> As thus once more the dame began:
-> “O Lakshmaṇ, if I widowed be
-> Godávarí’s flood shall cover me,
-> Or I will die by cord, or leap,
-> Life weary, from yon rocky steep;
-> Or deadly poison will I drink,
-> Or ’neath the kindled flames will sink,
-> But never, reft of Ráma, can
-> Consent to touch a meaner man.”
-
-`RM-03-045-010b` (Aranya Kanda, section 45, line 32917 of pg24869.txt)
-
-> He yearned sweet comfort to afford,
-> He strove to soothe her pain;
-> But to the brother of her lord
-> She spoke no word again.
-> His reverent hands once more he raised,
-> His head he slightly bent,
-> Upon her face he sadly gazed,
-> And then toward Ráma went.
-
-## Beat 7
-
-**Her words burn him like boiling water. He asks the gods of the forest to keep her safe. Then he bows, and goes.**
+**Her words burn him like boiling water. He begs the gods of the forest to keep her safe.**
 
 `RM-03-045-008b` (Aranya Kanda, section 45, line 32875 of pg24869.txt)
 
@@ -289,6 +243,10 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 > May all attendant wood-gods screen
 > Thy head from harm, O large-eyed Queen!
 
+## Beat 7
+
+**Then he bows, and goes.**
+
 `RM-03-045-010b` (Aranya Kanda, section 45, line 32917 of pg24869.txt)
 
 > He yearned sweet comfort to afford,
@@ -302,9 +260,9 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 
 ## Beat 8
 
-**He was right. It was a trick. Now Ravana, the king of the giants, comes to her, dressed as a holy man.**
+**But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.**
 
-> FLAG: missing: Ravana is the king of the giants. The passages refer to Rávaṇ as ten necked, the monster, and the fiend, but never as king of the giants.
+> FLAG: missing: He is king of the giants.. The passage identifies him as Rāvaṇ but does not call him king of the giants.
 
 `RM-03-044-001g` (Aranya Kanda, section 44, line 32650 of pg24869.txt)
 
@@ -350,9 +308,24 @@ To approve: set `status` to `approved` for `lakshmana-leaves-sita` in topics.jso
 > Thus the deep well by grass concealed
 > Yawns treacherous in the verdant field.
 
+`RM-03-051-001k` (Aranya Kanda, section 51, line 33725 of pg24869.txt)
+
+> But when the vulture saw him rise
+> Triumphant with his trembling prize,
+> Bearing the sword that still was left
+> When other arms were lost or cleft,
+> Once more, impatient of repose,
+> Swift from the earth her champion rose,
+> Hung in the way the fiend would take,
+> And thus addressing Rávaṇ spake:
+> “Thou, King of giants, rash and blind,
+> Wilt be the ruin of thy kind,
+> Stealing the wife of Ráma, him
+> With lightning scars on chest and limb.
+
 ## Closing question
 
-**Should he have stayed?**
+**Would you have gone?**
 
 ## Teaser
 

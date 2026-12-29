@@ -1,4 +1,4 @@
-"""Hindi, Telugu and Tamil versions. Each line translates one approved English line, so it carries that line's passages.
+"""Hindi, Telugu, Tamil and Kannada versions. Each line translates one approved English line, so it carries that line's passages.
 
     python3 -m engine.translate ekalavya-thumb --lang te --rules      free: rules only
     python3 -m engine.translate ekalavya-thumb --lang te --cap 1      paid: one Sarvam call, the translation against the English
@@ -23,6 +23,7 @@ LANGUAGES = {
     "hi": {"name": "Hindi", "code": "hi-IN", "letters": "\u0900-\u0963", "pace": 1.1, "chars": 1000},
     "te": {"name": "Telugu", "code": "te-IN", "letters": "\u0c00-\u0c63", "pace": 1.1, "chars": 1015},
     "ta": {"name": "Tamil", "code": "ta-IN", "letters": "\u0b80-\u0be5", "pace": 1.1, "chars": 1150},
+    "kn": {"name": "Kannada", "code": "kn-IN", "letters": "\u0c80-\u0ce3", "pace": 1.1, "chars": 975},
 }
 COMPARE = """You compare LANGUAGE narration lines with the approved English lines they translate. The story is from an Indian epic.
 For every line, first translate the LANGUAGE back into plain English. Then list real problems only:
