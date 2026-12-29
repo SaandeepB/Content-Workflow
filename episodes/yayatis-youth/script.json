@@ -1,0 +1,95 @@
+{
+  "hook": {
+    "text": "Son, give me your youth.",
+    "passage_ids": [
+      "MB-01-084-003",
+      "MB-01-084-006",
+      "MB-01-084-001"
+    ]
+  },
+  "beats": [
+    {
+      "text": "King Yayati has secret children with another woman. His wife's father curses him with old age.",
+      "passage_ids": [
+        "MB-01-083-002",
+        "MB-01-083-004",
+        "MB-01-083-008",
+        "MB-01-083-009",
+        "MB-01-083-010"
+      ]
+    },
+    {
+      "text": "At once, his hair turns white and his skin wrinkles.",
+      "passage_ids": [
+        "MB-01-083-010",
+        "MB-01-084-001",
+        "MB-01-084-006"
+      ]
+    },
+    {
+      "text": "But he can swap. His old age, for someone else's youth.",
+      "passage_ids": [
+        "MB-01-083-010",
+        "MB-01-084-001"
+      ]
+    },
+    {
+      "text": "He asks his sons. Just for a thousand years, he says.",
+      "passage_ids": [
+        "MB-01-084-001",
+        "MB-01-084-003",
+        "MB-01-084-005a",
+        "MB-01-084-006"
+      ]
+    },
+    {
+      "text": "Four sons refuse. He curses them all.",
+      "passage_ids": [
+        "MB-01-084-002",
+        "MB-01-084-003",
+        "MB-01-084-004",
+        "MB-01-084-005a",
+        "MB-01-084-005b"
+      ]
+    },
+    {
+      "text": "The youngest, Puru, says yes. He turns old, so that his father can be young.",
+      "passage_ids": [
+        "MB-01-084-006",
+        "MB-01-084-007",
+        "MB-01-084-008",
+        "MB-01-085-001a"
+      ]
+    },
+    {
+      "text": "A thousand years of pleasure go by. Then the king calls his son back.",
+      "passage_ids": [
+        "MB-01-085-001a",
+        "MB-01-085-001b"
+      ]
+    },
+    {
+      "text": "I enjoyed everything, and I still want more, he says. Desire grows like a fed fire.",
+      "passage_ids": [
+        "MB-01-085-001b",
+        "MB-01-085-001c"
+      ]
+    },
+    {
+      "text": "He gives the youth back, takes his old age, and leaves for the forest.",
+      "passage_ids": [
+        "MB-01-085-001c",
+        "MB-01-085-002",
+        "MB-01-085-005"
+      ]
+    }
+  ],
+  "closing_question": "The year is almost over. Would more time be enough?",
+  "teaser": {
+    "text": "Next: an elephant with six faces and twelve feet.",
+    "passage_ids": [
+      "MB-11-005-002b"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

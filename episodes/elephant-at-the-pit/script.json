@@ -1,0 +1,87 @@
+{
+  "hook": {
+    "text": "Twelve feet. Six faces. It's coming for you.",
+    "passage_ids": [
+      "MB-11-005-002b",
+      "MB-11-006-002b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "A man runs through a forest full of beasts. He falls into a hidden pit.",
+      "passage_ids": [
+        "MB-11-005-002a",
+        "MB-11-005-002b"
+      ]
+    },
+    {
+      "text": "Creepers catch him. He hangs there, head down.",
+      "passage_ids": [
+        "MB-11-005-002b"
+      ]
+    },
+    {
+      "text": "Below, a huge snake. Above, an elephant comes closer, with six faces and twelve feet.",
+      "passage_ids": [
+        "MB-11-005-002b"
+      ]
+    },
+    {
+      "text": "Rats, black and white, gnaw the roots of the tree above him.",
+      "passage_ids": [
+        "MB-11-005-002c",
+        "MB-11-005-002d",
+        "MB-11-006-002b"
+      ]
+    },
+    {
+      "text": "Honey falls from a comb. He drinks, and always wants more.",
+      "passage_ids": [
+        "MB-11-005-002c"
+      ]
+    },
+    {
+      "text": "That is what life is like, Vidura tells his king.",
+      "passage_ids": [
+        "MB-11-005-001",
+        "MB-11-005-002a",
+        "MB-11-006-001",
+        "MB-11-006-002a",
+        "MB-11-006-002b"
+      ]
+    },
+    {
+      "text": "The pit is your body. The snake is time.",
+      "passage_ids": [
+        "MB-11-006-002a"
+      ]
+    },
+    {
+      "text": "The rats are days and nights, eating your life away. The honey is pleasure.",
+      "passage_ids": [
+        "MB-11-006-002b"
+      ]
+    },
+    {
+      "text": "And the elephant is the year. Six faces for the seasons. Twelve feet for the months.",
+      "passage_ids": [
+        "MB-11-006-002b"
+      ]
+    }
+  ],
+  "closing_question": "Tonight, a new one sets out. What was your honey this year?",
+  "teaser": {
+    "text": "Next: a king vows to become a saint, fails, and starts again.",
+    "passage_ids": [
+      "RM-01-056-006a",
+      "RM-01-056-006b",
+      "RM-01-063-003a",
+      "RM-01-063-003b",
+      "RM-01-063-003d",
+      "RM-01-064-002c",
+      "RM-01-064-002d",
+      "RM-01-064-002e"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

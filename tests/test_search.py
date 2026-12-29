@@ -21,6 +21,8 @@ KEY = {
     "karnas-armour": ["MB-03-298-002c", "MB-03-308-005a"], "kunti-and-karna": ["MB-05-145-002a", "MB-05-146-002a"],
     "krishna-dances": ["MB-07-179-004h", "MB-07-180-001a"], "draupadis-justice": ["MB-10-011-003b", "MB-10-016-010"],
     "gandharis-curse": ["MB-11-025-003a", "MB-11-025-004"], "heaven-without-them": ["MB-18-002-010", "MB-18-003-002a"],
+    "yayatis-youth": ["MB-01-084-007", "MB-01-085-001b"],
+    "elephant-at-the-pit": ["MB-11-005-002b", "MB-11-006-002b"], "vishvamitra-starts-again": ["RM-01-063-003b", "RM-01-064-002d", "RM-01-065-001c"],
 }
 # Plain questions, worded the way a person would, and a section that must be in the top five.
 ASK = [

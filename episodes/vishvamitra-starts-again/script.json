@@ -1,0 +1,104 @@
+{
+  "hook": {
+    "text": "You will break your resolution. So did he.",
+    "passage_ids": [
+      "RM-01-063-003a",
+      "RM-01-063-003b",
+      "RM-01-063-003c",
+      "RM-01-064-002c",
+      "RM-01-064-002d"
+    ]
+  },
+  "beats": [
+    {
+      "text": "King Vishvamitra attacks a holy man, and loses. He vows to become a great saint too.",
+      "passage_ids": [
+        "RM-01-055-004b",
+        "RM-01-056-001a",
+        "RM-01-056-004a",
+        "RM-01-056-005",
+        "RM-01-056-006a",
+        "RM-01-056-006b"
+      ]
+    },
+    {
+      "text": "He fasts for a thousand years. Then he falls in love, and forgets his vow for ten.",
+      "passage_ids": [
+        "RM-01-062-009",
+        "RM-01-063-002b",
+        "RM-01-063-003a",
+        "RM-01-063-003b",
+        "RM-01-063-003c"
+      ]
+    },
+    {
+      "text": "Ashamed, he starts again.",
+      "passage_ids": [
+        "RM-01-063-003b",
+        "RM-01-063-003c",
+        "RM-01-063-003d"
+      ]
+    },
+    {
+      "text": "Another thousand years. Enough? Not yet, says the god Brahma.",
+      "passage_ids": [
+        "RM-01-062-009",
+        "RM-01-063-001",
+        "RM-01-063-003d",
+        "RM-01-063-003f"
+      ]
+    },
+    {
+      "text": "The gods fear him, and send a nymph to tempt him. In a rage, he turns her to stone.",
+      "passage_ids": [
+        "RM-01-063-004c",
+        "RM-01-064-001a",
+        "RM-01-064-002a",
+        "RM-01-064-002b",
+        "RM-01-064-002d"
+      ]
+    },
+    {
+      "text": "That rage ruins all his work.",
+      "passage_ids": [
+        "RM-01-064-002c",
+        "RM-01-064-002d"
+      ]
+    },
+    {
+      "text": "He starts again. A thousand years without food, without a word.",
+      "passage_ids": [
+        "RM-01-064-002d",
+        "RM-01-064-002e",
+        "RM-01-065-001a",
+        "RM-01-065-001b"
+      ]
+    },
+    {
+      "text": "At last he sits down to eat. A god in disguise asks for his food. He gives it all, in silence.",
+      "passage_ids": [
+        "RM-01-065-001b",
+        "RM-01-065-001c"
+      ]
+    },
+    {
+      "text": "The gods give him the title. The holy man he attacked now calls him friend.",
+      "passage_ids": [
+        "RM-01-056-001a",
+        "RM-01-065-002",
+        "RM-01-065-003b",
+        "RM-01-065-004a"
+      ]
+    }
+  ],
+  "closing_question": "What are you starting again this year?",
+  "teaser": {
+    "text": "Next: Rama shoots Vali from hiding.",
+    "passage_ids": [
+      "RM-04-016-004e",
+      "RM-04-016-004f",
+      "RM-04-017-004p"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

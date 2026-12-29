@@ -546,9 +546,9 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "approved",
-    "status_te": "approved",
-    "status_ta": "approved",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "cold-dialogue",
     "hook_text": "Bhishma, how do we kill you?",
     "first_sound": "silence",
@@ -581,9 +581,9 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "approved",
-    "status_te": "approved",
-    "status_ta": "approved",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "you-dilemma",
     "hook_text": "Killers ask where they're hiding. Do you lie?",
     "first_sound": "bell",
@@ -646,9 +646,9 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "approved",
-    "status_te": "approved",
-    "status_ta": "approved",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "high-stakes",
     "hook_text": "Win this duel, and you are king.",
     "first_sound": "drum",
@@ -699,9 +699,9 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "approved",
-    "status_te": "approved",
-    "status_ta": "approved",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "shock",
     "hook_text": "The winners are asleep. One man creeps in.",
     "first_sound": "silence",
@@ -734,9 +734,9 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "approved",
-    "status_te": "approved",
-    "status_ta": "approved",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "object-first",
     "hook_text": "An arrow in the dark. A boy falls.",
     "first_sound": "drum",
@@ -811,9 +811,9 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "approved",
-    "status_te": "approved",
-    "status_ta": "approved",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "high-stakes",
     "hook_text": "Help the king steal Sita, or die today.",
     "first_sound": "bell",
@@ -1496,5 +1496,140 @@
     "status_hi": "backlog",
     "status_te": "backlog",
     "status_ta": "backlog"
+  },
+  {
+    "id": "yayatis-youth",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 100,
+      "label": "New Year"
+    },
+    "title": "The king who borrowed his son's youth",
+    "question": "The year is almost over. Would more time be enough?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 83,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 84,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 85,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "Special for 30 December. Say only that he had children in secret; leave out Yayati's defence in 083-009. Each son who refuses is cursed. He enjoys the thousand years without breaking his duties (085-001a), so do not make him a villain. The lesson about desire is his own (085-001b and 001c). Puru gets his youth back, and the throne.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "approved",
+    "hook_type": "cold-dialogue",
+    "hook_text": "Son, give me your youth.",
+    "first_sound": "silence",
+    "look": "block"
+  },
+  {
+    "id": "elephant-at-the-pit",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 101,
+      "label": "New Year"
+    },
+    "title": "The elephant with twelve feet",
+    "question": "Tonight, a new one sets out. What was your honey this year?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 11,
+        "section": 5,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 11,
+        "section": 6,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "New Year's Eve special, to post on 31 December. A parable that Vidura tells the blind king after the war, not an event. Section 6 says what each thing stands for: the elephant is the year. The pit, the snake, the rats and the honey are all from the passage. Leave out the frightful woman (old age) and the net, which the script does not use.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "rendered",
+    "hook_type": "shock",
+    "hook_text": "Twelve feet. Six faces. It's coming for you.",
+    "first_sound": "drum",
+    "look": "block"
+  },
+  {
+    "id": "vishvamitra-starts-again",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 102,
+      "label": "New Year"
+    },
+    "title": "Vishvamitra starts again",
+    "question": "What are you starting again this year?",
+    "source_refs": [
+      {
+        "work": "Ramayana",
+        "book": 1,
+        "section": 55,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 1,
+        "section": 56,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 1,
+        "section": 57,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 1,
+        "section": 62,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 1,
+        "section": 63,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 1,
+        "section": 64,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 1,
+        "section": 65,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      }
+    ],
+    "canon_notes": "New Year's Day special, to post on 1 January. The title he wants is Brahman saint. Each round is said to last a thousand years. Love breaks his vow once (canto 63) and anger once (canto 64). The nymph Rambha is afraid and only obeys Indra, so do not blame her. Vasishtha, who beat him in canto 56, confirms the title in canto 65.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "rendered",
+    "hook_type": "broken-expectation",
+    "hook_text": "You will break your resolution. So did he.",
+    "first_sound": "bell",
+    "look": "block"
   }
 ]

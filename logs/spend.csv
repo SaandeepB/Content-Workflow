@@ -476,3 +476,30 @@ date,step,what,inr_before_gst,basis
 2026-12-29,voice,shalyas-promise Hindi (1 calls),0.09,computed from API usage
 2026-12-29,voice,shalyas-promise Telugu (1 calls),0.10,computed from API usage
 2026-12-29,voice,shalyas-promise Tamil (1 calls),0.14,computed from API usage
+2026-12-30,voice,bhishmas-secret Hindi (11 calls),1.79,computed from API usage
+2026-12-30,voice,bhishmas-secret Telugu (11 calls),1.87,computed from API usage
+2026-12-30,voice,bhishmas-secret Tamil (11 calls),2.11,computed from API usage
+2026-12-30,check,elephant-at-the-pit (11 calls),1.86,computed from API usage
+2026-12-30,voice,truth-that-killed Hindi (11 calls),1.78,computed from API usage
+2026-12-30,check,vishvamitra-starts-again (11 calls),2.30,computed from API usage
+2026-12-30,check,elephant-at-the-pit (3 calls),0.52,computed from API usage
+2026-12-30,voice,truth-that-killed Telugu (11 calls),1.84,computed from API usage
+2026-12-30,check,vishvamitra-starts-again (6 calls),0.92,computed from API usage
+2026-12-30,voice,truth-that-killed Tamil (11 calls),2.22,computed from API usage
+2026-12-30,voice,bhimas-foul-blow Hindi (11 calls),1.87,computed from API usage
+2026-12-30,voice,bhimas-foul-blow Telugu (11 calls),1.98,computed from API usage
+2026-12-30,voice,bhimas-foul-blow Tamil (11 calls),2.23,computed from API usage
+2026-12-30,voice,night-attack Hindi (11 calls),1.79,computed from API usage
+2026-12-30,check,vishvamitra-starts-again (2 calls),0.45,computed from API usage
+2026-12-30,check,yayatis-youth (11 calls),2.11,computed from API usage
+2026-12-30,voice,night-attack Telugu (11 calls),1.91,computed from API usage
+2026-12-30,check,yayatis-youth (3 calls),0.52,computed from API usage
+2026-12-30,voice,night-attack Tamil (11 calls),2.17,computed from API usage
+2026-12-30,voice,elephant-at-the-pit (12 calls),1.46,computed from API usage
+2026-12-30,voice,arrow-in-the-dark Hindi (11 calls),1.82,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again (12 calls),1.42,computed from API usage
+2026-12-30,voice,arrow-in-the-dark Telugu (11 calls),1.82,computed from API usage
+2026-12-30,voice,arrow-in-the-dark Tamil (11 calls),2.11,computed from API usage
+2026-12-30,voice,marichas-choice Hindi (11 calls),1.84,computed from API usage
+2026-12-30,voice,marichas-choice Telugu (11 calls),1.85,computed from API usage
+2026-12-30,voice,marichas-choice Tamil (11 calls),2.13,computed from API usage

@@ -19,7 +19,7 @@ GAP = 0.35  # seconds of silence between lines
 BEFORE_TEASER = 1.0  # the closing question gets a moment to land
 TIGHT_GAP, TIGHT_BEFORE_TEASER = 0.2, 0.6  # the same from episode HOOKS_FROM on, which must stay under 60 seconds
 # How to spell a name for the voice only; captions keep the script's spelling. Chosen by ear by SB.
-SAY = {"Yudhishthira": "Yudhishtira"}
+SAY = {"Yudhishthira": "Yudhishtira", "Vishvamitra": "Vishwamitra"}
 SAMPLE_LINES = ("hook", "beat 2", "closing question")
 
 

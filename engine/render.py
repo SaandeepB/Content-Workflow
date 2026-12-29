@@ -193,7 +193,7 @@ def prepare(topic, script, voice, folder):
     if sound in SOUNDS:  # "silence" is the third choice: only the voice
         SOUNDS[sound](folder / (sound + ".wav"))
     series = topic.get("series")
-    props = {"id": topic["id"], "telling": script["telling"], "series": "%s \u00b7 %d" % (series["name"], series["number"]) if series else None,
+    props = {"id": topic["id"], "telling": script["telling"], "series": "%s \u00b7 %s" % (series["name"], series.get("label") or series["number"]) if series else None,
              "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "look": topic.get("look"), "sounds": [sound + ".wav"] if sound in SOUNDS else [], "scenes": scenes}
     (folder / "props.json").write_text(json.dumps(props, indent=2))
     return props
@@ -230,7 +230,7 @@ def main():
     script = json.loads((ROOT / "episodes" / topic["id"] / ("script.%s.json" % a.lang if a.lang else "script.json")).read_text(encoding="utf-8"))
     folder, out = ROOT / "data" / "render" / name, ROOT / "out" / topic["id"]
     if a.lang and topic.get("series"):
-        topic["series"]["name"] = script["series"]
+        topic["series"].update({k: script[s] for k, s in (("name", "series"), ("label", "label")) if s in script})
     props = prepare(topic, script, audio / (a.voice or a.speaker), folder)
     if a.lang:
         retime(props, audio / a.voice, audio / a.speaker)

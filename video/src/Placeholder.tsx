@@ -10,6 +10,7 @@ import { bhimasFoulBlow } from "./scenes/bhimas-foul-blow";
 import { bhishmasSecret } from "./scenes/bhishmas-secret";
 import { bhishmasVow } from "./scenes/bhishmas-vow";
 import { draupadisQuestion } from "./scenes/draupadis-question";
+import { elephantAtThePit } from "./scenes/elephant-at-the-pit";
 import { ekalavyaThumb } from "./scenes/ekalavya-thumb";
 import { karnaRefusesKrishna } from "./scenes/karna-refuses-krishna";
 import { karnasWheel } from "./scenes/karnas-wheel";
@@ -21,7 +22,9 @@ import { ramaShootsVali } from "./scenes/rama-shoots-vali";
 import { shalyasPromise } from "./scenes/shalyas-promise";
 import { truthThatKilled } from "./scenes/truth-that-killed";
 import { vibhishanaLeaves } from "./scenes/vibhishana-leaves";
+import { vishvamitraStartsAgain } from "./scenes/vishvamitra-starts-again";
 import { yakshaAtTheLake } from "./scenes/yaksha-at-the-lake";
+import { yayatisYouth } from "./scenes/yayatis-youth";
 import { yudhishthiraDog } from "./scenes/yudhishthira-dog";
 import { GOLD, LIGHT, type P, Puppets } from "./scenes/parts";
 
@@ -47,6 +50,9 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "night-attack": nightAttack,
   "arrow-in-the-dark": arrowInTheDark,
   "marichas-choice": marichasChoice,
+  "yayatis-youth": yayatisYouth,
+  "elephant-at-the-pit": elephantAtThePit,
+  "vishvamitra-starts-again": vishvamitraStartsAgain,
 };
 
 // Shadow puppets on a lit cloth. The cloth, curtain and stage are in Puppet.tsx and stand still while the scenes slide.

@@ -1,0 +1,337 @@
+{
+  "flags": [
+    {
+      "line": "hook",
+      "problem": "missing: You will break your resolution.. The passages do not mention a viewer or predict that the viewer will break a resolution."
+    },
+    {
+      "line": "teaser",
+      "problem": "missing: The event is the next one in the story order.. The passages describe the current event but do not indicate that it is the next event."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "You will break your resolution. So did he.",
+      "passage_ids": [
+        "RM-01-063-003a",
+        "RM-01-063-003b",
+        "RM-01-063-003c",
+        "RM-01-064-002c",
+        "RM-01-064-002d"
+      ],
+      "claims": [
+        {
+          "claim": "You will break your resolution.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not mention a viewer or predict that the viewer will break a resolution."
+        },
+        {
+          "claim": "He broke his resolution.",
+          "evidence": "Ten years have past, each day and night Unheeded in delusive flight.",
+          "verdict": "supported",
+          "reason": "The passage states that ten years passed unheeded in delusive flight, showing he abandoned his vow and broke his resolution."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "King Vishvamitra attacks a holy man, and loses. He vows to become a great saint too.",
+      "passage_ids": [
+        "RM-01-055-004b",
+        "RM-01-056-001a",
+        "RM-01-056-004a",
+        "RM-01-056-005",
+        "RM-01-056-006a",
+        "RM-01-056-006b"
+      ],
+      "claims": [
+        {
+          "claim": "King Vishvamitra attacks a holy man.",
+          "evidence": "He sought that hermit’s grove, and there Launched his dire weapons through the air",
+          "verdict": "supported",
+          "reason": "The passage describes Viśvámitra launching weapons at the hermit's grove."
+        },
+        {
+          "claim": "King Vishvamitra loses the attack.",
+          "evidence": "By thee has been discomfited.",
+          "verdict": "supported",
+          "reason": "The hermits state that Viśvámitra has been discomfited by the sage."
+        },
+        {
+          "claim": "He vows to become a great saint too.",
+          "evidence": "My task austere will I begin, And Bráhmanhood will strive to win.",
+          "verdict": "supported",
+          "reason": "The king declares he will begin his austere task and strive to win Bráhmanhood."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "He fasts for a thousand years. Then he falls in love, and forgets his vow for ten.",
+      "passage_ids": [
+        "RM-01-062-009",
+        "RM-01-063-002b",
+        "RM-01-063-003a",
+        "RM-01-063-003b",
+        "RM-01-063-003c"
+      ],
+      "claims": [
+        {
+          "claim": "He fasts for a thousand years.",
+          "evidence": "Until a thousand years had past In fierce austerity and fast.",
+          "verdict": "supported",
+          "reason": "The passage states that Viśvámitra pursued his task in fierce austerity and fast until a thousand years had past."
+        },
+        {
+          "claim": "He falls in love.",
+          "evidence": "For love has set my breast aglow.",
+          "verdict": "supported",
+          "reason": "The passage records Viśvámitra saying that love has set his breast aglow after being subdued by Kandarpa."
+        },
+        {
+          "claim": "He forgets his vow for ten years.",
+          "evidence": "Ten years have past, each day and night Unheeded in delusive flight.",
+          "verdict": "supported",
+          "reason": "The passage states that ten years passed unheeded in delusive flight, indicating he forgot his vow for that duration."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Ashamed, he starts again.",
+      "passage_ids": [
+        "RM-01-063-003b",
+        "RM-01-063-003c",
+        "RM-01-063-003d"
+      ],
+      "claims": [
+        {
+          "claim": "He is ashamed.",
+          "evidence": "Then Viśvámitra woke to shame,",
+          "verdict": "supported",
+          "reason": "The passage states he woke to shame."
+        },
+        {
+          "claim": "He starts again.",
+          "evidence": "And gave his life to penance there",
+          "verdict": "supported",
+          "reason": "The passage states he gave his life to penance there after the period of love."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Another thousand years. Enough? Not yet, says the god Brahma.",
+      "passage_ids": [
+        "RM-01-062-009",
+        "RM-01-063-001",
+        "RM-01-063-003d",
+        "RM-01-063-003f"
+      ],
+      "claims": [
+        {
+          "claim": "Another thousand years pass",
+          "evidence": "A thousand years went by, and still He laboured on the northern hill",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "The god Brahma says 'Not yet'",
+          "evidence": "Then Brahmá cried, “Not yet, not yet: Toil on awhile O Anchoret!”",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "The gods fear him, and send a nymph to tempt him. In a rage, he turns her to stone.",
+      "passage_ids": [
+        "RM-01-063-004c",
+        "RM-01-064-001a",
+        "RM-01-064-002a",
+        "RM-01-064-002b",
+        "RM-01-064-002d"
+      ],
+      "claims": [
+        {
+          "claim": "The gods fear him.",
+          "evidence": "And Śakra, in his troubled breast, / Lord of the skies, his fear confessed.",
+          "verdict": "supported",
+          "reason": "The passage states that Śakra confessed his fear."
+        },
+        {
+          "claim": "The gods send a nymph to tempt him.",
+          "evidence": "He summoned Rambhá, fair of form, / And spoke a speech for woe and weal, / The saint to mar, the God to heal.",
+          "verdict": "supported",
+          "reason": "The passage describes the summoning of Rambha to mar the saint."
+        },
+        {
+          "claim": "He is in a rage.",
+          "evidence": "Then Kuśik’s son indignant laid",
+          "verdict": "supported",
+          "reason": "The passage describes the son of Kuśik as indignant."
+        },
+        {
+          "claim": "He turns the heavenly maid to stone.",
+          "evidence": "Cursed by the angry sage’s power, / She stood in stone that selfsame hour.",
+          "verdict": "supported",
+          "reason": "The passage states the angry sage cursed the maid and she stood in stone."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "That rage ruins all his work.",
+      "passage_ids": [
+        "RM-01-064-002c",
+        "RM-01-064-002d"
+      ],
+      "claims": [
+        {
+          "claim": "The saint is in a state of rage.",
+          "evidence": "His mighty wrath was all in vain",
+          "verdict": "supported",
+          "reason": "The passage refers to his mighty wrath."
+        },
+        {
+          "claim": "The rage causes his work to be in vain.",
+          "evidence": "long effort to restrain His mighty wrath was all in vain",
+          "verdict": "supported",
+          "reason": "The passage states his long effort to restrain his wrath was all in vain."
+        },
+        {
+          "claim": "His meed is reft away.",
+          "evidence": "Had reft the hermit's meed away",
+          "verdict": "supported",
+          "reason": "The passage says his meed was reft away because of his fall beneath passion's sway."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "He starts again. A thousand years without food, without a word.",
+      "passage_ids": [
+        "RM-01-064-002d",
+        "RM-01-064-002e",
+        "RM-01-065-001a",
+        "RM-01-065-001b"
+      ],
+      "claims": [
+        {
+          "claim": "The saint starts again after his previous failure",
+          "evidence": "The humbled saint refused repose",
+          "verdict": "supported",
+          "reason": "The passage states the saint refused repose, indicating he resumed his penance."
+        },
+        {
+          "claim": "The duration of the penance is a thousand years",
+          "evidence": "Until a thousand years are told",
+          "verdict": "supported",
+          "reason": "The passage explicitly states a thousand years."
+        },
+        {
+          "claim": "He is without food during this time",
+          "evidence": "I taste no food",
+          "verdict": "supported",
+          "reason": "The passage states he tastes no food."
+        },
+        {
+          "claim": "He is without a word (silent) during this time",
+          "evidence": "Sealed be my lips, my tongue be still",
+          "verdict": "supported",
+          "reason": "The passage states his lips are sealed and tongue still, indicating silence."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "At last he sits down to eat. A god in disguise asks for his food. He gives it all, in silence.",
+      "passage_ids": [
+        "RM-01-065-001b",
+        "RM-01-065-001c"
+      ],
+      "claims": [
+        {
+          "claim": "He sits down to eat.",
+          "evidence": "Sate down to eat his meal of bread.",
+          "verdict": "supported",
+          "reason": "The passage states the hermit sate down to eat his meal of bread after his penance."
+        },
+        {
+          "claim": "Indra in disguise asks for his food.",
+          "evidence": "Then Indra, clad in Bráhman guise, Asked him for food with hungry eyes.",
+          "verdict": "supported",
+          "reason": "The passage describes Indra clad in Bráhman guise asking for food."
+        },
+        {
+          "claim": "He gives it all.",
+          "evidence": "To the false Bráhman gave the whole,",
+          "verdict": "supported",
+          "reason": "The saint gave the whole to the false Bráhman."
+        },
+        {
+          "claim": "He does so in silence.",
+          "evidence": "from speech refrained. His silent vow he would not break:",
+          "verdict": "supported",
+          "reason": "The passage notes he refrained from speech and kept his silent vow."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "The gods give him the title. The holy man he attacked now calls him friend.",
+      "passage_ids": [
+        "RM-01-056-001a",
+        "RM-01-065-002",
+        "RM-01-065-003b",
+        "RM-01-065-004a"
+      ],
+      "claims": [
+        {
+          "claim": "The gods give him the title.",
+          "evidence": "Hail, Bráhman Saint! for such thy place:",
+          "verdict": "supported",
+          "reason": "The passage records the gods addressing the saint with the title 'Bráhman Saint'."
+        },
+        {
+          "claim": "The holy man he attacked now calls him friend.",
+          "evidence": "And thus his new-made friend he hailed:",
+          "verdict": "supported",
+          "reason": "The passage states the sage (the holy man) hailed him as a new-made friend."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Rama shoots Vali from hiding.",
+      "passage_ids": [
+        "RM-04-016-004e",
+        "RM-04-016-004f",
+        "RM-04-017-004p"
+      ],
+      "claims": [
+        {
+          "claim": "The event is the next one in the story order.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages describe the current event but do not indicate that it is the next event."
+        },
+        {
+          "claim": "Rama shoots Vali.",
+          "evidence": "Pierced Báli’s breast, and quivered there.",
+          "verdict": "supported",
+          "reason": "The passage states the arrow pierced Bali (Vali), and the preceding passage identifies Rama as the one who laid his arrow on the bow to slay the foe."
+        },
+        {
+          "claim": "Rama shoots Vali from hiding.",
+          "evidence": "In vain I strove, and struck by thee Fell by a hand I could not see.",
+          "verdict": "supported",
+          "reason": "The passage states Bali fell by a hand he could not see, indicating the shooter was hidden."
+        }
+      ]
+    }
+  ]
+}

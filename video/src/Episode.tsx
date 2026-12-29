@@ -104,7 +104,7 @@ const LookWords: React.FC<{ caption: Caption; big: boolean; length: number; lang
   const frame = useCurrentFrame(), l = LOOKS[look], c = l.sizes[lang ?? "en"], opacity = interpolate(frame, [0, 4], [0, 1], clamp) * (big ? 1 : interpolate(frame, [length - 3, length], [1, 0], clamp));
   return (
     <AbsoluteFill style={{ top: l.top, height: 256, left: 70, width: 940, display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <div style={{ fontFamily: lang === "te" || lang === "ta" ? SCRIPT[lang].load().fontFamily : l.font(), fontWeight: (look === "scroll" || look === "block") && lang !== "te" && lang !== "ta" ? 400 : 600, fontSize: !big ? c.size : caption.text.length > c.long[0] ? c.long[1] : c.big, lineHeight: c.height, textAlign: "center", color: big ? l.big : l.color, opacity, transform: `scale(${interpolate(frame, [0, 5], [0.95, 1], clamp)})`, textWrap: "balance", textShadow: l.shadow }}>
+      <div style={{ fontFamily: lang === "te" || lang === "ta" ? SCRIPT[lang].load().fontFamily : l.font(), fontWeight: (look === "scroll" || look === "block") && lang !== "te" && lang !== "ta" ? 400 : 600, fontSize: !big ? c.size : caption.text.length > c.long[0] ? c.long[1] * (look === "block" && caption.text.length > 100 ? 0.86 : 1) : c.big, lineHeight: c.height, textAlign: "center", color: big ? l.big : l.color, opacity, transform: `scale(${interpolate(frame, [0, 5], [0.95, 1], clamp)})`, textWrap: "balance", textShadow: l.shadow }}>
         {caption.text.split(" ").map((w, i) => <span key={i}>{i ? " " : ""}<span style={{ whiteSpace: "nowrap" }}>{w}</span></span>)}
       </div>
     </AbsoluteFill>
