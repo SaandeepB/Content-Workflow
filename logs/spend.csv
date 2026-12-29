@@ -334,3 +334,6 @@ date,step,what,inr_before_gst,basis
 2026-12-29,check,kumbhakarna-fights Telugu (1 calls),0.25,computed from API usage
 2026-12-29,check,kumbhakarna-fights Tamil (1 calls),0.30,computed from API usage
 2026-12-29,check,kumbhakarna-fights Tamil (1 calls),0.12,computed from API usage
+2026-12-29,check,bharatas-refusal (10 calls),2.49,computed from API usage
+2026-12-29,check,bharatas-refusal (8 calls),1.82,computed from API usage
+2026-12-29,voice,bharatas-refusal (12 calls),1.55,computed from API usage

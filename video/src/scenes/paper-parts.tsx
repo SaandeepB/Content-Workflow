@@ -47,28 +47,29 @@ const Arm: React.FC<{ from: XY; hand: XY; len: XY; w: number; skin: string; side
 
 // ---- A head, about 110 high, centred on (0, 0) ----
 export type Mood = { brow?: number; mouth?: "calm" | "smile" | "sad" | "open"; talk?: number; eyes?: number; look?: number; down?: number };
-export type HeadProps = Mood & { skin: string; top?: "crown" | "band" | "bun" | "veil"; cloth?: string; tache?: boolean; lashes?: boolean };
-export const Head: React.FC<HeadProps> = ({ skin, top = "crown", cloth = coral, tache, lashes, brow = 0, mouth = "calm", talk = 0.5, eyes = 1, look = 0.4, down = 0 }) => {
+export type HeadProps = Mood & { skin: string; top?: "crown" | "band" | "bun" | "veil"; cloth?: string; tache?: boolean; lashes?: boolean; hair?: string; beard?: boolean };
+export const Head: React.FC<HeadProps> = ({ skin, top = "crown", cloth = coral, tache, lashes, hair = plum, beard, brow = 0, mouth = "calm", talk = 0.5, eyes = 1, look = 0.4, down = 0 }) => {
   const dx = 4 * look, m = tache ? 39 : 34;
   return (
     <>
       {top === "veil" ? <path d="M-58 74 C-74 0 -60 -78 0 -80 C60 -78 74 0 58 74 Z" fill={cloth} /> : null}
-      {top === "bun" ? <><circle cy={-66} r={24} fill={plum} /><path d="M-46 10 C-56 40 -58 60 -50 74 L-30 40 Z M46 10 C56 40 58 60 50 74 L30 40 Z" fill={plum} /><path d="M-22 -54 C-10 -48 10 -48 22 -54" stroke={gold} strokeWidth={8} fill="none" /></> : null}
-      {top === "crown" || top === "band" ? <path d="M-46 -20 C-62 20 -58 44 -46 60 L-20 40 Z M46 -20 C62 20 58 44 46 60 L20 40 Z" fill={plum} /> : null}
+      {top === "bun" ? <><circle cy={-66} r={24} fill={hair} /><path d="M-46 10 C-56 40 -58 60 -50 74 L-30 40 Z M46 10 C56 40 58 60 50 74 L30 40 Z" fill={hair} /><path d="M-22 -54 C-10 -48 10 -48 22 -54" stroke={gold} strokeWidth={8} fill="none" /></> : null}
+      {top === "crown" || top === "band" ? <path d="M-46 -20 C-62 20 -58 44 -46 60 L-20 40 Z M46 -20 C62 20 58 44 46 60 L20 40 Z" fill={hair} /> : null}
       {[-1, 1].map((k) => <g key={k}><ellipse cx={43 * k} cy={2} rx={9} ry={14} fill={skin} /><circle cx={46 * k} cy={24} r={8} fill="none" stroke={gold} strokeWidth={5} /></g>)}
       <path d="M-42 -14 C-44 -56 44 -56 42 -14 C42 24 26 52 0 54 C-26 52 -42 24 -42 -14 Z" fill={skin} />
-      <path d="M-44 -10 C-50 -64 50 -64 44 -10 C36 -34 20 -41 0 -41 C-20 -41 -36 -34 -44 -10 Z" fill={plum} />
+      <path d="M-44 -10 C-50 -64 50 -64 44 -10 C36 -34 20 -41 0 -41 C-20 -41 -36 -34 -44 -10 Z" fill={hair} />
+      {beard ? <path d="M-41 4 C-46 60 -18 96 0 110 C18 96 46 60 41 4 C32 26 16 20 0 20 C-16 20 -32 26 -41 4 Z" fill={hair} /> : null}
       {[-1, 1].map((k) => (
         <g key={k} transform={`translate(${18 * k + dx} 0)`}>
           {eyes > 0.15 ? <g transform={`translate(0 -5) scale(1 ${eyes})`}><path d="M-13 1 C-6 -9 6 -9 13 1 C6 9 -6 9 -13 1 Z" fill={cream} /><circle cx={5 * look} cy={2 * down} r={5.6} fill={plum} /></g> : null}
           <path d={eyes > 0.15 ? `M-13 ${-5 + 1} C-6 ${-5 - 9 * eyes} 6 ${-5 - 9 * eyes} 13 ${-4}` : "M-12 -5 C-6 2 6 2 12 -5"} fill="none" stroke={plum} strokeWidth={lashes ? 4.4 : 3.4} strokeLinecap="round" />
-          <path d={`M${-12 * k} ${-20 + 6 * brow} Q0 ${-26 - Math.abs(brow)} ${13 * k} ${-20 - 6 * brow}`} fill="none" stroke={plum} strokeWidth={lashes ? 4 : 6} strokeLinecap="round" />
+          <path d={`M${-12 * k} ${-20 + 6 * brow} Q0 ${-26 - Math.abs(brow)} ${13 * k} ${-20 - 6 * brow}`} fill="none" stroke={hair} strokeWidth={lashes ? 4 : 6} strokeLinecap="round" />
         </g>
       ))}
       <path d={`M${dx - 2} -2 C${dx - 6} 9 ${dx - 9} 16 ${dx} 17 C${dx + 9} 17 ${dx + 7} 10 ${dx + 3} 4`} fill="none" stroke={plum} strokeWidth={3} opacity={0.55} strokeLinecap="round" />
       {mouth === "open" ? <g transform={`translate(${dx} ${m - 2}) scale(1 ${0.3 + 0.8 * talk})`}><path d="M-15 -2 C-8 -7 8 -7 15 -2 C13 14 6 18 0 18 C-6 18 -13 14 -15 -2 Z" fill={night} /><path d="M-11 -2 C-6 -5 6 -5 11 -2 L9 3 H-9 Z" fill={cream} /></g>
         : <path d={`M${dx - 11} ${m + (mouth === "sad" ? 3 : 0)} Q${dx} ${m + (mouth === "smile" ? 10 : mouth === "sad" ? -6 : 3)} ${dx + 11} ${m + (mouth === "sad" ? 3 : 0)}`} fill="none" stroke={plum} strokeWidth={4.4} strokeLinecap="round" />}
-      {tache ? <path transform={`translate(${dx} 2)`} d="M0 20 C12 14 26 20 38 8 C40 28 16 36 0 26 C-16 36 -40 28 -38 8 C-26 20 -12 14 0 20 Z" fill={plum} /> : null}
+      {tache ? <path transform={`translate(${dx} 2)`} d="M0 20 C12 14 26 20 38 8 C40 28 16 36 0 26 C-16 36 -40 28 -38 8 C-26 20 -12 14 0 20 Z" fill={hair} /> : null}
       {top === "crown" ? <><path d="M-47 -26 C-24 -40 24 -40 47 -26 L54 -68 L30 -54 L0 -108 L-30 -54 L-54 -68 Z" fill={gold} /><path d="M-44 -33 C-22 -46 22 -46 44 -33" fill="none" stroke={brick} strokeWidth={5} strokeDasharray="1 9" strokeLinecap="round" /><path d="M0 -84 L11 -66 L0 -50 L-11 -66 Z" fill={sea} /></> : null}
       {top === "band" ? <><path d="M-46 -26 C-24 -40 24 -40 46 -26 L42 -44 C22 -56 -22 -56 -42 -44 Z" fill={gold} /><path d="M0 -76 L13 -50 L0 -36 L-13 -50 Z" fill={gold} /><circle cy={-51} r={6} fill={sea} /></> : null}
       {top === "veil" ? <><path d="M-45 -8 C-56 -76 56 -76 45 -8 C44 -46 24 -54 0 -54 C-24 -54 -44 -46 -45 -8 Z" fill={cloth} /><circle cx={dx} cy={-32} r={6} fill={gold} /></> : null}
@@ -79,19 +80,20 @@ export const Head: React.FC<HeadProps> = ({ skin, top = "crown", cloth = coral, 
 // ---- A person: feet at (x, y), about 520 high. hands: where each hand goes, counted from the feet ----
 export type FigureProps = {
   x: number; y: number; s?: number; flip?: boolean; lean?: number; skin: string; robe: string; coat?: string; sash?: string; woman?: boolean; heads?: boolean;
-  head?: Omit<HeadProps, "skin">; tilt?: number; hands?: [XY, XY]; kinds?: [HandKind, HandKind]; hold?: [React.ReactNode, React.ReactNode]; behind?: React.ReactNode; walk?: number; o?: number; sit?: boolean;
+  head?: Omit<HeadProps, "skin">; tilt?: number; hands?: [XY, XY]; kinds?: [HandKind, HandKind]; hold?: [React.ReactNode, React.ReactNode]; behind?: React.ReactNode; walk?: number; o?: number; sit?: boolean; kneel?: boolean;
 };
 export const DOWN: [XY, XY] = [[-96, -238], [96, -238]], PRAY: { hands: [XY, XY]; kinds: [HandKind, HandKind] } = { hands: [[-8, -312], [8, -312]], kinds: ["pray", "pray"] };
-export const Figure: React.FC<FigureProps> = ({ x, y, s = 1, flip, lean = 0, skin, robe, coat, sash, woman, heads, head = {}, tilt = 0, hands = DOWN, kinds = ["open", "open"], hold = [], behind, walk = 0, o = 1, sit }) => {
+export const Figure: React.FC<FigureProps> = ({ x, y, s = 1, flip, lean = 0, skin, robe, coat, sash, woman, heads, head = {}, tilt = 0, hands = DOWN, kinds = ["open", "open"], hold = [], behind, walk = 0, o = 1, sit, kneel }) => {
   const step = 16 * Math.sin(walk), arm = (i: 0 | 1) => <Arm from={[i ? 60 : -60, -372]} hand={hands[i]} len={[82, 80]} w={woman ? 25 : 31} skin={skin} side={i ? 1 : -1} kind={kinds[i]} hold={hold[i]} sleeve={coat} />;
   const face = { ...head, skin };
   return (
-    <g opacity={o} transform={`translate(${x} ${y - Math.abs(step) * 0.5 * s}) scale(${flip ? -s : s} ${s}) rotate(${lean})`}>
+    <g opacity={o} transform={`translate(${x} ${y + (kneel ? 116 * s : 0) - Math.abs(step) * 0.5 * s}) scale(${flip ? -s : s} ${s}) rotate(${lean})`}>
       {behind}
       {heads ? [5, 4, 3, 2, 1].map((i) => [-1, 1].map((k) => (k < 0 && i === 5 ? null : <Sheet key={`${k}${i}`} transform={`translate(${k * (18 + 58 * i)} ${-474 + 7 * i}) scale(${1.12 - 0.09 * i})`}><Head {...face} look={0.7 * k} /></Sheet>))) : null}
       <Sheet>
-        {woman ? null : <><ellipse cx={-34 - step} cy={-10} rx={32} ry={13} fill={skin} /><ellipse cx={44 + step} cy={-10} rx={32} ry={13} fill={skin} /></>}
-        {sit ? <path d="M-60 -262 C-120 -180 -130 -120 -108 -84 L108 -84 C130 -120 120 -180 60 -262 Z M-88 -100 V-18 H-20 V-100 Z M20 -100 V-18 H88 V-100 Z" fill={robe} />
+        {woman || kneel ? null : <><ellipse cx={-34 - step} cy={-10} rx={32} ry={13} fill={skin} /><ellipse cx={44 + step} cy={-10} rx={32} ry={13} fill={skin} /></>}
+        {kneel ? <><ellipse cx={-128} cy={-130} rx={34} ry={14} fill={skin} /><path d="M-60 -262 C-96 -214 -146 -176 -150 -140 C-150 -112 -120 -116 0 -116 C118 -116 140 -120 134 -146 C122 -186 88 -214 60 -262 Z" fill={robe} /><path d="M-20 -250 C-10 -200 40 -160 120 -140" fill="none" stroke={plum} strokeWidth={3} opacity={0.3} /></>
+          : sit ? <path d="M-60 -262 C-120 -180 -130 -120 -108 -84 L108 -84 C130 -120 120 -180 60 -262 Z M-88 -100 V-18 H-20 V-100 Z M20 -100 V-18 H88 V-100 Z" fill={robe} />
           : woman ? <><path d={`M-50 -262 C-64 -170 -98 -70 -${108 + step} -6 C-40 10 40 10 ${108 - step} -6 C98 -70 64 -170 50 -262 Z`} fill={robe} /><path d="M-103 -34 C-40 -16 40 -16 103 -34" stroke={gold} strokeWidth={11} fill="none" /><path d="M-10 -250 C-26 -160 -32 -90 -30 -26 M22 -250 C38 -160 46 -90 46 -28" stroke={plum} strokeWidth={3} opacity={0.3} fill="none" /></>
           : <><path d={`M-58 -262 C-72 -160 -80 -80 ${-72 - step} -20 L${-14 - step * 0.6} -20 L0 -128 L${16 + step * 0.6} -20 H${76 + step} C82 -90 74 -170 58 -262 Z`} fill={robe} /><path d="M-10 -258 C-16 -200 -10 -150 0 -118 C12 -150 18 -200 12 -258 Z" fill={sash ?? gold} /></>}
         <path d="M-20 -424 H20 V-380 H-20 Z" fill={skin} />
@@ -197,3 +199,48 @@ export const BigHand = Hand;
 export const Shape: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <><filter id="shape" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="5" result="big" /><feFlood floodColor={cream} /><feComposite in2="big" operator="in" result="edge" /><feFlood floodColor={night} /><feComposite in2="SourceAlpha" operator="in" result="dark" /><feMerge><feMergeNode in="edge" /><feMergeNode in="dark" /></feMerge></filter><g filter="url(#shape)">{children}</g></>
 );
+
+// ---- Added for episode 21 ----
+export const Bharata: React.FC<Partial<FigureProps> & { x: number; y: number }> = (q) => <Figure skin={SKIN.brown} robe={cream} coat={coral} sash={gold} {...q} head={{ top: "band", ...q.head }} />;
+export const Lakshmana: React.FC<Partial<FigureProps> & { x: number; y: number }> = (q) => <Figure skin="#b9783f" robe={coral} sash={cream} {...q} head={{ top: "bun", brow: 0.4, ...q.head }} />;
+export const Priest: React.FC<Partial<FigureProps> & { x: number; y: number }> = (q) => <Figure skin={SKIN.mid} robe={cream} sash={gold} {...q} head={{ top: "bun", hair: "#f3e6d0", beard: true, ...q.head }} />;
+// A crown small enough to hold, its band at (0, 0).
+export const Crown: React.FC<{ s?: number }> = ({ s = 1 }) => <Sheet transform={`scale(${s})`}><path d="M-47 0 C-24 -14 24 -14 47 0 L54 -46 L30 -32 L0 -86 L-30 -32 L-54 -46 Z" fill={gold} /><path d="M-44 -6 C-22 -19 22 -19 44 -6" fill="none" stroke={brick} strokeWidth={5} strokeDasharray="1 9" strokeLinecap="round" /><path d="M0 -62 L11 -44 L0 -28 L-11 -44 Z" fill={sea} /></Sheet>;
+// Rama's golden sandals, seen from above: each about 230 long.
+export const Sandals: React.FC<{ s?: number; flat?: number }> = ({ s = 1, flat = 1 }) => (
+  <g transform={`scale(${s} ${s * flat})`}>{[-1, 1].map((k) => <Sheet key={k} transform={`translate(${54 * k} 0) rotate(${5 * k}) scale(${k} 1)`}><path d="M4 -112 C50 -112 54 -50 40 0 C32 38 46 70 36 104 C24 132 -24 132 -36 104 C-44 70 -30 38 -36 0 C-48 -54 -40 -112 4 -112 Z" fill={gold} /><path d="M4 -94 C36 -94 40 -46 27 0 C20 38 32 68 24 96 C16 114 -16 114 -24 96 C-31 68 -18 38 -23 0 C-34 -50 -28 -94 4 -94 Z" fill="none" stroke={brick} strokeWidth={6} strokeDasharray="1 13" strokeLinecap="round" /><circle cx={0} cy={-52} r={17} fill={brick} /><circle cx={0} cy={-56} r={13} fill={cream} /></Sheet>)}</g>
+);
+// A tree: trunk at (x, y). kind 0 is round, 1 is a tall leaf.
+export const Tree: React.FC<{ x: number; y: number; s?: number; kind?: 0 | 1; c?: string; c2?: string; sway?: number }> = ({ x, y, s = 1, kind = 0, c = sea, c2 = teal, sway = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${sway})`}>
+    <Sheet><path d={kind ? "M-13 0 L-9 -190 H9 L13 0 Z" : "M-26 0 C-16 -80 -18 -130 -14 -230 H14 C18 -130 16 -80 26 0 Z"} fill={bark} /></Sheet>
+    {kind ? <Sheet><path d="M0 -620 C120 -470 130 -260 0 -120 C-130 -260 -120 -470 0 -620 Z" fill={c} /><path d="M0 -560 V-150 M0 -250 L62 -320 M0 -250 L-62 -320 M0 -350 L60 -420 M0 -350 L-60 -420 M0 -450 L40 -500 M0 -450 L-40 -500" stroke={c2} strokeWidth={9} strokeLinecap="round" fill="none" /></Sheet>
+      : <><Sheet><path d="M-150 -210 C-210 -230 -200 -320 -140 -330 C-150 -410 -50 -450 0 -400 C60 -450 150 -400 140 -330 C200 -310 210 -230 150 -210 C110 -170 -110 -170 -150 -210 Z" fill={c2} /></Sheet><Sheet><path d="M-104 -252 C-150 -270 -136 -336 -92 -338 C-92 -394 -24 -408 0 -376 C34 -408 98 -384 92 -336 C136 -324 142 -268 104 -252 C70 -228 -70 -228 -104 -252 Z" fill={c} /></Sheet></>}
+  </g>
+);
+// A leaf hut, its door at (x, y).
+export const Hut: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}><Sheet><path d="M-190 0 V-230 H190 V0 Z" fill="#a8683a" /><path d="M-150 0 V-230 M-100 0 V-230 M100 0 V-230 M150 0 V-230" stroke={bark} strokeWidth={8} /><path d="M-62 0 V-150 C-62 -200 62 -200 62 -150 V0 Z" fill={night} /></Sheet><Sheet>{[0, 1, 2].map((i) => <path key={i} d={`M${-250 + 46 * i} ${-196 - 78 * i} L${-150 + 46 * i} ${-310 - 78 * i} H${150 - 46 * i} L${250 - 46 * i} ${-196 - 78 * i} ${Array.from({ length: 10 - 2 * i }, (_, j) => `q${-(500 - 92 * i) / (20 - 4 * i)} 34 ${-(500 - 92 * i) / (10 - 2 * i)} 0`).join(" ")} Z`} fill={i % 2 ? "#4f9468" : "#79b884"} />)}</Sheet></g>
+);
+// A horse facing right, feet at (x, y), about 300 high.
+export const Horse: React.FC<{ x: number; y: number; s?: number; run: number; c?: string }> = ({ x, y, s = 1, run, c = cream }) => {
+  const leg = (at: number, ph: number) => { const a = 34 * Math.sin(run + ph), b = a + 26 * Math.cos(run + ph); return `M${at} -130 l${64 * Math.sin((a * Math.PI) / 180)} ${64 * Math.cos((a * Math.PI) / 180)} l${66 * Math.sin(((b - 20) * Math.PI) / 180)} ${66 * Math.cos(((b - 20) * Math.PI) / 180)}`; };
+  return (
+    <g transform={`translate(${x} ${y - 10 * Math.abs(Math.sin(run))}) scale(${s})`}>
+      <Sheet><path d="M-104 -176 C-160 -190 -176 -130 -196 -96 C-150 -96 -124 -122 -100 -140 Z" fill={plum} /><path d={`${leg(-70, 1.4)} ${leg(80, 2.9)}`} fill="none" stroke="#c9b08c" strokeWidth={24} strokeLinecap="round" strokeLinejoin="round" /></Sheet>
+      <Sheet><path d={`${leg(-88, 0)} ${leg(66, 4.4)}`} fill="none" stroke={c} strokeWidth={26} strokeLinecap="round" strokeLinejoin="round" /><path d="M-112 -150 C-122 -206 -60 -214 0 -202 C44 -198 66 -214 84 -254 C94 -292 130 -318 158 -304 C178 -292 210 -262 216 -244 C214 -224 196 -220 178 -230 C164 -232 158 -226 150 -210 C140 -176 132 -140 104 -118 C60 -100 -60 -100 -96 -116 Z" fill={c} /><path d="M140 -312 L150 -344 L166 -306 Z" fill={c} /></Sheet>
+      <path d="M136 -312 C100 -306 76 -270 66 -226 C54 -214 40 -204 26 -200 C60 -190 92 -200 104 -240 C112 -266 128 -288 150 -298 Z" fill={plum} /><circle cx={164} cy={-272} r={7} fill={plum} /><path d="M190 -228 L150 -262 L96 -190" fill="none" stroke={brick} strokeWidth={8} />
+      <Sheet><path d="M-56 -212 C-30 -200 20 -200 40 -206 L36 -150 C10 -140 -30 -140 -52 -150 Z" fill={coral} /><path d="M-54 -162 C-30 -152 10 -152 36 -162" stroke={gold} strokeWidth={9} fill="none" /></Sheet>
+    </g>
+  );
+};
+// A chariot, wheels on the ground at (x, y); whoever rides goes in children, feet at (0, -120).
+export const Chariot: React.FC<{ x: number; y: number; s?: number; roll: number; children?: React.ReactNode }> = ({ x, y, s = 1, roll, children }) => (
+  <g transform={`translate(${x} ${y + 4 * Math.sin(roll * 2)}) scale(${s})`}>
+    <Sheet><path d="M130 -140 L420 -170" stroke={bark} strokeWidth={14} strokeLinecap="round" /><path d="M-108 -120 V-560" stroke={gold} strokeWidth={13} strokeLinecap="round" /><path d="M-250 -540 C-220 -680 0 -680 34 -540 Q-20 -570 -61 -540 Q-108 -570 -155 -540 Q-200 -570 -250 -540 Z" fill={cream} /><circle cx={-108} cy={-654} r={15} fill={gold} /></Sheet>
+    {children}
+    <Sheet><path d="M-170 -260 C-120 -230 60 -230 140 -300 L160 -110 H-160 Z" fill={brick} /><path d="M-168 -254 C-120 -224 60 -224 140 -294" fill="none" stroke={gold} strokeWidth={16} /><path d="M-150 -150 H146" stroke={gold} strokeWidth={12} strokeDasharray="1 28" strokeLinecap="round" /></Sheet>
+    <Sheet transform={`translate(-10 -88) rotate(${(roll * 180) / Math.PI})`}><circle r={82} fill="none" stroke={gold} strokeWidth={20} /><path d={Array.from({ length: 8 }, (_, i) => `M0 0 L${78 * Math.cos((i * Math.PI) / 4)} ${78 * Math.sin((i * Math.PI) / 4)}`).join(" ")} stroke={gold} strokeWidth={11} /><circle r={21} fill={sea} /></Sheet>
+  </g>
+);
+export const Banner: React.FC<{ x: number; y: number; h?: number; c?: string; frame: number }> = ({ x, y, h = 340, c = coral, frame }) => { const w = 9 * Math.sin(frame / 5 + x); return <Sheet><path d={`M${x} ${y} V${y - h}`} stroke={bark} strokeWidth={9} strokeLinecap="round" /><path d={`M${x} ${y - h} C${x + 40} ${y - h - 18 + w} ${x + 70} ${y - h + 22 - w} ${x + 128} ${y - h + 6 + w} L${x + 96} ${y - h + 46 + w} L${x + 126} ${y - h + 88 + w} C${x + 70} ${y - h + 100 - w} ${x + 40} ${y - h + 64 + w} ${x} ${y - h + 84} Z`} fill={c} /></Sheet>; };

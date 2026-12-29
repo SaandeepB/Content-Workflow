@@ -873,18 +873,12 @@
       "number": 21
     },
     "title": "Bharata gives back the throne",
-    "question": "Would you keep a prize won by a wrong?",
+    "question": "Would you give back a throne you never asked for?",
     "source_refs": [
       {
         "work": "Ramayana",
         "book": 2,
         "section": 72,
-        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
-      },
-      {
-        "work": "Ramayana",
-        "book": 2,
-        "section": 73,
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       },
       {
@@ -896,7 +890,25 @@
       {
         "work": "Ramayana",
         "book": 2,
-        "section": 82,
+        "section": 83,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 93,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 97,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 98,
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       },
       {
@@ -908,19 +920,13 @@
       {
         "work": "Ramayana",
         "book": 2,
+        "section": 101,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 2,
         "section": 105,
-        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
-      },
-      {
-        "work": "Ramayana",
-        "book": 2,
-        "section": 107,
-        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
-      },
-      {
-        "work": "Ramayana",
-        "book": 2,
-        "section": 111,
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       },
       {
@@ -954,14 +960,17 @@
         "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
       }
     ],
-    "canon_notes": "A companion to episode 9. Griffith spells him Bharat. His mother is Kaikeyi; the script says only 'his mother', to keep names few. Rama tells him to rule and keep their father's promise (107-001c). The offer to serve the exile himself (111-008b) and the vow to burn himself if Rama is late (112-007b) are left out. Kaikeyi's reasons (the two boons) are in 107-001a.",
+    "canon_notes": "A companion to episode 9. Griffith spells him Bharat. SB picked the hook on 2026-12-29: his mother Kaikeyi speaks it (072-009, 011b, 011c), and the script calls her only 'his mother', to keep names few. He refuses the throne at once in the source (079-002a), then takes the army to bring Rama home (079-002b). The script says only that he marches, so that Lakshmana's fear (097-003a) can hold the suspense; it never says that Bharata accepts. Rama tells Lakshmana he trusts Bharata (098-001e, 001f). His vow to lie down and fast (111-003) and to burn himself if Rama is late (112-007b) are left out. The Hindi, Telugu and Tamil files are of the older script; translate again after SB approves the English.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "script_review",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
-    "look": "paper"
+    "status": "rendered",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "look": "paper",
+    "hook_type": "cold-dialogue",
+    "hook_text": "Your brother is banished. Now take his throne.",
+    "first_sound": "bell"
   },
   {
     "id": "lakshmana-leaves-sita",

@@ -141,14 +141,28 @@ def drum(path, beats=((0, 0.6), (20 / 30, 0.34), (40 / 30, 0.34)), rate=44100):
             t = i / rate
             phase += 2 * math.pi * (68 + 90 * math.exp(-26 * t)) / rate
             out[int(at * rate) + i - (1 if at else 0)] += loud * (math.sin(phase) * math.exp(-7 * t) + 0.35 * noise.uniform(-1, 1) * math.exp(-85 * t))
+    save(path, out, rate)
+
+
+def bell(path, at=0.0, loud=0.3, rate=44100):
+    """Our own temple bell: one strike, whose high notes die away first."""
+    notes = ((0.5, 0.5, 1.1), (1, 1, 1.5), (1.19, 0.5, 2.0), (1.5, 0.35, 2.6), (2, 0.6, 2.8), (2.74, 0.3, 4.0), (3.76, 0.2, 6.0), (5.2, 0.12, 9.0))  # pitch, loudness, how fast it fades
+    out, total = [0.0] * int(rate * (at + 3.0)), sum(n[1] for n in notes)
+    for i in range(int(rate * 3.0)):
+        t = i / rate
+        out[int(at * rate) + i] = loud * min(1, t / 0.002) * min(1, (3.0 - t) / 0.3) * sum(l * math.sin(2 * math.pi * 523 * k * t) * math.exp(-d * t) for k, l, d in notes) / total * 2
+    save(path, out, rate)
+
+
+def save(path, samples, rate):
     with wave.open(str(path), "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
         w.setframerate(rate)
-        w.writeframes(array.array("h", (int(32000 * max(-1, min(1, x))) for x in out)).tobytes())
+        w.writeframes(array.array("h", (int(32000 * max(-1, min(1, x))) for x in samples)).tobytes())
 
 
-SOUNDS = {"drum": drum}  # first_sound in topics.json
+SOUNDS = {"drum": drum, "bell": bell}  # first_sound in topics.json
 
 
 def image_name(i, line):

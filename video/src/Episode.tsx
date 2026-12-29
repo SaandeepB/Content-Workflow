@@ -104,7 +104,7 @@ const LookWords: React.FC<{ caption: Caption; big: boolean; length: number; lang
 const HookWords: React.FC<{ caption: Caption; look: Look }> = ({ caption, look }) => {
   const frame = useCurrentFrame(), { fps } = useVideoConfig(), l = LOOKS[look], parts = caption.text.match(/[^.?!\u0964]+[.?!\u0964]+/g) ?? [caption.text];
   return (
-    <AbsoluteFill style={{ top: l.top - 26, height: 350, left: 60, width: 960, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", fontFamily: l.font(), fontWeight: 800, fontSize: 114, lineHeight: 0.94, textAlign: "center", letterSpacing: -1, textShadow: l.shadow }}>
+    <AbsoluteFill style={{ top: l.top - 26, height: 350, left: 60, width: 960, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", fontFamily: l.font(), fontWeight: 800, fontSize: caption.text.length > 40 ? 96 : 114, lineHeight: 0.94, textAlign: "center", letterSpacing: -1, textShadow: l.shadow }}>
       {parts.map((t, i) => { const at = (caption.hook?.[i] ?? 0) * fps, last = i > 0 && i === parts.length - 1; return <div key={i} style={{ color: last ? l.big : l.color, textWrap: "balance", transform: last ? `scale(${1 + 0.1 * interpolate(frame, [at - 2, at + 3, at + 12], [0, 1, 0.35], clamp)})` : undefined }}>{t.trim()}</div>; })}
     </AbsoluteFill>
   );

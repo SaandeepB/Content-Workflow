@@ -1,83 +1,85 @@
 {
   "hook": {
-    "text": "His mother wins him a throne. He goes into the forest to give it back.",
+    "text": "Your brother is banished. Now take his throne.",
     "passage_ids": [
+      "RM-02-072-009",
       "RM-02-072-011b",
-      "RM-02-079-002b",
-      "RM-02-105-001a"
+      "RM-02-072-011c"
     ]
   },
   "beats": [
     {
-      "text": "He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.",
+      "text": "She is Bharata's mother. She had his elder brother Rama sent away, to make him king.",
       "passage_ids": [
-        "RM-02-072-002a",
         "RM-02-072-011b",
         "RM-02-079-002b"
       ]
     },
     {
-      "text": "The king, their father, died of grief. The throne is yours, a priest tells Bharata.",
+      "text": "Their father has died of grief. The priests are ready to crown Bharata.",
       "passage_ids": [
         "RM-02-072-011c",
-        "RM-02-082-001a",
-        "RM-02-082-001b"
+        "RM-02-079-001b",
+        "RM-02-079-001c"
       ]
     },
     {
-      "text": "You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.",
+      "text": "Bharata calls out his army, and marches into the forest after Rama.",
       "passage_ids": [
-        "RM-02-073-001b",
-        "RM-02-073-001i",
-        "RM-02-082-001e",
-        "RM-02-082-001f"
+        "RM-02-079-002b",
+        "RM-02-083-001b",
+        "RM-02-093-001a"
       ]
     },
     {
-      "text": "He finds Rama. This kingdom was given to me, he says. I give it to you.",
+      "text": "From a treetop, another brother, Lakshmana, sees them coming.",
       "passage_ids": [
-        "RM-02-100-003d",
-        "RM-02-100-003e",
+        "RM-02-097-002",
+        "RM-02-097-003b",
+        "RM-02-098-003"
+      ]
+    },
+    {
+      "text": "Bharata has taken the throne, he says. He has come to kill us.",
+      "passage_ids": [
+        "RM-02-097-003a"
+      ]
+    },
+    {
+      "text": "No throne is worth a brother's life, says Rama.",
+      "passage_ids": [
+        "RM-02-098-001a",
+        "RM-02-098-001b"
+      ]
+    },
+    {
+      "text": "Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.",
+      "passage_ids": [
+        "RM-02-101-002c",
+        "RM-02-101-003a",
         "RM-02-105-001a"
       ]
     },
     {
-      "text": "Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.",
+      "text": "Rama says no. He promised their father fourteen years in the forest.",
       "passage_ids": [
-        "RM-02-107-001b",
-        "RM-02-107-001c",
+        "RM-02-098-001a",
+        "RM-02-101-003f",
         "RM-02-112-005b"
       ]
     },
     {
-      "text": "So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.",
-      "passage_ids": [
-        "RM-02-111-003",
-        "RM-02-111-004a",
-        "RM-02-111-004b"
-      ]
-    },
-    {
-      "text": "Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.",
+      "text": "So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.",
       "passage_ids": [
         "RM-02-112-006",
         "RM-02-113-001a",
-        "RM-02-113-004a",
-        "RM-02-115-004a"
-      ]
-    },
-    {
-      "text": "For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.",
-      "passage_ids": [
-        "RM-02-112-007a",
-        "RM-02-112-007b",
         "RM-02-115-004a"
       ]
     }
   ],
-  "closing_question": "Would you keep a prize won by a wrong?",
+  "closing_question": "Would you give back a throne you never asked for?",
   "teaser": {
-    "text": "Next: a man must guard a woman. Then she orders him to go.",
+    "text": "Next: a man must guard Sita. Then she orders him to go.",
     "passage_ids": [
       "RM-03-043-005k",
       "RM-03-045-001a",

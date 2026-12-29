@@ -3,6 +3,7 @@ import { Cut } from "./Paper";
 import { SCROLL } from "./Scroll";
 import { amba } from "./scenes/amba";
 import { ashwatthamaIsDead } from "./scenes/ashwatthama-is-dead";
+import { bharatasRefusal } from "./scenes/bharatas-refusal";
 import { bhishmasVow } from "./scenes/bhishmas-vow";
 import { draupadisQuestion } from "./scenes/draupadis-question";
 import { ekalavyaThumb } from "./scenes/ekalavya-thumb";
@@ -32,6 +33,7 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   amba,
   "shalyas-promise": shalyasPromise,
   "kumbhakarna-fights": kumbhakarnaFights,
+  "bharatas-refusal": bharatasRefusal,
 };
 
 // Shadow puppets on a lit cloth. The cloth, curtain and stage are in Puppet.tsx and stand still while the scenes slide.

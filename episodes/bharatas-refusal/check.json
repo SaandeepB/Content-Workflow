@@ -1,299 +1,318 @@
 {
   "flags": [
     {
-      "line": "beat 6",
-      "problem": "changed: Bharata lies down outside Rama's hut. The passage states he will lie in front of a leafy cot, not a hut."
+      "line": "beat 4",
+      "problem": "missing: Lakshmana is another brother. The passages do not identify Lakshmana as another brother; they only mention him speaking to Rama."
     },
     {
       "line": "beat 6",
-      "problem": "changed: Bharata will not eat until Rama agrees. The passage says he will not taste food until he wins his brother's grace or till he yields, not until Rama agrees."
+      "problem": "changed: Rama states that no throne is worth a brother's life. The passage says Rama would not gain in kingship by killing his brother, but does not contain the exact phrase 'No throne is worth a brother's life'."
+    },
+    {
+      "line": "beat 6",
+      "problem": "changed: The object of value is a throne. The passage refers to 'kingship' and 'power or treasure', not a 'throne'."
+    },
+    {
+      "line": "beat 7",
+      "problem": "changed: Bharata says the throne is yours.. The passages do not contain the words 'The throne is yours'; [RM-02-105-001a] records Bharat saying 'This now, my lord, I yield to thee: Enjoy it, from all trouble free,' which is a different statement."
     }
   ],
   "lines": [
     {
       "line": "hook",
-      "text": "His mother wins him a throne. He goes into the forest to give it back.",
+      "text": "Your brother is banished. Now take his throne.",
       "passage_ids": [
+        "RM-02-072-009",
         "RM-02-072-011b",
-        "RM-02-079-002b",
-        "RM-02-105-001a"
+        "RM-02-072-011c"
       ],
       "claims": [
         {
-          "claim": "His mother wins him a throne.",
-          "evidence": "And claimed the throne, my son, for thee.",
+          "claim": "The brother is in a state of banishment.",
+          "evidence": "And Ráma, with his brother, sent, And Sítá, forth to banishment.",
           "verdict": "supported",
-          "reason": "The mother states she claimed the throne for her son."
+          "reason": "The passage states that Rama and his brother were sent to banishment."
         },
         {
-          "claim": "He goes into the forest.",
-          "evidence": "Now to the woods will I repair",
+          "claim": "The addressee is to take the throne.",
+          "evidence": "Up then, most dutiful! maintain The royal state, arise, and reign.",
           "verdict": "supported",
-          "reason": "He states he will repair to the woods."
+          "reason": "The mother commands Bharata to maintain the royal state and reign."
         },
         {
-          "claim": "He goes to give it back.",
-          "evidence": "For I will follow on his track And bring my eldest brother back.",
+          "claim": "The throne belongs to the brother.",
+          "evidence": "To give the realm to Ráma’s hand,",
           "verdict": "supported",
-          "reason": "He states he will follow his brother's track and bring him back, implying the throne is to be returned."
+          "reason": "The realm was planned to be given to Rama, indicating the throne is his."
+        },
+        {
+          "claim": "The action is to be done immediately.",
+          "evidence": "Up then, most dutiful!",
+          "verdict": "supported",
+          "reason": "The phrase 'Up then' indicates the command is to be carried out at once."
         }
       ]
     },
     {
       "line": "beat 1",
-      "text": "He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.",
+      "text": "She is Bharata's mother. She had his elder brother Rama sent away, to make him king.",
       "passage_ids": [
-        "RM-02-072-002a",
         "RM-02-072-011b",
         "RM-02-079-002b"
       ],
       "claims": [
         {
-          "claim": "He is Bharata.",
-          "evidence": "Young Bharat of the lotus eye",
+          "claim": "She is Bharata's mother.",
+          "evidence": "For thee, my darling son, for thee All this was planned and wrought by me.",
           "verdict": "supported",
-          "reason": "The passage identifies the speaker as Young Bharat."
+          "reason": "The passage refers to 'my darling son', and the script context identifies the son as Bharata."
         },
         {
-          "claim": "He was away.",
-          "evidence": "Since from my grandsire’s home I sped",
+          "claim": "Rama is Bharata's elder brother.",
+          "evidence": "Ráma is eldest born, and he The ruler of the land shall be.",
           "verdict": "supported",
-          "reason": "The passage states he had sped from his grandsire's home."
+          "reason": "The passage states that Rama is eldest born."
         },
         {
-          "claim": "His mother had Rama banished.",
-          "evidence": "The king maintained the name he bare, And did according to my prayer, And Ráma, with his brother, sent, And Sítá, forth to banishment.",
+          "claim": "She had Rama sent away.",
+          "evidence": "The king maintained the name he bare, And did according to my prayer, And Ráma, with his brother, sent,",
           "verdict": "supported",
-          "reason": "The mother states she prayed and the king sent Rama to banishment."
+          "reason": "The passage says the king did according to her prayer and sent Rama with his brother."
         },
         {
-          "claim": "His mother claimed the throne for him.",
+          "claim": "The purpose was to make him king.",
           "evidence": "And claimed the throne, my son, for thee.",
           "verdict": "supported",
-          "reason": "The mother explicitly states she claimed the throne for her son."
+          "reason": "The passage says she claimed the throne for her son."
         }
       ]
     },
     {
       "line": "beat 2",
-      "text": "The king, their father, died of grief. The throne is yours, a priest tells Bharata.",
+      "text": "Their father has died of grief. The priests are ready to crown Bharata.",
       "passage_ids": [
         "RM-02-072-011c",
-        "RM-02-082-001a",
-        "RM-02-082-001b"
+        "RM-02-079-001b",
+        "RM-02-079-001c"
       ],
       "claims": [
         {
-          "claim": "The king, their father, died of grief.",
-          "evidence": "Too feeble with his grief to strive, He joined the elemental Five.",
+          "claim": "Their father is dead.",
+          "evidence": "He joined the elemental Five.",
           "verdict": "supported",
-          "reason": "The passage states the king was too feeble with his grief and joined the elemental Five, indicating death from grief."
+          "reason": "The passage states the lord of earth joined the elemental Five, indicating death."
         },
         {
-          "claim": "A priest tells Bharata.",
-          "evidence": "To Bharat thus his counsel gave:",
+          "claim": "Their father died of grief.",
+          "evidence": "Too feeble with his grief to strive,",
           "verdict": "supported",
-          "reason": "The passage records the priest giving counsel to Bharat."
+          "reason": "The passage states he was too feeble with his grief to strive before joining the elemental Five."
         },
         {
-          "claim": "The throne is his.",
-          "evidence": "Anointed king, ascend the throne.",
+          "claim": "The priests are ready to crown Bharata.",
+          "evidence": "Thee let the priests this day install As monarch to preserve us all.",
           "verdict": "supported",
-          "reason": "The passage has the priest telling Bharata to ascend the throne, indicating it belongs to him."
+          "reason": "The passage states the priests are to install Bharata as monarch this day."
         }
       ]
     },
     {
       "line": "beat 3",
-      "text": "You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.",
+      "text": "Bharata calls out his army, and marches into the forest after Rama.",
       "passage_ids": [
-        "RM-02-073-001b",
-        "RM-02-073-001i",
-        "RM-02-082-001e",
-        "RM-02-082-001f"
+        "RM-02-079-002b",
+        "RM-02-083-001b",
+        "RM-02-093-001a"
       ],
       "claims": [
         {
-          "claim": "He tells his mother that she gave him only grief.",
-          "evidence": "Grief upon grief thy hand has made",
+          "claim": "Bharata calls out his army",
+          "evidence": "Assemble straight a mighty force,",
           "verdict": "supported",
-          "reason": "The passage records Bharat speaking to his mother and stating that her hand has made grief upon grief."
+          "reason": "The passage records Bharata commanding the assembly of a military force."
         },
         {
-          "claim": "The throne belongs to Rama.",
-          "evidence": "The realm and I are Ráma’s",
+          "claim": "Bharata marches into the forest",
+          "evidence": "As through the woods its way pursued That mighty bannered multitude",
           "verdict": "supported",
-          "reason": "The passage states that the realm belongs to Rama."
+          "reason": "The passage describes the host moving through the woods."
         },
         {
-          "claim": "Rama is the eldest.",
-          "evidence": "Is eldest born and noblest too",
+          "claim": "The purpose is to follow Rama's track and bring his eldest brother back",
+          "evidence": "For I will follow on his track And bring my eldest brother back.",
           "verdict": "supported",
-          "reason": "The passage refers to Rama as eldest born."
+          "reason": "The passage states the intent to follow Rama's track and bring him back."
+        },
+        {
+          "claim": "The destination is the forest or woods",
+          "evidence": "Now to the woods will I repair",
+          "verdict": "supported",
+          "reason": "The passage indicates the destination is the woods."
         }
       ]
     },
     {
       "line": "beat 4",
-      "text": "He finds Rama. This kingdom was given to me, he says. I give it to you.",
+      "text": "From a treetop, another brother, Lakshmana, sees them coming.",
       "passage_ids": [
-        "RM-02-100-003d",
-        "RM-02-100-003e",
-        "RM-02-105-001a"
+        "RM-02-097-002",
+        "RM-02-097-003b",
+        "RM-02-098-003"
       ],
       "claims": [
         {
-          "claim": "Bharata finds Rama",
-          "evidence": "Bharat his eager glances bent And gazed within the cot intent; In deerskin dress, with matted hair, Ráma his chief was sitting there",
+          "claim": "Lakshmana is in a treetop",
+          "evidence": "Climbed a high Sál that near him grew,",
           "verdict": "supported",
-          "reason": "The passage describes Bharat gazing into the cot where Rama is present."
+          "reason": "The passage states he climbed a high Sál to view the wood."
         },
         {
-          "claim": "Bharata says the government was given to him",
-          "evidence": "To me was given the government.",
-          "verdict": "supported",
-          "reason": "The passage records Bharata stating that the government was given to him."
+          "claim": "Lakshmana is another brother",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not identify Lakshmana as another brother; they only mention him speaking to Rama."
         },
         {
-          "claim": "Bharata says he yields the government to Rama",
-          "evidence": "This now, my lord, I yield to thee:",
+          "claim": "Lakshmana sees them coming",
+          "evidence": "He saw a mighty armament Of elephants, and cars, and horse,",
           "verdict": "supported",
-          "reason": "The passage records Bharata yielding the government to his lord."
+          "reason": "The passage records that he saw a mighty armament of elephants, cars, and horse approaching."
         }
       ]
     },
     {
       "line": "beat 5",
-      "text": "Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.",
+      "text": "Bharata has taken the throne, he says. He has come to kill us.",
       "passage_ids": [
-        "RM-02-107-001b",
-        "RM-02-107-001c",
-        "RM-02-112-005b"
+        "RM-02-097-003a"
       ],
       "claims": [
         {
-          "claim": "Rama says no to returning and taking the throne",
-          "evidence": "But I my father’s word will keep.",
+          "claim": "Bharata has taken the throne",
+          "evidence": "he has made the throne By consecrating rites his own",
           "verdict": "supported",
-          "reason": "The passage records Rama directly stating he will keep his father's word, which constitutes a refusal to return and accept the kingdom."
+          "reason": "The passage states that Bharat has made the throne his own by consecrating rites."
         },
         {
-          "claim": "Their father sent him away for fourteen years",
-          "evidence": "And bade me, O thou chief of men, Live in the woods four years and ten.",
+          "claim": "Bharata has come to kill us",
+          "evidence": "He comes in arms to slaughter us.",
           "verdict": "supported",
-          "reason": "The passage states the father ordered Rama to live in the woods for four years and ten, i.e., fourteen years."
-        },
-        {
-          "claim": "He will keep his father's word",
-          "evidence": "Resolved to keep my father’s word.",
-          "verdict": "supported",
-          "reason": "The passage explicitly says Rama is resolved to keep his father's word."
+          "reason": "The passage states that he comes in arms to slaughter us."
         }
       ]
     },
     {
       "line": "beat 6",
-      "text": "So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.",
+      "text": "No throne is worth a brother's life, says Rama.",
       "passage_ids": [
-        "RM-02-111-003",
-        "RM-02-111-004a",
-        "RM-02-111-004b"
+        "RM-02-098-001a",
+        "RM-02-098-001b"
       ],
       "claims": [
         {
-          "claim": "Bharata lies down outside Rama's hut",
-          "evidence": "Like a robbed Bráhman will I lie, In front of Ráma’s leafy cot",
+          "claim": "Rama states that no throne is worth a brother's life",
+          "evidence": "What gain in kingship should I find, Despised and scorned by all mankind?",
           "verdict": "changed",
-          "reason": "The passage states he will lie in front of a leafy cot, not a hut."
+          "reason": "The passage says Rama would not gain in kingship by killing his brother, but does not contain the exact phrase 'No throne is worth a brother's life'."
         },
         {
-          "claim": "Bharata will not eat until Rama agrees",
-          "evidence": "Nor taste of food nor turn my eye, In front of Ráma’s leafy cot, And till he yield will leave him not",
-          "verdict": "changed",
-          "reason": "The passage says he will not taste food until he wins his brother's grace or till he yields, not until Rama agrees."
-        },
-        {
-          "claim": "Rama says 'Get up'",
-          "evidence": "Up, lord of men! arise, and quit This fearful vow for thee unfit",
+          "claim": "The brother referred to is Bharata",
+          "evidence": "If Bharat brave, and wise, and good",
           "verdict": "supported",
-          "reason": "The passage records Rama commanding Bharata to arise, which matches the claim."
+          "reason": "The passage names Bharata as the brother who has sought the sheltering wood."
+        },
+        {
+          "claim": "The object of value is a throne",
+          "evidence": "What gain in kingship should I find",
+          "verdict": "changed",
+          "reason": "The passage refers to 'kingship' and 'power or treasure', not a 'throne'."
         }
       ]
     },
     {
       "line": "beat 7",
-      "text": "Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.",
+      "text": "Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.",
       "passage_ids": [
-        "RM-02-112-006",
-        "RM-02-113-001a",
-        "RM-02-113-004a",
-        "RM-02-115-004a"
+        "RM-02-101-002c",
+        "RM-02-101-003a",
+        "RM-02-105-001a"
       ],
       "claims": [
         {
-          "claim": "Bharata asks for Rama's golden sandals.",
-          "evidence": "These sandals on thy blessed feet: These, lord of men, with gold bedecked,",
+          "claim": "Bharata lays his head at Rama's feet.",
+          "evidence": "His head at Ráma’s feet he laid.",
           "verdict": "supported",
-          "reason": "Bharata entreats to place the sandals, described as with gold bedecked, on his brother's feet."
+          "reason": "The passage directly states the hero laid his head at Rama's feet."
         },
         {
-          "claim": "He carries them on his head.",
-          "evidence": "Bearing the sandals on his head Away triumphant Bharat sped,",
+          "claim": "Bharata is weeping.",
+          "evidence": "As weeping thus the hero prayed",
           "verdict": "supported",
-          "reason": "The passage states Bharat bore the sandals on his head as he sped away."
+          "reason": "The passage describes the hero as weeping."
         },
         {
-          "claim": "He carries them home.",
-          "evidence": "Turned eastward on their homeward way",
-          "verdict": "supported",
-          "reason": "The passage states they turned eastward on their homeward way."
-        },
-        {
-          "claim": "He puts them on the throne.",
-          "evidence": "The sandals of his brother’s feet Installed upon the royal seat,",
-          "verdict": "supported",
-          "reason": "The passage states the sandals were installed upon the royal seat."
+          "claim": "Bharata says the throne is yours.",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passages do not contain the words 'The throne is yours'; [RM-02-105-001a] records Bharat saying 'This now, my lord, I yield to thee: Enjoy it, from all trouble free,' which is a different statement."
         }
       ]
     },
     {
       "line": "beat 8",
-      "text": "For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.",
+      "text": "Rama says no. He promised their father fourteen years in the forest.",
       "passage_ids": [
-        "RM-02-112-007a",
-        "RM-02-112-007b",
+        "RM-02-098-001a",
+        "RM-02-101-003f",
+        "RM-02-112-005b"
+      ],
+      "claims": [
+        {
+          "claim": "Rama says no.",
+          "evidence": "But I my father’s word will keep.",
+          "verdict": "supported",
+          "reason": "Rama states he will keep his father's word, which constitutes a refusal to accept the throne."
+        },
+        {
+          "claim": "Rama promised their father fourteen years in the forest.",
+          "evidence": "So I till twice seven years are spent Will roam this wood in banishment,",
+          "verdict": "supported",
+          "reason": "The passage states Rama will roam the wood in banishment for twice seven years, matching the fourteen years in the forest."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.",
+      "passage_ids": [
+        "RM-02-112-006",
+        "RM-02-113-001a",
         "RM-02-115-004a"
       ],
       "claims": [
         {
-          "claim": "He will rule in their name.",
-          "evidence": "He, all his powers to them referred, Affairs of state administered.",
+          "claim": "Bharata takes Rama's sandals",
+          "evidence": "And these with fond affection gave To Bharat’s hand, the good and brave",
           "verdict": "supported",
-          "reason": "The passage states he referred all his powers to the sandals and administered state affairs."
+          "reason": "Rama gave the sandals to Bharat's hand, so Bharata took them."
         },
         {
-          "claim": "The rule lasts for fourteen years.",
-          "evidence": "Through fourteen seasons will I wear",
+          "claim": "He puts them on the throne",
+          "evidence": "The sandals of his brother’s feet Installed upon the royal seat",
           "verdict": "supported",
-          "reason": "The passage mentions a period of fourteen seasons."
+          "reason": "The sandals were installed upon the royal seat, which is the throne."
         },
         {
-          "claim": "He dresses like a hermit.",
-          "evidence": "With hermit’s dress and matted hair",
+          "claim": "He rules in their name",
+          "evidence": "He, all his powers to them referred, Affairs of state administered",
           "verdict": "supported",
-          "reason": "The passage explicitly describes his dress as hermit’s dress and matted hair."
-        },
-        {
-          "claim": "He waits for his brother.",
-          "evidence": "Longing for thee to come again",
-          "verdict": "supported",
-          "reason": "The passage states he longs for Rama to return."
+          "reason": "He administered affairs of state while referring his powers to the sandals."
         }
       ]
     },
     {
       "line": "teaser",
-      "text": "Next: a man must guard a woman. Then she orders him to go.",
+      "text": "Next: a man must guard Sita. Then she orders him to go.",
       "passage_ids": [
         "RM-03-043-005k",
         "RM-03-045-001a",
@@ -301,16 +320,16 @@
       ],
       "claims": [
         {
-          "claim": "A man must guard a woman.",
+          "claim": "A man must guard Sita.",
           "evidence": "To guard the Maithil lady stand",
           "verdict": "supported",
-          "reason": "The passage directs a man to stand and guard the Maithil lady."
+          "reason": "The passage instructs someone to stand and guard the Maithil lady, who is Sita."
         },
         {
           "claim": "She orders him to go.",
-          "evidence": "Haste to the wood with all thy speed",
+          "evidence": "Called to her guardian, “Lakshmaṇ, run And in the wood seek Raghu’s son.",
           "verdict": "supported",
-          "reason": "Sítá commands the guardian to hurry to the wood, which is an order to go."
+          "reason": "Sita calls to her guardian to run to the wood, which is an order to go."
         }
       ]
     }
