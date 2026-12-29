@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "In this armour, no one can kill him. He cuts it off his own body, and gives it away.",
+    "text": "इस कवच में उसे कोई नहीं मार सकता। वह इसे अपने शरीर से काटकर दे देता है।",
+    "back": "In this armor, no one can kill him. He cuts it from his own body and gives it away.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.",
+    "text": "वह कर्ण है, जो सोने के कवच और कुंडलों के साथ जन्मा था। उसका एक प्रण है। वह किसी ब्राह्मण को कभी मना नहीं करता।",
+    "back": "He is Karna, who was born with golden armor and earrings. He has a vow. He never refuses any Brahmin.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "The god Indra is helping his enemies, the Pandavas. He will come dressed as a Brahmin, and ask for the armour.",
+    "text": "इंद्र देव उसके शत्रु पांडवों की मदद कर रहे हैं। वे ब्राह्मण के वेश में आएँगे, और कवच माँगेंगे।",
+    "back": "Indra god is helping his enemies, the Pandavas. He will come in the guise of a Brahmin, and will ask for the armor.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "The sun god warns Karna in a dream. Give it away, and you will die.",
+    "text": "सूर्य देव सपने में कर्ण को चेताते हैं। इसे दे दोगे, तो मर जाओगे।",
+    "back": "Sun god warns Karna in a dream. Give it away, and you will die.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "I will have fame, says Karna. Fame on a dead man, says the god, is like flowers on a corpse.",
+    "text": "मुझे यश मिलेगा, कर्ण कहता है। मरे हुए का यश, देव कहते हैं, लाश पर चढ़े फूलों जैसा है।",
+    "back": "I will get fame, says Karna. The fame of a dead person, says the god, is like flowers on a corpse.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.",
+    "text": "कर्ण मौत से ज़्यादा वचन तोड़ने से डरता है। तो बदले में एक अस्त्र माँगना, देव कहते हैं।",
+    "back": "Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The stranger comes. Karna offers him gold, land, even a kingdom. He wants only the armour and the earrings.",
+    "text": "वह अजनबी आता है। कर्ण उसे सोना, ज़मीन, यहाँ तक कि राज्य भी पेश करता है। उसे केवल कवच और कुंडल चाहिए।",
+    "back": "That stranger comes. Karna offers him gold, land, even a kingdom. He wants only armor and earrings.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "So Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.",
+    "text": "तब कर्ण एक ऐसा भाला माँगता है जो कभी नहीं चूकता। इंद्र मान जाते हैं, पर वह केवल एक शत्रु को मारेगा।",
+    "back": "Then Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Karna smiles as he cuts the armour away. Indra smiles too. He thinks the Pandavas have already won.",
+    "text": "कवच काटते हुए कर्ण मुस्कुराता है। इंद्र भी मुस्कुराते हैं। उन्हें लगता है कि पांडव जीत ही चुके हैं।",
+    "back": "As he cuts the armor, Karna smiles. Indra also smiles. They think the Pandavas have already won.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it generosity, or pride?",
+    "text": "यह दानवीरता है, या घमंड?",
+    "back": "Is this generosity, or pride?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna's mother asks him to change sides.",
+    "text": "अगली कहानी: कर्ण की माँ उससे पक्ष बदलने को कहती है।",
+    "back": "Next story: Karna's mother tells him to change side.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "अगली कहानी: कर्ण की माँ उससे पक्ष बदलने को कहती है",
+        "issue": "English says 'Next:' and 'asks him to change sides', while Hindi adds 'story' and uses 'tells' (कहती है) instead of 'asks'."
+      }
+    ]
+  }
+]

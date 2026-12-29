@@ -12,7 +12,7 @@ import argparse
 import json
 import re
 
-from .check import lines_of
+from .check import HOOKS_FROM, lines_of
 from .ingest import ROOT
 from .sarvam import BadReply, OverBudget, Run
 from .search import load_topics
@@ -128,7 +128,7 @@ def main():
             raise SystemExit("The %s script of %s is '%s'. Only approved scripts are recorded." % (l["name"], topic["id"], topic.get(status, "backlog")))
         run = Run("voice", what, a.cap)
         try:
-            print("%s: %.1f s" % (topic["id"], record(run, pair(english, script), a.speaker, pace, ROOT / "audio" / topic["id"] / a.speaker, l["code"])))
+            print("%s: %.1f s" % (topic["id"], record(run, pair(english, script), a.speaker, pace, ROOT / "audio" / topic["id"] / a.speaker, l["code"], topic["series"]["number"] >= HOOKS_FROM)))
         finally:
             run.log()
             print("Rs %.2f" % run.spent)

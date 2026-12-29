@@ -1,0 +1,305 @@
+{
+  "flags": [
+    {
+      "line": "beat 3",
+      "problem": "missing: The sun god says the exact words 'Give it away, and you will die.'. The passage does not contain those exact words; it uses a conditional phrasing instead."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "In this armour, no one can kill him. He cuts it off his own body, and gives it away.",
+      "passage_ids": [
+        "MB-03-298-002c",
+        "MB-03-308-002",
+        "MB-03-308-005a"
+      ],
+      "claims": [
+        {
+          "claim": "The armour makes him unkillable so no one can kill him while he has it.",
+          "evidence": "Arrayed in thy mail and ear-rings, thou wilt, O bestower of honours, be incapable of being slain by foes in battle!",
+          "verdict": "supported",
+          "reason": "The passage states that when arrayed in the mail and ear-rings he is incapable of being slain by foes in battle."
+        },
+        {
+          "claim": "He cuts the armour off his own body.",
+          "evidence": "And Karna cutting off the excellent mail from his person",
+          "verdict": "supported",
+          "reason": "The passage describes Karna cutting off the excellent mail from his person."
+        },
+        {
+          "claim": "He gives it away.",
+          "evidence": "gave it to Vasava, still dripping.",
+          "verdict": "supported",
+          "reason": "The passage states that he gave the mail to Vasava."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.",
+      "passage_ids": [
+        "MB-03-298-002b",
+        "MB-03-298-003a",
+        "MB-03-298-003c",
+        "MB-03-307-001a"
+      ],
+      "claims": [
+        {
+          "claim": "He is Karna.",
+          "evidence": "resolved to beg of Karna (his ear-rings)",
+          "verdict": "supported",
+          "reason": "The passage explicitly names Karna as the one from whom the ear-rings are to be begged."
+        },
+        {
+          "claim": "He was born with golden armour and earrings.",
+          "evidence": "the infant was furnished with golden mail, and looked exceedingly beautiful with a face decked in ear-rings",
+          "verdict": "supported",
+          "reason": "The passage describes the infant as having golden mail and ear-rings at the time of discovery."
+        },
+        {
+          "claim": "He has a vow.",
+          "evidence": "Even this, know thou, is my vow!",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that the character declares this to be his vow."
+        },
+        {
+          "claim": "He never refuses a Brahmin.",
+          "evidence": "Thou, O son, givest unto Brahmanas wealth or any other thing that is asked of thee and never refusest anything to anybody",
+          "verdict": "supported",
+          "reason": "The passage states that he gives to Brahmanas and never refuses anything to anybody."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "The god Indra is helping his enemies, the Pandavas. He will come dressed as a Brahmin, and ask for the armour.",
+      "passage_ids": [
+        "MB-03-298-002a",
+        "MB-03-298-002b"
+      ],
+      "claims": [
+        {
+          "claim": "The god Indra is helping his enemies, the Pandavas.",
+          "evidence": "Sakra, ever friendly to the sons of Pandu",
+          "verdict": "supported",
+          "reason": "The passage states Sakra is ever friendly to the sons of Pandu, indicating he aids them."
+        },
+        {
+          "claim": "He will come dressed as a Brahmin.",
+          "evidence": "disguised as a Brahmana!",
+          "verdict": "supported",
+          "reason": "The passage says Sakra will come unto Karna disguised as a Brahmana."
+        },
+        {
+          "claim": "He will ask for the armour.",
+          "evidence": "will come to beg of thee thy ear-rings and coat of mail",
+          "verdict": "supported",
+          "reason": "The passage states he will beg for the ear-rings and coat of mail, which corresponds to the armour."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "The sun god warns Karna in a dream. Give it away, and you will die.",
+      "passage_ids": [
+        "MB-03-298-002a",
+        "MB-03-298-002c"
+      ],
+      "claims": [
+        {
+          "claim": "The sun god warns Karna.",
+          "evidence": "Surya sweetly said unto Karna these words for his benefit",
+          "verdict": "supported",
+          "reason": "The passage states Surya said words to Karna for his benefit after appearing in his dreams."
+        },
+        {
+          "claim": "The warning occurs in a dream.",
+          "evidence": "showed himself, O Bharata, unto him in his dreams",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Surya showed himself unto Karna in his dreams."
+        },
+        {
+          "claim": "The sun god says that if Karna gives away the armour, he will die.",
+          "evidence": "If thou, O Kama, givest away thy beautiful ear-rings born with thee, thy life being shortened, thou wilt meet with death!",
+          "verdict": "supported",
+          "reason": "The passage contains a conditional warning that giving away the ear-rings will lead to death."
+        },
+        {
+          "claim": "The sun god says the exact words 'Give it away, and you will die.'",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passage does not contain those exact words; it uses a conditional phrasing instead."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "I will have fame, says Karna. Fame on a dead man, says the god, is like flowers on a corpse.",
+      "passage_ids": [
+        "MB-03-298-003c",
+        "MB-03-299-001a",
+        "MB-03-299-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Karna says he will have fame.",
+          "evidence": "I will win eternal fame!",
+          "verdict": "supported",
+          "reason": "The passage records Karna stating he will win eternal fame by giving away his ear-rings and mail."
+        },
+        {
+          "claim": "The god says that fame on a dead man is like flowers on a corpse.",
+          "evidence": "The fame of one that is dead is like a garland of flowers around the neck of a corpse",
+          "verdict": "supported",
+          "reason": "The passage records the god comparing the fame of the dead to flowers on a corpse."
+        },
+        {
+          "claim": "The man referred to in the god's statement is dead.",
+          "evidence": "one that is dead",
+          "verdict": "supported",
+          "reason": "The passage explicitly describes the man as dead."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.",
+      "passage_ids": [
+        "MB-03-300-001a",
+        "MB-03-300-002a"
+      ],
+      "claims": [
+        {
+          "claim": "Karna fears breaking his word more than death",
+          "evidence": "Death itself is not fraught with such terrors for me as untruth!",
+          "verdict": "supported",
+          "reason": "The passage directly states that death is less terrible to Karna than untruth, which corresponds to breaking his vow."
+        },
+        {
+          "claim": "The god tells Karna to ask for a weapon in return for the armour",
+          "evidence": "Give me an infallible dart capable of slaying all foes, and I will, O thousand-eyed deity, give the ear-rings with the excellent coat of mail!",
+          "verdict": "supported",
+          "reason": "The passage records the god instructing Karna to request an infallible dart in exchange for the ear-rings and coat of mail."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "The stranger comes. Karna offers him gold, land, even a kingdom. He wants only the armour and the earrings.",
+      "passage_ids": [
+        "MB-03-308-001",
+        "MB-03-308-002"
+      ],
+      "claims": [
+        {
+          "claim": "A stranger comes.",
+          "evidence": "Indra, assuming the guise of a Brahmana, appeared before him",
+          "verdict": "supported",
+          "reason": "The passage states that Indra appeared in the guise of a Brahmana before Karna."
+        },
+        {
+          "claim": "Karna offers the stranger gold.",
+          "evidence": "Of a necklace of gold, and beauteous damsels, and villages with plenty of kine, which shall I give thee?",
+          "verdict": "supported",
+          "reason": "Karna offers a necklace of gold to the Brahmana."
+        },
+        {
+          "claim": "Karna offers the stranger land.",
+          "evidence": "I will give thee homestead land, and fair damsels, and kine, and fields",
+          "verdict": "supported",
+          "reason": "Karna offers homestead land and fields to the Brahmana."
+        },
+        {
+          "claim": "Karna offers the stranger a kingdom.",
+          "evidence": "accept from me the entire kingdom of the earth, rid of enemies and full of prosperity!",
+          "verdict": "supported",
+          "reason": "Karna offers the entire kingdom of the earth to the Brahmana."
+        },
+        {
+          "claim": "The stranger wants only the armour and the earrings.",
+          "evidence": "this coat of mail born with thy body, and these ear-rings also, bestow them on me!",
+          "verdict": "supported",
+          "reason": "The Brahmana asks for the coat of mail and ear-rings and refuses other gifts."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "So Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.",
+      "passage_ids": [
+        "MB-03-308-003a",
+        "MB-03-308-004a"
+      ],
+      "claims": [
+        {
+          "claim": "Karna asks for a weapon that is incapable of being baffled (never misses).",
+          "evidence": "give me a dart incapable of being baffled",
+          "verdict": "supported",
+          "reason": "The passage records Karna requesting a dart incapable of being baffled."
+        },
+        {
+          "claim": "Indra agrees to give the weapon in exchange for Karna's coat of mail and ear-rings.",
+          "evidence": "Do thou give me thy ear-rings, and the coat of mail born with thy body, and in return take this dart on these terms!",
+          "verdict": "supported",
+          "reason": "Indra offers the dart in return for the ear-rings and coat of mail."
+        },
+        {
+          "claim": "The weapon will slay only one powerful enemy when in Karna's hand.",
+          "evidence": "In thy hand, however, this dart, O son of Suta, will slay only one powerful enemy of thine.",
+          "verdict": "supported",
+          "reason": "The passage states the dart will slay only one powerful enemy in Karna's hand."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Karna smiles as he cuts the armour away. Indra smiles too. He thinks the Pandavas have already won.",
+      "passage_ids": [
+        "MB-03-308-005a"
+      ],
+      "claims": [
+        {
+          "claim": "Karna smiles as he cuts the armour away.",
+          "evidence": "beholding that hero among men thus cutting his body with an weapon, smiling ever and anon",
+          "verdict": "supported",
+          "reason": "The passage describes Karna cutting his body with a weapon while smiling ever and anon."
+        },
+        {
+          "claim": "Indra smiles too.",
+          "evidence": "thought with a smile that the business of the sons of Pandu had already been completed",
+          "verdict": "supported",
+          "reason": "The passage states that Sakra thought with a smile."
+        },
+        {
+          "claim": "He thinks the Pandavas have already won.",
+          "evidence": "the business of the sons of Pandu had already been completed",
+          "verdict": "supported",
+          "reason": "The passage says Sakra thought the business of the sons of Pandu had already been completed."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Karna's mother asks him to change sides.",
+      "passage_ids": [
+        "MB-05-145-002a",
+        "MB-05-145-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Karna's mother reveals to Karna that he is her son and not the son of Radha and Adhiratha.",
+          "evidence": "Kunti said, 'Thou art Kunti's son, and not Radha's.",
+          "verdict": "supported",
+          "reason": "The passage records Kunti speaking to Karna and telling him he is her son, not Radha's."
+        },
+        {
+          "claim": "She urges him to change sides and join the Pandavas by uniting with Arjuna.",
+          "evidence": "do thou enjoy that prosperity. Let the Kurus behold today the union of Karna and Arjuna.",
+          "verdict": "supported",
+          "reason": "The passage instructs him to enjoy the prosperity of the Pandavas and to unite with Arjuna, which is a request to change sides."
+        }
+      ]
+    }
+  ]
+}

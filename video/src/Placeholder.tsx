@@ -1,4 +1,5 @@
 // The painted sheet every drawn scene sits on. Each episode has its own file in scenes/.
+import { Cut } from "./Paper";
 import { SCROLL } from "./Scroll";
 import { amba } from "./scenes/amba";
 import { ashwatthamaIsDead } from "./scenes/ashwatthama-is-dead";
@@ -7,6 +8,7 @@ import { draupadisQuestion } from "./scenes/draupadis-question";
 import { ekalavyaThumb } from "./scenes/ekalavya-thumb";
 import { karnaRefusesKrishna } from "./scenes/karna-refuses-krishna";
 import { karnasWheel } from "./scenes/karnas-wheel";
+import { kumbhakarnaFights } from "./scenes/kumbhakarna-fights";
 import { ramaAcceptsExile } from "./scenes/rama-accepts-exile";
 import { ramaShootsVali } from "./scenes/rama-shoots-vali";
 import { shalyasPromise } from "./scenes/shalyas-promise";
@@ -29,6 +31,7 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "bhishmas-vow": bhishmasVow,
   amba,
   "shalyas-promise": shalyasPromise,
+  "kumbhakarna-fights": kumbhakarnaFights,
 };
 
 // Shadow puppets on a lit cloth. The cloth, curtain and stage are in Puppet.tsx and stand still while the scenes slide.
@@ -63,6 +66,9 @@ export const ScrollScene: React.FC<P & { id: string }> = ({ id, ...p }) => (
     <g filter="url(#hand)"><g transform="translate(0 70)"><Puppets.Provider value="scroll">{art[id]?.[p.index]?.(p)}</Puppets.Provider></g></g>
   </svg>
 );
+
+// Cut from paper. The hall behind is in Paper.tsx.
+export const PaperScene: React.FC<P & { id: string }> = ({ id, ...p }) => <svg viewBox="0 0 1080 1920" width="100%" height="100%"><defs><Cut /></defs>{art[id]?.[p.index]?.(p)}</svg>;
 
 export const Placeholder: React.FC<P & { id: string }> = ({ id, ...p }) => (
   <svg viewBox="0 0 1080 1920" width="100%" height="100%">

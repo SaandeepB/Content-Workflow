@@ -2,7 +2,7 @@ import json
 import socket
 import unittest
 from unittest import mock
-from engine.check import check, claim_flags, longest_copy, review_page, rule_flags
+from engine.check import check, claim_flags, hook_flags, longest_copy, review_page, rule_flags
 from engine.sarvam import BadReply, OverBudget, Run, http_post
 
 P = [{"id": "X-1", "text": "The king fell on the ground, wounded by the arrow of his foe."}, {"id": "X-2", "text": "Then he spoke to his son."}]
@@ -92,6 +92,24 @@ class Teaser(unittest.TestCase):
              "closing_question": "Was it fair?", "teaser": {"text": "Next: a lie.", "passage_ids": []}, "telling": "Vyasa's Mahabharata"}
         self.assertEqual([l[0] for l in lines_of(s)][-2:], ["closing question", "teaser"])
         self.assertIn("teaser", [label for label, _ in rule_flags(s, [{"id": "X-1", "text": "other"}])])
+
+
+class Hooks(unittest.TestCase):
+    def flags(self, number=20, hook="He sleeps on.", kind="shock", before="high-stakes", n=1, saved=None):
+        topic = {"series": {"number": number}, "hook_type": kind, "hook_text": saved or hook}
+        return " | ".join(p for _, p in hook_flags(topic, script(hook, n=n), [{"series": {"number": number - 1}, "hook_type": before}]))
+
+    def test_new_episodes_need_a_short_varied_hook(self):
+        self.assertEqual(self.flags(), "")
+        self.assertIn("9 words", self.flags(hook="one two three four five six seven eight nine"))
+        self.assertIn("banned", self.flags(hook="Long ago, he slept."))
+        self.assertIn("same hook_type", self.flags(before="shock"))
+        self.assertIn("Needs a hook_type", self.flags(kind="surprise"))
+        self.assertIn("Is not the hook_text", self.flags(saved="Something else."))
+        self.assertIn("the most is 145", self.flags(n=2))
+
+    def test_older_episodes_are_left_alone(self):
+        self.assertEqual(self.flags(number=19, hook="Long ago there was a king who never ever slept.", kind=None, n=2), "")
 
 
 if __name__ == "__main__":

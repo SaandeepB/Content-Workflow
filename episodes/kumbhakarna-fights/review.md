@@ -1,137 +1,12 @@
 # Kumbhakarna fights for his brother
 
-Valmiki's Ramayana | 176 words, about 73 seconds | 31 claims checked | 2 flags to look at
+Valmiki's Ramayana | 143 words, about 60 seconds | 29 claims checked | 2 flags to look at
 
 To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 
 ## Hook
 
-**This is your own fault, he tells his brother. Then he goes out to fight for him.**
-
-`RM-06-063-001a` (Yuddha Kanda, section 63, line 54372 of pg24869.txt)
-
-> Then Kumbhakarṇa laughed aloud
-> And cried; “O Monarch, once so proud,
-> We warned thee, but thou wouldst not hear;
-> And now the fruits of sin appear.
-> We warned thee, I, thy nobles, all
-> Who loved thee, in thy council hall.
-> Those sovereigns who with blinded eyes
-> Neglect the foe their hearts despise,
-> Soon, falling from their high estate
-> Bring on themselves the stroke of fate.
-
-`RM-06-065-001` (Yuddha Kanda, section 65, line 54500 of pg24869.txt)
-
-> But haughty Kumbhakarṇa spurned
-> His counsel, and to Rávaṇ turned:
-> “Thy life from peril will I free
-> And slay the foe who threatens thee.
-> A hero never vaunts in vain,
-> Like bellowing clouds devoid of rain,
-> Nor, Monarch, be thine ear inclined
-> To counsellors of slavish kind,
-> Who with mean arts their king mislead
-> And mar each gallant plan and deed.
-> O, let not words like his beguile
-> The glorious king of Lanká’s isle.”
-
-## Beat 1
-
-**The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army is at the walls, and Ravana is afraid.**
-
-> FLAG: missing: Ravana is king of Lanka.. The passage calls him lord of giants but does not state he is king of Lanka.
-
-> FLAG: changed: He stole Rama's wife, Sita.. The passage says he stole the child of Janak, not Rama's wife or Sita.
-
-`RM-06-017-003a` (Yuddha Kanda, section 17, line 50252 of pg24869.txt)
-
-> Meanwhile Vibhishaṇ with the four
-> Stood high above the ocean shore.
-> Sugríva and the chiefs he spied,
-> And raised his mighty voice and cried:
-> “From Rávaṇ, lord of giants, I
-> His brother, named Vibhishaṇ, fly.
-> From Janasthán he stole the child
-> Of Janak by his art beguiled,
-> And in his palace locked and barred
-> Surrounds her with a Rákshas guard.
-
-`RM-06-060-005a` (Yuddha Kanda, section 60, line 54193 of pg24869.txt)
-
-> Yúpáksha answered: “Chieftain, hear;
-> No God or fiend excites our fear.
-> But men in arms our walls assail:
-> We tremble lest their might prevail.
-> For vengeful Ráma vows to slay
-> The foe who stole his queen away,
-> And, matchless for his warlike deeds,
-> A host of mighty Vánars leads.
-
-`RM-06-062-002b` (Yuddha Kanda, section 62, line 54343 of pg24869.txt)
-
-> Though never in the deadly field
-> My Rákshas troops were known to yield,
-> The bravest of the giant train
-> Have fallen by the Vánars slain.
-> Hence comes my fear. O fierce and brave,
-> Go forth, our threatened Lanká save.
-> Go forth, a dreadful vengeance take:
-> For this, O chief, I bade thee wake.
-
-`RM-06-063-001b` (Yuddha Kanda, section 63, line 54372 of pg24869.txt)
-
-> Accept at length, thy life to save,
-> The counsel sage Vibhishaṇ gave,
-> The prudent counsel spurned before,
-> And Sítá to her lord restore.”
-
-## Beat 2
-
-**He sends for his strongest warrior, the giant Kumbhakarna. But a curse makes the giant sleep for six months at a time.**
-
-`RM-06-060-003c` (Yuddha Kanda, section 60, line 54087 of pg24869.txt)
-
-> Let warders on the rampart stand:
-> Place at each gate a watchful band;
-> And, terror of immortal eyes,
-> Let mightiest Kumbhakarṇa rise.
-> He, slumbering, free from care and pain,
-> By Brahmá’s curse, for months has lain.
-> But when Prahasta’s death he hears,
-> Mine own defeat and doubts and fears,
-> The chief will rise to smite the foe
-> And his unrivalled valour show.
-> Then Raghu’s royal sons and all
-> The Vánars neath his might will fall.”
-
-`RM-06-061-002d` (Yuddha Kanda, section 61, line 54244 of pg24869.txt)
-
-> “O Brahmá,” thus the suppliants cried,
-> “Some refuge for this woe provide.
-> If thus his maw the giant sate
-> Soon will the world be desolate.”
-> The Self-existent calmed their woe,
-> And spake in anger to their foe:
-> “As thou wast born, Pulastya’s son,
-> That worlds might weep by thee undone,
-> Thou like the dead henceforth shalt be:
-> Such is the curse I lay on thee.”
-
-`RM-06-061-002f` (Yuddha Kanda, section 61, line 54244 of pg24869.txt)
-
-> Still thou, O Lord, thy word must keep,
-> He may not die, but let him sleep.
-> Yet fix a time for him to break
-> The chains of slumber and awake.”
-> He ceased: and Brahmá made reply;
-> “Six months in slumber shall he lie
-> And then arising for a day
-> Shall cast the numbing bonds away.”
-
-## Beat 3
-
-**Drums do not wake him. Clubs do not wake him. In the end, elephants have to walk on him.**
+**They beat him with clubs. He sleeps on.**
 
 `RM-06-060-004c` (Yuddha Kanda, section 60, line 54116 of pg24869.txt)
 
@@ -154,6 +29,98 @@ To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 > He moved not once, nor felt the shock.
 > The giants made one effort more
 > With shell and drum and shout and roar.
+
+## Beat 1
+
+**The city is surrounded, and the king needs this giant awake.**
+
+`RM-06-060-003c` (Yuddha Kanda, section 60, line 54087 of pg24869.txt)
+
+> Let warders on the rampart stand:
+> Place at each gate a watchful band;
+> And, terror of immortal eyes,
+> Let mightiest Kumbhakarṇa rise.
+> He, slumbering, free from care and pain,
+> By Brahmá’s curse, for months has lain.
+> But when Prahasta’s death he hears,
+> Mine own defeat and doubts and fears,
+> The chief will rise to smite the foe
+> And his unrivalled valour show.
+> Then Raghu’s royal sons and all
+> The Vánars neath his might will fall.”
+
+`RM-06-062-002a` (Yuddha Kanda, section 62, line 54343 of pg24869.txt)
+
+> Fierce flashed the flame from Rávaṇ’s eye,
+> As thus in wrath he made reply:
+> “Fair time, I ween, for sleep is this,
+> To lull thy soul in tranquil bliss,
+> Unheeding, in oblivion drowned,
+> The dangers that our lives surround.
+> Brave Ráma, Daśaratha’s son,
+> A passage o’er the sea has won,
+> And, with the Vánar monarch’s aid,
+> Round Lanká’s walls his hosts arrayed.
+
+`RM-06-062-002b` (Yuddha Kanda, section 62, line 54343 of pg24869.txt)
+
+> Though never in the deadly field
+> My Rákshas troops were known to yield,
+> The bravest of the giant train
+> Have fallen by the Vánars slain.
+> Hence comes my fear. O fierce and brave,
+> Go forth, our threatened Lanká save.
+> Go forth, a dreadful vengeance take:
+> For this, O chief, I bade thee wake.
+
+## Beat 2
+
+**He is Kumbhakarna, the king's brother, cursed to sleep for months.**
+
+> FLAG: missing: He is the king's brother. The passages do not state that Kumbhakarna is the king's brother.
+
+`RM-06-060-003c` (Yuddha Kanda, section 60, line 54087 of pg24869.txt)
+
+> Let warders on the rampart stand:
+> Place at each gate a watchful band;
+> And, terror of immortal eyes,
+> Let mightiest Kumbhakarṇa rise.
+> He, slumbering, free from care and pain,
+> By Brahmá’s curse, for months has lain.
+> But when Prahasta’s death he hears,
+> Mine own defeat and doubts and fears,
+> The chief will rise to smite the foe
+> And his unrivalled valour show.
+> Then Raghu’s royal sons and all
+> The Vánars neath his might will fall.”
+
+`RM-06-061-002f` (Yuddha Kanda, section 61, line 54244 of pg24869.txt)
+
+> Still thou, O Lord, thy word must keep,
+> He may not die, but let him sleep.
+> Yet fix a time for him to break
+> The chains of slumber and awake.”
+> He ceased: and Brahmá made reply;
+> “Six months in slumber shall he lie
+> And then arising for a day
+> Shall cast the numbing bonds away.”
+
+`RM-06-063-003a` (Yuddha Kanda, section 63, line 54402 of pg24869.txt)
+
+> To calm his wrath, his soul to ease,
+> The younger spake in words like these:
+> “Yea, from our bosoms let us cast
+> All idle sorrow for the past.
+> Let grief and anger be repressed:
+> Again be firm and self-possessed.
+> This day, O Monarch, shalt thou see
+> The Vánar legions turn and flee,
+> And Ráma and his brother slain
+> With their hearts’ blood shall dye the plain.
+
+## Beat 3
+
+**So they send in elephants. They walk on him, and he wakes. But will he fight?**
 
 `RM-06-060-004e` (Yuddha Kanda, section 60, line 54116 of pg24869.txt)
 
@@ -187,31 +154,57 @@ To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 
 ## Beat 4
 
-**He hears the news and goes to the king. We all warned you, he says. Now give Sita back.**
+**King Ravana stole Rama's wife, Sita. That is Rama's army outside.**
 
-`RM-06-060-005a` (Yuddha Kanda, section 60, line 54193 of pg24869.txt)
+> FLAG: changed: King Ravana stole Rama's wife, Sita. The passage states he stole the child of Janak, not Rama's wife Sita.
 
-> Yúpáksha answered: “Chieftain, hear;
-> No God or fiend excites our fear.
-> But men in arms our walls assail:
-> We tremble lest their might prevail.
-> For vengeful Ráma vows to slay
-> The foe who stole his queen away,
-> And, matchless for his warlike deeds,
-> A host of mighty Vánars leads.
+`RM-06-017-003a` (Yuddha Kanda, section 17, line 50252 of pg24869.txt)
 
-`RM-06-062-001a` (Yuddha Kanda, section 62, line 54322 of pg24869.txt)
+> Meanwhile Vibhishaṇ with the four
+> Stood high above the ocean shore.
+> Sugríva and the chiefs he spied,
+> And raised his mighty voice and cried:
+> “From Rávaṇ, lord of giants, I
+> His brother, named Vibhishaṇ, fly.
+> From Janasthán he stole the child
+> Of Janak by his art beguiled,
+> And in his palace locked and barred
+> Surrounds her with a Rákshas guard.
 
-> Along bright Lanká’s royal road
-> The giant, roused from slumber, strode,
-> While from the houses on his head
-> A rain of fragrant flowers was shed.
-> He reached the monarch’s gate whereon
-> Rich gems and golden fretwork shone.
-> Through court and corridor that shook
-> Beneath his tread his way he took,
-> And stood within the chamber where
-> His brother sat in dark despair.
+`RM-06-060-003b` (Yuddha Kanda, section 60, line 54087 of pg24869.txt)
+
+> She in a later birth became
+> King Janak’s child, now Ráma’s dame.
+> Nandíśvara foretold this fate,
+> And Umá when I moved her hate,
+> And Rambhá, and the lovely child
+> Of Varuṇ by my touch defiled.
+> I know the fated hour is nigh:
+> Hence, captains, to your stations fly.
+
+`RM-06-062-002a` (Yuddha Kanda, section 62, line 54343 of pg24869.txt)
+
+> Fierce flashed the flame from Rávaṇ’s eye,
+> As thus in wrath he made reply:
+> “Fair time, I ween, for sleep is this,
+> To lull thy soul in tranquil bliss,
+> Unheeding, in oblivion drowned,
+> The dangers that our lives surround.
+> Brave Ráma, Daśaratha’s son,
+> A passage o’er the sea has won,
+> And, with the Vánar monarch’s aid,
+> Round Lanká’s walls his hosts arrayed.
+
+`RM-06-063-001b` (Yuddha Kanda, section 63, line 54372 of pg24869.txt)
+
+> Accept at length, thy life to save,
+> The counsel sage Vibhishaṇ gave,
+> The prudent counsel spurned before,
+> And Sítá to her lord restore.”
+
+## Beat 5
+
+**The giant laughs. We warned you, he says. Give her back.**
 
 `RM-06-063-001a` (Yuddha Kanda, section 63, line 54372 of pg24869.txt)
 
@@ -233,9 +226,9 @@ To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 > The prudent counsel spurned before,
 > And Sítá to her lord restore.”
 
-## Beat 5
+## Beat 6
 
-**Their brother Vibhishana gave the same advice. Ravana would not listen, so Vibhishana joined Rama.**
+**Another brother said the same, then left to join Rama.**
 
 `RM-06-017-003a` (Yuddha Kanda, section 17, line 50252 of pg24869.txt)
 
@@ -277,9 +270,9 @@ To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 > The prudent counsel spurned before,
 > And Sítá to her lord restore.”
 
-## Beat 6
+## Beat 7
 
-**Ravana is angry. If I made mistakes, this is no time to blame me. Brother, help me put them right.**
+**Ravana is angry. Do not blame me now, he says. Help me.**
 
 `RM-06-063-002` (Yuddha Kanda, section 63, line 54387 of pg24869.txt)
 
@@ -298,9 +291,9 @@ To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 > Up, brother; let thy loving care
 > The errors of thy king repair.”
 
-## Beat 7
+## Beat 8
 
-**Kumbhakarna calms him. Forget the past, he says. I would fight the gods themselves for you.**
+**Then the giant gives his answer. Forget the past. For you, I would fight the gods.**
 
 `RM-06-063-003a` (Yuddha Kanda, section 63, line 54402 of pg24869.txt)
 
@@ -328,9 +321,9 @@ To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 > Deep in his breast my darts shall sink,
 > And torrents of his life-blood drink.
 
-## Beat 8
+## Beat 9
 
-**Rama's soldiers run from him in terror. He fights on until he meets Rama, and Rama kills him.**
+**Rama's soldiers run in terror. He fights on, until Rama kills him.**
 
 `RM-06-066-001a` (Yuddha Kanda, section 66, line 54557 of pg24869.txt)
 
@@ -349,28 +342,6 @@ To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 > Nor could their hosts his charge repel.
 > Then trembling, nor ashamed to run,
 > They turned and fled to Raghu’s son.
-
-`RM-06-067-007a` (Yuddha Kanda, section 67, line 54821 of pg24869.txt)
-
-> Straight at the king the giant sped,
-> And earth was shaken at his tread.
-> His bow the hero grasped and strained,
-> And deadly shafts in torrents rained.
-> As Kumbhakarṇa felt each stroke
-> From his huge mouth burst fire and smoke;
-> His hands were loosed in mortal pain
-> And dropped his weapons on the plain.
-
-`RM-06-067-009c` (Yuddha Kanda, section 67, line 54873 of pg24869.txt)
-
-> Then from the bow of Ráma sped
-> Two arrows, each with crescent head;
-> And, winged with might which naught could stay,
-> They cut the giant’s legs away.
-> They fell, and awful was the sound
-> As those vast columns shook the ground;
-> And sky and sea and hill and cave
-> In echoing roars their answer gave.
 
 `RM-06-067-009d` (Yuddha Kanda, section 67, line 54873 of pg24869.txt)
 
@@ -392,4 +363,30 @@ To approve: set `status` to `approved` for `kumbhakarna-fights` in topics.json.
 
 ## Closing question
 
-**Is he a better brother than Vibhishana?**
+**Who is the better brother: the one who left, or the one who stayed?**
+
+## Teaser
+
+**Next: a prince is handed the throne meant for his brother.**
+
+`RM-02-072-011b` (Ayodhya Kanda, section 72, line 20848 of pg24869.txt)
+
+> But when I heard the monarch planned
+> To give the realm to Ráma’s hand,
+> I prayed that Ráma hence might flee,
+> And claimed the throne, my son, for thee.
+> The king maintained the name he bare,
+> And did according to my prayer,
+> And Ráma, with his brother, sent,
+> And Sítá, forth to banishment.
+
+`RM-02-082-001b` (Ayodhya Kanda, section 82, line 21886 of pg24869.txt)
+
+> And still has faithful Ráma stood
+> Firm to the duty of the good,
+> And kept his father’s hest aright,
+> As the moon keeps its own dear light.
+> Thus sire and brother yield to thee
+> This realm from all annoyance free:
+> Rejoice thy lords: enjoy thine own:
+> Anointed king, ascend the throne.

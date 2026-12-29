@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "Father will not sell the eldest. Mother will not give up the youngest. So the middle son says, take me.",
+    "text": "తండ్రి పెద్ద కొడుకును అమ్మనంటాడు. తల్లి చిన్న కొడుకును వదలనంటుంది. అప్పుడు మధ్యవాడు, నన్ను తీసుకెళ్ళండి, అంటాడు.",
+    "back": "Father will not sell the eldest son. Mother will not give up the youngest son. Then the middle one says, take me.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The god Indra steals a king's sacrificial horse. Bring back the horse, says the priest, or bring a man to die instead.",
+    "text": "ఒక రాజు యాగ గుర్రాన్ని ఇంద్రుడు ఎత్తుకుపోతాడు. గుర్రాన్ని తీసుకురండి, అంటాడు పురోహితుడు, లేదా దాని బదులు బలికి ఒక మనిషిని తెండి.",
+    "back": "Indra steals a king's sacrificial horse. Bring the horse back, says the priest, or bring a man for sacrifice in its place.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "తెండి",
+        "issue": "Spelling error: should be 'తీండి' (bring)."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "The king searches many lands. At last he offers a hermit a hundred thousand cows for one son.",
+    "text": "రాజు ఎన్నో దేశాలు వెతుకుతాడు. చివరికి ఒక మునికి, ఒక కొడుకు కోసం లక్ష ఆవులు ఇస్తానంటాడు.",
+    "back": "The king searches many countries. Finally to a sage, for one son, a hundred thousand cows I will give, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఇస్తానంటాడు",
+        "issue": "The English uses third-person narration ('he offers'), but the Telugu renders it as first-person direct speech ('I will give')."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "The middle boy is Shunahshepa. No one forces him. The son in between, he says, is the one they sell.",
+    "text": "మధ్యవాడి పేరు శునఃశేపుడు. ఎవరూ బలవంతం చేయలేదు. అమ్మేది మధ్య కొడుకునే, అంటాడు.",
+    "back": "The middle one's name is Shunahshepa. No one forced. The one who is sold is the middle son, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "The king takes him away. When they stop to rest, he sees his uncle, the sage Vishvamitra.",
+    "text": "రాజు అతన్ని తీసుకెళ్తాడు. విశ్రాంతి కోసం ఆగినప్పుడు, అతనికి తన మేనమామ విశ్వామిత్ర మహర్షి కనిపిస్తాడు.",
+    "back": "The king takes him away. When stopped for rest, to him his uncle Vishvamitra sage appears.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "The boy runs into his arms. I have no father, he says, and no mother. Save me.",
+    "text": "అబ్బాయి పరుగెత్తి అతన్ని హత్తుకుంటాడు. నాకు తండ్రి లేడు, అంటాడు, తల్లీ లేదు. నన్ను కాపాడండి.",
+    "back": "The boy runs and hugs him. I have no father, he says, no mother. Save me.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Vishvamitra asks his own sons to die instead. They mock him. Would you save another man's son, and not your own?",
+    "text": "అతని బదులు చనిపొమ్మని విశ్వామిత్రుడు తన కొడుకులనే అడుగుతాడు. వాళ్ళు ఎగతాళి చేస్తారు. వేరేవాళ్ళ కొడుకును కాపాడి, మీ కొడుకులను వదిలేస్తారా?",
+    "back": "In his place to die, Vishvamitra asks his own sons. They mock. Another man's son save, your sons leave?",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "He curses them. Then he teaches the boy two hymns for the sacrifice.",
+    "text": "అతను వాళ్ళను శపిస్తాడు. తర్వాత యాగం కోసం అబ్బాయికి రెండు స్తోత్రాలు నేర్పిస్తాడు.",
+    "back": "He curses them. After that for the sacrifice to the boy two hymns teaches.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The boy is tied to the post. He sings. The gods are pleased, and let him live.",
+    "text": "అబ్బాయిని స్తంభానికి కడతారు. అతను పాడతాడు. దేవతలు సంతోషించి, అతన్ని బతకనిస్తారు.",
+    "back": "The boy to the post is tied. He sings. Gods being pleased, him let live.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "బతకనిస్తారు",
+        "issue": "Non-standard or misspelled verb; standard form is 'బతికిస్తారు'."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Who failed him most?",
+    "text": "అతనికి అందరికంటే ఎక్కువ అన్యాయం చేసింది ఎవరు?",
+    "back": "Who did the most injustice to him?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna lies to his teacher, to learn a secret weapon.",
+    "text": "తర్వాతి కథ: రహస్య అస్త్రం నేర్చుకోవాలని కర్ణుడు గురువుతో అబద్ధం చెప్తాడు.",
+    "back": "Next story: to learn a secret weapon, Karna to teacher a lie tells.",
+    "problems": []
+  }
+]

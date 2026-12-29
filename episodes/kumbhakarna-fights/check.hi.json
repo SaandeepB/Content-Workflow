@@ -1,78 +1,109 @@
 [
   {
     "line": "hook",
-    "english": "This is your own fault, he tells his brother. Then he goes out to fight for him.",
-    "text": "यह आपकी अपनी ग़लती है, वह अपने भाई से कहता है। फिर वह उसी के लिए लड़ने निकलता है।",
-    "back": "This is your own fault, he says to his brother. Then he goes out to fight for him.",
+    "english": "They beat him with clubs. He sleeps on.",
+    "text": "वे उसे गदाओं से पीटते हैं। वह सोता रहता है।",
+    "back": "They beat him with maces. He keeps sleeping.",
     "problems": []
   },
   {
     "line": "beat 1",
-    "english": "The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army is at the walls, and Ravana is afraid.",
-    "text": "भाई है लंका का राजा रावण। उसने राम की पत्नी सीता को चुराया है। अब राम की सेना दीवारों तक आ पहुँची है, और रावण डरा हुआ है।",
-    "back": "The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army has come up to the walls, and Ravana is scared.",
-    "problems": []
-  },
-  {
-    "line": "beat 2",
-    "english": "He sends for his strongest warrior, the giant Kumbhakarna. But a curse makes the giant sleep for six months at a time.",
-    "text": "वह अपने सबसे बलवान योद्धा, विशालकाय कुंभकर्ण को बुलवाता है। पर एक शाप के कारण वह एक बार में छह महीने सोता है।",
-    "back": "He calls for his strongest warrior, the giant Kumbhakarna. But because of a curse, he sleeps for six months at a time.",
-    "problems": []
-  },
-  {
-    "line": "beat 3",
-    "english": "Drums do not wake him. Clubs do not wake him. In the end, elephants have to walk on him.",
-    "text": "ढोल से वह नहीं जागता। गदाओं की मार से भी नहीं जागता। आख़िर हाथियों को उस पर चलना पड़ता है।",
-    "back": "He does not wake with drums. He does not wake even with the strike of maces. In the end, elephants have to walk on him.",
-    "problems": []
-  },
-  {
-    "line": "beat 4",
-    "english": "He hears the news and goes to the king. We all warned you, he says. Now give Sita back.",
-    "text": "ख़बर सुनकर वह राजा के पास जाता है। हम सबने आपको चेताया था, वह कहता है। अब सीता को लौटा दीजिए।",
-    "back": "Hearing the news, he goes to the king. We all warned you, he says. Now return Sita.",
-    "problems": []
-  },
-  {
-    "line": "beat 5",
-    "english": "Their brother Vibhishana gave the same advice. Ravana would not listen, so Vibhishana joined Rama.",
-    "text": "उनके भाई विभीषण ने भी यही सलाह दी थी। रावण ने नहीं सुनी, तो विभीषण राम से जा मिला।",
-    "back": "Their brother Vibhishana had also given this same advice. Ravana did not listen, so Vibhishana joined with Rama.",
-    "problems": []
-  },
-  {
-    "line": "beat 6",
-    "english": "Ravana is angry. If I made mistakes, this is no time to blame me. Brother, help me put them right.",
-    "text": "रावण को गुस्सा आता है। मुझसे ग़लतियाँ हुई हों, तो भी यह दोष देने का समय नहीं। भाई, उन्हें सुधारने में मेरी मदद करो।",
-    "back": "Ravana gets angry. Even if I have made mistakes, this is not the time to blame. Brother, help me in correcting them.",
+    "english": "The city is surrounded, and the king needs this giant awake.",
+    "text": "शहर घिर चुका है, और राजा के लिए इस विशालकाय राक्षस का जागना ज़रूरी है।",
+    "back": "The city has been surrounded, and for the king, this giant demon's waking is necessary.",
     "problems": [
       {
         "kind": "meaning",
-        "words": "यह दोष देने का समय नहीं",
-        "issue": "The English says 'blame me' but the Hindi omits the object 'me'."
+        "words": "विशालकाय राक्षस",
+        "issue": "English says 'this giant' but Hindi adds 'demon'."
       }
     ]
   },
   {
+    "line": "beat 2",
+    "english": "He is Kumbhakarna, the king's brother, cursed to sleep for months.",
+    "text": "वह है कुंभकर्ण, राजा का भाई, जिसे महीनों सोने का शाप मिला है।",
+    "back": "He is Kumbhakarna, the king's brother, who has received a curse to sleep for months.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "So they send in elephants. They walk on him, and he wakes. But will he fight?",
+    "text": "इसलिए वे हाथी भेजते हैं। हाथी उस पर चलते हैं, और वह जाग जाता है। पर क्या वह लड़ेगा?",
+    "back": "Therefore they send elephants. Elephants walk on him, and he wakes up. But will he fight?",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "King Ravana stole Rama's wife, Sita. That is Rama's army outside.",
+    "text": "राजा रावण ने राम की पत्नी सीता को चुराया है। बाहर राम की सेना खड़ी है।",
+    "back": "King Ravana has stolen Rama's wife Sita. Outside Rama's army is standing.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "The giant laughs. We warned you, he says. Give her back.",
+    "text": "कुंभकर्ण हँसता है। हमने आपको चेताया था, वह कहता है। उसे लौटा दीजिए।",
+    "back": "Kumbhakarna laughs. We had warned you, he says. Give her back.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Another brother said the same, then left to join Rama.",
+    "text": "एक और भाई ने भी यही कहा था, फिर वह राम से जा मिला।",
+    "back": "Another brother had also said the same, then he joined with Rama.",
+    "problems": []
+  },
+  {
     "line": "beat 7",
-    "english": "Kumbhakarna calms him. Forget the past, he says. I would fight the gods themselves for you.",
-    "text": "कुंभकर्ण उसे शांत करता है। बीती बातें भूल जाइए, वह कहता है। आपके लिए मैं देवताओं से भी लड़ जाऊँगा।",
-    "back": "Kumbhakarna calms him. Forget the past things, he says. For you I would fight even the gods.",
+    "english": "Ravana is angry. Do not blame me now, he says. Help me.",
+    "text": "रावण को गुस्सा आता है। अभी मुझे दोष मत दो, वह कहता है। मेरी मदद करो।",
+    "back": "Ravana gets angry. Do not blame me now, he says. Help me.",
     "problems": []
   },
   {
     "line": "beat 8",
-    "english": "Rama's soldiers run from him in terror. He fights on until he meets Rama, and Rama kills him.",
-    "text": "राम के सैनिक डरकर उससे भागते हैं। वह तब तक लड़ता है जब तक राम सामने नहीं आते, और राम उसे मार देते हैं।",
-    "back": "Rama's soldiers run away from him in fear. He fights until Rama comes in front, and Rama kills him.",
-    "problems": []
+    "english": "Then the giant gives his answer. Forget the past. For you, I would fight the gods.",
+    "text": "तब कुंभकर्ण अपना जवाब देता है। बीती बातें भूल जाइए। आपके लिए मैं देवताओं से भी लड़ जाऊँगा।",
+    "back": "Then Kumbhakarna gives his answer. Forget past things. For you, I will fight even the gods.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "भी",
+        "issue": "English does not include 'even'; Hindi adds 'even'."
+      },
+      {
+        "kind": "meaning",
+        "words": "लड़ जाऊँगा",
+        "issue": "English says 'would fight' (conditional), Hindi says 'will fight' (future)."
+      }
+    ]
+  },
+  {
+    "line": "beat 9",
+    "english": "Rama's soldiers run in terror. He fights on, until Rama kills him.",
+    "text": "राम के सैनिक डर के मारे भागते हैं। वह तब तक लड़ता रहता है, जब तक राम उसे मार नहीं देते।",
+    "back": "Rama's soldiers run out of fear. He keeps fighting until Rama kills him.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "मार नहीं देते",
+        "issue": "The word order is unnatural; a native speaker would say 'नहीं मार देते' in the 'जब तक' construction."
+      }
+    ]
   },
   {
     "line": "closing question",
-    "english": "Is he a better brother than Vibhishana?",
-    "text": "क्या वह विभीषण से बेहतर भाई है?",
-    "back": "Is he a better brother than Vibhishana?",
+    "english": "Who is the better brother: the one who left, or the one who stayed?",
+    "text": "बेहतर भाई कौन है: जो चला गया, या जो साथ रहा?",
+    "back": "Who is the better brother: the one who went, or the one who stayed?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a prince is handed the throne meant for his brother.",
+    "text": "अगली कहानी: एक राजकुमार को वह राजगद्दी दी जाती है, जो उसके भाई के लिए थी।",
+    "back": "Next story: a prince is given that throne, which was for his brother.",
     "problems": []
   }
 ]

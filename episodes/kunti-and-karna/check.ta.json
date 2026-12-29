@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "She gave him up when he was born. Now she needs him.",
+    "text": "பிறந்தவுடன் அவள் அவனைக் கைவிட்டாள். இப்போது அவளுக்கு அவன் தேவைப்படுகிறான்.",
+    "back": "As soon as he was born she abandoned him. Now she needs him.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Kunti's sons, the Pandavas, are going to war. The man she fears most is their enemy, Karna.",
+    "text": "குந்தியின் மகன்களான பாண்டவர்கள் போருக்குப் போகிறார்கள். அவள் மிகவும் அஞ்சுவது அவர்கள் எதிரியான கர்ணனுக்குத்தான்.",
+    "back": "Kunti's sons, the Pandavas, are going to war. She fears most their enemy Karna.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "She has a secret. Before she was married, she had a son by the sun god. He is Karna.",
+    "text": "அவளுக்கு ஒரு ரகசியம் உண்டு. திருமணத்துக்கு முன்பே, சூரியதேவனால் அவளுக்கு ஒரு மகன் பிறந்தான். அவன்தான் கர்ணன்.",
+    "back": "She has a secret. Before marriage, by the sun god a son was born to her. He is Karna.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "She waits by the river while he prays. He turns, and bows. I am Karna, he says, son of Radha.",
+    "text": "அவன் வழிபடும்போது அவள் ஆற்றங்கரையில் காத்திருக்கிறாள். அவன் திரும்பி, வணங்குகிறான். நான் கர்ணன், என்கிறான், ராதையின் மகன்.",
+    "back": "When he is praying she waits on the riverbank. He turns, bows. I am Karna, he says, son of Radha.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "No, she says. You are my son. The Pandavas are your brothers. Come and join them.",
+    "text": "இல்லை, என்கிறாள். நீ என் மகன். பாண்டவர்கள் உன் தம்பிகள். வந்து அவர்களோடு சேர்.",
+    "back": "No, she says. You are my son. The Pandavas are your younger brothers. Come and join with them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "தம்பிகள்",
+        "issue": "in English the line says 'brothers' but the Tamil specifies 'younger brothers'"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+    "text": "சூரியனிலிருந்து ஒரு குரல் வருகிறது. அது உண்மை, என்கிறார் அவன் தந்தை. அவள் சொல்வதைச் செய்.",
+    "back": "A voice comes from the sun. It is true, says his father. Do what she says.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "You threw me away at birth, says Karna. No enemy has hurt me more. You came today for your own good.",
+    "text": "பிறந்தவுடன் என்னைத் தூக்கி எறிந்தீர்கள், என்கிறான் கர்ணன். எந்த எதிரியும் என்னை இதைவிட அதிகம் காயப்படுத்தவில்லை. இன்று உங்கள் நன்மைக்காகவே வந்தீர்கள்.",
+    "back": "As soon as I was born you threw me away, says Karna. No enemy has hurt me more than this. Today you have come for your own good.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Duryodhana and his brothers honoured me. They are counting on me. How can I leave them now?",
+    "text": "துரியோதனனும் அவன் தம்பிகளும் என்னை மதித்தார்கள். அவர்கள் என்னை நம்பியிருக்கிறார்கள். இப்போது அவர்களை எப்படி விடுவேன்?",
+    "back": "Duryodhana and his younger brothers honored me. They are relying on me. How can I leave them now?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "தம்பிகளும்",
+        "issue": "in English the line says 'brothers' but the Tamil specifies 'younger brothers'"
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "But he makes her a promise. He will spare all but Arjuna. Whoever wins, she will still have five sons.",
+    "text": "ஆனால் அவளுக்கு ஒரு வாக்குக் கொடுக்கிறான். அர்ஜுனனைத் தவிர மற்ற எல்லோரையும் விட்டுவிடுவான். யார் வென்றாலும், அவளுக்கு அப்போதும் ஐந்து மகன்கள் இருப்பார்கள்.",
+    "back": "But he gives her a promise. He will leave all others except Arjuna. Whoever wins, she will then still have five sons.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What does he owe the mother who left him?",
+    "text": "தன்னைக் கைவிட்ட தாய்க்கு அவன் பட்ட கடன் என்ன?",
+    "back": "What debt has he incurred to the mother who abandoned him?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "கைவிட்ட",
+        "issue": "in English the line says 'left' but the Tamil says 'abandoned', which is stronger"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a hero falls. His family weeps, and Krishna dances.",
+    "text": "அடுத்த கதை: ஒரு வீரன் வீழ்கிறான். அவன் குடும்பம் அழுகிறது, கிருஷ்ணர் ஆடுகிறார்.",
+    "back": "Next story: a hero falls. His family weeps, and Krishna dances.",
+    "problems": []
+  }
+]

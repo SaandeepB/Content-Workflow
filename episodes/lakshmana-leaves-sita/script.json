@@ -1,0 +1,86 @@
+{
+  "hook": {
+    "text": "He was told not to leave her. Now she is ordering him to go.",
+    "passage_ids": [
+      "RM-03-043-005k",
+      "RM-03-043-005l",
+      "RM-03-045-001b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "He is Lakshmana. His brother Rama is hunting a golden deer, and asked him to guard his wife, Sita.",
+      "passage_ids": [
+        "RM-03-043-003a",
+        "RM-03-043-005k",
+        "RM-03-043-005l"
+      ]
+    },
+    {
+      "text": "Then a cry comes from the forest, in Rama's voice. Run, says Sita. Save your brother.",
+      "passage_ids": [
+        "RM-03-044-001h",
+        "RM-03-045-001a",
+        "RM-03-045-001b"
+      ]
+    },
+    {
+      "text": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
+      "passage_ids": [
+        "RM-03-045-002",
+        "RM-03-045-005a",
+        "RM-03-045-005c"
+      ]
+    },
+    {
+      "text": "It is a giant's trick. Rama left you in my care. I cannot go.",
+      "passage_ids": [
+        "RM-03-045-005b",
+        "RM-03-045-005c",
+        "RM-03-045-005d"
+      ]
+    },
+    {
+      "text": "Sita is shaking with fear. You want your brother dead, she says, so that you can have me.",
+      "passage_ids": [
+        "RM-03-045-003a",
+        "RM-03-045-004",
+        "RM-03-045-006a"
+      ]
+    },
+    {
+      "text": "If Rama dies, I will not live, she says. She weeps, and will not speak to him.",
+      "passage_ids": [
+        "RM-03-045-006d",
+        "RM-03-045-009",
+        "RM-03-045-010b"
+      ]
+    },
+    {
+      "text": "Her words burn him like boiling water. He asks the gods of the forest to keep her safe. Then he bows, and goes.",
+      "passage_ids": [
+        "RM-03-045-008b",
+        "RM-03-045-008c",
+        "RM-03-045-010b"
+      ]
+    },
+    {
+      "text": "He was right. It was a trick. Now Ravana, the king of the giants, comes to her, dressed as a holy man.",
+      "passage_ids": [
+        "RM-03-044-001g",
+        "RM-03-044-001h",
+        "RM-03-046-002a",
+        "RM-03-046-002d"
+      ]
+    }
+  ],
+  "closing_question": "Should he have stayed?",
+  "teaser": {
+    "text": "Next: a king wants to buy a boy. One son says, take me.",
+    "passage_ids": [
+      "RM-01-061-005a",
+      "RM-01-061-007"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

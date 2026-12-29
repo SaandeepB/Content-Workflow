@@ -9,12 +9,18 @@ KEY = {
     "yaksha-at-the-lake": ["MB-03-310-002d", "MB-03-311-002r"], "yudhishthira-dog": ["MB-17-003-008", "MB-17-003-010"],
     "rama-shoots-vali": ["RM-04-016-004f", "RM-04-017-004a", "RM-04-018-001i"], "rama-accepts-exile": ["RM-02-018-004d", "RM-02-019-004c"],
     "vibhishana-leaves": ["RM-06-016-003", "RM-06-017-005b"],
-    # Shortlist for 11-20, not scripted yet.
+    # Shortlist for 11-20.
     "bhishmas-vow": ["MB-01-100-009a", "MB-01-100-010"], "amba": ["MB-05-174-002b", "MB-05-175-001b", "MB-05-177-001b"],
     "shalyas-promise": ["MB-05-008-002", "MB-05-008-004b"], "bhishmas-secret": ["MB-06-108-005b", "MB-06-108-005c"],
     "truth-that-killed": ["MB-08-069-004c"], "bhimas-foul-blow": ["MB-09-058-002d", "MB-09-060-002a"],
     "night-attack": ["MB-10-001-008a", "MB-10-005-003a", "MB-10-008-003a"], "arrow-in-the-dark": ["RM-02-063-001j", "RM-02-064-008b"],
     "marichas-choice": ["RM-03-040-002h", "RM-03-042-005a"], "kumbhakarna-fights": ["RM-06-063-001b", "RM-06-063-003a"],
+    # Shortlist for 21-30, approved on 2026-12-26.
+    "bharatas-refusal": ["RM-02-105-001a", "RM-02-112-006"], "lakshmana-leaves-sita": ["RM-03-045-001b", "RM-03-045-010b"],
+    "the-middle-son": ["RM-01-061-007", "RM-01-062-008b"], "karnas-lie": ["MB-12-002-002c", "MB-12-003-001e"],
+    "karnas-armour": ["MB-03-298-002c", "MB-03-308-005a"], "kunti-and-karna": ["MB-05-145-002a", "MB-05-146-002a"],
+    "krishna-dances": ["MB-07-179-004h", "MB-07-180-001a"], "draupadis-justice": ["MB-10-011-003b", "MB-10-016-010"],
+    "gandharis-curse": ["MB-11-025-003a", "MB-11-025-004"], "heaven-without-them": ["MB-18-002-010", "MB-18-003-002a"],
 }
 # Plain questions, worded the way a person would, and a section that must be in the top five.
 ASK = [

@@ -2,6 +2,7 @@
 
     python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary            full video
     python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary --stills   one picture per scene
+    python3 -m engine.render kumbhakarna-fights --speaker girish_en_documentary --opening   the first 3 seconds, for approval
     python3 -m engine.render ekalavya-thumb --speaker girish_en_documentary --lang hi --voice anand_hi_documentary   another language, art re-timed from the English
 
 Images: put 0-hook.jpg, 1-beat.jpg ... 8-question.jpg (or .png, .webp) in episodes/<id>/images/.
@@ -10,6 +11,8 @@ A scene without an image uses the placeholder art. The final audio is set to -14
 import argparse
 import array
 import json
+import math
+import random
 import re
 import shutil
 import subprocess
@@ -129,6 +132,25 @@ def retime(props, voice, english):
         scene["clock"] = [[round(a, 3), round(b, 3)] for a, b in zip(here, there)]
 
 
+def drum(path, beats=((0, 0.6), (20 / 30, 0.34), (40 / 30, 0.34)), rate=44100):
+    """Our own drum: a low skin that drops in pitch, and the tap of the stick. `beats` is (second, loudness)."""
+    out, noise = [0.0] * int(rate * (beats[-1][0] + 0.7)), random.Random(1)
+    for at, loud in beats:
+        phase = 0.0
+        for i in range(int(rate * 0.7)):
+            t = i / rate
+            phase += 2 * math.pi * (68 + 90 * math.exp(-26 * t)) / rate
+            out[int(at * rate) + i - (1 if at else 0)] += loud * (math.sin(phase) * math.exp(-7 * t) + 0.35 * noise.uniform(-1, 1) * math.exp(-85 * t))
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        w.writeframes(array.array("h", (int(32000 * max(-1, min(1, x))) for x in out)).tobytes())
+
+
+SOUNDS = {"drum": drum}  # first_sound in topics.json
+
+
 def image_name(i, line):
     return "%d-%s" % (i, {"hook": "hook", "closing question": "question", "teaser": "teaser"}.get(line, "beat"))
 
@@ -150,9 +172,15 @@ def prepare(topic, script, voice, folder):
         if l["line"] in ("closing question", "teaser"):  # these stay whole, until the next line begins
             until = lines[i + 1]["start"] if i + 1 < len(lines) else l["end"]
             scenes[-1]["captions"] = [{"text": l["text"], "start": round(l["start"], 3), "end": round(until, 3)}]
+    if topic.get("hook_type"):  # the whole hook is on screen from the first frame
+        h = lines[0]
+        scenes[0]["captions"] = [{"text": h["text"], "start": 0, "end": round(lines[1]["start"], 3), "hook": [round(h["start"] + t, 3) for t in sentence_starts(h["text"], h["end"] - h["start"], pauses(voice / "00.wav"))[:-1]]}]
+    sound = topic.get("first_sound")
+    if sound:
+        SOUNDS[sound](folder / (sound + ".wav"))
     series = topic.get("series")
     props = {"id": topic["id"], "telling": script["telling"], "series": "%s \u00b7 %d" % (series["name"], series["number"]) if series else None,
-             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "look": topic.get("look"), "scenes": scenes}
+             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "look": topic.get("look"), "sounds": [sound + ".wav"] if sound else [], "scenes": scenes}
     (folder / "props.json").write_text(json.dumps(props, indent=2))
     return props
 
@@ -174,6 +202,7 @@ def main():
     ap.add_argument("topic")
     ap.add_argument("--speaker", required=True)
     ap.add_argument("--stills", action="store_true")
+    ap.add_argument("--opening", action="store_true", help="only the first 3 seconds, or less if the scene changes sooner")
     ap.add_argument("--lang", choices=LANGUAGES, help="a translated version; needs --voice")
     ap.add_argument("--voice", metavar="SPEAKER")
     a = ap.parse_args()
@@ -200,13 +229,16 @@ def main():
             remotion("still", "src/index.ts", "Episode", out / ("still-%d.png" % i), "--frame=%d" % (30 * (s["start"] + 0.8 * (s["end"] - s["start"]))), "--scale=0.5", *common)
         print("Stills in %s" % out.relative_to(ROOT))
         return
-    raw, final = out / (name + "-raw.mp4"), out / (name + ".mp4")
-    remotion("render", "src/index.ts", "Episode", raw, "--codec=h264", "--crf=18", "--pixel-format=yuv420p", *common)
+    raw, final = out / (name + "-raw.mp4"), out / (name + ("-opening" if a.opening else "") + ".mp4")
+    remotion("render", "src/index.ts", "Episode", raw, *(["--frames=0-%d" % (min(90, round(30 * props["scenes"][1]["start"]) - 6) - 1)] if a.opening else []), "--codec=h264", "--crf=18", "--pixel-format=yuv420p", *common)
     m = loudness(raw)
     level = "loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true" % (
         m["input_i"], m["input_tp"], m["input_lra"], m["input_thresh"], m["target_offset"])
     remotion("ffmpeg", "-y", "-hide_banner", "-i", raw, "-c:v", "copy", "-af", level + ",aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final)
     raw.unlink()
+    if a.opening:  # nothing is finished yet, so the status stays
+        print(final.relative_to(ROOT))
+        return
     topics = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))
     for t in topics:
         if t["id"] == topic["id"]:

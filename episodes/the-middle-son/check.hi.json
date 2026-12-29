@@ -1,0 +1,115 @@
+[
+  {
+    "line": "hook",
+    "english": "Father will not sell the eldest. Mother will not give up the youngest. So the middle son says, take me.",
+    "text": "पिता बड़े बेटे को नहीं बेचेंगे। माँ सबसे छोटे को नहीं छोड़ेगी। तब मँझला बेटा कहता है, मुझे ले चलिए।",
+    "back": "Father will not sell the elder son. Mother will not leave the youngest. Then the middle son says, take me.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The god Indra steals a king's sacrificial horse. Bring back the horse, says the priest, or bring a man to die instead.",
+    "text": "इंद्र देव एक राजा के यज्ञ का घोड़ा चुरा लेते हैं। घोड़ा वापस लाइए, पुरोहित कहता है, या उसकी जगह मरने के लिए एक आदमी लाइए।",
+    "back": "Indra dev steals a king's yajna horse. Bring back the horse, the priest says, or bring a man to die in his place.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "इंद्र देव",
+        "issue": "in English, a native speaker would say 'देव इंद्र' or 'इंद्र देवता'"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "The king searches many lands. At last he offers a hermit a hundred thousand cows for one son.",
+    "text": "राजा कई देशों में खोजता है। आख़िर वह एक ऋषि के सामने एक बेटे के बदले एक लाख गायों का प्रस्ताव रखता है।",
+    "back": "The king searches in many countries. At last he places a proposal of one hundred thousand cows in exchange for one son in front of a sage.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "एक बेटे के बदले",
+        "issue": "The English says 'for one son' implying the offer is to obtain a son, but the Hindi says 'in exchange for one son' which implies trading a son for cows."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "The middle boy is Shunahshepa. No one forces him. The son in between, he says, is the one they sell.",
+    "text": "मँझले लड़के का नाम शुनःशेप है। कोई उसे मजबूर नहीं करता। बीच वाला बेटा ही बिकता है, वह कहता है।",
+    "back": "The middle boy's name is Shunahshepa. No one forces him. The son in the middle is the one who is sold, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "बिकता है",
+        "issue": "in English, the active voice 'they sell' is used; the Hindi drops the agent and uses passive 'is sold'"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "The king takes him away. When they stop to rest, he sees his uncle, the sage Vishvamitra.",
+    "text": "राजा उसे ले जाता है। जब वे आराम करने रुकते हैं, उसे अपने मामा, ऋषि विश्वामित्र दिखते हैं।",
+    "back": "The king takes him away. When they stop to rest, he sees his uncle, the sage Vishvamitra.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "उसे अपने मामा, ऋषि विश्वामित्र दिखते हैं",
+        "issue": "in English, the active subject is 'he sees'; the Hindi uses passive 'are seen by him', changing the grammatical person of the main verb"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "The boy runs into his arms. I have no father, he says, and no mother. Save me.",
+    "text": "लड़का दौड़कर उनसे लिपट जाता है। मेरे पिता नहीं हैं, वह कहता है, माँ भी नहीं। मुझे बचाइए।",
+    "back": "The boy runs and hugs them. I have no father, he says, mother also not. Save me.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Vishvamitra asks his own sons to die instead. They mock him. Would you save another man's son, and not your own?",
+    "text": "विश्वामित्र अपने ही बेटों से उसकी जगह मरने को कहते हैं। वे उनका मज़ाक उड़ाते हैं। क्या आप दूसरे के बेटे को बचाएँगे, अपनों को नहीं?",
+    "back": "Vishvamitra tells his own sons to die in his place. They mock him. Will you save another man's son, and not your own?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "कहते हैं",
+        "issue": "in English, the verb is 'asks', which is weaker than the Hindi 'tells'"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "He curses them. Then he teaches the boy two hymns for the sacrifice.",
+    "text": "वे उन्हें शाप देते हैं। फिर वे लड़के को यज्ञ के लिए दो स्तुतियाँ सिखाते हैं।",
+    "back": "They curse them. Then they teach the boy two hymns for the sacrifice.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The boy is tied to the post. He sings. The gods are pleased, and let him live.",
+    "text": "लड़के को खंभे से बाँधा जाता है। वह गाता है। देवता प्रसन्न होते हैं, और उसे जीने देते हैं।",
+    "back": "The boy is tied to the post. He sings. The gods are pleased, and let him live.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Who failed him most?",
+    "text": "उसका साथ सबसे ज़्यादा किसने छोड़ा?",
+    "back": "Who left his company the most?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "उसका साथ सबसे ज़्यादा किसने छोड़ा",
+        "issue": "in English, the concept is 'failed him', while the Hindi means 'left his company/abandoned him'"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna lies to his teacher, to learn a secret weapon.",
+    "text": "अगली कहानी: एक गुप्त अस्त्र सीखने के लिए कर्ण अपने गुरु से झूठ बोलता है।",
+    "back": "Next story: to learn a secret weapon, Karna lies to his teacher.",
+    "problems": []
+  }
+]

@@ -17,6 +17,9 @@ from .sarvam import BadReply, OverBudget, Run
 from .search import connect, load_topics, topic_passages
 
 MIN_WORDS, MAX_WORDS, MAX_COPIED = 110, 180, 7
+HOOKS_FROM, HOOK_WORDS, SHORT_WORDS = 20, 8, 145  # from this episode on: a short hook, and 45 to 60 seconds in all
+HOOK_TYPES = ("shock", "you-dilemma", "cold-dialogue", "impossible-choice", "broken-expectation", "high-stakes", "object-first")
+BANNED_OPENINGS = ("once upon a time", "long ago", "have you ever wondered", "in the mahabharata")
 VERIFY = """You are a strict fact checker for a retelling of an Indian epic. Judge only from the passages given, never from other knowledge of the epic.
 You get the whole script for context, then ONE line to check with passages from the source, in story order.
 Split that line into its separate factual claims, usually 2 to 6: who acts, who is acted on, what happens, state (wounded, dying, dead), place, order, number, motive, and who says what. Never lump the whole line into one claim.
@@ -56,6 +59,27 @@ def longest_copy(text, passages):
                         best = (row[j], p["id"], " ".join(a[i - row[j] + 1:i + 1]))
             prev = row
     return best
+
+
+def hook_flags(topic, script, topics):
+    """The opening rules for new episodes."""
+    number, hook, kind = topic["series"]["number"], script["hook"]["text"], topic.get("hook_type")
+    if number < HOOKS_FROM:
+        return []
+    flags, n = [], sum(len(t.split()) for _, t, _ in lines_of(script))
+    if n > SHORT_WORDS:
+        flags.append(("script", "It is %d words; the most is %d, to stay under 60 seconds" % (n, SHORT_WORDS)))
+    if len(hook.split()) > HOOK_WORDS:
+        flags.append(("hook", "It is %d words; the most is %d" % (len(hook.split()), HOOK_WORDS)))
+    if hook.lower().startswith(BANNED_OPENINGS):
+        flags.append(("hook", "Opens with a banned phrase"))
+    if hook != topic.get("hook_text"):
+        flags.append(("hook", "Is not the hook_text in topics.json"))
+    if kind not in HOOK_TYPES:
+        flags.append(("hook", "Needs a hook_type in topics.json"))
+    if kind and any(t["series"]["number"] == number - 1 and t.get("hook_type") == kind for t in topics):
+        flags.append(("hook", "Has the same hook_type as the episode before it"))
+    return flags
 
 
 def rule_flags(script, passages):
@@ -171,7 +195,7 @@ def main():
     folder = ROOT / "episodes" / topic["id"]
     script = json.loads((folder / "script.json").read_text(encoding="utf-8"))
     passages = script_passages(connect(), topic, script)
-    rules = rule_flags(script, passages)
+    rules = hook_flags(topic, script, load_topics().values()) + rule_flags(script, passages)
     if a.rules or rules:  # never pay to check a script that breaks a free rule
         print("\n".join("FLAG %s | %s" % f for f in rules) or "Rules: no flags")
         return

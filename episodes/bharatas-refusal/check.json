@@ -1,0 +1,318 @@
+{
+  "flags": [
+    {
+      "line": "beat 6",
+      "problem": "changed: Bharata lies down outside Rama's hut. The passage states he will lie in front of a leafy cot, not a hut."
+    },
+    {
+      "line": "beat 6",
+      "problem": "changed: Bharata will not eat until Rama agrees. The passage says he will not taste food until he wins his brother's grace or till he yields, not until Rama agrees."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "His mother wins him a throne. He goes into the forest to give it back.",
+      "passage_ids": [
+        "RM-02-072-011b",
+        "RM-02-079-002b",
+        "RM-02-105-001a"
+      ],
+      "claims": [
+        {
+          "claim": "His mother wins him a throne.",
+          "evidence": "And claimed the throne, my son, for thee.",
+          "verdict": "supported",
+          "reason": "The mother states she claimed the throne for her son."
+        },
+        {
+          "claim": "He goes into the forest.",
+          "evidence": "Now to the woods will I repair",
+          "verdict": "supported",
+          "reason": "He states he will repair to the woods."
+        },
+        {
+          "claim": "He goes to give it back.",
+          "evidence": "For I will follow on his track And bring my eldest brother back.",
+          "verdict": "supported",
+          "reason": "He states he will follow his brother's track and bring him back, implying the throne is to be returned."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.",
+      "passage_ids": [
+        "RM-02-072-002a",
+        "RM-02-072-011b",
+        "RM-02-079-002b"
+      ],
+      "claims": [
+        {
+          "claim": "He is Bharata.",
+          "evidence": "Young Bharat of the lotus eye",
+          "verdict": "supported",
+          "reason": "The passage identifies the speaker as Young Bharat."
+        },
+        {
+          "claim": "He was away.",
+          "evidence": "Since from my grandsire’s home I sped",
+          "verdict": "supported",
+          "reason": "The passage states he had sped from his grandsire's home."
+        },
+        {
+          "claim": "His mother had Rama banished.",
+          "evidence": "The king maintained the name he bare, And did according to my prayer, And Ráma, with his brother, sent, And Sítá, forth to banishment.",
+          "verdict": "supported",
+          "reason": "The mother states she prayed and the king sent Rama to banishment."
+        },
+        {
+          "claim": "His mother claimed the throne for him.",
+          "evidence": "And claimed the throne, my son, for thee.",
+          "verdict": "supported",
+          "reason": "The mother explicitly states she claimed the throne for her son."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "The king, their father, died of grief. The throne is yours, a priest tells Bharata.",
+      "passage_ids": [
+        "RM-02-072-011c",
+        "RM-02-082-001a",
+        "RM-02-082-001b"
+      ],
+      "claims": [
+        {
+          "claim": "The king, their father, died of grief.",
+          "evidence": "Too feeble with his grief to strive, He joined the elemental Five.",
+          "verdict": "supported",
+          "reason": "The passage states the king was too feeble with his grief and joined the elemental Five, indicating death from grief."
+        },
+        {
+          "claim": "A priest tells Bharata.",
+          "evidence": "To Bharat thus his counsel gave:",
+          "verdict": "supported",
+          "reason": "The passage records the priest giving counsel to Bharat."
+        },
+        {
+          "claim": "The throne is his.",
+          "evidence": "Anointed king, ascend the throne.",
+          "verdict": "supported",
+          "reason": "The passage has the priest telling Bharata to ascend the throne, indicating it belongs to him."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.",
+      "passage_ids": [
+        "RM-02-073-001b",
+        "RM-02-073-001i",
+        "RM-02-082-001e",
+        "RM-02-082-001f"
+      ],
+      "claims": [
+        {
+          "claim": "He tells his mother that she gave him only grief.",
+          "evidence": "Grief upon grief thy hand has made",
+          "verdict": "supported",
+          "reason": "The passage records Bharat speaking to his mother and stating that her hand has made grief upon grief."
+        },
+        {
+          "claim": "The throne belongs to Rama.",
+          "evidence": "The realm and I are Ráma’s",
+          "verdict": "supported",
+          "reason": "The passage states that the realm belongs to Rama."
+        },
+        {
+          "claim": "Rama is the eldest.",
+          "evidence": "Is eldest born and noblest too",
+          "verdict": "supported",
+          "reason": "The passage refers to Rama as eldest born."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "He finds Rama. This kingdom was given to me, he says. I give it to you.",
+      "passage_ids": [
+        "RM-02-100-003d",
+        "RM-02-100-003e",
+        "RM-02-105-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Bharata finds Rama",
+          "evidence": "Bharat his eager glances bent And gazed within the cot intent; In deerskin dress, with matted hair, Ráma his chief was sitting there",
+          "verdict": "supported",
+          "reason": "The passage describes Bharat gazing into the cot where Rama is present."
+        },
+        {
+          "claim": "Bharata says the government was given to him",
+          "evidence": "To me was given the government.",
+          "verdict": "supported",
+          "reason": "The passage records Bharata stating that the government was given to him."
+        },
+        {
+          "claim": "Bharata says he yields the government to Rama",
+          "evidence": "This now, my lord, I yield to thee:",
+          "verdict": "supported",
+          "reason": "The passage records Bharata yielding the government to his lord."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.",
+      "passage_ids": [
+        "RM-02-107-001b",
+        "RM-02-107-001c",
+        "RM-02-112-005b"
+      ],
+      "claims": [
+        {
+          "claim": "Rama says no to returning and taking the throne",
+          "evidence": "But I my father’s word will keep.",
+          "verdict": "supported",
+          "reason": "The passage records Rama directly stating he will keep his father's word, which constitutes a refusal to return and accept the kingdom."
+        },
+        {
+          "claim": "Their father sent him away for fourteen years",
+          "evidence": "And bade me, O thou chief of men, Live in the woods four years and ten.",
+          "verdict": "supported",
+          "reason": "The passage states the father ordered Rama to live in the woods for four years and ten, i.e., fourteen years."
+        },
+        {
+          "claim": "He will keep his father's word",
+          "evidence": "Resolved to keep my father’s word.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Rama is resolved to keep his father's word."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.",
+      "passage_ids": [
+        "RM-02-111-003",
+        "RM-02-111-004a",
+        "RM-02-111-004b"
+      ],
+      "claims": [
+        {
+          "claim": "Bharata lies down outside Rama's hut",
+          "evidence": "Like a robbed Bráhman will I lie, In front of Ráma’s leafy cot",
+          "verdict": "changed",
+          "reason": "The passage states he will lie in front of a leafy cot, not a hut."
+        },
+        {
+          "claim": "Bharata will not eat until Rama agrees",
+          "evidence": "Nor taste of food nor turn my eye, In front of Ráma’s leafy cot, And till he yield will leave him not",
+          "verdict": "changed",
+          "reason": "The passage says he will not taste food until he wins his brother's grace or till he yields, not until Rama agrees."
+        },
+        {
+          "claim": "Rama says 'Get up'",
+          "evidence": "Up, lord of men! arise, and quit This fearful vow for thee unfit",
+          "verdict": "supported",
+          "reason": "The passage records Rama commanding Bharata to arise, which matches the claim."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.",
+      "passage_ids": [
+        "RM-02-112-006",
+        "RM-02-113-001a",
+        "RM-02-113-004a",
+        "RM-02-115-004a"
+      ],
+      "claims": [
+        {
+          "claim": "Bharata asks for Rama's golden sandals.",
+          "evidence": "These sandals on thy blessed feet: These, lord of men, with gold bedecked,",
+          "verdict": "supported",
+          "reason": "Bharata entreats to place the sandals, described as with gold bedecked, on his brother's feet."
+        },
+        {
+          "claim": "He carries them on his head.",
+          "evidence": "Bearing the sandals on his head Away triumphant Bharat sped,",
+          "verdict": "supported",
+          "reason": "The passage states Bharat bore the sandals on his head as he sped away."
+        },
+        {
+          "claim": "He carries them home.",
+          "evidence": "Turned eastward on their homeward way",
+          "verdict": "supported",
+          "reason": "The passage states they turned eastward on their homeward way."
+        },
+        {
+          "claim": "He puts them on the throne.",
+          "evidence": "The sandals of his brother’s feet Installed upon the royal seat,",
+          "verdict": "supported",
+          "reason": "The passage states the sandals were installed upon the royal seat."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.",
+      "passage_ids": [
+        "RM-02-112-007a",
+        "RM-02-112-007b",
+        "RM-02-115-004a"
+      ],
+      "claims": [
+        {
+          "claim": "He will rule in their name.",
+          "evidence": "He, all his powers to them referred, Affairs of state administered.",
+          "verdict": "supported",
+          "reason": "The passage states he referred all his powers to the sandals and administered state affairs."
+        },
+        {
+          "claim": "The rule lasts for fourteen years.",
+          "evidence": "Through fourteen seasons will I wear",
+          "verdict": "supported",
+          "reason": "The passage mentions a period of fourteen seasons."
+        },
+        {
+          "claim": "He dresses like a hermit.",
+          "evidence": "With hermit’s dress and matted hair",
+          "verdict": "supported",
+          "reason": "The passage explicitly describes his dress as hermit’s dress and matted hair."
+        },
+        {
+          "claim": "He waits for his brother.",
+          "evidence": "Longing for thee to come again",
+          "verdict": "supported",
+          "reason": "The passage states he longs for Rama to return."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a man must guard a woman. Then she orders him to go.",
+      "passage_ids": [
+        "RM-03-043-005k",
+        "RM-03-045-001a",
+        "RM-03-045-001b"
+      ],
+      "claims": [
+        {
+          "claim": "A man must guard a woman.",
+          "evidence": "To guard the Maithil lady stand",
+          "verdict": "supported",
+          "reason": "The passage directs a man to stand and guard the Maithil lady."
+        },
+        {
+          "claim": "She orders him to go.",
+          "evidence": "Haste to the wood with all thy speed",
+          "verdict": "supported",
+          "reason": "Sítá commands the guardian to hurry to the wood, which is an order to go."
+        }
+      ]
+    }
+  ]
+}

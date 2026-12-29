@@ -1,0 +1,74 @@
+{
+  "hook": {
+    "text": "She gave him up when he was born. Now she needs him.",
+    "passage_ids": [
+      "MB-05-144-002b",
+      "MB-05-146-002a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Kunti's sons, the Pandavas, are going to war. The man she fears most is their enemy, Karna.",
+      "passage_ids": [
+        "MB-05-144-002a",
+        "MB-05-144-002b"
+      ]
+    },
+    {
+      "text": "She has a secret. Before she was married, she had a son by the sun god. He is Karna.",
+      "passage_ids": [
+        "MB-05-144-002c",
+        "MB-05-145-002a"
+      ]
+    },
+    {
+      "text": "She waits by the river while he prays. He turns, and bows. I am Karna, he says, son of Radha.",
+      "passage_ids": [
+        "MB-05-144-002d",
+        "MB-05-145-001"
+      ]
+    },
+    {
+      "text": "No, she says. You are my son. The Pandavas are your brothers. Come and join them.",
+      "passage_ids": [
+        "MB-05-145-002a",
+        "MB-05-145-002b"
+      ]
+    },
+    {
+      "text": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+      "passage_ids": [
+        "MB-05-146-001",
+        "MB-05-146-002a"
+      ]
+    },
+    {
+      "text": "You threw me away at birth, says Karna. No enemy has hurt me more. You came today for your own good.",
+      "passage_ids": [
+        "MB-05-146-002a"
+      ]
+    },
+    {
+      "text": "Duryodhana and his brothers honoured me. They are counting on me. How can I leave them now?",
+      "passage_ids": [
+        "MB-05-146-002b",
+        "MB-05-146-002c"
+      ]
+    },
+    {
+      "text": "But he makes her a promise. He will spare all but Arjuna. Whoever wins, she will still have five sons.",
+      "passage_ids": [
+        "MB-05-146-002d"
+      ]
+    }
+  ],
+  "closing_question": "What does he owe the mother who left him?",
+  "teaser": {
+    "text": "Next: a hero falls. His family weeps, and Krishna dances.",
+    "passage_ids": [
+      "MB-07-179-004h",
+      "MB-07-180-001a"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

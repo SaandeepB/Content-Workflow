@@ -267,3 +267,70 @@ date,step,what,inr_before_gst,basis
 2026-12-26,voice,arrow-in-the-dark (11 calls),1.80,computed from API usage
 2026-12-26,voice,marichas-choice (11 calls),1.77,computed from API usage
 2026-12-26,voice,kumbhakarna-fights (10 calls),1.82,computed from API usage
+2026-12-26,check,kumbhakarna-fights (4 calls),0.94,computed from API usage
+2026-12-26,check,bharatas-refusal (11 calls),2.49,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita (11 calls),2.58,computed from API usage
+2026-12-26,check,the-middle-son (10 calls),2.02,computed from API usage
+2026-12-26,check,karnas-lie (11 calls),2.34,computed from API usage
+2026-12-26,check,karnas-armour (12 calls),2.56,computed from API usage
+2026-12-26,check,kunti-and-karna (11 calls),2.30,computed from API usage
+2026-12-26,check,krishna-dances (11 calls),2.29,computed from API usage
+2026-12-26,check,kumbhakarna-fights (1 calls),0.29,computed from API usage
+2026-12-26,check,karnas-armour Hindi (1 calls),0.34,computed from API usage
+2026-12-26,check,karnas-armour Telugu (1 calls),0.38,computed from API usage
+2026-12-26,check,bharatas-refusal (9 calls),1.99,computed from API usage
+2026-12-26,check,karnas-armour Tamil (1 calls),0.30,computed from API usage
+2026-12-26,check,kunti-and-karna Hindi (1 calls),0.34,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita (3 calls),0.82,computed from API usage
+2026-12-26,check,kunti-and-karna Telugu (1 calls),0.22,computed from API usage
+2026-12-26,check,the-middle-son (5 calls),0.87,computed from API usage
+2026-12-26,check,kunti-and-karna Tamil (1 calls),0.27,computed from API usage
+2026-12-26,check,krishna-dances Hindi (1 calls),0.28,computed from API usage
+2026-12-26,check,karnas-lie (4 calls),0.88,computed from API usage
+2026-12-26,check,krishna-dances Telugu (1 calls),0.31,computed from API usage
+2026-12-26,check,kumbhakarna-fights Hindi (1 calls),0.17,computed from API usage
+2026-12-26,check,krishna-dances Tamil (1 calls),0.29,computed from API usage
+2026-12-26,check,kumbhakarna-fights Telugu (1 calls),0.15,computed from API usage
+2026-12-26,check,kumbhakarna-fights Tamil (1 calls),0.13,computed from API usage
+2026-12-26,check,bharatas-refusal Hindi (2 calls),0.73,computed from API usage
+2026-12-26,check,bharatas-refusal Telugu (1 calls),0.25,computed from API usage
+2026-12-26,check,bharatas-refusal Tamil (1 calls),0.34,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita Hindi (1 calls),0.36,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita Telugu (1 calls),0.32,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita Tamil (1 calls),0.31,computed from API usage
+2026-12-26,check,the-middle-son Hindi (1 calls),0.32,computed from API usage
+2026-12-26,check,the-middle-son Telugu (1 calls),0.27,computed from API usage
+2026-12-26,check,the-middle-son Tamil (1 calls),0.35,computed from API usage
+2026-12-26,check,karnas-lie Hindi (1 calls),0.32,computed from API usage
+2026-12-26,check,karnas-lie Telugu (1 calls),0.29,computed from API usage
+2026-12-26,check,karnas-lie Tamil (1 calls),0.20,computed from API usage
+2026-12-26,check,kumbhakarna-fights Hindi (1 calls),0.17,computed from API usage
+2026-12-26,check,kumbhakarna-fights Telugu (1 calls),0.12,computed from API usage
+2026-12-26,check,kumbhakarna-fights Tamil (1 calls),0.14,computed from API usage
+2026-12-26,check,bharatas-refusal Telugu (1 calls),0.15,computed from API usage
+2026-12-26,check,the-middle-son Hindi (1 calls),0.20,computed from API usage
+2026-12-26,check,the-middle-son Telugu (1 calls),0.10,computed from API usage
+2026-12-26,check,karnas-armour Hindi (1 calls),0.12,computed from API usage
+2026-12-26,check,karnas-armour Tamil (1 calls),0.12,computed from API usage
+2026-12-26,check,kunti-and-karna Hindi (1 calls),0.10,computed from API usage
+2026-12-26,check,kunti-and-karna Tamil (1 calls),0.13,computed from API usage
+2026-12-26,check,krishna-dances Hindi (1 calls),0.18,computed from API usage
+2026-12-26,check,krishna-dances Telugu (1 calls),0.16,computed from API usage
+2026-12-26,check,krishna-dances Tamil (1 calls),0.27,computed from API usage
+2026-12-26,check,the-middle-son Telugu (1 calls),0.12,computed from API usage
+2026-12-26,check,krishna-dances Hindi (1 calls),0.09,computed from API usage
+2026-12-26,check,krishna-dances Tamil (1 calls),0.10,computed from API usage
+2026-12-26,check,bharatas-refusal (3 calls),0.58,computed from API usage
+2026-12-26,check,bharatas-refusal Hindi (1 calls),0.14,computed from API usage
+2026-12-26,check,bharatas-refusal Telugu (1 calls),0.12,computed from API usage
+2026-12-26,check,bharatas-refusal Tamil (1 calls),0.10,computed from API usage
+2026-12-27,check,kumbhakarna-fights (12 calls),2.47,computed from API usage
+2026-12-27,check,kumbhakarna-fights (3 calls),0.68,computed from API usage
+2026-12-27,check,kumbhakarna-fights (3 calls),0.82,computed from API usage
+2026-12-28,voice,kumbhakarna-fights (12 calls),1.61,computed from API usage
+2026-12-28,check,kumbhakarna-fights (6 calls),1.23,computed from API usage
+2026-12-28,voice,kumbhakarna-fights (4 calls),0.50,computed from API usage
+2026-12-29,check,kumbhakarna-fights Hindi (1 calls),0.29,computed from API usage
+2026-12-29,check,kumbhakarna-fights Telugu (1 calls),0.25,computed from API usage
+2026-12-29,check,kumbhakarna-fights Tamil (1 calls),0.30,computed from API usage
+2026-12-29,check,kumbhakarna-fights Tamil (1 calls),0.12,computed from API usage

@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "He was told not to leave her. Now she is ordering him to go.",
+    "text": "ఆమెను వదిలి వెళ్ళొద్దని అతనికి చెప్పారు. ఇప్పుడు ఆమే అతన్ని వెళ్ళమని ఆజ్ఞాపిస్తోంది.",
+    "back": "He was told not to leave her. Now she is ordering him to go.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Lakshmana. His brother Rama is hunting a golden deer, and asked him to guard his wife, Sita.",
+    "text": "అతను లక్ష్మణుడు. అన్న రాముడు బంగారు జింకను వేటాడుతూ, తన భార్య సీతకు కాపలా ఉండమని అతనికి చెప్పాడు.",
+    "back": "He is Lakshmana. His brother Rama is hunting a golden deer, and told him to guard his wife Sita.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "అతనికి చెప్పాడు",
+        "issue": "English says 'asked him' but Telugu uses 'told him' (చెప్పాడు), which is a stronger instruction."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "Then a cry comes from the forest, in Rama's voice. Run, says Sita. Save your brother.",
+    "text": "అప్పుడు అడవిలోంచి రాముడి గొంతుతో ఒక కేక వినిపిస్తుంది. పరుగెత్తు, అంటుంది సీత. నీ అన్నను కాపాడు.",
+    "back": "Then a cry is heard from the forest in Rama's voice. Run, says Sita. Save your brother.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
+    "text": "లక్ష్మణుడు కదలడు. ప్రాణమున్న ఎవరూ రాముడిని ఓడించలేరు, అంటాడు. అది అతని గొంతు కాదు.",
+    "back": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "It is a giant's trick. Rama left you in my care. I cannot go.",
+    "text": "ఇది ఒక రాక్షసుడి మాయ. రాముడు మిమ్మల్ని నాకు అప్పగించాడు. నేను వెళ్ళలేను.",
+    "back": "This is a demon's trick. Rama left you in my care. I cannot go.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Sita is shaking with fear. You want your brother dead, she says, so that you can have me.",
+    "text": "సీత భయంతో వణికిపోతోంది. నన్ను దక్కించుకోవడానికి, నీ అన్న చనిపోవాలని కోరుకుంటున్నావు, అంటుంది.",
+    "back": "Sita is trembling with fear. To possess me, you want your brother to die, she says.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "If Rama dies, I will not live, she says. She weeps, and will not speak to him.",
+    "text": "రాముడు చనిపోతే నేనూ బతకను, అంటుంది. ఆమె ఏడుస్తుంది, అతనితో మాట్లాడదు.",
+    "back": "If Rama dies, I too will not live, she says. She weeps, and will not speak to him.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Her words burn him like boiling water. He asks the gods of the forest to keep her safe. Then he bows, and goes.",
+    "text": "ఆమె మాటలు మరిగే నీళ్ళలా అతన్ని కాలుస్తాయి. ఆమెను కాపాడమని వనదేవతలను వేడుకుంటాడు. తర్వాత నమస్కరించి వెళ్తాడు.",
+    "back": "Her words burn him like boiling water. He begs the forest gods to protect her. Then he bows and goes.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "వేడుకుంటాడు",
+        "issue": "English says 'asks' but Telugu uses 'begs/pleads' (వేడుకుంటాడు), which is stronger."
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "He was right. It was a trick. Now Ravana, the king of the giants, comes to her, dressed as a holy man.",
+    "text": "అతను చెప్పింది నిజమే. అది మాయే. ఇప్పుడు రాక్షసుల రాజు రావణుడు, సాధువు వేషంలో ఆమె దగ్గరికి వస్తాడు.",
+    "back": "What he said is true. It is magic. Now Ravana, the king of demons, comes near her in the guise of a holy man.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Should he have stayed?",
+    "text": "అతను అక్కడే ఉండాల్సిందా?",
+    "back": "Should he have stayed there?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king wants to buy a boy. One son says, take me.",
+    "text": "తర్వాతి కథ: ఒక రాజు ఒక అబ్బాయిని కొనాలనుకుంటాడు. ఒక కొడుకు, నన్ను తీసుకెళ్ళండి, అంటాడు.",
+    "back": "Next story: a king wants to buy a boy. One son says, take me.",
+    "problems": []
+  }
+]

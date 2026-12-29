@@ -1,0 +1,81 @@
+{
+  "hook": {
+    "text": "Father will not sell the eldest. Mother will not give up the youngest. So the middle son says, take me.",
+    "passage_ids": [
+      "RM-01-061-006a",
+      "RM-01-061-006b",
+      "RM-01-061-007"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The god Indra steals a king's sacrificial horse. Bring back the horse, says the priest, or bring a man to die instead.",
+      "passage_ids": [
+        "RM-01-061-003a",
+        "RM-01-061-003b"
+      ]
+    },
+    {
+      "text": "The king searches many lands. At last he offers a hermit a hundred thousand cows for one son.",
+      "passage_ids": [
+        "RM-01-061-004a",
+        "RM-01-061-004b",
+        "RM-01-061-005a",
+        "RM-01-061-005b"
+      ]
+    },
+    {
+      "text": "The middle boy is Shunahshepa. No one forces him. The son in between, he says, is the one they sell.",
+      "passage_ids": [
+        "RM-01-061-006a",
+        "RM-01-061-006b",
+        "RM-01-061-007"
+      ]
+    },
+    {
+      "text": "The king takes him away. When they stop to rest, he sees his uncle, the sage Vishvamitra.",
+      "passage_ids": [
+        "RM-01-061-007",
+        "RM-01-062-001"
+      ]
+    },
+    {
+      "text": "The boy runs into his arms. I have no father, he says, and no mother. Save me.",
+      "passage_ids": [
+        "RM-01-062-002a"
+      ]
+    },
+    {
+      "text": "Vishvamitra asks his own sons to die instead. They mock him. Would you save another man's son, and not your own?",
+      "passage_ids": [
+        "RM-01-062-003a",
+        "RM-01-062-003b",
+        "RM-01-062-004"
+      ]
+    },
+    {
+      "text": "He curses them. Then he teaches the boy two hymns for the sacrifice.",
+      "passage_ids": [
+        "RM-01-062-005",
+        "RM-01-062-006"
+      ]
+    },
+    {
+      "text": "The boy is tied to the post. He sings. The gods are pleased, and let him live.",
+      "passage_ids": [
+        "RM-01-062-008a",
+        "RM-01-062-008b"
+      ]
+    }
+  ],
+  "closing_question": "Who failed him most?",
+  "teaser": {
+    "text": "Next: Karna lies to his teacher, to learn a secret weapon.",
+    "passage_ids": [
+      "MB-12-002-002b",
+      "MB-12-002-002c",
+      "MB-12-003-001e"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

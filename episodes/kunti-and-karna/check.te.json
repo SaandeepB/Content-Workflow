@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "She gave him up when he was born. Now she needs him.",
+    "text": "పుట్టగానే ఆమె అతన్ని వదిలేసింది. ఇప్పుడు ఆమెకు అతని అవసరం ఉంది.",
+    "back": "As soon as he was born, she left him. Now she needs him.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Kunti's sons, the Pandavas, are going to war. The man she fears most is their enemy, Karna.",
+    "text": "కుంతి కొడుకులు పాండవులు యుద్ధానికి వెళ్తున్నారు. వాళ్ళ శత్రువు కర్ణుడంటేనే ఆమెకు అందరికంటే ఎక్కువ భయం.",
+    "back": "Kunti's sons, the Pandavas, are going to war. Their enemy Karna is the one she fears the most of all.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "She has a secret. Before she was married, she had a son by the sun god. He is Karna.",
+    "text": "ఆమెకు ఒక రహస్యం ఉంది. పెళ్ళికి ముందే, సూర్యదేవుడి వల్ల ఆమెకు ఒక కొడుకు పుట్టాడు. అతనే కర్ణుడు.",
+    "back": "She has a secret. Before marriage, by the sun god a son was born to her. He himself is Karna.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "She waits by the river while he prays. He turns, and bows. I am Karna, he says, son of Radha.",
+    "text": "అతను ప్రార్థిస్తుండగా ఆమె నది ఒడ్డున ఎదురుచూస్తుంది. అతను తిరిగి చూసి, నమస్కరిస్తాడు. నేను కర్ణుడిని, రాధ కొడుకును, అంటాడు.",
+    "back": "While he is praying, she waits on the river bank. He looks back and bows. I am Karna, son of Radha, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "No, she says. You are my son. The Pandavas are your brothers. Come and join them.",
+    "text": "కాదు, అంటుంది. నువ్వు నా కొడుకువి. పాండవులు నీ తమ్ముళ్ళు. వచ్చి వాళ్ళతో చేరు.",
+    "back": "No, she says. You are my son. The Pandavas are your younger brothers. Come and join with them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "పాండవులు నీ తమ్ముళ్ళు",
+        "issue": "in English the line says 'brothers' but the Telugu specifies 'younger brothers'"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+    "text": "సూర్యుడి నుంచి ఒక గొంతు వినిపిస్తుంది. అది నిజమే, అంటాడు అతని తండ్రి. ఆమె చెప్పినట్టు చెయ్యి.",
+    "back": "A voice is heard from the sun. It is true, says his father. Do as she said.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "You threw me away at birth, says Karna. No enemy has hurt me more. You came today for your own good.",
+    "text": "పుట్టగానే నన్ను పారేశావు, అంటాడు కర్ణుడు. ఏ శత్రువూ నన్ను ఇంతకంటే ఎక్కువ బాధపెట్టలేదు. ఈరోజు నీ మేలు కోసమే వచ్చావు.",
+    "back": "As soon as born, you threw me away, says Karna. No enemy has hurt me more than this. Today you came for your own good.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Duryodhana and his brothers honoured me. They are counting on me. How can I leave them now?",
+    "text": "దుర్యోధనుడు, అతని తమ్ముళ్ళు నన్ను గౌరవించారు. వాళ్ళు నా మీదే ఆధారపడ్డారు. ఇప్పుడు వాళ్ళను ఎలా వదిలేయను?",
+    "back": "Duryodhana and his younger brothers honoured me. They are depending on me. How can I leave them now?",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "But he makes her a promise. He will spare all but Arjuna. Whoever wins, she will still have five sons.",
+    "text": "కానీ అతను ఆమెకు ఒక మాట ఇస్తాడు. అర్జునుడిని తప్ప అందరినీ వదిలేస్తాడు. ఎవరు గెలిచినా, ఆమెకు ఐదుగురు కొడుకులు ఉంటారు.",
+    "back": "But he gives her a word. He will leave everyone except Arjuna. Whoever wins, she will have five sons.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What does he owe the mother who left him?",
+    "text": "తనను వదిలేసిన తల్లికి అతను ఏం రుణపడి ఉన్నాడు?",
+    "back": "To the mother who left him, what is he indebted?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a hero falls. His family weeps, and Krishna dances.",
+    "text": "తర్వాతి కథ: ఒక వీరుడు చనిపోతాడు. అతని కుటుంబం ఏడుస్తుంది, కృష్ణుడు నాట్యం చేస్తాడు.",
+    "back": "Next story: a hero dies. His family weeps, Krishna dances.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఒక వీరుడు చనిపోతాడు",
+        "issue": "in English the line says 'a hero falls' but the Telugu says 'a hero dies'"
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "In this armour, no one can kill him. He cuts it off his own body, and gives it away.",
+    "text": "இந்தக் கவசம் இருந்தால் அவனை யாராலும் கொல்ல முடியாது. அதைத் தன் உடலிலிருந்து வெட்டியெடுத்துக் கொடுத்துவிடுகிறான்.",
+    "back": "If this armor is there, no one can kill him. He cuts it from his own body and gives it away.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.",
+    "text": "அவன் பொன் கவசத்தோடும் குண்டலங்களோடும் பிறந்த கர்ணன். அவனுக்கு ஒரு விரதம் உண்டு. எந்தப் பிராமணரிடமும் இல்லை என்று சொல்ல மாட்டான்.",
+    "back": "He is Karna born with golden armor and earrings. He has a vow. He will not say no to any Brahmin.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "The god Indra is helping his enemies, the Pandavas. He will come dressed as a Brahmin, and ask for the armour.",
+    "text": "இந்திரன் அவன் எதிரிகளான பாண்டவர்களுக்கு உதவுகிறான். பிராமணர் வேடத்தில் வந்து, கவசத்தைக் கேட்பான்.",
+    "back": "Indra helps his enemies, the Pandavas. He will come in the guise of a Brahmin and ask for the armor.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "The sun god warns Karna in a dream. Give it away, and you will die.",
+    "text": "சூரியதேவன் கனவில் கர்ணனை எச்சரிக்கிறார். அதைக் கொடுத்தால் இறந்துவிடுவாய்.",
+    "back": "The sun god warns Karna in a dream. If you give it, you will die.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அதைக் கொடுத்தால் இறந்துவிடுவாய்",
+        "issue": "The English is an imperative warning 'Give it away, and you will die,' while the Tamil states a conditional 'If you give it, you will die.'"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "I will have fame, says Karna. Fame on a dead man, says the god, is like flowers on a corpse.",
+    "text": "எனக்குப் புகழ் கிடைக்கும், என்கிறான் கர்ணன். இறந்தவனின் புகழ், பிணத்தின்மேல் போட்ட பூக்கள் போன்றது, என்கிறார் சூரியதேவன்.",
+    "back": "I will get fame, says Karna. The fame of a dead man is like flowers put on a corpse, says the sun god.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.",
+    "text": "சாவைவிடச் சொல் தவறுவதற்கே கர்ணன் அதிகம் அஞ்சுகிறான். அப்படியானால் பதிலுக்கு ஓர் ஆயுதம் கேள், என்கிறார் சூரியதேவன்.",
+    "back": "More than death, Karna fears breaking his word. Then ask for a weapon in return, says the sun god.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The stranger comes. Karna offers him gold, land, even a kingdom. He wants only the armour and the earrings.",
+    "text": "அந்த அந்நியன் வருகிறான். கர்ணன் பொன், நிலம், ஒரு ராஜ்யத்தையே தருவதாகச் சொல்கிறான். அவனுக்குக் கவசமும் குண்டலங்களும் மட்டுமே வேண்டும்.",
+    "back": "That stranger comes. Karna says he will give gold, land, even a kingdom. He wants only the armor and earrings.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "So Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.",
+    "text": "அதனால் குறி தவறாத ஓர் ஈட்டியைக் கர்ணன் கேட்கிறான். இந்திரன் சம்மதிக்கிறான், ஆனால் அது ஒரே ஓர் எதிரியைத்தான் கொல்லும்.",
+    "back": "So Karna asks for a spear that does not miss a target. Indra agrees, but it will kill only one enemy.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Karna smiles as he cuts the armour away. Indra smiles too. He thinks the Pandavas have already won.",
+    "text": "கவசத்தை வெட்டும்போது கர்ணன் புன்னகைக்கிறான். இந்திரனும் புன்னகைக்கிறான். பாண்டவர்கள் ஏற்கனவே வென்றுவிட்டார்கள் என்று நினைக்கிறான்.",
+    "back": "When cutting the armor, Karna smiles. Indra also smiles. He thinks the Pandavas have already won.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it generosity, or pride?",
+    "text": "இது வள்ளல்தன்மையா, கர்வமா?",
+    "back": "Is this generosity, or pride?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna's mother asks him to change sides.",
+    "text": "அடுத்த கதை: பக்கம் மாறும்படி கர்ணனை அவன் தாய் கேட்கிறாள்.",
+    "back": "Next story: his mother asks Karna to change sides.",
+    "problems": []
+  }
+]

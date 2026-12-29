@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.",
+    "text": "एक कीड़ा उसकी जाँघ में छेद कर रहा है। वह नहीं हिलता, क्योंकि उसके गुरु उसकी गोद में सो रहे हैं।",
+    "back": "A worm is boring into his thigh. He does not move, because his teacher is sleeping on his lap.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Karna, raised by a chariot driver. He wants a secret weapon, to fight his great rival, Arjuna.",
+    "text": "वह कर्ण है, जिसे एक सारथी ने पाला। अपने सबसे बड़े प्रतिद्वंद्वी अर्जुन से लड़ने के लिए उसे एक गुप्त अस्त्र चाहिए।",
+    "back": "He is Karna, whom a charioteer raised. For fighting his biggest rival Arjuna, he needs a secret weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, may learn it.",
+    "text": "उसके गुरु द्रोण मना कर देते हैं। इसे केवल ब्राह्मण सीख सकता है, या वह योद्धा जिसने कठोर तप किया हो।",
+    "back": "His teacher Drona refuses. Only a Brahmin can learn this, or that warrior who has done hard penance.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "या वह योद्धा जिसने कठोर तप किया हो",
+        "issue": "The clause is a sentence fragment lacking a main verb such as 'can learn', making the sentence incomplete."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "So Karna finds another teacher, Parashurama, and tells him a lie. I am a Brahmin, he says.",
+    "text": "तब कर्ण दूसरे गुरु, परशुराम के पास जाता है, और उनसे झूठ बोलता है। मैं ब्राह्मण हूँ, वह कहता है।",
+    "back": "Then Karna goes to another teacher, Parashurama, and lies to him. I am a Brahmin, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Karna is strong, and serves him well. Parashurama grows fond of him, and teaches him the weapon.",
+    "text": "कर्ण बलवान है, और उनकी ख़ूब सेवा करता है। परशुराम को उससे लगाव हो जाता है, और वे उसे वह अस्त्र सिखा देते हैं।",
+    "back": "Karna is strong, and serves him well. Parashurama grows fond of him, and they teach him that weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Then comes the worm. The pain is terrible, but Karna will not wake him. His blood touches the sleeping man.",
+    "text": "फिर वह कीड़ा आता है। दर्द भयानक है, पर कर्ण उन्हें नहीं जगाता। उसका ख़ून सोते हुए गुरु को छू जाता है।",
+    "back": "Then that worm comes. The pain is terrible, but Karna does not wake them. His blood touches the sleeping teacher.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Parashurama wakes. No Brahmin could bear such pain, he says. Tell me the truth.",
+    "text": "परशुराम जागते हैं। कोई ब्राह्मण इतना दर्द नहीं सह सकता, वे कहते हैं। मुझे सच बताओ।",
+    "back": "Parashurama wakes. No Brahmin can bear so much pain, they say. Tell me the truth.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Karna bows to the ground, shaking. I lied because I wanted the weapon, he says.",
+    "text": "कर्ण काँपते हुए ज़मीन पर झुक जाता है। मैंने अस्त्र पाने के लिए झूठ बोला, वह कहता है।",
+    "back": "Karna, shaking, bows to the ground. I lied to get the weapon, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Then you will forget it when you fight your equal, says his teacher. Now go. This is no place for liars.",
+    "text": "तो अपनी बराबरी वाले से लड़ते समय तुम इसे भूल जाओगे, गुरु कहते हैं। अब जाओ। यहाँ झूठों के लिए जगह नहीं।",
+    "back": "So when you fight someone your equal, you will forget this, the teacher says. Now go. There is no place here for liars.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does one lie cancel everything you earned?",
+    "text": "क्या एक झूठ आपकी सारी कमाई मिटा देता है?",
+    "back": "Does one lie erase all your earnings?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna gives away the armour that keeps him alive.",
+    "text": "अगली कहानी: कर्ण वह कवच दे देता है जो उसे ज़िंदा रखता है।",
+    "back": "Next story: Karna gives away that armor which keeps him alive.",
+    "problems": []
+  }
+]

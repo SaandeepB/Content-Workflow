@@ -1,0 +1,103 @@
+[
+  {
+    "line": "hook",
+    "english": "His mother wins him a throne. He goes into the forest to give it back.",
+    "text": "माँ उसे राजगद्दी दिलाती है। वह उसे लौटाने जंगल चला जाता है।",
+    "back": "His mother gets him a throne. He goes to the forest to return it.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.",
+    "text": "वह भरत है। जब वह बाहर था, उसकी माँ ने उसके भाई राम को वनवास दिलाया, और उसके लिए राजगद्दी माँग ली।",
+    "back": "He is Bharata. When he was away, his mother got his brother Rama exiled, and claimed the throne for him.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "The king, their father, died of grief. The throne is yours, a priest tells Bharata.",
+    "text": "उनके पिता, राजा, दुख से चल बसे। राजगद्दी आपकी है, एक पुरोहित भरत से कहता है।",
+    "back": "Their father, the king, passed away from grief. The throne is yours, a priest says to Bharata.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.",
+    "text": "आपने मुझे सिर्फ़ दुख दिया है, वह माँ से कहता है। राजगद्दी सबसे बड़े भाई राम की है।",
+    "back": "You have given me only grief, he says to his mother. The throne is of the eldest brother Rama.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "दिया है",
+        "issue": "in English the line uses simple past 'gave', but Hindi uses present perfect"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "He finds Rama. This kingdom was given to me, he says. I give it to you.",
+    "text": "वह राम को ढूँढ लेता है। यह राज्य मुझे दिया गया था, वह कहता है। मैं इसे आपको देता हूँ।",
+    "back": "He finds Rama. This kingdom was given to me, he says. I give it to you.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.",
+    "text": "राम मना कर देते हैं। पिता ने उन्हें चौदह साल के लिए भेजा है, और वे पिता का वचन निभाएँगे।",
+    "back": "Rama refuse. The father sent him for fourteen years, and he will keep the father's word.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "भेजा है",
+        "issue": "in English the line uses simple past 'sent', but Hindi uses present perfect"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.",
+    "text": "तब भरत राम की कुटिया के बाहर लेट जाता है, और ठान लेता है कि राम के मानने तक कुछ नहीं खाएगा। उठो, राम कहते हैं।",
+    "back": "Then Bharata lies down outside Rama's hut, and resolves that until Rama agrees he will not eat anything. Get up, Rama say.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "थान लेता है",
+        "issue": "in English the line does not include the idea of resolving; it simply states he will not eat until Rama agrees"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.",
+    "text": "फिर भरत राम की सोने से सजी खड़ाऊँ माँगता है। वह उन्हें सिर पर रखकर घर ले जाता है, और राजगद्दी पर रख देता है।",
+    "back": "Then Bharata asks for Rama's golden decorated sandals. He carries them home on his head, and puts them on the throne.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.",
+    "text": "चौदह साल तक वह उन्हीं के नाम पर राज करेगा। वह साधु जैसे कपड़े पहनता है, और भाई की राह देखता है।",
+    "back": "For fourteen years he will rule in their name. He wears clothes like a hermit, and waits for his brother.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Would you keep a prize won by a wrong?",
+    "text": "क्या आप ग़लत तरीक़े से मिला इनाम रखेंगे?",
+    "back": "Will you keep a reward received in a wrong way?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a man must guard a woman. Then she orders him to go.",
+    "text": "अगली कहानी: एक आदमी को एक स्त्री की रक्षा करनी है। फिर वही स्त्री उसे चले जाने का हुक्म देती है।",
+    "back": "Next story: a man has to protect a woman. Then that same woman gives him the order to go away.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "अगली कहानी",
+        "issue": "English says 'Next:' but Hindi adds 'story'"
+      }
+    ]
+  }
+]

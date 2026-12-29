@@ -1,0 +1,75 @@
+{
+  "hook": {
+    "text": "A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.",
+    "passage_ids": [
+      "MB-12-003-001a",
+      "MB-12-003-001b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "He is Karna, raised by a chariot driver. He wants a secret weapon, to fight his great rival, Arjuna.",
+      "passage_ids": [
+        "MB-03-307-001b",
+        "MB-03-307-001c",
+        "MB-12-002-002b"
+      ]
+    },
+    {
+      "text": "His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, may learn it.",
+      "passage_ids": [
+        "MB-12-002-002b"
+      ]
+    },
+    {
+      "text": "So Karna finds another teacher, Parashurama, and tells him a lie. I am a Brahmin, he says.",
+      "passage_ids": [
+        "MB-12-002-002c",
+        "MB-12-003-001d"
+      ]
+    },
+    {
+      "text": "Karna is strong, and serves him well. Parashurama grows fond of him, and teaches him the weapon.",
+      "passage_ids": [
+        "MB-12-003-001a"
+      ]
+    },
+    {
+      "text": "Then comes the worm. The pain is terrible, but Karna will not wake him. His blood touches the sleeping man.",
+      "passage_ids": [
+        "MB-12-003-001a",
+        "MB-12-003-001b"
+      ]
+    },
+    {
+      "text": "Parashurama wakes. No Brahmin could bear such pain, he says. Tell me the truth.",
+      "passage_ids": [
+        "MB-12-003-001b",
+        "MB-12-003-001d"
+      ]
+    },
+    {
+      "text": "Karna bows to the ground, shaking. I lied because I wanted the weapon, he says.",
+      "passage_ids": [
+        "MB-12-003-001d",
+        "MB-12-003-001e"
+      ]
+    },
+    {
+      "text": "Then you will forget it when you fight your equal, says his teacher. Now go. This is no place for liars.",
+      "passage_ids": [
+        "MB-12-003-001e"
+      ]
+    }
+  ],
+  "closing_question": "Does one lie cancel everything you earned?",
+  "teaser": {
+    "text": "Next: Karna gives away the armour that keeps him alive.",
+    "passage_ids": [
+      "MB-03-298-002c",
+      "MB-03-308-002",
+      "MB-03-308-005a"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

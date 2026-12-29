@@ -1,0 +1,319 @@
+{
+  "flags": [
+    {
+      "line": "beat 3",
+      "problem": "changed: The teacher is Parashurama.. The passage names the teacher Rama, not Parashurama."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.",
+      "passage_ids": [
+        "MB-12-003-001a",
+        "MB-12-003-001b"
+      ],
+      "claims": [
+        {
+          "claim": "A worm is boring into his thigh.",
+          "evidence": "That blood-sucking worm, approaching Karna's thigh, began to pierce it.",
+          "verdict": "supported",
+          "reason": "The passage states the worm approached Karna's thigh and began to pierce it."
+        },
+        {
+          "claim": "He does not move.",
+          "evidence": "Karna became unable to either throw away or kill that worm",
+          "verdict": "supported",
+          "reason": "The passage says Karna was unable to throw away or kill the worm, indicating he did not move."
+        },
+        {
+          "claim": "His teacher is asleep on his lap.",
+          "evidence": "the tired son of Jamadagni placing his head on Karna's lap, slept soundly",
+          "verdict": "supported",
+          "reason": "The passage describes the preceptor placing his head on Karna's lap and sleeping soundly."
+        },
+        {
+          "claim": "He does not move because his teacher is asleep on his lap.",
+          "evidence": "Through fear of (awaking) his preceptor, Karna became unable to either throw away or kill that worm",
+          "verdict": "supported",
+          "reason": "The passage gives the reason for Karna's inaction as fear of awakening his preceptor who is sleeping on his lap."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "He is Karna, raised by a chariot driver. He wants a secret weapon, to fight his great rival, Arjuna.",
+      "passage_ids": [
+        "MB-03-307-001b",
+        "MB-03-307-001c",
+        "MB-12-002-002b"
+      ],
+      "claims": [
+        {
+          "claim": "He is Karna.",
+          "evidence": "Nothing could resist Karna and Arjuna in battle.",
+          "verdict": "supported",
+          "reason": "The passage names Karna."
+        },
+        {
+          "claim": "He is raised by a chariot driver.",
+          "evidence": "Karna was being reared in the race of the Sutas.",
+          "verdict": "supported",
+          "reason": "The passage states he was reared in the race of the Sutas."
+        },
+        {
+          "claim": "He wants a secret weapon.",
+          "evidence": "I desire to be acquainted with the Brahma weapon",
+          "verdict": "supported",
+          "reason": "The passage records his desire to learn the Brahma weapon."
+        },
+        {
+          "claim": "He wants to fight his great rival, Arjuna.",
+          "evidence": "for I desire to fight Arjuna.",
+          "verdict": "supported",
+          "reason": "The passage states his desire to fight Arjuna."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, may learn it.",
+      "passage_ids": [
+        "MB-12-002-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Drona says no to Karna's request for the Brahma weapon.",
+          "evidence": "None but a Brahmana, who has duly observed all vows, should be acquainted with the Brahma weapon, or a Kshatriya that has practised austere penances.",
+          "verdict": "supported",
+          "reason": "The passage records Drona uttering this in response to Karna's request, which functions as a refusal."
+        },
+        {
+          "claim": "Drona states that only a Brahmana who has duly observed all vows may be acquainted with the Brahma weapon.",
+          "evidence": "None but a Brahmana, who has duly observed all vows, should be acquainted with the Brahma weapon",
+          "verdict": "supported",
+          "reason": "The passage explicitly gives this condition for the Brahmana."
+        },
+        {
+          "claim": "Drona states that a Kshatriya who has practised austere penances may be acquainted with the Brahma weapon.",
+          "evidence": "or a Kshatriya that has practised austere penances",
+          "verdict": "supported",
+          "reason": "The passage includes the Kshatriya condition in Drona's statement."
+        },
+        {
+          "claim": "Drona states that no other may be acquainted with the Brahma weapon.",
+          "evidence": "or a Kshatriya that has practised austere penances, and no other",
+          "verdict": "supported",
+          "reason": "The passage ends with 'and no other', restricting access to the two specified groups."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "So Karna finds another teacher, Parashurama, and tells him a lie. I am a Brahmin, he says.",
+      "passage_ids": [
+        "MB-12-002-002c",
+        "MB-12-003-001d"
+      ],
+      "claims": [
+        {
+          "claim": "Karna finds another teacher.",
+          "evidence": "proceeded without delay to Rama then residing on the Mahendra mountains.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "The teacher is Parashurama.",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passage names the teacher Rama, not Parashurama."
+        },
+        {
+          "claim": "Karna tells him a lie.",
+          "evidence": "Since thou hast, from avarice of weapons, behaved here with falsehood",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Karna says 'I am a Brahmin.'",
+          "evidence": "I am a Brahmana of Bhrigu's race.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Karna is strong, and serves him well. Parashurama grows fond of him, and teaches him the weapon.",
+      "passage_ids": [
+        "MB-12-003-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Karna is strong",
+          "evidence": "the might of Karna's arms",
+          "verdict": "supported",
+          "reason": "The passage states that Rama was well-pleased with the might of Karna's arms, indicating his strength."
+        },
+        {
+          "claim": "Karna serves Parashurama well",
+          "evidence": "the services he did unto his preceptor",
+          "verdict": "supported",
+          "reason": "The passage mentions the services he did unto his preceptor as something that pleased Rama."
+        },
+        {
+          "claim": "Parashurama grows fond of Karna",
+          "evidence": "was well-pleased with the might of Karna's arms, his affection (for him)",
+          "verdict": "supported",
+          "reason": "The passage says Rama was well-pleased and had affection for Karna, showing fondness."
+        },
+        {
+          "claim": "Parashurama teaches Karna the weapon",
+          "evidence": "everything about the Brahma weapon with the mantras for withdrawing it",
+          "verdict": "supported",
+          "reason": "The passage states that Rama communicated everything about the Brahma weapon to his disciple."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Then comes the worm. The pain is terrible, but Karna will not wake him. His blood touches the sleeping man.",
+      "passage_ids": [
+        "MB-12-003-001a",
+        "MB-12-003-001b"
+      ],
+      "claims": [
+        {
+          "claim": "A worm approaches Karna",
+          "evidence": "a frightful worm, whose bite was very painful and which subsisted on phlegm and fat and flesh and blood, approached the presence of Karna",
+          "verdict": "supported",
+          "reason": "The passage states that a frightful worm approached the presence of Karna."
+        },
+        {
+          "claim": "The pain is terrible",
+          "evidence": "Though the pain was intolerable",
+          "verdict": "supported",
+          "reason": "The passage describes the pain as intolerable, which corresponds to terrible."
+        },
+        {
+          "claim": "Karna will not wake his preceptor",
+          "evidence": "lest his preceptor should awake, suffered it to do its pleasure",
+          "verdict": "supported",
+          "reason": "The passage says Karna suffered the worm to do its pleasure lest his preceptor should awake."
+        },
+        {
+          "claim": "Karna's blood touches the sleeping man",
+          "evidence": "Karna's blood touched the body of Rama of great energy",
+          "verdict": "supported",
+          "reason": "The passage states that Karna's blood touched the body of Rama."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Parashurama wakes. No Brahmin could bear such pain, he says. Tell me the truth.",
+      "passage_ids": [
+        "MB-12-003-001b",
+        "MB-12-003-001d"
+      ],
+      "claims": [
+        {
+          "claim": "Parashurama wakes.",
+          "evidence": "the latter awoke and said these words in fear",
+          "verdict": "supported",
+          "reason": "The passage states that Rama awoke when Karna's blood touched his body."
+        },
+        {
+          "claim": "Parashurama says that no Brahmin could bear such pain.",
+          "evidence": "no Brahmana could endure such agony",
+          "verdict": "supported",
+          "reason": "The passage records Parashurama saying that no Brahmana could endure such agony."
+        },
+        {
+          "claim": "Parashurama says 'Tell me the truth.'",
+          "evidence": "Tell me the truth, without fear",
+          "verdict": "supported",
+          "reason": "The passage includes Parashurama saying 'Tell me the truth, without fear.'"
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Karna bows to the ground, shaking. I lied because I wanted the weapon, he says.",
+      "passage_ids": [
+        "MB-12-003-001d",
+        "MB-12-003-001e"
+      ],
+      "claims": [
+        {
+          "claim": "Karna bows to the ground",
+          "evidence": "prostrated with joined hands upon earth",
+          "verdict": "supported",
+          "reason": "The passage describes Karna as prostrated with joined hands upon earth."
+        },
+        {
+          "claim": "He is shaking",
+          "evidence": "the cheerless and trembling Karna",
+          "verdict": "supported",
+          "reason": "The passage describes Karna as trembling."
+        },
+        {
+          "claim": "He says he lied to obtain the weapon",
+          "evidence": "It was for this that I introduced myself to thee as a person of thy own race",
+          "verdict": "supported",
+          "reason": "The passage records Karna stating he introduced himself as a person of Bhrigu's race to obtain weapons."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Then you will forget it when you fight your equal, says his teacher. Now go. This is no place for liars.",
+      "passage_ids": [
+        "MB-12-003-001e"
+      ],
+      "claims": [
+        {
+          "claim": "The teacher says the student will forget the weapon when he fights a warrior equal to himself.",
+          "evidence": "not, up to the time of thy death, dwell in thee when thou shalt be engaged with a warrior equal to thyself!",
+          "verdict": "supported",
+          "reason": "The passage states the teacher curses the weapon to not dwell in the student when he is engaged with a warrior equal to himself."
+        },
+        {
+          "claim": "The teacher tells the student to go now.",
+          "evidence": "Go hence, this is no place for a person of such false behaviour as thou!",
+          "verdict": "supported",
+          "reason": "The passage records the teacher commanding the student to go hence."
+        },
+        {
+          "claim": "The teacher says it is no place for liars.",
+          "evidence": "this is no place for a person of such false behaviour as thou!",
+          "verdict": "supported",
+          "reason": "The passage records the teacher declaring it is no place for a person of such false behaviour, referring to the student's lie."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Karna gives away the armour that keeps him alive.",
+      "passage_ids": [
+        "MB-03-298-002c",
+        "MB-03-308-002",
+        "MB-03-308-005a"
+      ],
+      "claims": [
+        {
+          "claim": "Karna gives away the armour",
+          "evidence": "And Karna cutting off the excellent mail from his person, gave it to Vasava, still dripping.",
+          "verdict": "supported",
+          "reason": "The passage states that Karna gave the mail to Vasava."
+        },
+        {
+          "claim": "The armour keeps him alive",
+          "evidence": "Arrayed in thy mail and ear-rings, thou wilt, O bestower of honours, be incapable of being slain by foes in battle!",
+          "verdict": "supported",
+          "reason": "The passage says the mail and ear-rings make him incapable of being slain by foes in battle, implying they keep him alive."
+        }
+      ]
+    }
+  ]
+}

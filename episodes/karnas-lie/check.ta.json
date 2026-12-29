@@ -1,0 +1,79 @@
+[
+  {
+    "line": "hook",
+    "english": "A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.",
+    "text": "ஒரு புழு அவன் தொடையைத் துளைக்கிறது. அவன் அசையவில்லை, ஏனென்றால் அவன் குரு அவன் மடியில் தூங்குகிறார்.",
+    "back": "A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Karna, raised by a chariot driver. He wants a secret weapon, to fight his great rival, Arjuna.",
+    "text": "அவன் ஒரு தேரோட்டி வளர்த்த கர்ணன். தன் பெரிய எதிரியான அர்ஜுனனோடு போரிட அவனுக்கு ஒரு ரகசிய ஆயுதம் வேண்டும்.",
+    "back": "He is Karna, raised by a chariot driver. He needs a secret weapon to fight his great rival Arjuna.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, may learn it.",
+    "text": "அவன் குரு துரோணர் மறுக்கிறார். பிராமணரோ, கடும் தவம் செய்த வீரரோ மட்டுமே அதைக் கற்கலாம்.",
+    "back": "His teacher Drona refuses. Only a Brahmin, or a warrior who has done hard penance, may learn it.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "So Karna finds another teacher, Parashurama, and tells him a lie. I am a Brahmin, he says.",
+    "text": "அதனால் கர்ணன் பரசுராமர் என்ற இன்னொரு குருவிடம் போய், பொய் சொல்கிறான். நான் பிராமணன், என்கிறான்.",
+    "back": "So Karna goes to another teacher, Parashurama, and tells a lie. I am a Brahmin, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Karna is strong, and serves him well. Parashurama grows fond of him, and teaches him the weapon.",
+    "text": "கர்ணன் வலிமையானவன், நன்றாகச் சேவை செய்கிறான். பரசுராமருக்கு அவன்மீது அன்பு வளர்ந்து, அந்த ஆயுதத்தைக் கற்றுத் தருகிறார்.",
+    "back": "Karna is strong, and serves him well. Parashurama grows fond of him, and teaches that weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Then comes the worm. The pain is terrible, but Karna will not wake him. His blood touches the sleeping man.",
+    "text": "பிறகு அந்தப் புழு வருகிறது. வலி பயங்கரமானது, ஆனாலும் கர்ணன் அவரை எழுப்பவில்லை. அவன் ரத்தம் தூங்கும் குருமீது படுகிறது.",
+    "back": "Then the worm comes. The pain is terrible, but Karna does not wake him. His blood falls on the sleeping teacher.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Parashurama wakes. No Brahmin could bear such pain, he says. Tell me the truth.",
+    "text": "பரசுராமர் விழிக்கிறார். எந்தப் பிராமணனாலும் இந்த வலியைத் தாங்க முடியாது, என்கிறார். உண்மையைச் சொல்.",
+    "back": "Parashurama wakes. No Brahmin can bear this pain, he says. Tell the truth.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Karna bows to the ground, shaking. I lied because I wanted the weapon, he says.",
+    "text": "கர்ணன் நடுங்கியபடி தரையில் விழுந்து வணங்குகிறான். ஆயுதத்துக்காகப் பொய் சொன்னேன், என்கிறான்.",
+    "back": "Karna bows to the ground, shaking. I lied for the weapon, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Then you will forget it when you fight your equal, says his teacher. Now go. This is no place for liars.",
+    "text": "அப்படியானால் உனக்குச் சமமானவனோடு போரிடும்போது அதை மறந்துவிடுவாய், என்கிறார் குரு. இப்போது போ. பொய்யர்களுக்கு இங்கே இடமில்லை.",
+    "back": "If so, you will forget it when you fight someone equal to you, says the teacher. Now go. There is no place for liars here.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does one lie cancel everything you earned?",
+    "text": "ஒரு பொய் நீங்கள் சம்பாதித்த எல்லாவற்றையும் அழித்துவிடுமா?",
+    "back": "Will one lie destroy everything you have earned?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna gives away the armour that keeps him alive.",
+    "text": "அடுத்த கதை: தன்னை உயிரோடு காக்கும் கவசத்தைக் கர்ணன் கொடுத்துவிடுகிறான்.",
+    "back": "Next story: Karna gives away the armor that keeps him alive.",
+    "problems": []
+  }
+]

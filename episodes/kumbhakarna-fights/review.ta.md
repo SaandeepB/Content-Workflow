@@ -1,87 +1,109 @@
 # அண்ணனுக்காகப் போரிட்ட கும்பகர்ணன்
 
-வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 125 words
+வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 108 words
 
 ## Hook
 
-**இது உன் சொந்தத் தவறு, என்று அண்ணனிடம் சொல்கிறான். பிறகு அந்த அண்ணனுக்காகவே போரிடப் போகிறான்.**
+**அவனைத் தடிகளால் அடிக்கிறார்கள். அவன் தூங்கிக்கொண்டே இருக்கிறான்.**
 
-This is your own fault, he tells his brother. Then he goes out to fight for him.
+They beat him with clubs. He sleeps on.
 
-> FLAG: meaning: in English the phrase is 'for him' but the Tamil adds 'that' and 'only', making it 'for that brother only' (அந்த அண்ணனுக்காகவே)
-
-Passages: `RM-06-063-001a`, `RM-06-065-001`
+Passages: `RM-06-060-004c`, `RM-06-060-004d`
 
 ## Beat 1
 
-**அந்த அண்ணன் இலங்கை மன்னன் ராவணன். அவன் ராமரின் மனைவி சீதையைக் கவர்ந்து வந்தான். இப்போது ராமரின் படை மதில்களுக்கு அருகே நிற்கிறது, ராவணன் பயப்படுகிறான்.**
+**நகரம் முற்றுகையில் இருக்கிறது, இந்த ராட்சதன் விழிப்பது மன்னனுக்கு அவசியம்.**
 
-The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army is at the walls, and Ravana is afraid.
+The city is surrounded, and the king needs this giant awake.
 
-Passages: `RM-06-014-002a`, `RM-06-017-003a`, `RM-06-060-005a`, `RM-06-062-002b`
+Passages: `RM-06-060-003c`, `RM-06-062-002a`, `RM-06-062-002b`
 
 ## Beat 2
 
-**தன் மிக வலிமையான வீரன், பேருருவம் கொண்ட கும்பகர்ணனை அழைக்கிறான். ஆனால் ஒரு சாபத்தால் அவன் ஒரு முறை தூங்கினால் ஆறு மாதம் தூங்குவான்.**
+**அவன் கும்பகர்ணன், மன்னனின் தம்பி, மாதக்கணக்கில் தூங்கும் சாபம் பெற்றவன்.**
 
-He sends for his strongest warrior, the giant Kumbhakarna. But a curse makes the giant sleep for six months at a time.
+He is Kumbhakarna, the king's brother, cursed to sleep for months.
 
-Passages: `RM-06-060-003c`, `RM-06-061-002d`, `RM-06-061-002f`
+> FLAG: meaning: The English says 'the king's brother' but the Tamil specifies 'younger brother' (தம்பி). (மன்னனின் தம்பி)
+
+> FLAG: meaning: The English says 'cursed to sleep for months' but the Tamil says 'one who has received a curse to sleep for months', adding the idea of having received it. (மாதக்கணக்கில் தூங்கும் சாபம் பெற்றவன்)
+
+Passages: `RM-06-060-003c`, `RM-06-061-002f`, `RM-06-063-003a`
 
 ## Beat 3
 
-**முரசுகள் அவனை எழுப்பவில்லை. தடிகளால் அடித்தும் எழவில்லை. கடைசியில் யானைகள் அவன்மீது நடக்க வேண்டியிருக்கிறது.**
+**அதனால் யானைகளை அனுப்புகிறார்கள். அவை அவன்மீது நடக்கின்றன, அவன் விழித்துக்கொள்கிறான். ஆனால் அவன் போரிடுவானா?**
 
-Drums do not wake him. Clubs do not wake him. In the end, elephants have to walk on him.
+So they send in elephants. They walk on him, and he wakes. But will he fight?
 
-Passages: `RM-06-060-004c`, `RM-06-060-004d`, `RM-06-060-004e`, `RM-06-060-004f`
+Passages: `RM-06-060-004e`, `RM-06-060-004f`
 
 ## Beat 4
 
-**செய்தி கேட்டு மன்னனிடம் போகிறான். நாங்கள் எல்லோரும் உன்னை எச்சரித்தோம், என்கிறான். இப்போது சீதையைத் திருப்பிக் கொடு.**
+**மன்னன் ராவணன் ராமரின் மனைவி சீதையைக் கவர்ந்து வந்தான். வெளியே நிற்பது ராமரின் படை.**
 
-He hears the news and goes to the king. We all warned you, he says. Now give Sita back.
+King Ravana stole Rama's wife, Sita. That is Rama's army outside.
 
-Passages: `RM-06-060-005a`, `RM-06-062-001a`, `RM-06-063-001a`, `RM-06-063-001b`
+Passages: `RM-06-017-003a`, `RM-06-060-003b`, `RM-06-062-002a`, `RM-06-063-001b`
 
 ## Beat 5
 
-**அவர்கள் தம்பி விபீஷணனும் இதே ஆலோசனையைச் சொன்னான். ராவணன் கேட்கவில்லை, அதனால் விபீஷணன் ராமரோடு சேர்ந்தான்.**
+**கும்பகர்ணன் சிரிக்கிறான். நாங்கள் உன்னை எச்சரித்தோம், என்கிறான். அவளைத் திருப்பிக் கொடு.**
 
-Their brother Vibhishana gave the same advice. Ravana would not listen, so Vibhishana joined Rama.
+The giant laughs. We warned you, he says. Give her back.
 
-Passages: `RM-06-017-003a`, `RM-06-017-003b`, `RM-06-017-003c`, `RM-06-063-001b`
+Passages: `RM-06-063-001a`, `RM-06-063-001b`
 
 ## Beat 6
 
-**ராவணனுக்குக் கோபம் வருகிறது. நான் தவறுகள் செய்திருந்தாலும், குறை சொல்ல இது நேரமில்லை. தம்பி, அவற்றைச் சரிசெய்ய எனக்கு உதவு.**
+**இன்னொரு தம்பியும் இதையே சொன்னான், பிறகு போய் ராமரோடு சேர்ந்தான்.**
 
-Ravana is angry. If I made mistakes, this is no time to blame me. Brother, help me put them right.
+Another brother said the same, then left to join Rama.
 
-> FLAG: meaning: in English the object 'me' is present in 'blame me' but the Tamil drops it (குறை சொல்ல)
+> FLAG: meaning: The English says 'Another brother' but the Tamil specifies 'another younger brother' (தம்பி). (இன்னொரு தம்பியும்)
 
-Passages: `RM-06-063-002`
+Passages: `RM-06-017-003a`, `RM-06-017-003b`, `RM-06-017-003c`, `RM-06-063-001b`
 
 ## Beat 7
 
-**கும்பகர்ணன் அவனை அமைதிப்படுத்துகிறான். நடந்ததை மறந்துவிடு, என்கிறான். உனக்காகத் தேவர்களோடும் போரிடுவேன்.**
+**ராவணனுக்குக் கோபம் வருகிறது. இப்போது என்னைக் குறை சொல்லாதே, என்கிறான். எனக்கு உதவு.**
 
-Kumbhakarna calms him. Forget the past, he says. I would fight the gods themselves for you.
+Ravana is angry. Do not blame me now, he says. Help me.
 
-> FLAG: meaning: in English it says 'the gods themselves' but the Tamil says 'even with the gods', which changes the emphasis (தேவர்களோடும்)
-
-Passages: `RM-06-063-003a`, `RM-06-063-003b`
+Passages: `RM-06-063-002`
 
 ## Beat 8
 
-**ராமரின் வீரர்கள் அவனைக் கண்டு பயந்து ஓடுகிறார்கள். ராமரை எதிர்கொள்ளும்வரை போரிடுகிறான், ராமர் அவனைக் கொல்கிறார்.**
+**பிறகு கும்பகர்ணன் தன் பதிலைச் சொல்கிறான். நடந்ததை மறந்துவிடு. உனக்காகத் தேவர்களையும் எதிர்த்துப் போரிடுவேன்.**
 
-Rama's soldiers run from him in terror. He fights on until he meets Rama, and Rama kills him.
+Then the giant gives his answer. Forget the past. For you, I would fight the gods.
 
-Passages: `RM-06-066-001a`, `RM-06-067-001j`, `RM-06-067-007a`, `RM-06-067-009c`, `RM-06-067-009d`, `RM-06-067-010`
+> FLAG: meaning: The Tamil uses future tense 'I will fight' instead of the conditional 'I would fight' in the English. (போரிடுவேன்)
+
+> FLAG: meaning: The clitic 'உம்' adds the sense of 'too' or 'also', which is not present in the English 'the gods'. (தேவர்களையும்)
+
+Passages: `RM-06-063-003a`, `RM-06-063-003b`
+
+## Beat 9
+
+**ராமரின் வீரர்கள் பயந்து ஓடுகிறார்கள். ராமர் அவனைக் கொல்லும்வரை அவன் போரிட்டுக்கொண்டே இருக்கிறான்.**
+
+Rama's soldiers run in terror. He fights on, until Rama kills him.
+
+Passages: `RM-06-066-001a`, `RM-06-067-001j`, `RM-06-067-009d`, `RM-06-067-010`
 
 ## Closing question
 
-**அவன் விபீஷணனைவிட நல்ல சகோதரனா?**
+**இருவரில் யார் சிறந்த சகோதரன்: விட்டுப் போனவனா, கூடவே இருந்தவனா?**
 
-Is he a better brother than Vibhishana?
+Who is the better brother: the one who left, or the one who stayed?
+
+## Teaser
+
+**அடுத்த கதை: அண்ணனுக்கு உரிய அரியணை ஓர் இளவரசனுக்குக் கொடுக்கப்படுகிறது.**
+
+Next: a prince is handed the throne meant for his brother.
+
+> FLAG: meaning: The English says 'meant for his brother' but the Tamil specifies 'meant for the elder brother' (அண்ணன்). (அண்ணனுக்கு உரிய)
+
+Passages: `RM-02-072-011b`, `RM-02-082-001b`

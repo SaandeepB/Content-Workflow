@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "She gave him up when he was born. Now she needs him.",
+    "text": "जन्म लेते ही उसने अपने बेटे को छोड़ दिया था। अब उसे उसी की ज़रूरत है।",
+    "back": "As soon as he was born, she had left her son. Now she needs him.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Kunti's sons, the Pandavas, are going to war. The man she fears most is their enemy, Karna.",
+    "text": "कुंती के बेटे पांडव युद्ध में जा रहे हैं। उसे सबसे ज़्यादा डर उनके शत्रु कर्ण से है।",
+    "back": "Kunti's sons, the Pandavas, are going to war. She fears their enemy Karna the most.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "She has a secret. Before she was married, she had a son by the sun god. He is Karna.",
+    "text": "उसका एक राज़ है। विवाह से पहले, सूर्य देव से उसे एक बेटा हुआ था। वह कर्ण है।",
+    "back": "She has a secret. Before marriage, she had a son from the sun god. He is Karna.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "She waits by the river while he prays. He turns, and bows. I am Karna, he says, son of Radha.",
+    "text": "जब तक कर्ण प्रार्थना करता है, वह नदी किनारे रुकती है। वह मुड़ता है, और प्रणाम करता है। मैं कर्ण हूँ, वह कहता है, राधा का बेटा।",
+    "back": "While Karna prays, she waits by the river. He turns, and bows. I am Karna, he says, son of Radha.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "No, she says. You are my son. The Pandavas are your brothers. Come and join them.",
+    "text": "नहीं, वह कहती है। तुम मेरे बेटे हो। पांडव तुम्हारे भाई हैं। आओ, उनके साथ हो जाओ।",
+    "back": "No, she says. You are my son. The Pandavas are your brothers. Come, join with them.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+    "text": "सूर्य से एक आवाज़ आती है। यह सच है, उसके पिता कहते हैं। जैसा वह कहती है, वैसा करो।",
+    "back": "A voice comes from the sun. It is true, his father says. Do as she says.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "You threw me away at birth, says Karna. No enemy has hurt me more. You came today for your own good.",
+    "text": "आपने मुझे जन्म लेते ही फेंक दिया, कर्ण कहता है। किसी शत्रु ने मुझे इससे ज़्यादा चोट नहीं दी। आज आप अपने भले के लिए आई हैं।",
+    "back": "You threw me away as soon as I was born, Karna says. No enemy has hurt me more than this. Today you have come for your own good.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Duryodhana and his brothers honoured me. They are counting on me. How can I leave them now?",
+    "text": "दुर्योधन और उसके भाइयों ने मुझे सम्मान दिया। वे मुझ पर भरोसा किए बैठे हैं। अब मैं उन्हें कैसे छोड़ दूँ?",
+    "back": "Duryodhana and his brothers gave me respect. They are sitting having put trust in me. How can I leave them now?",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "But he makes her a promise. He will spare all but Arjuna. Whoever wins, she will still have five sons.",
+    "text": "पर वह उसे एक वचन देता है। वह अर्जुन को छोड़कर बाक़ी सबको बख़्श देगा। कोई भी जीते, उसके पाँच बेटे रहेंगे।",
+    "back": "But he gives her a promise. He will spare everyone except Arjuna. Whoever wins, her five sons will remain.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What does he owe the mother who left him?",
+    "text": "जिस माँ ने उसे छोड़ दिया, उसके लिए कर्ण का क्या फ़र्ज़ है?",
+    "back": "For the mother who left him, what is Karna's duty?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a hero falls. His family weeps, and Krishna dances.",
+    "text": "अगली कहानी: एक वीर मारा जाता है। उसका परिवार रोता है, और कृष्ण नाचते हैं।",
+    "back": "Next story: a hero is killed. His family cries, and Krishna dances.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "मारा जाता है",
+        "issue": "in English: 'falls' is the idiomatic way a hero dies in battle, while 'is killed' is a stronger, more direct meaning."
+      }
+    ]
+  }
+]

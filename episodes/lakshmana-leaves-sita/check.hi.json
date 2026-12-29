@@ -1,0 +1,125 @@
+[
+  {
+    "line": "hook",
+    "english": "He was told not to leave her. Now she is ordering him to go.",
+    "text": "उससे कहा गया था कि उसे अकेला मत छोड़ना। अब वही उसे जाने का हुक्म दे रही हैं।",
+    "back": "He was told not to leave her alone. Now the same one is ordering him to go.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "अकेला",
+        "issue": "The English says 'not to leave her' but the Hindi adds 'alone'."
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Lakshmana. His brother Rama is hunting a golden deer, and asked him to guard his wife, Sita.",
+    "text": "वह लक्ष्मण है। उसके भाई राम सोने के हिरण का शिकार कर रहे हैं, और उसे अपनी पत्नी सीता की रक्षा सौंप गए हैं।",
+    "back": "He is Lakshmana. His brother Rama is hunting a golden deer, and has entrusted to him the protection of his wife Sita.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "सुंप गए हैं",
+        "issue": "Non-standard spelling; the standard form is 'सौंप गए हैं'."
+      },
+      {
+        "kind": "meaning",
+        "words": "अपनी पत्नी सीता की रक्षा सौंप गए हैं",
+        "issue": "The English says 'asked him to guard his wife, Sita' but the Hindi says 'has entrusted him with the protection of his wife Sita'."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "Then a cry comes from the forest, in Rama's voice. Run, says Sita. Save your brother.",
+    "text": "तभी जंगल से राम की आवाज़ में एक पुकार आती है। दौड़ो, सीता कहती हैं। अपने भाई को बचाओ।",
+    "back": "Then a call comes from the forest in Rama's voice. Run, says Sita. Save your brother.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
+    "text": "लक्ष्मण नहीं हिलता। राम को कोई जीवित प्राणी नहीं हरा सकता, वह कहता है। वह उनकी आवाज़ नहीं थी।",
+    "back": "Lakshmana does not move. No living being can defeat Rama, he says. That was not his voice.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "It is a giant's trick. Rama left you in my care. I cannot go.",
+    "text": "यह किसी राक्षस की चाल है। राम आपको मेरे भरोसे छोड़ गए हैं। मैं नहीं जा सकता।",
+    "back": "This is some demon's trick. Rama has left you in my care. I cannot go.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "किसी राक्षस की चाल है",
+        "issue": "The English says 'a giant's trick' but the Hindi says 'some demon's trick'."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Sita is shaking with fear. You want your brother dead, she says, so that you can have me.",
+    "text": "सीता डर से काँप रही हैं। तुम चाहते हो कि तुम्हारा भाई मर जाए, वे कहती हैं, ताकि मैं तुम्हारी हो जाऊँ।",
+    "back": "Sita is trembling with fear. You want your brother to die, she says, so that I may become yours.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "तुम चाहते हो कि तुम्हारा भाई मर जाए",
+        "issue": "The English says 'You want your brother dead' but the Hindi says 'You want your brother to die'."
+      },
+      {
+        "kind": "meaning",
+        "words": "ताकि मैं तुम्हारी हो जाऊँ",
+        "issue": "The English says 'so that you can have me' but the Hindi says 'so that I may become yours'."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "If Rama dies, I will not live, she says. She weeps, and will not speak to him.",
+    "text": "राम मरे, तो मैं भी नहीं जिऊँगी, वे कहती हैं। वे रोती हैं, और उससे बात नहीं करतीं।",
+    "back": "If Rama dies, then I too will not live, she says. She weeps, and does not speak to him.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "मैं भी नहीं जिऊँगी",
+        "issue": "The English says 'I will not live' but the Hindi adds 'too'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Her words burn him like boiling water. He asks the gods of the forest to keep her safe. Then he bows, and goes.",
+    "text": "उनकी बातें उसे खौलते पानी की तरह जलाती हैं। वह वन के देवताओं से उनकी रक्षा माँगता है। फिर वह प्रणाम करके चला जाता है।",
+    "back": "Her words burn him like boiling water. He asks the gods of the forest for her protection. Then he bows and goes away.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "He was right. It was a trick. Now Ravana, the king of the giants, comes to her, dressed as a holy man.",
+    "text": "वह सही था। वह एक चाल थी। अब राक्षसों का राजा रावण, साधु के वेश में, सीता के पास आता है।",
+    "back": "He was right. It was a trick. Now the king of demons Ravana, in the guise of a holy man, comes to Sita.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "राक्षसों का राजा रावण",
+        "issue": "The English says 'the king of the giants' but the Hindi says 'the king of demons'."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Should he have stayed?",
+    "text": "क्या उसे रुकना चाहिए था?",
+    "back": "Should he have stayed?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king wants to buy a boy. One son says, take me.",
+    "text": "अगली कहानी: एक राजा एक लड़का ख़रीदना चाहता है। एक बेटा कहता है, मुझे ले चलिए।",
+    "back": "Next story: a king wants to buy a boy. One son says, take me.",
+    "problems": []
+  }
+]

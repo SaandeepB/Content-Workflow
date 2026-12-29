@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "In this armour, no one can kill him. He cuts it off his own body, and gives it away.",
+    "text": "ఈ కవచం ఉంటే అతన్ని ఎవరూ చంపలేరు. దాన్ని తన ఒంటి నుంచి కోసి ఇచ్చేస్తాడు.",
+    "back": "If this armour is there, no one can kill him. He cuts it from his own body and gives it away.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఈ కవచం ఉంటే",
+        "issue": "The English says 'In this armour' (a state of wearing it), but the Telugu says 'If this armour is there' (conditional)."
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.",
+    "text": "అతను బంగారు కవచం, కుండలాలతో పుట్టిన కర్ణుడు. అతనికి ఒక వ్రతం ఉంది. బ్రాహ్మణుడికి ఎప్పుడూ కాదనడు.",
+    "back": "He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "The god Indra is helping his enemies, the Pandavas. He will come dressed as a Brahmin, and ask for the armour.",
+    "text": "ఇంద్రుడు అతని శత్రువులైన పాండవులకు సాయం చేస్తున్నాడు. బ్రాహ్మణుడి వేషంలో వచ్చి, ఆ కవచం అడుగుతాడు.",
+    "back": "Indra is helping his enemies, the Pandavas. Coming in the guise of a Brahmin, he asks for that armour.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "The sun god warns Karna in a dream. Give it away, and you will die.",
+    "text": "సూర్యదేవుడు కలలో కర్ణుడిని హెచ్చరిస్తాడు. దాన్ని ఇచ్చేస్తే చనిపోతావు.",
+    "back": "The sun god warns Karna in a dream. If you give it away, you will die.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "I will have fame, says Karna. Fame on a dead man, says the god, is like flowers on a corpse.",
+    "text": "నాకు కీర్తి దక్కుతుంది, అంటాడు కర్ణుడు. చనిపోయినవాడికి కీర్తి, శవం మీద పూల లాంటిది, అంటాడు దేవుడు.",
+    "back": "I will get fame, says Karna. Fame to a dead man is like flowers on a corpse, says the god.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.",
+    "text": "చావు కంటే మాట తప్పడమే కర్ణుడికి ఎక్కువ భయం. అయితే బదులుగా ఒక ఆయుధం అడుగు, అంటాడు దేవుడు.",
+    "back": "More than death, breaking a word is more fear to Karna. However, ask for a weapon in return, says the god.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The stranger comes. Karna offers him gold, land, even a kingdom. He wants only the armour and the earrings.",
+    "text": "ఆ అపరిచితుడు వస్తాడు. కర్ణుడు బంగారం, భూమి, చివరికి రాజ్యం కూడా ఇస్తానంటాడు. అతనికి కవచం, కుండలాలు మాత్రమే కావాలి.",
+    "back": "That stranger comes. Karna says he will give gold, land, even a kingdom. He wants only the armour and the earrings.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఇస్తానంటాడు",
+        "issue": "The English says 'Karna offers him gold, land, even a kingdom' (an action of offering), but the Telugu says 'Karna says he will give' (reported speech)."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "So Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.",
+    "text": "దాంతో ఎప్పుడూ గురి తప్పని ఈటెను కర్ణుడు అడుగుతాడు. ఇంద్రుడు ఒప్పుకుంటాడు, కానీ అది ఒక్క శత్రువునే చంపుతుంది.",
+    "back": "With that, Karna asks for a spear that never misses. Indra agrees, but it kills only one enemy.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Karna smiles as he cuts the armour away. Indra smiles too. He thinks the Pandavas have already won.",
+    "text": "కవచం కోస్తూ కర్ణుడు నవ్వుతాడు. ఇంద్రుడూ నవ్వుతాడు. పాండవులు అప్పుడే గెలిచేశారని అనుకుంటాడు.",
+    "back": "Cutting the armour, Karna smiles. Indra also smiles. He thinks the Pandavas have already won.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it generosity, or pride?",
+    "text": "ఇది దానగుణమా, గర్వమా?",
+    "back": "Is this generosity, or pride?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna's mother asks him to change sides.",
+    "text": "తర్వాతి కథ: పక్షం మారమని కర్ణుడిని అతని తల్లి అడుగుతుంది.",
+    "back": "Next story: his mother asks Karna to change sides.",
+    "problems": []
+  }
+]

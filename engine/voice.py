@@ -10,13 +10,14 @@ import io
 import json
 import wave
 
-from .check import lines_of
+from .check import HOOKS_FROM, lines_of
 from .ingest import ROOT
 from .sarvam import Run
 from .search import load_topics
 
 GAP = 0.35  # seconds of silence between lines
 BEFORE_TEASER = 1.0  # the closing question gets a moment to land
+TIGHT_GAP, TIGHT_BEFORE_TEASER = 0.2, 0.6  # the same from episode HOOKS_FROM on, which must stay under 60 seconds
 # How to spell a name for the voice only; captions keep the script's spelling. Chosen by ear by SB.
 SAY = {"Yudhishthira": "Yudhishtira"}
 SAMPLE_LINES = ("hook", "beat 2", "closing question")
@@ -56,7 +57,7 @@ def join(clips, gaps=None):
     return buf.getvalue(), times
 
 
-def record(run, lines, speaker, pace, folder, language="en-IN"):
+def record(run, lines, speaker, pace, folder, language="en-IN", tight=False):
     """Record each line, reusing a clip only if its text, voice and pace are unchanged."""
     folder.mkdir(parents=True, exist_ok=True)
     done_file = folder / "clips.json"
@@ -70,7 +71,8 @@ def record(run, lines, speaker, pace, folder, language="en-IN"):
             done[name] = key
             done_file.write_text(json.dumps(done, indent=2))
         clips.append((folder / name).read_bytes())
-    wav, times = join(clips, [BEFORE_TEASER if l == "teaser" else GAP for l, _, _ in lines])
+    gap, last = (TIGHT_GAP, TIGHT_BEFORE_TEASER) if tight else (GAP, BEFORE_TEASER)
+    wav, times = join(clips, [last if l == "teaser" else gap for l, _, _ in lines])
     (folder / "narration.wav").write_bytes(wav)
     (folder / "timings.json").write_text(json.dumps([{"line": l, "text": t, "start": a, "end": b} for (l, t, _), (a, b) in zip(lines, times)], indent=2) + "\n")
     return times[-1][1]
@@ -100,7 +102,7 @@ def main():
                 (folder / "samples" / (speaker + ".wav")).write_bytes(wav)
                 print("%s: %.1f s" % (speaker, times[-1][1]))
         else:
-            print("%s: %.1f s" % (a.speaker, record(run, lines, a.speaker, a.pace, folder / a.speaker)))
+            print("%s: %.1f s" % (a.speaker, record(run, lines, a.speaker, a.pace, folder / a.speaker, tight=topic["series"]["number"] >= HOOKS_FROM)))
     finally:
         run.log()
         print("Rs %.2f" % run.spent)

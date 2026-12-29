@@ -1,83 +1,97 @@
 # అన్న కోసం పోరాడిన కుంభకర్ణుడు
 
-వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 130 words
+వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 110 words
 
 ## Hook
 
-**ఇది నీ తప్పే, అని అన్నతో అంటాడు. తర్వాత ఆ అన్న కోసమే పోరాడటానికి వెళ్తాడు.**
+**వాళ్ళు అతన్ని గదలతో కొడతారు. అతను నిద్రపోతూనే ఉంటాడు.**
 
-This is your own fault, he tells his brother. Then he goes out to fight for him.
+They beat him with clubs. He sleeps on.
 
-Passages: `RM-06-063-001a`, `RM-06-065-001`
+Passages: `RM-06-060-004c`, `RM-06-060-004d`
 
 ## Beat 1
 
-**ఆ అన్న లంక రాజు రావణుడు. అతను రాముడి భార్య సీతను ఎత్తుకొచ్చాడు. ఇప్పుడు రాముడి సైన్యం కోట గోడల దగ్గరుంది, రావణుడికి భయం వేస్తోంది.**
+**నగరం ముట్టడిలో ఉంది, ఈ మహాకాయుడు మేల్కోవడం రాజుకు అవసరం.**
 
-The brother is Ravana, king of Lanka. He stole Rama's wife, Sita. Now Rama's army is at the walls, and Ravana is afraid.
+The city is surrounded, and the king needs this giant awake.
 
-Passages: `RM-06-014-002a`, `RM-06-017-003a`, `RM-06-060-005a`, `RM-06-062-002b`
+Passages: `RM-06-060-003c`, `RM-06-062-002a`, `RM-06-062-002b`
 
 ## Beat 2
 
-**తన అత్యంత బలమైన యోధుడు, భారీకాయుడు కుంభకర్ణుడిని పిలిపిస్తాడు. కానీ ఒక శాపం వల్ల అతను ఒక్కసారి పడుకుంటే ఆరు నెలలు నిద్రపోతాడు.**
+**అతను కుంభకర్ణుడు, రాజు తమ్ముడు, నెలల తరబడి నిద్రపోయే శాపం ఉన్నవాడు.**
 
-He sends for his strongest warrior, the giant Kumbhakarna. But a curse makes the giant sleep for six months at a time.
+He is Kumbhakarna, the king's brother, cursed to sleep for months.
 
-Passages: `RM-06-060-003c`, `RM-06-061-002d`, `RM-06-061-002f`
+Passages: `RM-06-060-003c`, `RM-06-061-002f`, `RM-06-063-003a`
 
 ## Beat 3
 
-**డప్పుల మోతకు అతను లేవడు. గదలతో కొట్టినా లేవడు. చివరికి ఏనుగులు అతని మీద నడవాల్సి వస్తుంది.**
+**అందుకే ఏనుగులను పంపుతారు. అవి అతని మీద నడుస్తాయి, అతను మేల్కొంటాడు. కానీ అతను పోరాడతాడా?**
 
-Drums do not wake him. Clubs do not wake him. In the end, elephants have to walk on him.
+So they send in elephants. They walk on him, and he wakes. But will he fight?
 
-> FLAG: language: Subject-verb agreement error: plural subject 'ఏనుగులు' requires plural verb 'నడవాల్సి వస్తాయి', not singular 'వస్తుంది'. (ఏనుగులు అతని మీద నడవాల్సి వస్తుంది)
-
-Passages: `RM-06-060-004c`, `RM-06-060-004d`, `RM-06-060-004e`, `RM-06-060-004f`
+Passages: `RM-06-060-004e`, `RM-06-060-004f`
 
 ## Beat 4
 
-**వార్త విని రాజు దగ్గరికి వెళ్తాడు. మేమంతా నిన్ను హెచ్చరించాం, అంటాడు. ఇప్పుడు సీతను తిరిగిచ్చెయ్యి.**
+**రాజు రావణుడు రాముడి భార్య సీతను ఎత్తుకొచ్చాడు. బయట ఉన్నది రాముడి సైన్యం.**
 
-He hears the news and goes to the king. We all warned you, he says. Now give Sita back.
+King Ravana stole Rama's wife, Sita. That is Rama's army outside.
 
-Passages: `RM-06-060-005a`, `RM-06-062-001a`, `RM-06-063-001a`, `RM-06-063-001b`
+Passages: `RM-06-017-003a`, `RM-06-060-003b`, `RM-06-062-002a`, `RM-06-063-001b`
 
 ## Beat 5
 
-**వాళ్ళ తమ్ముడు విభీషణుడు కూడా ఇదే సలహా ఇచ్చాడు. రావణుడు వినలేదు, దాంతో విభీషణుడు రాముడితో చేరాడు.**
+**కుంభకర్ణుడు నవ్వుతాడు. మేము నిన్ను హెచ్చరించాం, అంటాడు. ఆమెను తిరిగి ఇచ్చెయ్యి.**
 
-Their brother Vibhishana gave the same advice. Ravana would not listen, so Vibhishana joined Rama.
+The giant laughs. We warned you, he says. Give her back.
 
-Passages: `RM-06-017-003a`, `RM-06-017-003b`, `RM-06-017-003c`, `RM-06-063-001b`
+Passages: `RM-06-063-001a`, `RM-06-063-001b`
 
 ## Beat 6
 
-**రావణుడికి కోపం వస్తుంది. నేను తప్పులు చేసి ఉన్నా, నిందించే సమయం ఇది కాదు. తమ్ముడూ, వాటిని సరిదిద్దడానికి సాయం చెయ్యి.**
+**ఇంకో తమ్ముడు కూడా ఇదే చెప్పాడు, తర్వాత వెళ్ళి రాముడితో చేరాడు.**
 
-Ravana is angry. If I made mistakes, this is no time to blame me. Brother, help me put them right.
+Another brother said the same, then left to join Rama.
 
-Passages: `RM-06-063-002`
+Passages: `RM-06-017-003a`, `RM-06-017-003b`, `RM-06-017-003c`, `RM-06-063-001b`
 
 ## Beat 7
 
-**కుంభకర్ణుడు అతన్ని శాంతింపజేస్తాడు. జరిగింది మర్చిపో, అంటాడు. నీ కోసం దేవుళ్ళతోనైనా పోరాడతాను.**
+**రావణుడికి కోపం వస్తుంది. ఇప్పుడు నన్ను నిందించకు, అంటాడు. నాకు సాయం చెయ్యి.**
 
-Kumbhakarna calms him. Forget the past, he says. I would fight the gods themselves for you.
+Ravana is angry. Do not blame me now, he says. Help me.
 
-Passages: `RM-06-063-003a`, `RM-06-063-003b`
+Passages: `RM-06-063-002`
 
 ## Beat 8
 
-**రాముడి సైనికులు భయంతో అతని నుంచి పారిపోతారు. రాముడు ఎదురయ్యేదాకా అతను పోరాడతాడు, రాముడు అతన్ని చంపుతాడు.**
+**అప్పుడు కుంభకర్ణుడు తన జవాబు చెప్తాడు. జరిగింది మర్చిపో. నీ కోసం దేవుళ్ళతోనైనా పోరాడతాను.**
 
-Rama's soldiers run from him in terror. He fights on until he meets Rama, and Rama kills him.
+Then the giant gives his answer. Forget the past. For you, I would fight the gods.
 
-Passages: `RM-06-066-001a`, `RM-06-067-001j`, `RM-06-067-007a`, `RM-06-067-009c`, `RM-06-067-009d`, `RM-06-067-010`
+Passages: `RM-06-063-003a`, `RM-06-063-003b`
+
+## Beat 9
+
+**రాముడి సైనికులు భయంతో పారిపోతారు. రాముడు చంపేదాకా అతను పోరాడుతూనే ఉంటాడు.**
+
+Rama's soldiers run in terror. He fights on, until Rama kills him.
+
+Passages: `RM-06-066-001a`, `RM-06-067-001j`, `RM-06-067-009d`, `RM-06-067-010`
 
 ## Closing question
 
-**అతను విభీషణుడి కంటే మంచి సోదరుడా?**
+**ఇద్దరిలో ఎవరు మంచి సోదరుడు: వదిలి వెళ్ళినవాడా, తోడుగా ఉన్నవాడా?**
 
-Is he a better brother than Vibhishana?
+Who is the better brother: the one who left, or the one who stayed?
+
+## Teaser
+
+**తర్వాతి కథ: అన్నకు దక్కాల్సిన సింహాసనం ఒక రాకుమారుడికి ఇస్తారు.**
+
+Next: a prince is handed the throne meant for his brother.
+
+Passages: `RM-02-072-011b`, `RM-02-082-001b`

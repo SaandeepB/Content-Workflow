@@ -1,13 +1,15 @@
 import { Audio } from "@remotion/media";
 import { loadFont as loadTitle } from "@remotion/google-fonts/Cinzel";
 import { loadFont as loadBody } from "@remotion/google-fonts/EBGaramond";
+import { loadFont as loadPaper } from "@remotion/google-fonts/Baloo2";
 import { loadFont as loadPuppet } from "@remotion/google-fonts/Eczar";
 import { loadFont as loadScroll } from "@remotion/google-fonts/YatraOne";
 import { loadFont as loadHindi } from "@remotion/google-fonts/NotoSerifDevanagari";
 import { loadFont as loadTamil } from "@remotion/google-fonts/NotoSerifTamil";
 import { loadFont as loadTelugu } from "@remotion/google-fonts/NotoSerifTelugu";
 import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Placeholder, PuppetScene, ScrollScene } from "./Placeholder";
+import { Fibre, Hall, PAPER } from "./Paper";
+import { PaperScene, Placeholder, PuppetScene, ScrollScene } from "./Placeholder";
 import { Cloth, Stage } from "./Puppet";
 import { Rollers, SCROLL, ScrollCloth } from "./Scroll";
 import { GOLD, LIGHT } from "./scenes/parts";
@@ -25,7 +27,7 @@ const SCRIPT: Record<Lang, { load: () => { fontFamily: string }; size: number; b
 };
 
 // Looks other than the first. Each has its own lettering, place for the words, and way of changing scene.
-export type Look = "puppet" | "scroll";
+export type Look = "puppet" | "scroll" | "paper";
 type Sizes = Record<"en" | Lang, { size: number; big: number; height: number; long: [number, number] }>; // `long` as above
 const LOOKS: Record<Look, { font: () => string; top: number; header: number; color: string; big: string; title: string; series: string; shadow: string; turn: number; sizes: Sizes }> = {
   puppet: { // carved letters on the curtain at the top
@@ -38,11 +40,16 @@ const LOOKS: Record<Look, { font: () => string; top: number; header: number; col
       en: { size: 84, big: 82, height: 1.12, long: [30, 72] }, hi: { size: 78, big: 74, height: 1.25, long: [50, 62] },
       te: { size: 68, big: 64, height: 1.38, long: [60, 55] }, ta: { size: 60, big: 57, height: 1.4, long: [60, 44] },
     } },
+  paper: { // round letters on the dark front sheet at the top
+    font: () => loadPaper("normal", { weights: ["800"], subsets: ["latin", "devanagari"] }).fontFamily, top: 262, header: 100, color: PAPER.cream, big: PAPER.gold, title: PAPER.gold, series: PAPER.cream, shadow: "0 5px 0 #02110f, 0 12px 18px rgba(0,0,0,.5)", turn: 10, sizes: {
+      en: { size: 84, big: 80, height: 1.02, long: [50, 68] }, hi: { size: 76, big: 70, height: 1.2, long: [50, 60] },
+      te: { size: 66, big: 62, height: 1.38, long: [60, 53] }, ta: { size: 58, big: 55, height: 1.4, long: [60, 47] },
+    } },
 };
 
-export type Caption = { text: string; start: number; end: number };
+export type Caption = { text: string; start: number; end: number; hook?: number[] }; // hook: when each sentence of the hook is spoken
 export type Scene = { line: string; start: number; end: number; image: string | null; captions: Caption[]; clock?: [number, number][] };
-export type EpisodeProps = { id: string; telling: string; series: string | null; lang?: Lang; look?: Look | null; tail: number; scenes: Scene[]; audio: string };
+export type EpisodeProps = { id: string; telling: string; series: string | null; lang?: Lang; look?: Look | null; tail: number; scenes: Scene[]; audio: string; sounds?: string[] };
 
 const FADE = 12; // frames
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -77,7 +84,7 @@ const Picture: React.FC<{ id: string; scene: Scene; index: number; length: numbe
 // One scene pushes the last one out sideways.
 const ease = { ...clamp, easing: Easing.inOut(Easing.cubic) };
 const Slide: React.FC<{ id: string; look: Look; scene: Scene; index: number; length: number; last: boolean }> = ({ id, look, scene, index, length, last }) => {
-  const frame = useCurrentFrame(), { fps } = useVideoConfig(), { turn } = LOOKS[look], Art = look === "puppet" ? PuppetScene : ScrollScene;
+  const frame = useCurrentFrame(), { fps } = useVideoConfig(), { turn } = LOOKS[look], Art = look === "puppet" ? PuppetScene : look === "scroll" ? ScrollScene : PaperScene;
   const x = (index === 0 ? 0 : interpolate(frame, [0, turn], [1080, 0], ease)) - (last ? 0 : interpolate(frame, [length - turn, length], [0, 1080], ease));
   return <AbsoluteFill style={{ transform: `translateX(${x}px)` }}><Art id={id} index={index} frame={artFrame(frame, index, fps, scene.clock)} length={length} /></AbsoluteFill>;
 };
@@ -89,6 +96,16 @@ const LookWords: React.FC<{ caption: Caption; big: boolean; length: number; lang
       <div style={{ fontFamily: lang === "te" || lang === "ta" ? SCRIPT[lang].load().fontFamily : l.font(), fontWeight: look === "scroll" && lang !== "te" && lang !== "ta" ? 400 : 600, fontSize: !big ? c.size : caption.text.length > c.long[0] ? c.long[1] : c.big, lineHeight: c.height, textAlign: "center", color: big ? l.big : l.color, opacity, transform: `scale(${interpolate(frame, [0, 5], [0.95, 1], clamp)})`, textWrap: "balance", textShadow: l.shadow }}>
         {caption.text.split(" ").map((w, i) => <span key={i}>{i ? " " : ""}<span style={{ whiteSpace: "nowrap" }}>{w}</span></span>)}
       </div>
+    </AbsoluteFill>
+  );
+};
+
+// The hook: all of it, large, from the first frame. The last sentence is in the second colour and swells when it is spoken.
+const HookWords: React.FC<{ caption: Caption; look: Look }> = ({ caption, look }) => {
+  const frame = useCurrentFrame(), { fps } = useVideoConfig(), l = LOOKS[look], parts = caption.text.match(/[^.?!\u0964]+[.?!\u0964]+/g) ?? [caption.text];
+  return (
+    <AbsoluteFill style={{ top: l.top - 26, height: 350, left: 60, width: 960, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", fontFamily: l.font(), fontWeight: 800, fontSize: 114, lineHeight: 0.94, textAlign: "center", letterSpacing: -1, textShadow: l.shadow }}>
+      {parts.map((t, i) => { const at = (caption.hook?.[i] ?? 0) * fps, last = i > 0 && i === parts.length - 1; return <div key={i} style={{ color: last ? l.big : l.color, textWrap: "balance", transform: last ? `scale(${1 + 0.1 * interpolate(frame, [at - 2, at + 3, at + 12], [0, 1, 0.35], clamp)})` : undefined }}>{t.trim()}</div>; })}
     </AbsoluteFill>
   );
 };
@@ -115,7 +132,7 @@ const Words: React.FC<{ caption: Caption; big: boolean; length: number; lang?: L
   );
 };
 
-export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, lang, look, scenes, audio }) => {
+export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, lang, look, scenes, audio, sounds }) => {
   const own = look ? LOOKS[look] : null, turn = own ? own.turn : FADE;
   const local = lang ? SCRIPT[lang].load().fontFamily : own ? own.font() : null;
   const { fps, durationInFrames } = useVideoConfig();
@@ -123,7 +140,7 @@ export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, lang, loo
   const wound = look === "scroll" ? scenes.slice(1).reduce((x, s) => x + interpolate(frame, [at(s.start) - LEAD, at(s.start) - LEAD + turn], [0, 1080], ease), 0) : 0; // how far the scroll has moved
   return (
     <AbsoluteFill style={{ backgroundColor: "#060b1f" }}>
-      {look === "puppet" ? <Cloth /> : look === "scroll" ? <ScrollCloth at={wound} /> : null}
+      {look === "puppet" ? <Cloth /> : look === "scroll" ? <ScrollCloth at={wound} /> : look === "paper" ? <Hall frame={frame} /> : null}
       {scenes.map((s, i) => {
         const from = i === 0 ? 0 : at(s.start) - LEAD;
         const until = i === scenes.length - 1 ? durationInFrames : at(scenes[i + 1].start) - LEAD + turn;
@@ -133,7 +150,7 @@ export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, lang, loo
           </Sequence>
         );
       })}
-      {look === "puppet" ? <Stage /> : look === "scroll" ? <Rollers at={wound} /> : <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,8,24,.62) 0%, rgba(4,8,24,0) 16%, rgba(4,8,24,0) 56%, rgba(4,8,24,.72) 70%, rgba(4,8,24,.88) 100%)" }} />}
+      {look === "puppet" ? <Stage /> : look === "scroll" ? <Rollers at={wound} /> : look === "paper" ? <Fibre /> : <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,8,24,.62) 0%, rgba(4,8,24,0) 16%, rgba(4,8,24,0) 56%, rgba(4,8,24,.72) 70%, rgba(4,8,24,.88) 100%)" }} />}
       <div style={{ position: "absolute", top: own ? own.header : 150, lineHeight: own ? 1.2 : undefined, width: "100%", textAlign: "center", fontFamily: local ?? title, fontWeight: 600, fontSize: local ? 46 : 40, letterSpacing: local ? 0 : 3, color: own ? own.title : GOLD, textShadow: look === "scroll" ? "none" : "0 2px 14px rgba(4,8,24,.95)" }}>
         {telling}
         {series ? <div style={{ marginTop: 8, fontFamily: local ?? body, fontSize: local ? 38 : 34, letterSpacing: local ? 0 : 1.5, color: own ? own.series : LIGHT, opacity: 0.9 }}>{series}</div> : null}
@@ -145,12 +162,13 @@ export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, lang, loo
           const length = last ? durationInFrames - at(c.start) : Math.max(1, at(c.end) - at(c.start));
           return (
             <Sequence key={`${i}-${j}`} from={at(c.start)} durationInFrames={length} name={c.text}>
-              {look ? <LookWords caption={c} big={s.line === "closing question" || s.line === "teaser"} length={length} lang={lang} look={look} /> : <Words caption={c} big={s.line === "closing question" || s.line === "teaser"} length={length} lang={lang} />}
+              {look && c.hook ? <HookWords caption={c} look={look} /> : look ? <LookWords caption={c} big={s.line === "closing question" || s.line === "teaser"} length={length} lang={lang} look={look} /> : <Words caption={c} big={s.line === "closing question" || s.line === "teaser"} length={length} lang={lang} />}
             </Sequence>
           );
         }),
       )}
       {scenes.length ? <Audio src={staticFile(audio)} /> : null}
+      {(sounds ?? []).map((s) => <Audio key={s} src={staticFile(s)} />)}
     </AbsoluteFill>
   );
 };
