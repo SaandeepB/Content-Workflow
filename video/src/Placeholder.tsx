@@ -26,6 +26,7 @@ import { vishvamitraStartsAgain } from "./scenes/vishvamitra-starts-again";
 import { yakshaAtTheLake } from "./scenes/yaksha-at-the-lake";
 import { yayatisYouth } from "./scenes/yayatis-youth";
 import { yudhishthiraDog } from "./scenes/yudhishthira-dog";
+import { yudhishthiraDogPainted } from "./scenes/yudhishthira-dog-painted";
 import { GOLD, LIGHT, type P, Puppets } from "./scenes/parts";
 
 const art: Record<string, ((p: P) => React.ReactNode)[]> = {
@@ -36,6 +37,7 @@ const art: Record<string, ((p: P) => React.ReactNode)[]> = {
   "karna-refuses-krishna": karnaRefusesKrishna,
   "karnas-wheel": karnasWheel,
   "yudhishthira-dog": yudhishthiraDog,
+  "yudhishthira-dog-painted": yudhishthiraDog,
   "rama-accepts-exile": ramaAcceptsExile,
   "rama-shoots-vali": ramaShootsVali,
   "vibhishana-leaves": vibhishanaLeaves,
@@ -96,7 +98,10 @@ export const BlockScene: React.FC<P & { id: string }> = ({ id, ...p }) => (
   <svg className="block" viewBox="0 0 1080 1920" width="100%" height="100%"><Inks /><g filter="url(#carve)"><g clipPath="url(#plate)">{art[id]?.[p.index]?.(p)}</g><rect x={36} y={566} width={1008} height={1322} fill="none" stroke={BLOCK.ink} strokeWidth={20} /></g></svg>
 );
 
-export const Placeholder: React.FC<P & { id: string }> = ({ id, ...p }) => (
+// Whole pictures made from SB's own characters. They fill the frame and bring their own paper.
+const painted: Record<string, ((p: P) => React.ReactNode)[]> = { "yudhishthira-dog-painted": yudhishthiraDogPainted };
+
+export const Placeholder: React.FC<P & { id: string }> = ({ id, ...p }) => painted[id]?.[p.index] ? <>{painted[id][p.index](p)}</> : (
   <svg viewBox="0 0 1080 1920" width="100%" height="100%">
     <defs>
       <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0a1338" /><stop offset=".35" stopColor="#1b2f6b" /><stop offset=".58" stopColor="#24386f" /><stop offset="1" stopColor="#060b1f" /></linearGradient>

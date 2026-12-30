@@ -1,0 +1,103 @@
+[
+  {
+    "line": "hook",
+    "english": "The winners are asleep. One man creeps in.",
+    "text": "ಗೆದ್ದವರು ಮಲಗಿದ್ದಾರೆ. ಒಬ್ಬ ಮನುಷ್ಯ ಒಳಗೆ ನುಸುಳುತ್ತಾನೆ.",
+    "back": "The winners are asleep. One man sneaks in.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Ashwatthama. His side has lost. Only he and two friends are left.",
+    "text": "ಅವನು ಅಶ್ವತ್ಥಾಮ. ಅವನ ಪಕ್ಷ ಸೋತಿದೆ. ಅವನು ಮತ್ತು ಇಬ್ಬರು ಗೆಳೆಯರು ಮಾತ್ರ ಉಳಿದಿದ್ದಾರೆ.",
+    "back": "He is Ashwatthama. His side has lost. He and two friends only are left.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "His father was killed after laying down his weapons. His king fell to a foul blow.",
+    "text": "ಆಯುಧ ಕೆಳಗಿಟ್ಟ ಮೇಲೆ ಅವನ ತಂದೆಯನ್ನು ಕೊಂದರು. ಅವನ ರಾಜ ಅಧರ್ಮದ ಏಟಿಗೆ ಬಿದ್ದ.",
+    "back": "After laying down weapons, his father was killed. His king fell to an unrighteous blow.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He cannot sleep. He sees an owl kill crows as they sleep. That owl is my teacher, he thinks.",
+    "text": "ಅವನಿಗೆ ನಿದ್ದೆ ಬರುವುದಿಲ್ಲ. ಮಲಗಿದ ಕಾಗೆಗಳನ್ನು ಒಂದು ಗೂಬೆ ಕೊಲ್ಲುವುದನ್ನು ನೋಡುತ್ತಾನೆ. ಆ ಗೂಬೆಯೇ ನನ್ನ ಗುರು, ಎಂದುಕೊಳ್ಳುತ್ತಾನೆ.",
+    "back": "He cannot sleep. He sees an owl killing sleeping crows. That owl is my teacher, he thinks.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "His uncle Kripa begs him to stop. It is wrong to kill people in their sleep. Fight them in the morning.",
+    "text": "ಬೇಡ ಎಂದು ಸೋದರಮಾವ ಕೃಪ ಬೇಡಿಕೊಳ್ಳುತ್ತಾನೆ. ಮಲಗಿದವರನ್ನು ಕೊಲ್ಲುವುದು ತಪ್ಪು. ಬೆಳಗ್ಗೆ ಅವರ ಜೊತೆ ಹೋರಾಡು.",
+    "back": "Saying no, uncle Kripa begs. Killing those who are sleeping is wrong. Fight with them in the morning.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "ಬೇಡ ಎಂದು ಸೋದರಮಾವ ಕೃಪ ಬೇಡಿಕೊಳ್ಳುತ್ತಾನೆ",
+        "issue": "His uncle Kripa begs him to stop."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "You have never done wrong, says Kripa. This would be a red stain on a white sheet.",
+    "text": "ನೀನು ಎಂದೂ ತಪ್ಪು ಮಾಡಿಲ್ಲ, ಎನ್ನುತ್ತಾನೆ ಕೃಪ. ಇದು ಬಿಳಿ ಬಟ್ಟೆಯ ಮೇಲೆ ಕೆಂಪು ಕಲೆಯಂತೆ.",
+    "back": "You have never done wrong, says Kripa. This is like a red stain on a white cloth.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "They broke every rule first, says Ashwatthama. Why do you not blame them?",
+    "text": "ಮೊದಲು ಎಲ್ಲ ನಿಯಮ ಮುರಿದವರು ಅವರೇ, ಎನ್ನುತ್ತಾನೆ ಅಶ್ವತ್ಥಾಮ. ಅವರನ್ನು ಏಕೆ ದೂರುವುದಿಲ್ಲ?",
+    "back": "First all rule breakers are they, says Ashwatthama. Why do you not blame them?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಮೊದಲು ಎಲ್ಲ ನಿಯಮ ಮುರಿದವರು ಅವರೇ",
+        "issue": "They broke every rule first"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "That night he kills his father's killer, and almost everyone in the camp. Kripa guards the gate, and lets no one out.",
+    "text": "ಆ ರಾತ್ರಿ ಅವನು ತಂದೆಯನ್ನು ಕೊಂದವನನ್ನೂ, ಶಿಬಿರದಲ್ಲಿದ್ದ ಬಹುತೇಕ ಎಲ್ಲರನ್ನೂ ಕೊಲ್ಲುತ್ತಾನೆ. ಕೃಪ ಬಾಗಿಲು ಕಾಯುತ್ತಾನೆ, ಯಾರನ್ನೂ ಹೊರಗೆ ಬಿಡುವುದಿಲ್ಲ.",
+    "back": "That night he kills the one who killed his father, and almost everyone in the camp. Kripa guards the gate, and lets no one out.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The five Pandava brothers were away. But their five sons by Draupadi are dead.",
+    "text": "ಐವರು ಪಾಂಡವ ಸಹೋದರರು ಅಲ್ಲಿರಲಿಲ್ಲ. ಆದರೆ ದ್ರೌಪದಿಯಲ್ಲಿ ಹುಟ್ಟಿದ ಅವರ ಐವರು ಮಕ್ಕಳು ಸತ್ತಿದ್ದಾರೆ.",
+    "back": "Five Pandava brothers were not there. But their five children born to Draupadi are dead.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅವರ ಐವರು ಮಕ್ಕಳು",
+        "issue": "their five sons by Draupadi are dead"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "If they broke the rules first, can you?",
+    "text": "ಅವರು ಮೊದಲು ನಿಯಮ ಮುರಿದರೆ, ನೀವೂ ಮುರಿಯಬಹುದೇ?",
+    "back": "If they broke the rule first, can you too break?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ನಿಯಮ",
+        "issue": "If they broke the rules first, can you?"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a prince shoots at a sound in the dark, and hits a boy.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಒಬ್ಬ ರಾಜಕುಮಾರ ಕತ್ತಲಲ್ಲಿ ಶಬ್ದ ಕೇಳಿ ಬಾಣ ಬಿಡುತ್ತಾನೆ, ಅದು ಒಬ್ಬ ಬಾಲಕನಿಗೆ ತಗಲುತ್ತದೆ.",
+    "back": "Next story: a prince, hearing a sound in the dark, shoots an arrow, it hits a boy.",
+    "problems": []
+  }
+]

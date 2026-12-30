@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "Bhishma, how do we kill you?",
+    "text": "ಭೀಷ್ಮಾ, ನಿಮ್ಮನ್ನು ನಾವು ಹೇಗೆ ಕೊಲ್ಲಬೇಕು?",
+    "back": "Bhishma, how should we kill you?",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Bhishma fights for Duryodhana, against the orphans he raised: the Pandavas. No one can defeat him.",
+    "text": "ಭೀಷ್ಮ ದುರ್ಯೋಧನನ ಪರವಾಗಿ, ತಾನೇ ಬೆಳೆಸಿದ ಅನಾಥರ ವಿರುದ್ಧ ಹೋರಾಡುತ್ತಿದ್ದಾನೆ: ಪಾಂಡವರ ವಿರುದ್ಧ. ಅವನನ್ನು ಯಾರೂ ಸೋಲಿಸಲಾರರು.",
+    "back": "Bhishma fights on behalf of Duryodhana, against the orphans he himself raised: against the Pandavas. No one can defeat him.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಪಾಂಡವರ ವಿರುದ್ಧ",
+        "issue": "The English does not repeat 'against' after the colon; the Kannada adds an extra 'against' (ವಿರುದ್ಧ) after the appositive."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "They take off their armour, enter his tent and bow. What can I do for you, he asks.",
+    "text": "ಅವರು ಕವಚ ತೆಗೆದು, ಅವನ ಡೇರೆಗೆ ಹೋಗಿ ನಮಸ್ಕರಿಸುತ್ತಾರೆ. ನಿಮಗಾಗಿ ಏನು ಮಾಡಲಿ, ಎಂದು ಕೇಳುತ್ತಾನೆ.",
+    "back": "They take off armour, go to his tent and bow. What should I do for you, he asks.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "How can you die, asks Yudhishthira. While I live, you cannot win, he says. Strike me down.",
+    "text": "ನೀವು ಸಾಯುವುದು ಹೇಗೆ, ಎಂದು ಕೇಳುತ್ತಾನೆ ಯುಧಿಷ್ಠಿರ. ನಾನು ಬದುಕಿರುವವರೆಗೆ ನೀವು ಗೆಲ್ಲಲಾರಿರಿ, ಎನ್ನುತ್ತಾನೆ. ನನ್ನನ್ನು ಕೆಡವಿ.",
+    "back": "How can you die, asks Yudhishthira. While I am alive, you cannot win, he says. Strike me down.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "But I will never fight Shikhandi, who was born a girl. Put Shikhandi in front, and let Arjuna shoot.",
+    "text": "ಆದರೆ ಹೆಣ್ಣಾಗಿ ಹುಟ್ಟಿದ ಶಿಖಂಡಿಯ ಜೊತೆ ನಾನು ಎಂದೂ ಹೋರಾಡುವುದಿಲ್ಲ. ಶಿಖಂಡಿಯನ್ನು ಮುಂದೆ ನಿಲ್ಲಿಸಿ, ಅರ್ಜುನ ಬಾಣ ಬಿಡಲಿ.",
+    "back": "But I will never fight with Shikhandi, who was born a girl. Put Shikhandi in front, and let Arjuna shoot arrow.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Shikhandi was Amba, reborn. Bhishma once carried her off, and she swore to kill him.",
+    "text": "ಶಿಖಂಡಿ ಮರುಜನ್ಮ ಪಡೆದ ಅಂಬೆ. ಹಿಂದೆ ಭೀಷ್ಮ ಅವಳನ್ನು ಹೊತ್ತೊಯ್ದಿದ್ದ, ಅವನನ್ನು ಕೊಲ್ಲುವುದಾಗಿ ಅವಳು ಶಪಥ ಮಾಡಿದ್ದಳು.",
+    "back": "Shikhandi is Amba, reborn. In the past Bhishma had carried her away, and she had sworn to kill him.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "ಶಿಖಂಡಿ ಮರುಜನ್ಮ ಪಡೆದ ಅಂಬೆ.",
+        "issue": "This is a sentence fragment in Kannada; it lacks a finite verb or copula to match the English 'Shikhandi was Amba, reborn.'"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "Arjuna is filled with grief and shame. As a child I climbed into his lap. I called him father. How can I kill him?",
+    "text": "ಅರ್ಜುನನಿಗೆ ದುಃಖ ಮತ್ತು ನಾಚಿಕೆ. ಚಿಕ್ಕವನಿದ್ದಾಗ ಅವರ ತೊಡೆ ಏರುತ್ತಿದ್ದೆ. ಅವರನ್ನು ಅಪ್ಪಾ ಎಂದು ಕರೆದೆ. ಅವರನ್ನು ಹೇಗೆ ಕೊಲ್ಲಲಿ?",
+    "back": "To Arjuna grief and shame. When I was small I used to climb their lap. I called them father. How to kill them?",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "ಅರ್ಜುನನಿಗೆ ದುಃಖ ಮತ್ತು ನಾಚಿಕೆ.",
+        "issue": "This is an incomplete sentence in Kannada; a native speaker would include a verb such as 'ಕಾಡುತ್ತಿದೆ' or use a construction like 'ಅರ್ಜುನ ದುಃಖ ಮತ್ತು ನಾಚಿಕೆಯಿಂದ ತುಂಬಿದ್ದಾನೆ'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "In battle, Shikhandi goes first. Bhishma will not shoot him. Arjuna's arrows cover his body.",
+    "text": "ಯುದ್ಧದಲ್ಲಿ ಶಿಖಂಡಿ ಮುಂದೆ ಹೋಗುತ್ತಾನೆ. ಭೀಷ್ಮ ಅವನ ಮೇಲೆ ಬಾಣ ಬಿಡುವುದಿಲ್ಲ. ಅರ್ಜುನನ ಬಾಣಗಳು ಭೀಷ್ಮನ ದೇಹವನ್ನು ಮುಚ್ಚುತ್ತವೆ.",
+    "back": "In battle, Shikhandi goes forward. Bhishma will not shoot on him. Arjuna's arrows cover Bhishma's body.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "He falls on a bed of arrows. Even then, he chooses when to die.",
+    "text": "ಅವನು ಬಾಣಗಳ ಹಾಸಿಗೆಯ ಮೇಲೆ ಬೀಳುತ್ತಾನೆ. ಆಗಲೂ, ಯಾವಾಗ ಸಾಯಬೇಕೆಂದು ಅವನೇ ಆರಿಸುತ್ತಾನೆ.",
+    "back": "He falls on a bed of arrows. Even then, when to die he himself chooses.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was it honour, or betrayal of his own side?",
+    "text": "ಅದು ಗೌರವವೋ, ಸ್ವಂತ ಪಕ್ಷಕ್ಕೆ ದ್ರೋಹವೋ?",
+    "back": "Was it honour, or betrayal of his own side?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a hermit who never lies tells one truth, and lands in hell.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಎಂದೂ ಸುಳ್ಳಾಡದ ಮುನಿ ಒಂದು ಸತ್ಯ ಹೇಳಿ, ನರಕಕ್ಕೆ ಹೋಗುತ್ತಾನೆ.",
+    "back": "Next story: a sage who never lies tells one truth, and goes to hell.",
+    "problems": []
+  }
+]

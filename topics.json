@@ -255,7 +255,8 @@
     "status_ta": "rendered",
     "hook_type": "broken-expectation",
     "hook_text": "Rama should be king today. He's banished instead.",
-    "first_sound": "silence"
+    "first_sound": "silence",
+    "status_kn": "rendered"
   },
   {
     "id": "rama-shoots-vali",
@@ -295,7 +296,8 @@
     "status_ta": "rendered",
     "hook_type": "cold-dialogue",
     "hook_text": "Rama, why did you shoot me from hiding?",
-    "first_sound": "drum"
+    "first_sound": "drum",
+    "status_kn": "rendered"
   },
   {
     "id": "vibhishana-leaves",
@@ -347,7 +349,8 @@
     "status_ta": "rendered",
     "hook_type": "you-dilemma",
     "hook_text": "Your brother the king is wrong. Betray him?",
-    "first_sound": "silence"
+    "first_sound": "silence",
+    "status_kn": "rendered"
   },
   {
     "id": "bhishmas-vow",
@@ -375,7 +378,8 @@
     "status_ta": "rendered",
     "hook_type": "broken-expectation",
     "hook_text": "The king falls in love. His son pays.",
-    "first_sound": "bell"
+    "first_sound": "bell",
+    "status_kn": "rendered"
   },
   {
     "id": "amba",
@@ -446,7 +450,8 @@
     "look": "puppet",
     "hook_type": "cold-dialogue",
     "hook_text": "Bhishma took you. I don't want you now.",
-    "first_sound": "drum"
+    "first_sound": "drum",
+    "status_kn": "rendered"
   },
   {
     "id": "shalyas-promise",
@@ -499,7 +504,8 @@
     "look": "scroll",
     "hook_type": "impossible-choice",
     "hook_text": "Break your promise, or fight your nephews?",
-    "first_sound": "silence"
+    "first_sound": "silence",
+    "status_kn": "rendered"
   },
   {
     "id": "bhishmas-secret",
@@ -558,7 +564,8 @@
     "hook_type": "cold-dialogue",
     "hook_text": "Bhishma, how do we kill you?",
     "first_sound": "silence",
-    "look": "block"
+    "look": "block",
+    "status_kn": "rendered"
   },
   {
     "id": "truth-that-killed",
@@ -593,7 +600,8 @@
     "hook_type": "you-dilemma",
     "hook_text": "Killers ask where they're hiding. Do you lie?",
     "first_sound": "bell",
-    "look": "block"
+    "look": "block",
+    "status_kn": "rendered"
   },
   {
     "id": "bhimas-foul-blow",
@@ -658,7 +666,8 @@
     "hook_type": "high-stakes",
     "hook_text": "Win this duel, and you are king.",
     "first_sound": "drum",
-    "look": "block"
+    "look": "block",
+    "status_kn": "rendered"
   },
   {
     "id": "night-attack",
@@ -711,7 +720,8 @@
     "hook_type": "shock",
     "hook_text": "The winners are asleep. One man creeps in.",
     "first_sound": "silence",
-    "look": "block"
+    "look": "block",
+    "status_kn": "rendered"
   },
   {
     "id": "arrow-in-the-dark",
@@ -746,7 +756,8 @@
     "hook_type": "object-first",
     "hook_text": "An arrow in the dark. A boy falls.",
     "first_sound": "drum",
-    "look": "block"
+    "look": "block",
+    "status_kn": "rendered"
   },
   {
     "id": "marichas-choice",
@@ -823,7 +834,8 @@
     "hook_type": "high-stakes",
     "hook_text": "Help the king steal Sita, or die today.",
     "first_sound": "bell",
-    "look": "block"
+    "look": "block",
+    "status_kn": "rendered"
   },
   {
     "id": "kumbhakarna-fights",

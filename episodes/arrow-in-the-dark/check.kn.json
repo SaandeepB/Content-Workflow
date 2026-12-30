@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "An arrow in the dark. A boy falls.",
+    "text": "ಕತ್ತಲಲ್ಲಿ ಒಂದು ಬಾಣ. ಒಬ್ಬ ಬಾಲಕ ಬೀಳುತ್ತಾನೆ.",
+    "back": "In the dark, an arrow. A boy falls.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Dasaratha, long before his son Rama is born. He is proud that he can shoot by sound alone.",
+    "text": "ಬಿಟ್ಟವನು ದಶರಥ, ಮಗ ರಾಮ ಹುಟ್ಟುವುದಕ್ಕೂ ಬಹಳ ಹಿಂದೆ. ಶಬ್ದ ಕೇಳಿಯೇ ಗುರಿ ಹೊಡೆಯಬಲ್ಲೆ ಎಂಬ ಹೆಮ್ಮೆ ಅವನಿಗೆ.",
+    "back": "The one who released the arrow is Dasaratha, long before son Rama is born. The pride to him is that he can hit the target by hearing sound alone.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "It was no elephant. It was a boy, filling a jar for his old, blind parents.",
+    "text": "ಅದು ಆನೆಯಲ್ಲ. ಕಣ್ಣು ಕಾಣದ ವೃದ್ಧ ತಂದೆತಾಯಿಗಾಗಿ ಕೊಡ ತುಂಬಿಸುತ್ತಿದ್ದ ಒಬ್ಬ ಬಾಲಕ.",
+    "back": "It is not an elephant. A boy filling a pot for old blind parents.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "What did I do to you, asks the boy. My parents are waiting, and thirsty. One arrow kills all three of us.",
+    "text": "ನಾನು ನಿಮಗೇನು ಮಾಡಿದೆ, ಎಂದು ಕೇಳುತ್ತಾನೆ ಬಾಲಕ. ನನ್ನ ತಂದೆತಾಯಿ ಬಾಯಾರಿ ಕಾಯುತ್ತಿದ್ದಾರೆ. ಒಂದೇ ಬಾಣ ನಮ್ಮ ಮೂವರನ್ನೂ ಕೊಲ್ಲುತ್ತಿದೆ.",
+    "back": "What did I do to you, asks the boy. My parents are waiting thirsty. One arrow kills all three of us.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "The boy dies. Dasaratha takes the full jar to the parents. The father hears footsteps. Son, why are you so late?",
+    "text": "ಬಾಲಕ ಸಾಯುತ್ತಾನೆ. ದಶರಥ ತುಂಬಿದ ಕೊಡವನ್ನು ಆ ತಂದೆತಾಯಿಯ ಬಳಿ ಒಯ್ಯುತ್ತಾನೆ. ತಂದೆಗೆ ಹೆಜ್ಜೆ ಸಪ್ಪಳ ಕೇಳಿಸುತ್ತದೆ. ಮಗನೇ, ಇಷ್ಟು ತಡ ಏಕೆ?",
+    "back": "The boy dies. Dasaratha takes the filled pot to those parents. To the father, footsteps sound is heard. Son, why is this much delay?",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Dasaratha tells them the truth. I did not know, he says. Please forgive me.",
+    "text": "ದಶರಥ ಅವರಿಗೆ ಸತ್ಯ ಹೇಳುತ್ತಾನೆ. ನನಗೆ ಗೊತ್ತಿರಲಿಲ್ಲ, ಎನ್ನುತ್ತಾನೆ. ದಯವಿಟ್ಟು ಕ್ಷಮಿಸಿ.",
+    "back": "Dasaratha tells them the truth. I did not know, he says. Please forgive.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ದಯವಿಟ್ಟು ಕ್ಷಮಿಸಿ",
+        "issue": "Drops 'me' from 'Please forgive me'"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "You live only because you did not mean it, says the father. But one day you too will die, grieving for a son.",
+    "text": "ಬೇಕೆಂದು ಮಾಡಿಲ್ಲ, ಅದಕ್ಕೇ ನೀನು ಬದುಕಿದ್ದೀಯ, ಎನ್ನುತ್ತಾನೆ ತಂದೆ. ಆದರೆ ಒಂದು ದಿನ ನೀನೂ ಮಗನಿಗಾಗಿ ದುಃಖಿಸುತ್ತಾ ಸಾಯುತ್ತೀಯ.",
+    "back": "Not done with intent, therefore you are living, says the father. But one day you too will die grieving for a son.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Years later, Rama is sent to the forest. Dasaratha remembers what he did.",
+    "text": "ವರ್ಷಗಳ ನಂತರ, ರಾಮನನ್ನು ಕಾಡಿಗೆ ಕಳುಹಿಸುತ್ತಾರೆ. ದಶರಥನಿಗೆ ತಾನು ಮಾಡಿದ್ದು ನೆನಪಾಗುತ್ತದೆ.",
+    "back": "After years, Rama is sent to the forest. To Dasaratha, what he did is remembered.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "He tells his queen the story, and dies grieving for his son.",
+    "text": "ರಾಣಿಗೆ ಆ ಕಥೆ ಹೇಳಿ, ಮಗನಿಗಾಗಿ ದುಃಖಿಸುತ್ತಾ ಸಾಯುತ್ತಾನೆ.",
+    "back": "To the queen that story having told, grieving for a son, he dies.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "If you never meant it, are you still guilty?",
+    "text": "ಬೇಕೆಂದು ಮಾಡದಿದ್ದರೂ, ನೀವು ತಪ್ಪಿತಸ್ಥರೇ?",
+    "back": "Even if not done with intent, are you guilty?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಬೇಕೆಂದು ಮಾಡದಿದ್ದರೂ, ನೀವು ತಪ್ಪಿತಸ್ಥರೇ?",
+        "issue": "Drops 'still' from 'are you still guilty?'"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: help the king steal another man's wife, or die today.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಬೇರೊಬ್ಬನ ಹೆಂಡತಿಯನ್ನು ಕದಿಯಲು ರಾಜನಿಗೆ ಸಹಾಯ ಮಾಡು, ಇಲ್ಲವೇ ಇಂದೇ ಸಾಯಿ.",
+    "back": "Next story: to steal another man's wife, help the king, or die today itself.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಇಲ್ಲವೇ ಇಂದೇ ಸಾಯಿ",
+        "issue": "Adds 'itself' (ಇಂದೇ) not in the English 'die today'"
+      }
+    ]
+  }
+]

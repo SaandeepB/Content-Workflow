@@ -556,3 +556,40 @@ date,step,what,inr_before_gst,basis
 2026-12-30,voice,ashwatthama-is-dead Kannada (10 calls),1.95,computed from API usage
 2026-12-30,voice,karnas-wheel Kannada (10 calls),1.94,computed from API usage
 2026-12-30,voice,yudhishthira-dog Kannada (10 calls),1.91,computed from API usage
+2026-12-30,check,rama-accepts-exile Kannada (1 calls),0.32,computed from API usage
+2026-12-30,check,rama-shoots-vali Kannada (1 calls),0.30,computed from API usage
+2026-12-30,check,vibhishana-leaves Kannada (2 calls),0.77,computed from API usage
+2026-12-30,check,amba Kannada (2 calls),0.82,computed from API usage
+2026-12-30,check,amba Kannada (1 calls),0.26,computed from API usage
+2026-12-30,check,bhishmas-secret Kannada (2 calls),0.68,computed from API usage
+2026-12-30,check,bhishmas-vow Kannada (1 calls),0.32,computed from API usage
+2026-12-30,check,truth-that-killed Kannada (2 calls),0.66,computed from API usage
+2026-12-30,voice,rama-accepts-exile Kannada (10 calls),1.74,computed from API usage
+2026-12-30,check,bhimas-foul-blow Kannada (1 calls),0.30,computed from API usage
+2026-12-30,check,shalyas-promise Kannada (2 calls),0.74,computed from API usage
+2026-12-30,check,channel kit Hindi (1 calls),0.26,computed from API usage
+2026-12-30,check,channel kit Telugu (1 calls),0.31,computed from API usage
+2026-12-30,voice,rama-shoots-vali Kannada (10 calls),1.95,computed from API usage
+2026-12-30,check,night-attack Kannada (2 calls),0.65,computed from API usage
+2026-12-30,check,channel kit Tamil (1 calls),0.25,computed from API usage
+2026-12-30,check,channel kit Kannada (1 calls),0.21,computed from API usage
+2026-12-30,voice,vibhishana-leaves Kannada (10 calls),1.94,computed from API usage
+2026-12-30,check,arrow-in-the-dark Kannada (2 calls),0.71,computed from API usage
+2026-12-30,check,marichas-choice Kannada (1 calls),0.33,computed from API usage
+2026-12-30,voice,bhishmas-vow Kannada (11 calls),1.94,computed from API usage
+2026-12-30,check,rama-accepts-exile Kannada (1 calls),0.09,computed from API usage
+2026-12-30,voice,amba Kannada (11 calls),1.95,computed from API usage
+2026-12-30,check,rama-shoots-vali Kannada (1 calls),0.21,computed from API usage
+2026-12-30,check,vibhishana-leaves Kannada (1 calls),0.25,computed from API usage
+2026-12-30,voice,bhishmas-secret Kannada (11 calls),1.90,computed from API usage
+2026-12-30,check,bhishmas-vow Kannada (1 calls),0.13,computed from API usage
+2026-12-30,check,amba Kannada (1 calls),0.09,computed from API usage
+2026-12-30,check,bhishmas-secret Kannada (1 calls),0.14,computed from API usage
+2026-12-30,check,truth-that-killed Kannada (1 calls),0.19,computed from API usage
+2026-12-30,voice,shalyas-promise Kannada (11 calls),1.95,computed from API usage
+2026-12-30,check,bhimas-foul-blow Kannada (1 calls),0.11,computed from API usage
+2026-12-30,voice,truth-that-killed Kannada (11 calls),1.93,computed from API usage
+2026-12-30,voice,bhimas-foul-blow Kannada (11 calls),1.94,computed from API usage
+2026-12-30,voice,night-attack Kannada (11 calls),1.81,computed from API usage
+2026-12-30,voice,arrow-in-the-dark Kannada (11 calls),1.74,computed from API usage
+2026-12-30,voice,marichas-choice Kannada (11 calls),1.86,computed from API usage
