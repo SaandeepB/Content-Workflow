@@ -1530,11 +1530,14 @@
     "canon_notes": "Special for 30 December. Say only that he had children in secret; leave out Yayati's defence in 083-009. Each son who refuses is cursed. He enjoys the thousand years without breaking his duties (085-001a), so do not make him a villain. The lesson about desire is his own (085-001b and 001c). Puru gets his youth back, and the throne.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "approved",
+    "status": "rendered",
     "hook_type": "cold-dialogue",
     "hook_text": "Son, give me your youth.",
     "first_sound": "silence",
-    "look": "block"
+    "look": "block",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered"
   },
   {
     "id": "elephant-at-the-pit",
@@ -1567,7 +1570,10 @@
     "hook_type": "shock",
     "hook_text": "Twelve feet. Six faces. It's coming for you.",
     "first_sound": "drum",
-    "look": "block"
+    "look": "block",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered"
   },
   {
     "id": "vishvamitra-starts-again",
@@ -1630,6 +1636,9 @@
     "hook_type": "broken-expectation",
     "hook_text": "You will break your resolution. So did he.",
     "first_sound": "bell",
-    "look": "block"
+    "look": "block",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered"
   }
 ]

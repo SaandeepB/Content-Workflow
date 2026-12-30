@@ -1,0 +1,86 @@
+[
+  {
+    "line": "hook",
+    "english": "Son, give me your youth.",
+    "text": "बेटा, अपनी जवानी मुझे दे दो।",
+    "back": "Son, give me your youth.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Yayati has secret children with another woman. His wife's father curses him with old age.",
+    "text": "राजा ययाति के एक दूसरी स्त्री से छिपे हुए बच्चे हैं। उनकी पत्नी के पिता उन्हें बुढ़ापे का शाप देते हैं।",
+    "back": "King Yayati has hidden children with another woman. Their wife's father gives them a curse of old age.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "At once, his hair turns white and his skin wrinkles.",
+    "text": "उसी पल उनके बाल सफ़ेद हो जाते हैं और त्वचा पर झुर्रियाँ पड़ जाती हैं।",
+    "back": "At that moment their hair becomes white and wrinkles fall on the skin.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "But he can swap. His old age, for someone else's youth.",
+    "text": "पर वे अदला-बदली कर सकते हैं। अपना बुढ़ापा देकर, किसी और की जवानी।",
+    "back": "But they can exchange. Giving their old age, someone else's youth.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "He asks his sons. Just for a thousand years, he says.",
+    "text": "वे अपने बेटों से माँगते हैं। बस एक हज़ार साल के लिए, वे कहते हैं।",
+    "back": "He asks from his sons. Just for a thousand years, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Four sons refuse. He curses them all.",
+    "text": "चार बेटे मना कर देते हैं। वे उन सबको शाप देते हैं।",
+    "back": "Four sons refuse. He curses all of them.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The youngest, Puru, says yes. He turns old, so that his father can be young.",
+    "text": "सबसे छोटा बेटा पुरु हाँ कहता है। वह बूढ़ा हो जाता है, ताकि उसके पिता जवान हो सकें।",
+    "back": "The youngest son Puru says yes. He becomes old, so that his father can become young.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "A thousand years of pleasure go by. Then the king calls his son back.",
+    "text": "सुख के एक हज़ार साल बीत जाते हैं। फिर राजा अपने बेटे को वापस बुलाते हैं।",
+    "back": "A thousand years of pleasure pass. Then the king calls his son back.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "I enjoyed everything, and I still want more, he says. Desire grows like a fed fire.",
+    "text": "मैंने हर सुख भोगा, फिर भी मुझे और चाहिए, वे कहते हैं। इच्छा उस आग की तरह बढ़ती है जिसमें घी डाला जाए।",
+    "back": "I have enjoyed every pleasure, still I need more, he says. Desire grows like that fire in which ghee is poured.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "He gives the youth back, takes his old age, and leaves for the forest.",
+    "text": "वे जवानी लौटा देते हैं, अपना बुढ़ापा वापस लेते हैं, और वन चले जाते हैं।",
+    "back": "He returns youth, takes back his old age, and goes to the forest.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "The year is almost over. Would more time be enough?",
+    "text": "साल ख़त्म होने वाला है। क्या और समय मिलना काफ़ी होगा?",
+    "back": "The year is about to end. Will getting more time be enough?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: an elephant with six faces and twelve feet.",
+    "text": "अगली कहानी: छह मुँह और बारह पैरों वाला एक हाथी।",
+    "back": "Next story: an elephant with six faces and twelve feet.",
+    "problems": []
+  }
+]

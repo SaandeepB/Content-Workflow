@@ -137,3 +137,25 @@ export const Robber: React.FC<Q> = (q) => <Figure skin={paper} robe={ink} coat={
 export const Demon: React.FC<Q> = (q) => <Figure skin={paper} robe={ink} coat={REDDOTS} sash={red} heads {...q} head={{ tache: true, brow: 0.9, ...q.head }} />;
 // Somebody lying on their back, head on the right, back at (x, y).
 export const Lying: React.FC<{ x: number; y: number; s?: number; flip?: boolean; children: React.ReactNode }> = ({ x, y, s = 1, flip, children }) => <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s}) rotate(90)`}>{children}</g>;
+
+// ---- For the New Year specials ----
+// An old, open hand reaching out. The wrist is at (0, 0) and the fingers point up.
+export const Reach: React.FC<{ x: number; y: number; s: number; turn?: number; grip?: number }> = ({ x, y, s, turn = 0, grip = 0 }) => {
+  const F: [number, number, number, number][] = [[-92, -210, -150 + 40 * grip, -400 + 130 * grip], [-34, -236, -52 + 16 * grip, -470 + 160 * grip], [28, -236, 40 - 10 * grip, -470 + 160 * grip], [86, -206, 124 - 34 * grip, -404 + 130 * grip], [104, -80, 226 - 70 * grip, -214 + 20 * grip]];
+  const d = F.map(([a, b, c, e]) => `M${a} ${b} Q${(a + c) / 2 - 8} ${(b + e) / 2 - 14} ${c} ${e}`).join(" ");
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${turn}) scale(${s})`} strokeLinecap="round" strokeLinejoin="round">
+      <path d={d} fill="none" stroke={paper} strokeWidth={104} /><path d="M-120 -220 C-130 -110 -96 -40 -84 60 V420 H84 V60 C104 -10 140 -90 124 -220 C60 -270 -60 -270 -120 -220 Z" fill={paper} stroke={paper} strokeWidth={36} />
+      <path d={d} fill="none" stroke={ink} strokeWidth={82} /><path d="M-120 -220 C-130 -110 -96 -40 -84 60 V420 H84 V60 C104 -10 140 -90 124 -220 C60 -270 -60 -270 -120 -220 Z" fill={paper} stroke={ink} strokeWidth={13} /><path d={d} fill="none" stroke={paper} strokeWidth={58} />
+      <path d="M-84 -120 C-40 -60 30 -60 92 -128 M-70 -40 C-30 -100 -20 -170 -30 -214 M-60 20 C-20 40 20 40 60 20 M-60 48 C-20 68 20 68 60 48 M10 -150 C30 -120 60 -110 84 -120" fill="none" stroke={ink} strokeWidth={9} />{F.map(([a, b, c, e], i) => <path key={i} d={`M${mix(a, c, 0.45) - 22} ${mix(b, e, 0.45)} q22 12 44 0 M${mix(a, c, 0.75) - 20} ${mix(b, e, 0.75)} q20 11 40 0`} fill="none" stroke={ink} strokeWidth={7} />)}
+      <path d="M-104 150 H104 V210 H-104 Z" fill={red} stroke={ink} strokeWidth={12} /><path d="M-90 180 H90" stroke={paper} strokeWidth={13} strokeDasharray="1 26" />
+    </g>
+  );
+};
+// Days counted on a wall, in fives. From `gone` 0 to 1 they fall off it.
+export const Tally: React.FC<{ gone: number; f: number }> = ({ gone, f }) => (
+  <g stroke={paper} strokeWidth={13} strokeLinecap="round">{Array.from({ length: 24 }, (_, i) => {
+    const x = 96 + (i % 6) * 178, y = 640 + Math.floor(i / 6) * 176, t = Math.max(0, gone * 1.5 - ((i * 7) % 24) / 48), a = t * t;
+    return <g key={i} transform={`translate(${x + 30 * a * Math.sin(i * 5)} ${y + 1500 * a}) rotate(${160 * a * Math.sin(i * 3 + 1)})`}>{[0, 1, 2, 3].map((k) => <path key={k} d={`M${-42 + k * 28} ${-50 + 5 * Math.sin(i + k)} l${4 * Math.sin(i * 2 + k)} 100`} />)}<path d="M-64 34 L64 -34" stroke={red} strokeWidth={15} /></g>;
+  })}</g>
+);

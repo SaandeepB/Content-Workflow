@@ -1,9 +1,8 @@
 // New Year's Day special, as a block print. Frame numbers follow the narration.
 import { Sheet } from "../Paper";
-import { Big, Blood, Burst, Coronet, Crow, Cuts, Dark, Day, DOTS, Flames, Ground, Hermit, ink, Lady, Leaves, LINES, paper, type Q, red, REDDOTS, REDLINES, Trunk } from "./block-parts";
+import { Big, Blood, Burst, Coronet, Crow, Cuts, Dark, Day, DOTS, Flames, Ground, Hermit, ink, Lady, Leaves, LINES, paper, type Q, red, REDDOTS, Reach, REDLINES, Tally, Trunk } from "./block-parts";
 import { Bow, ease, Figure, mix, pop, PRAY, ramp, type XY } from "./paper-parts";
 import type { P } from "./parts";
-import { Reach } from "./yayatis-youth";
 
 const talking = (f: number) => Math.abs(Math.sin(f / 2.8)), fist = ["fist", "fist"] as ["fist", "fist"], one = ["open", "fist"] as ["open", "fist"];
 const King: React.FC<Q> = (q) => <Figure skin={paper} robe={REDLINES} coat={DOTS} sash={red} {...q} head={{ tache: true, brow: 0.9, ...q.head }} />;
@@ -24,14 +23,6 @@ const Gods: React.FC<{ y: number; f: number; scared?: boolean; talk?: boolean }>
 );
 // One stroke cut into an empty wall: day one.
 const DayOne: React.FC<{ t: number; x?: number }> = ({ t, x = 190 }) => t <= 0 ? null : <path d={`M${x} 700 l${6 * t} ${230 * t}`} stroke={red} strokeWidth={34} strokeLinecap="round" />;
-
-// Days counted on a wall, in fives. From `gone` 0 to 1 they fall off it.
-export const Tally: React.FC<{ gone: number; f: number }> = ({ gone, f }) => (
-  <g stroke={paper} strokeWidth={13} strokeLinecap="round">{Array.from({ length: 24 }, (_, i) => {
-    const x = 96 + (i % 6) * 178, y = 640 + Math.floor(i / 6) * 176, t = Math.max(0, gone * 1.5 - ((i * 7) % 24) / 48), a = t * t;
-    return <g key={i} transform={`translate(${x + 30 * a * Math.sin(i * 5)} ${y + 1500 * a}) rotate(${160 * a * Math.sin(i * 3 + 1)})`}>{[0, 1, 2, 3].map((k) => <path key={k} d={`M${-42 + k * 28} ${-50 + 5 * Math.sin(i + k)} l${4 * Math.sin(i * 2 + k)} 100`} />)}<path d="M-64 34 L64 -34" stroke={red} strokeWidth={15} /></g>;
-  })}</g>
-);
 
 export const vishvamitraStartsAgain: ((p: P) => React.ReactNode)[] = [
   // Hook: a holy man deep in his vow. The wall of days falls. Then one eye opens.

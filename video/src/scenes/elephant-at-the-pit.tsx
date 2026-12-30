@@ -1,9 +1,8 @@
 // New Year's Eve special, as a block print. Frame numbers follow the narration.
 import { Sheet } from "../Paper";
-import { Big, Blood, Burst, Coronet, Cuts, Dark, Day, DOTS, Eyes, Ground, ink, LINES, Medal, paper, type Q, red, REDLINES, SOIL, Trunk, Leaves } from "./block-parts";
+import { Big, Blood, Burst, Coronet, Cuts, Dark, Day, DOTS, Eyes, Ground, ink, LINES, Medal, paper, type Q, red, REDLINES, SOIL, Tally, Trunk, Leaves } from "./block-parts";
 import { ease, Figure, mix, pop, ramp } from "./paper-parts";
 import type { P } from "./parts";
-import { Tally } from "./vishvamitra-starts-again";
 
 const talking = (f: number) => Math.abs(Math.sin(f / 2.8));
 const Man: React.FC<Q> = (q) => <Figure skin={paper} robe={REDLINES} sash={ink} {...q} head={{ top: "bun", brow: -0.8, ...q.head }} />;
@@ -35,7 +34,7 @@ const Leg: React.FC<{ x: number; y: number; w: number; tag?: number }> = ({ x, y
 );
 const FACES: [number, number, number][] = [[540, 730, 0.5], [250, 830, 0.58], [830, 830, 0.58], [200, 1180, 0.68], [880, 1180, 0.68], [540, 1090, 0.84]];
 // All of it: twelve feet and six faces. Its soles are at (x, y) and it is 1080 wide at s = 1.
-const Beast: React.FC<{ x: number; y: number; s: number; f: number; rush?: number; wake?: (i: number) => number; tags?: number; still?: boolean }> = ({ x, y, s, f, rush = 0, wake = () => 1, tags = 0, still }) => {
+export const Beast: React.FC<{ x: number; y: number; s: number; f: number; rush?: number; wake?: (i: number) => number; tags?: number; still?: boolean }> = ({ x, y, s, f, rush = 0, wake = () => 1, tags = 0, still }) => {
   const step = (i: number) => (still ? 0 : Math.max(0, Math.sin(f / 5 + i * 2.1)));
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) translate(-540 -1860)`}>

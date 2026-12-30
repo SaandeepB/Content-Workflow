@@ -503,3 +503,30 @@ date,step,what,inr_before_gst,basis
 2026-12-30,voice,marichas-choice Hindi (11 calls),1.84,computed from API usage
 2026-12-30,voice,marichas-choice Telugu (11 calls),1.85,computed from API usage
 2026-12-30,voice,marichas-choice Tamil (11 calls),2.13,computed from API usage
+2026-12-30,voice,yayatis-youth (12 calls),1.43,computed from API usage
+2026-12-30,check,yayatis-youth Hindi (1 calls),0.30,computed from API usage
+2026-12-30,check,yayatis-youth Telugu (1 calls),0.23,computed from API usage
+2026-12-30,check,yayatis-youth Tamil (1 calls),0.27,computed from API usage
+2026-12-30,check,elephant-at-the-pit Hindi (1 calls),0.34,computed from API usage
+2026-12-30,check,elephant-at-the-pit Telugu (1 calls),0.33,computed from API usage
+2026-12-30,check,elephant-at-the-pit Tamil (1 calls),0.26,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Hindi (1 calls),0.31,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Telugu (1 calls),0.21,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Tamil (1 calls),0.29,computed from API usage
+2026-12-30,check,yayatis-youth Tamil (1 calls),0.10,computed from API usage
+2026-12-30,check,elephant-at-the-pit Hindi (1 calls),0.13,computed from API usage
+2026-12-30,check,elephant-at-the-pit Telugu (1 calls),0.20,computed from API usage
+2026-12-30,check,elephant-at-the-pit Tamil (1 calls),0.15,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Telugu (1 calls),0.09,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Tamil (1 calls),0.08,computed from API usage
+2026-12-30,voice,yayatis-youth Hindi (12 calls),1.61,computed from API usage
+2026-12-30,voice,yayatis-youth Telugu (2 calls),0.26,computed from API usage
+2026-12-30,voice,yayatis-youth Tamil (1 calls),0.06,worst case: stopped before a reply
+2026-12-30,voice,yayatis-youth Telugu (11 calls),1.49,computed from API usage
+2026-12-30,voice,yayatis-youth Tamil (12 calls),1.78,computed from API usage
+2026-12-30,voice,elephant-at-the-pit Hindi (12 calls),1.39,computed from API usage
+2026-12-30,voice,elephant-at-the-pit Telugu (12 calls),1.53,computed from API usage
+2026-12-30,voice,elephant-at-the-pit Tamil (12 calls),1.82,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again Hindi (12 calls),1.64,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again Telugu (12 calls),1.63,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again Tamil (12 calls),1.88,computed from API usage
