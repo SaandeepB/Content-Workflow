@@ -5,7 +5,7 @@ import { loadFont as loadKannada } from "@remotion/google-fonts/NotoSerifKannada
 import { loadFont as loadTamil } from "@remotion/google-fonts/NotoSerifTamil";
 import { loadFont as loadTelugu } from "@remotion/google-fonts/NotoSerifTelugu";
 import { AbsoluteFill } from "remotion";
-import { Beams, Cloud, Defs, Fig, Palace, Range } from "./scenes/yudhishthira-dog-painted";
+import { Beams, Cloud, Defs, Fig, Palace, Range } from "./scenes/painted-parts";
 
 export type KitProps = { lang: string; letter: string; series: string; tagline: string; sub: string };
 const INK = "#1d130d";

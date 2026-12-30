@@ -1508,13 +1508,14 @@
     "canon_notes": "Follows episode 7, and pays off episode 5: he is shown hell for deceiving Drona about his son (18-003-002a). The gods also call it a third test (003-004) and say every king must see hell once. No gore from section 2. The last line sends viewers to episode 5, because no episode 31 is planned yet.",
     "sloka": null,
     "cta_keyword": null,
-    "status": "approved",
+    "status": "rendered",
     "hook_type": "broken-expectation",
     "hook_text": "He reaches heaven. His enemy is already there.",
     "first_sound": "silence",
     "status_hi": "backlog",
     "status_te": "backlog",
-    "status_ta": "backlog"
+    "status_ta": "backlog",
+    "art": "heaven-without-them"
   },
   {
     "id": "yayatis-youth",
