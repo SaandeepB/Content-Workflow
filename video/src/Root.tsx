@@ -5,7 +5,7 @@ import { Episode, type EpisodeProps } from "./Episode";
 const FPS = 30;
 const empty: EpisodeProps = { id: "", telling: "", series: null, tail: 1, scenes: [], audio: "narration.wav" };
 
-const kit: KitProps = { lang: "en", letter: "D", series: "", tagline: "", sub: "" };
+const kit: KitProps = { lang: "en", word: "DAILY", series: "", tagline: "", sub: "" };
 
 export const Root: React.FC = () => (
   <>

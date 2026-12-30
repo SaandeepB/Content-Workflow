@@ -1,12 +1,13 @@
-"""Make each language's channel kit from channel/kit.json: profile picture, banner, watermark and a page of words to paste.
+"""Make each language's channel kit from channel/kit.json: profile pictures, banner, watermark and a page of words to paste.
 
     python3 -m engine.channel            all languages
     python3 -m engine.channel te kn      only these
 
-Needs the cut-out characters in data/cast/. Writes out/channel-kit/<Language>/.
+Needs the cut-out characters in data/cast/ and SB's logo in data/brand/logo.jpeg (neither is in the repo). Writes out/channel-kit/<Language>/.
 Sizes from YouTube Help, read 2026-12-30: https://support.google.com/youtube/answer/10456525
 """
 import json
+import shutil
 import subprocess
 import sys
 
@@ -14,7 +15,7 @@ from .ingest import ROOT
 from .render import add_cast, remotion
 
 KIT, WORK, OUT = ROOT / "channel" / "kit.json", ROOT / "data" / "render" / "channel", ROOT / "out" / "channel-kit"
-LIMITS = {"profile": 15e6, "banner": 6e6, "watermark": 1e6}  # bytes
+LIMITS = {"profile": 15e6, "profile in its own script": 15e6, "banner": 6e6, "watermark": 1e6}  # bytes
 
 
 def bios(k):
@@ -40,10 +41,16 @@ def make(lang, k):
     out, props = OUT / k["language"], WORK / (lang + ".json")
     out.mkdir(parents=True, exist_ok=True)
     add_cast(WORK)
-    props.write_text(json.dumps({"lang": lang, **{x: k[x] for x in ("letter", "series", "tagline", "sub")}}), encoding="utf-8")
+    shutil.copy(ROOT / "data" / "brand" / "logo.jpeg", WORK)
+    props.write_text(json.dumps({"lang": lang, **{x: k[x] for x in ("word", "caps", "series", "tagline", "sub")}}), encoding="utf-8")
     common = ["--props=%s" % props, "--public-dir=%s" % WORK, "--gl=angle"]
     files = {"profile": out / "profile-picture.png", "banner": out / "youtube-banner.jpg", "watermark": out / "video-watermark.png"}
     remotion("still", "src/index.ts", "Profile", files["profile"], *common)
+    if lang != "en":  # a second logo, with the language's name in its own script
+        native = WORK / (lang + "-own-script.json")
+        native.write_text(json.dumps({**json.loads(props.read_text(encoding="utf-8")), "caps": None}), encoding="utf-8")
+        files["profile in its own script"] = out / "profile-picture-own-script.png"
+        remotion("still", "src/index.ts", "Profile", files["profile in its own script"], "--props=%s" % native, *common[1:])
     remotion("still", "src/index.ts", "Banner", files["banner"], "--image-format=jpeg", "--jpeg-quality=92", *common)
     subprocess.run(["sips", "-z", "300", "300", str(files["profile"]), "--out", str(files["watermark"])], check=True, stdout=subprocess.DEVNULL)
     (out / "words-to-paste.md").write_text(page(k), encoding="utf-8")

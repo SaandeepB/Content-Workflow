@@ -1,6 +1,6 @@
 {
   "en": {
-    "language": "English", "letter": "D", "channel_name": "The Price of Dharma | SlokaSteps", "handle": "slokasteps", "series": "The Price of Dharma",
+    "language": "English", "word": "DAILY", "caps": "DAILY", "channel_name": "The Price of Dharma | SlokaSteps", "handle": "slokasteps", "series": "The Price of Dharma",
     "tagline": "What would you have done?",
     "sub": "One-minute stories from the Mahabharata and Ramayana",
     "daily": "A new story every day",
@@ -10,7 +10,7 @@
     "hashtags": "#Mahabharata #Ramayana #Shorts"
   },
   "hi": {
-    "language": "Hindi", "letter": "ध", "channel_name": "धर्म का मूल्य | SlokaSteps Hindi", "handle": "slokastepshindi", "series": "धर्म का मूल्य",
+    "language": "Hindi", "word": "हिंदी", "caps": "HINDI", "channel_name": "धर्म का मूल्य | SlokaSteps Hindi", "handle": "slokastepshindi", "series": "धर्म का मूल्य",
     "tagline": "आप होते तो क्या करते?",
     "sub": "महाभारत और रामायण की एक मिनट की कहानियाँ",
     "daily": "हर दिन एक नई कहानी",
@@ -20,7 +20,7 @@
     "hashtags": "#महाभारत #रामायण #Shorts"
   },
   "te": {
-    "language": "Telugu", "letter": "ధ", "channel_name": "ధర్మానికి మూల్యం | SlokaSteps Telugu", "handle": "slokastepstelugu", "series": "ధర్మానికి మూల్యం",
+    "language": "Telugu", "word": "తెలుగు", "caps": "TELUGU", "channel_name": "ధర్మానికి మూల్యం | SlokaSteps Telugu", "handle": "slokastepstelugu", "series": "ధర్మానికి మూల్యం",
     "tagline": "మీరైతే ఏం చేసేవారు?",
     "sub": "మహాభారతం, రామాయణం నుంచి ఒక నిమిషం కథలు",
     "daily": "ప్రతిరోజూ ఒక కొత్త కథ",
@@ -30,7 +30,7 @@
     "hashtags": "#మహాభారతం #రామాయణం #Shorts"
   },
   "ta": {
-    "language": "Tamil", "letter": "த", "channel_name": "தர்மத்தின் விலை | SlokaSteps Tamil", "handle": "slokastepstamil", "series": "தர்மத்தின் விலை",
+    "language": "Tamil", "word": "தமிழ்", "caps": "TAMIL", "channel_name": "தர்மத்தின் விலை | SlokaSteps Tamil", "handle": "slokastepstamil", "series": "தர்மத்தின் விலை",
     "tagline": "நீங்கள் என்ன செய்திருப்பீர்கள்?",
     "sub": "மகாபாரதம், ராமாயணத்திலிருந்து ஒரு நிமிடக் கதைகள்",
     "daily": "தினமும் ஒரு புதிய கதை",
@@ -40,7 +40,7 @@
     "hashtags": "#மகாபாரதம் #ராமாயணம் #Shorts"
   },
   "kn": {
-    "language": "Kannada", "letter": "ಧ", "channel_name": "ಧರ್ಮದ ಬೆಲೆ | SlokaSteps Kannada", "handle": "slokastepskannada", "series": "ಧರ್ಮದ ಬೆಲೆ",
+    "language": "Kannada", "word": "ಕನ್ನಡ", "caps": "KANNADA", "channel_name": "ಧರ್ಮದ ಬೆಲೆ | SlokaSteps Kannada", "handle": "slokastepskannada", "series": "ಧರ್ಮದ ಬೆಲೆ",
     "tagline": "ನೀವಾಗಿದ್ದರೆ ಏನು ಮಾಡುತ್ತಿದ್ದಿರಿ?",
     "sub": "ಮಹಾಭಾರತ, ರಾಮಾಯಣದ ಒಂದು ನಿಮಿಷದ ಕಥೆಗಳು",
     "daily": "ಪ್ರತಿದಿನ ಒಂದು ಹೊಸ ಕಥೆ",
