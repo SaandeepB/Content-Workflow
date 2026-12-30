@@ -1,0 +1,89 @@
+[
+  {
+    "line": "hook",
+    "english": "Four brothers lie dead beside a lake. The fifth may bring back only one.",
+    "text": "ನಾಲ್ವರು ಸಹೋದರರು ಸರೋವರದ ಪಕ್ಕ ಸತ್ತು ಬಿದ್ದಿದ್ದಾರೆ. ಐದನೆಯವನು ಒಬ್ಬನನ್ನು ಮಾತ್ರ ಮರಳಿ ಪಡೆಯಬಹುದು.",
+    "back": "Four brothers lie dead beside a lake. The fifth one can get back only one.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The Pandavas are thirsty in the forest. Nakula finds a lake. A voice warns him: answer my questions first, then drink. He drinks, and drops dead.",
+    "text": "ಕಾಡಿನಲ್ಲಿ ಪಾಂಡವರಿಗೆ ಬಾಯಾರಿಕೆ. ನಕುಲನಿಗೆ ಸರೋವರ ಕಾಣುತ್ತದೆ. ಒಂದು ಧ್ವನಿ ಎಚ್ಚರಿಸುತ್ತದೆ: ಮೊದಲು ನನ್ನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸು, ನಂತರ ಕುಡಿ. ಅವನು ಕುಡಿದು, ಸತ್ತು ಬೀಳುತ್ತಾನೆ.",
+    "back": "In the forest the Pandavas are thirsty. Nakula sees a lake. A voice warns: first answer my questions, then drink. He drinks, and falls dead.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Sahadeva does the same. Arjuna shoots at the invisible voice, then drinks. Bhima drinks too. All of them die.",
+    "text": "ಸಹದೇವನೂ ಹಾಗೇ ಮಾಡುತ್ತಾನೆ. ಅರ್ಜುನ ಕಾಣದ ಧ್ವನಿಯತ್ತ ಬಾಣ ಬಿಟ್ಟು, ನಂತರ ಕುಡಿಯುತ್ತಾನೆ. ಭೀಮನೂ ಕುಡಿಯುತ್ತಾನೆ. ಎಲ್ಲರೂ ಸಾಯುತ್ತಾರೆ.",
+    "back": "Sahadeva also does the same. Arjuna shoots at the invisible voice, then drinks. Bhima also drinks. All die.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Yudhishthira comes last. He wants water too. But he stops, and agrees to answer the Yaksha.",
+    "text": "ಕೊನೆಗೆ ಯುಧಿಷ್ಠಿರ ಬರುತ್ತಾನೆ. ಅವನಿಗೂ ನೀರು ಬೇಕು. ಆದರೆ ನಿಂತು, ಯಕ್ಷನಿಗೆ ಉತ್ತರಿಸಲು ಒಪ್ಪುತ್ತಾನೆ.",
+    "back": "Finally Yudhishthira comes. He too needs water. But stopping, agrees to answer the Yaksha.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "What is faster than the wind? The mind. What makes you happy once you give it up? Greed.",
+    "text": "ಗಾಳಿಗಿಂತ ವೇಗವಾದದ್ದು ಯಾವುದು? ಮನಸ್ಸು. ಯಾವುದನ್ನು ಬಿಟ್ಟರೆ ಮನುಷ್ಯ ಸುಖಿಯಾಗುತ್ತಾನೆ? ದುರಾಸೆ.",
+    "back": "What is faster than the wind? The mind. What, if given up, makes a man happy? Greed.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಮನುಷ್ಯ",
+        "issue": "The English addresses the listener as 'you', but the Kannada uses the generic noun 'man'."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "What is most wonderful? Every day people die, and those left behind believe they will live forever.",
+    "text": "ಅತ್ಯಂತ ಆಶ್ಚರ್ಯವಾದದ್ದು ಯಾವುದು? ಪ್ರತಿದಿನ ಜನ ಸಾಯುತ್ತಾರೆ, ಉಳಿದವರು ತಮಗೆ ಸಾವೇ ಇಲ್ಲ ಎಂದು ನಂಬುತ್ತಾರೆ.",
+    "back": "What is most wonderful? Every day people die, the remaining believe that for them there is no death.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Now choose one brother, says the Yaksha. Yudhishthira passes over mighty Bhima and Arjuna. He picks Nakula, his stepbrother.",
+    "text": "ಈಗ ಒಬ್ಬ ತಮ್ಮನನ್ನು ಆರಿಸು, ಎನ್ನುತ್ತಾನೆ ಯಕ್ಷ. ಯುಧಿಷ್ಠಿರ ಬಲಶಾಲಿ ಭೀಮ, ಅರ್ಜುನರನ್ನು ಆರಿಸುವುದಿಲ್ಲ. ತನ್ನ ಮಲತಮ್ಮ ನಕುಲನನ್ನು ಆರಿಸುತ್ತಾನೆ.",
+    "back": "Now choose one brother, says the Yaksha. Yudhishthira does not choose mighty Bhima, Arjuna. He chooses his stepbrother Nakula.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Why? My father had two wives, he says. Let each mother have a living son. So the Yaksha gives back all four.",
+    "text": "ಏಕೆ? ನನ್ನ ತಂದೆಗೆ ಇಬ್ಬರು ಹೆಂಡತಿಯರು, ಎನ್ನುತ್ತಾನೆ. ಪ್ರತಿ ತಾಯಿಗೂ ಒಬ್ಬ ಮಗ ಬದುಕಿರಲಿ. ಆಗ ಯಕ್ಷ ನಾಲ್ವರನ್ನೂ ಮರಳಿ ಕೊಡುತ್ತಾನೆ.",
+    "back": "Why? My father had two wives, he says. Let each mother have one son living. Then the Yaksha gives back all four.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Which brother would you bring back?",
+    "text": "ನೀವಾಗಿದ್ದರೆ ಯಾವ ತಮ್ಮನನ್ನು ಮರಳಿ ಪಡೆಯುತ್ತಿದ್ದಿರಿ?",
+    "back": "If you were (in his place), which younger brother would you get back?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ನೀವಾಗಿದ್ದರೆ",
+        "issue": "The English asks directly which brother to bring back, but the Kannada adds a conditional 'if you were'."
+      },
+      {
+        "kind": "meaning",
+        "words": "ತಮ್ಮನನ್ನು",
+        "issue": "The English uses the generic 'brother', but the Kannada specifies 'younger brother'."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna is offered the whole earth, and refuses.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಇಡೀ ಭೂಮಿ ಕೊಡುತ್ತೇವೆ ಎಂದರೂ, ಕರ್ಣ ಬೇಡ ಎನ್ನುತ್ತಾನೆ.",
+    "back": "Next story: even if they say we will give the whole earth, Karna says no.",
+    "problems": []
+  }
+]

@@ -6,6 +6,7 @@ import { loadFont as loadBlock } from "@remotion/google-fonts/RozhaOne";
 import { loadFont as loadPuppet } from "@remotion/google-fonts/Eczar";
 import { loadFont as loadScroll } from "@remotion/google-fonts/YatraOne";
 import { loadFont as loadHindi } from "@remotion/google-fonts/NotoSerifDevanagari";
+import { loadFont as loadKannada } from "@remotion/google-fonts/NotoSerifKannada";
 import { loadFont as loadTamil } from "@remotion/google-fonts/NotoSerifTamil";
 import { loadFont as loadTelugu } from "@remotion/google-fonts/NotoSerifTelugu";
 import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
@@ -21,11 +22,12 @@ const body = loadBody("normal", { weights: ["600", "800"], subsets: ["latin"] })
 
 // How each translated version is set: the font, and caption sizes for ordinary lines and for the closing lines.
 // long: closing lines over this many characters get this smaller size, so they stay below the figures.
-type Lang = "hi" | "te" | "ta";
+type Lang = "hi" | "te" | "ta" | "kn";
 const SCRIPT: Record<Lang, { load: () => { fontFamily: string }; size: number; big: number; height: number; long?: [number, number] }> = {
   hi: { load: () => loadHindi("normal", { weights: ["600"], subsets: ["devanagari", "latin"] }), size: 72, big: 70, height: 1.4, long: [75, 60] },
   te: { load: () => loadTelugu("normal", { weights: ["600"], subsets: ["telugu", "latin"] }), size: 66, big: 64, height: 1.45, long: [80, 54] },
   ta: { load: () => loadTamil("normal", { weights: ["600"], subsets: ["tamil", "latin"] }), size: 58, big: 56, height: 1.45, long: [60, 48] },
+  kn: { load: () => loadKannada("normal", { weights: ["600"], subsets: ["kannada", "latin"] }), size: 64, big: 62, height: 1.45, long: [80, 52] },
 };
 
 // Looks other than the first. Each has its own lettering, place for the words, and way of changing scene.
@@ -35,22 +37,22 @@ const LOOKS: Record<Look, { font: () => string; top: number; header: number; col
   puppet: { // carved letters on the curtain at the top
     font: () => loadPuppet("normal", { weights: ["600"], subsets: ["latin", "devanagari"] }).fontFamily, top: 268, header: 142, color: "#fff6e0", big: "#ffd987", title: GOLD, series: LIGHT, shadow: "0 4px 0 rgba(30,4,8,.85), 0 0 18px rgba(30,4,8,.9)", turn: 12, sizes: {
       en: { size: 76, big: 78, height: 1.1, long: [30, 68] }, hi: { size: 70, big: 66, height: 1.3, long: [50, 56] },
-      te: { size: 66, big: 62, height: 1.38, long: [60, 53] }, ta: { size: 58, big: 55, height: 1.4, long: [60, 47] },
+      te: { size: 66, big: 62, height: 1.38, long: [60, 53] }, ta: { size: 58, big: 55, height: 1.4, long: [60, 47] }, kn: { size: 64, big: 60, height: 1.38, long: [60, 51] },
     } },
   scroll: { // brush letters in ink, below the picture
     font: () => loadScroll("normal", { weights: ["400"], subsets: ["latin", "devanagari"] }).fontFamily, top: 1262, header: 150, color: SCROLL.ink, big: SCROLL.madder, title: SCROLL.madder, series: SCROLL.ink, shadow: `0 0 10px ${SCROLL.cloth}, 0 0 10px ${SCROLL.cloth}`, turn: 20, sizes: {
       en: { size: 84, big: 82, height: 1.12, long: [30, 72] }, hi: { size: 78, big: 74, height: 1.25, long: [50, 62] },
-      te: { size: 68, big: 64, height: 1.38, long: [60, 55] }, ta: { size: 60, big: 57, height: 1.4, long: [60, 44] },
+      te: { size: 68, big: 64, height: 1.38, long: [60, 55] }, ta: { size: 60, big: 57, height: 1.4, long: [60, 44] }, kn: { size: 66, big: 62, height: 1.38, long: [60, 53] },
     } },
   paper: { // round letters on the dark front sheet at the top
     font: () => loadPaper("normal", { weights: ["800"], subsets: ["latin", "devanagari"] }).fontFamily, top: 262, header: 100, color: PAPER.cream, big: PAPER.gold, title: PAPER.gold, series: PAPER.cream, shadow: "0 5px 0 #02110f, 0 12px 18px rgba(0,0,0,.5)", turn: 10, sizes: {
       en: { size: 84, big: 80, height: 1.02, long: [50, 68] }, hi: { size: 76, big: 70, height: 1.2, long: [50, 60] },
-      te: { size: 66, big: 62, height: 1.38, long: [60, 53] }, ta: { size: 58, big: 55, height: 1.4, long: [60, 47] },
+      te: { size: 66, big: 62, height: 1.38, long: [60, 53] }, ta: { size: 58, big: 55, height: 1.4, long: [60, 47] }, kn: { size: 64, big: 60, height: 1.38, long: [60, 51] },
     } },
   block: { // wood type in black ink, on the bare paper above the print
     font: () => loadBlock("normal", { weights: ["400"], subsets: ["latin", "devanagari"] }).fontFamily, top: 272, header: 96, color: BLOCK.ink, big: BLOCK.red, title: BLOCK.red, series: BLOCK.ink, shadow: "none", turn: 9, sizes: {
       en: { size: 86, big: 82, height: 1.04, long: [50, 68] }, hi: { size: 78, big: 72, height: 1.22, long: [50, 60] },
-      te: { size: 66, big: 62, height: 1.38, long: [60, 53] }, ta: { size: 58, big: 55, height: 1.4, long: [60, 47] },
+      te: { size: 66, big: 62, height: 1.38, long: [60, 53] }, ta: { size: 58, big: 55, height: 1.4, long: [60, 47] }, kn: { size: 64, big: 60, height: 1.38, long: [60, 51] },
     } },
 };
 
@@ -104,7 +106,7 @@ const LookWords: React.FC<{ caption: Caption; big: boolean; length: number; lang
   const frame = useCurrentFrame(), l = LOOKS[look], c = l.sizes[lang ?? "en"], opacity = interpolate(frame, [0, 4], [0, 1], clamp) * (big ? 1 : interpolate(frame, [length - 3, length], [1, 0], clamp));
   return (
     <AbsoluteFill style={{ top: l.top, height: 256, left: 70, width: 940, display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <div style={{ fontFamily: lang === "te" || lang === "ta" ? SCRIPT[lang].load().fontFamily : l.font(), fontWeight: (look === "scroll" || look === "block") && lang !== "te" && lang !== "ta" ? 400 : 600, fontSize: !big ? c.size : caption.text.length > c.long[0] ? c.long[1] * (look === "block" && caption.text.length > 100 ? 0.86 : 1) : c.big, lineHeight: c.height, textAlign: "center", color: big ? l.big : l.color, opacity, transform: `scale(${interpolate(frame, [0, 5], [0.95, 1], clamp)})`, textWrap: "balance", textShadow: l.shadow }}>
+      <div style={{ fontFamily: lang && lang !== "hi" ? SCRIPT[lang].load().fontFamily : l.font(), fontWeight: (look === "scroll" || look === "block") && (!lang || lang === "hi") ? 400 : 600, fontSize: !big ? c.size : caption.text.length > c.long[0] ? c.long[1] * (look === "block" && caption.text.length > 100 ? 0.86 : 1) : c.big, lineHeight: c.height, textAlign: "center", color: big ? l.big : l.color, opacity, transform: `scale(${interpolate(frame, [0, 5], [0.95, 1], clamp)})`, textWrap: "balance", textShadow: l.shadow }}>
         {caption.text.split(" ").map((w, i) => <span key={i}>{i ? " " : ""}<span style={{ whiteSpace: "nowrap" }}>{w}</span></span>)}
       </div>
     </AbsoluteFill>
@@ -120,7 +122,7 @@ const HOOKS: Record<Look | "first", { font: () => string; weight: number; top: n
   paper: { font: LOOKS.paper.font, weight: 800, top: 236, height: 350, color: LOOKS.paper.color, big: LOOKS.paper.big, shadow: LOOKS.paper.shadow },
 };
 // The largest size at which every sentence fits: [average letter width, line height] for each script.
-const LETTERS = { en: [0.5, 0.94], hi: [0.47, 1.26], te: [0.55, 1.34], ta: [0.92, 1.28] } as const;
+const LETTERS = { en: [0.5, 0.94], hi: [0.47, 1.26], te: [0.55, 1.34], ta: [0.92, 1.28], kn: [0.6, 1.34] } as const;
 const hookSize = (parts: string[], height: number, lang: Lang | "en") => {
   const [w, h] = LETTERS[lang];
   for (let size = 114; size > 50; size -= 2) {

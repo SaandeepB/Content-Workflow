@@ -22,7 +22,8 @@
     "status": "rendered",
     "status_hi": "rendered",
     "status_te": "rendered",
-    "status_ta": "rendered"
+    "status_ta": "rendered",
+    "status_kn": "rendered"
   },
   {
     "id": "draupadis-question",
@@ -47,7 +48,8 @@
     "status": "rendered",
     "status_hi": "rendered",
     "status_te": "rendered",
-    "status_ta": "rendered"
+    "status_ta": "rendered",
+    "status_kn": "rendered"
   },
   {
     "id": "yaksha-at-the-lake",
@@ -78,7 +80,8 @@
     "status": "rendered",
     "status_hi": "rendered",
     "status_te": "rendered",
-    "status_ta": "rendered"
+    "status_ta": "rendered",
+    "status_kn": "rendered"
   },
   {
     "id": "karna-refuses-krishna",
@@ -110,7 +113,7 @@
     "status_hi": "rendered",
     "status_te": "rendered",
     "status_ta": "rendered",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "ashwatthama-is-dead",
@@ -141,7 +144,8 @@
     "status": "rendered",
     "status_hi": "rendered",
     "status_te": "rendered",
-    "status_ta": "rendered"
+    "status_ta": "rendered",
+    "status_kn": "rendered"
   },
   {
     "id": "karnas-wheel",
@@ -175,7 +179,8 @@
     "status_ta": "rendered",
     "hook_type": "you-dilemma",
     "hook_text": "Karna's wheel is stuck. Do you shoot?",
-    "first_sound": "drum"
+    "first_sound": "drum",
+    "status_kn": "rendered"
   },
   {
     "id": "yudhishthira-dog",
@@ -215,7 +220,8 @@
     "status_ta": "rendered",
     "hook_type": "impossible-choice",
     "hook_text": "Heaven, or your dog? You can't have both.",
-    "first_sound": "bell"
+    "first_sound": "bell",
+    "status_kn": "rendered"
   },
   {
     "id": "rama-accepts-exile",
@@ -1537,7 +1543,8 @@
     "look": "block",
     "status_hi": "rendered",
     "status_te": "rendered",
-    "status_ta": "rendered"
+    "status_ta": "rendered",
+    "status_kn": "rendered"
   },
   {
     "id": "elephant-at-the-pit",
@@ -1573,7 +1580,8 @@
     "look": "block",
     "status_hi": "rendered",
     "status_te": "rendered",
-    "status_ta": "rendered"
+    "status_ta": "rendered",
+    "status_kn": "rendered"
   },
   {
     "id": "vishvamitra-starts-again",
@@ -1639,6 +1647,7 @@
     "look": "block",
     "status_hi": "rendered",
     "status_te": "rendered",
-    "status_ta": "rendered"
+    "status_ta": "rendered",
+    "status_kn": "rendered"
   }
 ]

@@ -8,7 +8,10 @@ Samples go to audio/<id>/samples/. The full recording goes to audio/<id>/<speake
 import argparse
 import io
 import json
+import subprocess
+import tempfile
 import wave
+from pathlib import Path
 
 from .check import HOOKS_FROM, lines_of
 from .ingest import ROOT
@@ -18,6 +21,7 @@ from .search import load_topics
 GAP = 0.35  # seconds of silence between lines
 BEFORE_TEASER = 1.0  # the closing question gets a moment to land
 TIGHT_GAP, TIGHT_BEFORE_TEASER = 0.2, 0.6  # the same from episode HOOKS_FROM on, which must stay under 60 seconds
+FASTEST = 1.1  # a recording may be sped up by this much to fit; more would sound rushed
 # How to spell a name for the voice only; captions keep the script's spelling. Chosen by ear by SB.
 SAY = {"Yudhishthira": "Yudhishtira", "Vishvamitra": "Vishwamitra"}
 SAMPLE_LINES = ("hook", "beat 2", "closing question")
@@ -57,22 +61,54 @@ def join(clips, gaps=None):
     return buf.getvalue(), times
 
 
-def record(run, lines, speaker, pace, folder, language="en-IN", tight=False):
-    """Record each line, reusing a clip only if its text, voice and pace are unchanged."""
-    folder.mkdir(parents=True, exist_ok=True)
+def quicken(data, factor):
+    """The same WAV clip, spoken `factor` times as fast, at the same pitch."""
+    (channels, _, rate), _ = read(data)
+    with tempfile.TemporaryDirectory() as d:
+        a, b = Path(d) / "a.wav", Path(d) / "b.wav"
+        a.write_bytes(data)
+        subprocess.run(["npx", "remotion", "ffmpeg", "-y", "-loglevel", "error", "-i", str(a), "-af", "atempo=%.4f" % factor, "-ar", str(rate), "-ac", str(channels), "-c:a", "pcm_s16le", str(b)],
+                       cwd=str(ROOT / "video"), check=True, stdin=subprocess.DEVNULL, capture_output=True)
+        return b.read_bytes()
+
+
+def fit(clips, labels, longest):
+    """Bring a recording down to `longest` seconds: shorter pauses first, then slightly faster speech. Returns (clips, gaps)."""
+    gaps = [0] + [TIGHT_BEFORE_TEASER if l == "teaser" else TIGHT_GAP for l in labels[1:]]
+    speech = sum(b - a for a, b in join(clips)[1])
+    factor = speech / (longest - sum(gaps))
+    if factor > FASTEST:
+        raise ValueError("The recording is too long to fit %.0f seconds. Shorten the script." % longest)
+    return [quicken(c, factor) for c in clips] if factor > 1 else clips, gaps
+
+
+def record(run, lines, speaker, pace, folder, language="en-IN", tight=False, longest=None):
+    """Record each line, reusing a clip only if its text, voice and pace are unchanged.
+
+    With `longest`, the clips as recorded are kept in recorded/, and the ones used are made from them to fit that many seconds.
+    """
+    source = folder / "recorded" if longest else folder
+    source.mkdir(parents=True, exist_ok=True)
     done_file = folder / "clips.json"
     done = json.loads(done_file.read_text()) if done_file.exists() else {}
     clips = []
     for i, (label, text, _) in enumerate(lines):
         name, say = "%02d.wav" % i, spoken(text)
         key = [say, speaker, pace]
-        if done.get(name) != key or not (folder / name).exists():
-            (folder / name).write_bytes(run.speak(say, speaker, pace, language))
+        if done.get(name) != key or not (source / name).exists():
+            (source / name).write_bytes(run.speak(say, speaker, pace, language))
             done[name] = key
             done_file.write_text(json.dumps(done, indent=2))
-        clips.append((folder / name).read_bytes())
+        clips.append((source / name).read_bytes())
     gap, last = (TIGHT_GAP, TIGHT_BEFORE_TEASER) if tight else (GAP, BEFORE_TEASER)
-    wav, times = join(clips, [last if l == "teaser" else gap for l, _, _ in lines])
+    gaps = [last if l == "teaser" else gap for l, _, _ in lines]
+    wav, times = join(clips, gaps)
+    if longest:
+        if times[-1][1] > longest:
+            clips, gaps = fit(clips, [l for l, _, _ in lines], longest)
+            wav, times = join(clips, gaps)
+        for i, clip in enumerate(clips):
+            (folder / ("%02d.wav" % i)).write_bytes(clip)
     (folder / "narration.wav").write_bytes(wav)
     (folder / "timings.json").write_text(json.dumps([{"line": l, "text": t, "start": a, "end": b} for (l, t, _), (a, b) in zip(lines, times)], indent=2) + "\n")
     return times[-1][1]

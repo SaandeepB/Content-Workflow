@@ -2,122 +2,112 @@
   {
     "line": "hook",
     "english": "Karna is offered the whole earth. He thinks the war is already lost. He still says no.",
-    "text": "ಕರ್ಣನಿಗೆ ಇಡೀ ಭೂಮಿಯನ್ನೇ ಕೊಡುತ್ತೇವೆ ಎನ್ನುತ್ತಾರೆ. ಯುದ್ಧ ಆಗಲೇ ಸೋತಂತೆ ಎಂದು ಅವನು ಭಾವಿಸುತ್ತಾನೆ. ಆದರೂ ಬೇಡ ಎನ್ನುತ್ತಾನೆ.",
+    "text": "ಕರ್ಣನಿಗೆ ಇಡೀ ಭೂಮಿ ಕೊಡುತ್ತೇವೆ ಎನ್ನುತ್ತಾರೆ. ಯುದ್ಧ ಆಗಲೇ ಸೋತಂತೆ ಎಂದು ಭಾವಿಸುತ್ತಾನೆ. ಆದರೂ ಬೇಡ ಎನ್ನುತ್ತಾನೆ.",
     "back": "They say they will give the whole earth to Karna. He feels the war is already lost. Still he says no.",
     "problems": []
   },
   {
     "line": "beat 1",
     "english": "War is coming. Krishna takes Karna out in his chariot. You are Kunti's son, he says, born before Yudhishthira. The Pandavas are your brothers.",
-    "text": "ಯುದ್ಧ ಬರುತ್ತಿದೆ. ಕೃಷ್ಣ ಕರ್ಣನನ್ನು ತನ್ನ ರಥದಲ್ಲಿ ಕರೆದೊಯ್ಯುತ್ತಾನೆ. ನೀನು ಕುಂತಿಯ ಮಗ, ಎನ್ನುತ್ತಾನೆ, ಯುಧಿಷ್ಠಿರನಿಗಿಂತ ಮೊದಲು ಹುಟ್ಟಿದವನು. ಪಾಂಡವರು ನಿನ್ನ ತಮ್ಮಂದಿರು.",
-    "back": "War is coming. Krishna takes Karna in his chariot. You are Kunti's son, he says, born before Yudhishthira. The Pandavas are your younger brothers.",
+    "text": "ಯುದ್ಧ ಬರುತ್ತಿದೆ. ಕೃಷ್ಣ ಕರ್ಣನನ್ನು ರಥದಲ್ಲಿ ಕರೆದೊಯ್ಯುತ್ತಾನೆ. ನೀನು ಕುಂತಿಯ ಮಗ, ಎನ್ನುತ್ತಾನೆ, ಯುಧಿಷ್ಠಿರನಿಗೂ ಅಣ್ಣ. ಪಾಂಡವರು ನಿನ್ನ ತಮ್ಮಂದಿರು.",
+    "back": "War is coming. Krishna takes Karna in the chariot. You are Kunti's son, he says, older than Yudhishthira. The Pandavas are your younger brothers.",
     "problems": [
       {
         "kind": "meaning",
-        "words": "ತನ್ನ ರಥದಲ್ಲಿ ಕರೆದೊಯ್ಯುತ್ತಾನೆ",
-        "issue": "Drops 'out' from 'takes out in his chariot'"
-      },
-      {
-        "kind": "meaning",
         "words": "ಪಾಂಡವರು ನಿನ್ನ ತಮ್ಮಂದಿರು",
-        "issue": "Adds 'younger' which is not in the English 'brothers'"
+        "issue": "The English says 'your brothers' but the Kannada specifies 'your younger brothers'."
       }
     ]
   },
   {
     "line": "beat 2",
     "english": "Come with me today. Yudhishthira will be your heir. Arjuna will drive your chariot. You will rule the whole earth.",
-    "text": "ಇಂದೇ ನನ್ನ ಜೊತೆ ಬಾ. ಯುಧಿಷ್ಠಿರ ನಿನ್ನ ಯುವರಾಜನಾಗುತ್ತಾನೆ. ಅರ್ಜುನ ನಿನ್ನ ರಥ ನಡೆಸುತ್ತಾನೆ. ಇಡೀ ಭೂಮಿಯನ್ನು ನೀನು ಆಳುತ್ತೀಯ.",
+    "text": "ಇಂದೇ ನನ್ನ ಜೊತೆ ಬಾ. ಯುಧಿಷ್ಠಿರ ನಿನ್ನ ಯುವರಾಜನಾಗುತ್ತಾನೆ. ಅರ್ಜುನ ನಿನ್ನ ರಥ ನಡೆಸುತ್ತಾನೆ. ಇಡೀ ಭೂಮಿಯನ್ನು ಆಳುತ್ತೀಯ.",
     "back": "Come with me today. Yudhishthira will become your crown prince. Arjuna will drive your chariot. You will rule the whole earth.",
     "problems": [
       {
         "kind": "meaning",
-        "words": "ಯುಧಿಷ್ಠಿರ ನಿನ್ನ ಯುವರಾಜನಾಗುತ್ತಾನೆ",
-        "issue": "Uses 'crown prince' instead of the English 'heir'"
+        "words": "ಯುವರಾಜನಾಗುತ್ತಾನೆ",
+        "issue": "The English says 'heir' but the Kannada says 'crown prince'."
       }
     ]
   },
   {
     "line": "beat 3",
     "english": "Karna already knows. But Kunti abandoned him at birth. Adhiratha and Radha raised him with love. He will not break those bonds for the whole earth.",
-    "text": "ಕರ್ಣನಿಗೆ ಇದು ಮೊದಲೇ ಗೊತ್ತು. ಆದರೆ ಕುಂತಿ ಅವನನ್ನು ಹುಟ್ಟಿದ ಕೂಡಲೇ ಬಿಟ್ಟುಬಿಟ್ಟಳು. ಅಧಿರಥ ಮತ್ತು ರಾಧೆ ಅವನನ್ನು ಪ್ರೀತಿಯಿಂದ ಬೆಳೆಸಿದರು. ಇಡೀ ಭೂಮಿ ಕೊಟ್ಟರೂ ಆ ಬಂಧಗಳನ್ನು ಅವನು ಮುರಿಯುವುದಿಲ್ಲ.",
-    "back": "Karna knows this beforehand. But Kunti left him right after birth. Adhiratha and Radha raised him with love. Even if the whole earth is given, he will not break those bonds.",
+    "text": "ಕರ್ಣನಿಗೆ ಇದು ಮೊದಲೇ ಗೊತ್ತು. ಆದರೆ ಕುಂತಿ ಅವನನ್ನು ಹುಟ್ಟಿದಾಗಲೇ ತೊರೆದಳು. ಅಧಿರಥ, ರಾಧೆ ಪ್ರೀತಿಯಿಂದ ಬೆಳೆಸಿದರು. ಇಡೀ ಭೂಮಿ ಕೊಟ್ಟರೂ ಆ ಬಂಧ ಅವನು ಮುರಿಯುವುದಿಲ್ಲ.",
+    "back": "Karna already knows this. But Kunti abandoned him at birth itself. Adhiratha and Radha raised him with love. He will not break that bond even if the whole earth is given.",
     "problems": []
   },
   {
     "line": "beat 4",
     "english": "And Duryodhana is counting on him to fight Arjuna. Karna will not betray him.",
-    "text": "ಅರ್ಜುನನ ವಿರುದ್ಧ ಹೋರಾಡಲು ದುರ್ಯೋಧನ ಅವನನ್ನೇ ನಂಬಿದ್ದಾನೆ. ಕರ್ಣ ಅವನಿಗೆ ದ್ರೋಹ ಮಾಡುವುದಿಲ್ಲ.",
-    "back": "Duryodhana has trusted only him to fight against Arjuna. Karna will not betray him.",
+    "text": "ಅರ್ಜುನನ ವಿರುದ್ಧ ಹೋರಾಡಲು ದುರ್ಯೋಧನ ಅವನನ್ನೇ ನಂಬಿದ್ದಾನೆ. ಕರ್ಣ ದ್ರೋಹ ಮಾಡುವುದಿಲ್ಲ.",
+    "back": "To fight against Arjuna, Duryodhana has trusted only him. Karna will not betray.",
     "problems": [
       {
         "kind": "meaning",
         "words": "ಅವನನ್ನೇ ನಂಬಿದ್ದಾನೆ",
-        "issue": "Adds 'only' which is not in the English 'counting on him'"
+        "issue": "The English says 'counting on him' but the Kannada adds 'only'."
       }
     ]
   },
   {
     "line": "beat 5",
     "english": "Keep this secret, he says. If Yudhishthira learns the truth, he will refuse the throne. And if the empire comes to me, I will give it to Duryodhana.",
-    "text": "ಇದನ್ನು ಗುಟ್ಟಾಗಿಡು, ಎನ್ನುತ್ತಾನೆ. ಸತ್ಯ ತಿಳಿದರೆ, ಯುಧಿಷ್ಠಿರ ಸಿಂಹಾಸನ ಬೇಡ ಎನ್ನುತ್ತಾನೆ. ರಾಜ್ಯ ನನಗೆ ಬಂದರೆ, ಅದನ್ನು ದುರ್ಯೋಧನನಿಗೆ ಕೊಡುತ್ತೇನೆ.",
-    "back": "Keep this secret, he says. If the truth is known, Yudhishthira will say no to the throne. If the kingdom comes to me, I will give it to Duryodhana.",
+    "text": "ಗುಟ್ಟಾಗಿಡು, ಎನ್ನುತ್ತಾನೆ. ಸತ್ಯ ತಿಳಿದರೆ, ಯುಧಿಷ್ಠಿರ ಸಿಂಹಾಸನ ಬೇಡ ಎನ್ನುತ್ತಾನೆ. ರಾಜ್ಯ ನನಗೆ ಬಂದರೆ, ದುರ್ಯೋಧನನಿಗೆ ಕೊಡುತ್ತೇನೆ.",
+    "back": "Keep it secret, he says. If the truth is known, Yudhishthira will say no to the throne. If the kingdom comes to me, I will give it to Duryodhana.",
     "problems": [
       {
         "kind": "meaning",
         "words": "ರಾಜ್ಯ ನನಗೆ ಬಂದರೆ",
-        "issue": "Uses 'kingdom' instead of the English 'empire'"
+        "issue": "The English says 'empire' but the Kannada says 'kingdom'."
       }
     ]
   },
   {
     "line": "beat 6",
     "english": "Yet Karna calls Yudhishthira fit to rule. He regrets his harsh words to the Pandavas. He even foresees Arjuna killing him.",
-    "text": "ಆದರೂ ಯುಧಿಷ್ಠಿರ ಆಳಲು ಯೋಗ್ಯ ಎಂದು ಕರ್ಣ ಹೇಳುತ್ತಾನೆ. ಪಾಂಡವರಿಗೆ ಆಡಿದ ಕಠಿಣ ಮಾತುಗಳಿಗೆ ಅವನು ಪಶ್ಚಾತ್ತಾಪ ಪಡುತ್ತಾನೆ. ಅರ್ಜುನ ತನ್ನನ್ನು ಕೊಲ್ಲುವುದನ್ನೂ ಅವನು ಮೊದಲೇ ಕಾಣುತ್ತಾನೆ.",
+    "text": "ಆದರೂ ಯುಧಿಷ್ಠಿರ ಆಳಲು ಯೋಗ್ಯ ಎನ್ನುತ್ತಾನೆ ಕರ್ಣ. ಪಾಂಡವರಿಗೆ ಆಡಿದ ಕಠಿಣ ಮಾತಿಗೆ ಮರುಗುತ್ತಾನೆ. ಅರ್ಜುನ ತನ್ನನ್ನು ಕೊಲ್ಲುವುದನ್ನೂ ಮೊದಲೇ ಕಾಣುತ್ತಾನೆ.",
     "back": "Still, Karna says Yudhishthira is fit to rule. He regrets the harsh words spoken to the Pandavas. He also foresees Arjuna killing him beforehand.",
     "problems": [
       {
         "kind": "meaning",
         "words": "ಮೊದಲೇ ಕಾಣುತ್ತಾನೆ",
-        "issue": "Adds 'beforehand' which is not in the English 'foresees'"
+        "issue": "The English says 'foresees' but the Kannada adds 'beforehand'."
       }
     ]
   },
   {
     "line": "beat 7",
     "english": "Still, he asks Krishna for one thing. Bring Arjuna to me for battle.",
-    "text": "ಆದರೂ ಕೃಷ್ಣನ ಬಳಿ ಒಂದೇ ಒಂದು ವಿಷಯ ಕೇಳುತ್ತಾನೆ. ಯುದ್ಧಕ್ಕೆ ಅರ್ಜುನನನ್ನು ನನ್ನ ಮುಂದೆ ಕರೆತಾ.",
-    "back": "Still, he asks Krishna for one thing. Bring Arjuna in front of me for the war.",
-    "problems": [
-      {
-        "kind": "meaning",
-        "words": "ನನ್ನ ಮುಂದೆ ಕರೆತಾ",
-        "issue": "Adds 'in front of me' which is more specific than the English 'to me'"
-      },
-      {
-        "kind": "language",
-        "words": "ಕರೆತಾ",
-        "issue": "Not a standard Kannada word/phrase; a native speaker would use an imperative like 'ಕರೆ' or 'ಕರೆದುಕೊಂಡು ಬಾ'"
-      }
-    ]
+    "text": "ಆದರೂ ಕೃಷ್ಣನನ್ನು ಒಂದು ಕೇಳುತ್ತಾನೆ. ಯುದ್ಧಕ್ಕೆ ಅರ್ಜುನನನ್ನು ನನ್ನ ಮುಂದೆ ಕರೆದು ತಾ.",
+    "back": "Still, he asks Krishna one thing. For battle, bring Arjuna in front of me.",
+    "problems": []
   },
   {
     "line": "closing question",
     "english": "Is loyalty a virtue when your side is wrong?",
-    "text": "ನಿಮ್ಮ ಪಕ್ಷವೇ ತಪ್ಪಾಗಿದ್ದರೆ, ನಿಷ್ಠೆ ಒಂದು ಸದ್ಗುಣವೇ?",
-    "back": "If your side is wrong, is loyalty a virtue?",
-    "problems": []
+    "text": "ನಿಮ್ಮ ಪಕ್ಷವೇ ತಪ್ಪಾಗಿದ್ದರೆ, ನಿಷ್ಠೆ ಸದ್ಗುಣವೇ?",
+    "back": "If your side itself is wrong, is loyalty a virtue?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ನಿಮ್ಮ ಪಕ್ಷವೇ ತಪ್ಪಾಗಿದ್ದರೆ",
+        "issue": "The English says 'when your side is wrong' but the Kannada adds 'itself' (ವೇ)."
+      }
+    ]
   },
   {
     "line": "teaser",
     "english": "Next: one lie breaks the great Drona.",
-    "text": "ಮುಂದಿನ ಕಥೆ: ಒಂದು ಸುಳ್ಳು ಮಹಾನ್ ದ್ರೋಣನನ್ನು ಕುಸಿಯುವಂತೆ ಮಾಡುತ್ತದೆ.",
-    "back": "Next story: one lie makes the great Drona fall.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಒಂದು ಸುಳ್ಳು ಮಹಾನ್ ದ್ರೋಣನನ್ನು ಉರುಳಿಸುತ್ತದೆ.",
+    "back": "Next story: one lie topples the great Drona.",
     "problems": [
       {
         "kind": "meaning",
-        "words": "ಕುಸಿಯುವಂತೆ ಮಾಡುತ್ತದೆ",
-        "issue": "Uses 'makes fall' instead of the English 'breaks'"
+        "words": "ಮುಂದಿನ ಕಥೆ",
+        "issue": "English says 'Next:' but Kannada adds the word 'story'"
       }
     ]
   }

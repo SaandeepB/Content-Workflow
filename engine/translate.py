@@ -19,11 +19,12 @@ from .search import load_topics
 from .voice import SAMPLE_LINES, join, record
 
 # letters: the script's letters and signs, without its digits. chars: about 75 seconds of speech at this pace.
+# longest: seconds. The Kannada voice is slow, so its recordings are fitted to this.
 LANGUAGES = {
     "hi": {"name": "Hindi", "code": "hi-IN", "letters": "\u0900-\u0963", "pace": 1.1, "chars": 1000},
     "te": {"name": "Telugu", "code": "te-IN", "letters": "\u0c00-\u0c63", "pace": 1.1, "chars": 1015},
     "ta": {"name": "Tamil", "code": "ta-IN", "letters": "\u0b80-\u0be5", "pace": 1.1, "chars": 1150},
-    "kn": {"name": "Kannada", "code": "kn-IN", "letters": "\u0c80-\u0ce3", "pace": 1.1, "chars": 975},
+    "kn": {"name": "Kannada", "code": "kn-IN", "letters": "\u0c80-\u0ce3", "pace": 1.1, "chars": 975, "longest": 73},
 }
 COMPARE = """You compare LANGUAGE narration lines with the approved English lines they translate. The story is from an Indian epic.
 For every line, first translate the LANGUAGE back into plain English. Then list real problems only:
@@ -129,7 +130,7 @@ def main():
             raise SystemExit("The %s script of %s is '%s'. Only approved scripts are recorded." % (l["name"], topic["id"], topic.get(status, "backlog")))
         run = Run("voice", what, a.cap)
         try:
-            print("%s: %.1f s" % (topic["id"], record(run, pair(english, script), a.speaker, pace, ROOT / "audio" / topic["id"] / a.speaker, l["code"], topic["series"]["number"] >= HOOKS_FROM)))
+            print("%s: %.1f s" % (topic["id"], record(run, pair(english, script), a.speaker, pace, ROOT / "audio" / topic["id"] / a.speaker, l["code"], topic["series"]["number"] >= HOOKS_FROM, l.get("longest"))))
         finally:
             run.log()
             print("Rs %.2f" % run.spent)
