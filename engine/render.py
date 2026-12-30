@@ -7,6 +7,7 @@
 
 Images: put 0-hook.jpg, 1-beat.jpg ... 8-question.jpg (or .png, .webp) in episodes/<id>/images/.
 A scene without an image uses the placeholder art. The final audio is set to -14 LUFS.
+Characters: a topic with "art" uses SB's own cut-out pictures, kept in data/cast/ and not in the repo.
 """
 import argparse
 import array
@@ -24,6 +25,7 @@ from .search import load_topics
 from .translate import LANGUAGES
 
 VIDEO = ROOT / "video"
+CAST = ROOT / "data" / "cast"
 TAIL = 2.0  # seconds the last line stays up after the voice ends
 TAIL_TEASER = 1.5  # the same, when the last line is a teaser
 MAX_SECONDS = 74.8  # a long voice gets a shorter ending, so the finished file stays under 75 seconds
@@ -169,12 +171,21 @@ def image_name(i, line):
     return "%d-%s" % (i, {"hook": "hook", "closing question": "question", "teaser": "teaser"}.get(line, "beat"))
 
 
+def add_cast(folder):
+    """SB's character pictures, for the art that uses them."""
+    if not any(CAST.glob("*.png")):
+        raise SystemExit("The character pictures are missing from %s" % CAST.relative_to(ROOT))
+    shutil.copytree(CAST, folder / "cast", dirs_exist_ok=True)
+
+
 def prepare(topic, script, voice, folder):
     """Collect everything one render needs in `folder`."""
     if folder.exists():
         shutil.rmtree(folder)
     folder.mkdir(parents=True)
     shutil.copy(voice / "narration.wav", folder)
+    if topic.get("art"):
+        add_cast(folder)
     lines, scenes = json.loads((voice / "timings.json").read_text()), []
     for i, l in enumerate(lines):
         stem = image_name(i, l["line"])
@@ -194,7 +205,7 @@ def prepare(topic, script, voice, folder):
         SOUNDS[sound](folder / (sound + ".wav"))
     series = topic.get("series")
     props = {"id": topic["id"], "telling": script["telling"], "series": "%s \u00b7 %s" % (series["name"], series.get("label") or series["number"]) if series else None,
-             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "look": topic.get("look"), "sounds": [sound + ".wav"] if sound in SOUNDS else [], "scenes": scenes}
+             "tail": TAIL_TEASER if lines[-1]["line"] == "teaser" else round(max(TAIL_TEASER, min(TAIL, MAX_SECONDS - lines[-1]["end"])), 3), "audio": "narration.wav", "look": topic.get("look"), "art": topic.get("art"), "sounds": [sound + ".wav"] if sound in SOUNDS else [], "scenes": scenes}
     (folder / "props.json").write_text(json.dumps(props, indent=2))
     return props
 

@@ -3,7 +3,7 @@
     python3 -m engine.channel            all languages
     python3 -m engine.channel te kn      only these
 
-Needs the cut-out characters in data/render/channel/cast/. Writes out/channel-kit/<Language>/.
+Needs the cut-out characters in data/cast/. Writes out/channel-kit/<Language>/.
 Sizes from YouTube Help, read 2026-12-30: https://support.google.com/youtube/answer/10456525
 """
 import json
@@ -11,7 +11,7 @@ import subprocess
 import sys
 
 from .ingest import ROOT
-from .render import remotion
+from .render import add_cast, remotion
 
 KIT, WORK, OUT = ROOT / "channel" / "kit.json", ROOT / "data" / "render" / "channel", ROOT / "out" / "channel-kit"
 LIMITS = {"profile": 15e6, "banner": 6e6, "watermark": 1e6}  # bytes
@@ -39,7 +39,7 @@ def page(k):
 def make(lang, k):
     out, props = OUT / k["language"], WORK / (lang + ".json")
     out.mkdir(parents=True, exist_ok=True)
-    WORK.mkdir(parents=True, exist_ok=True)
+    add_cast(WORK)
     props.write_text(json.dumps({"lang": lang, **{x: k[x] for x in ("letter", "series", "tagline", "sub")}}), encoding="utf-8")
     common = ["--props=%s" % props, "--public-dir=%s" % WORK, "--gl=angle"]
     files = {"profile": out / "profile-picture.png", "banner": out / "youtube-banner.jpg", "watermark": out / "video-watermark.png"}

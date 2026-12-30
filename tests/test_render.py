@@ -1,4 +1,9 @@
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
+
+from engine import render
 from engine.render import MAX_CAPTION, captions, image_name, phrases
 
 
@@ -45,6 +50,19 @@ class Retime(unittest.TestCase):
         from engine.render import sentence_starts
         self.assertEqual(sentence_starts("One two. Three four.", 4.0, [(0.5, 1.5, 2.0)]), [0.0, 2.0, 4.0])
         self.assertEqual(sentence_starts("\u0915\u0915 \u0915\u0915\u0964 \u0915\u0915 \u0915\u0915\u0964", 4.0, [(0.5, 1.5, 2.0)]), [0.0, 2.0, 4.0])
+
+
+class Cast(unittest.TestCase):
+    def test_character_pictures_are_copied_and_a_missing_set_stops_the_render(self):
+        with tempfile.TemporaryDirectory() as d:
+            cast, folder = Path(d) / "cast-in", Path(d) / "render"
+            cast.mkdir()
+            folder.mkdir()
+            with mock.patch.object(render, "CAST", cast), mock.patch.object(render, "ROOT", Path(d)):
+                self.assertRaises(SystemExit, render.add_cast, folder)
+                (cast / "rama-front.png").write_bytes(b"x")
+                render.add_cast(folder)
+            self.assertTrue((folder / "cast" / "rama-front.png").exists())
 
 
 if __name__ == "__main__":

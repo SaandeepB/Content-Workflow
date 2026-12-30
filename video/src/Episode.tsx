@@ -58,7 +58,7 @@ const LOOKS: Record<Look, { font: () => string; top: number; header: number; col
 
 export type Caption = { text: string; start: number; end: number; hook?: number[] }; // hook: when each sentence of the hook is spoken
 export type Scene = { line: string; start: number; end: number; image: string | null; captions: Caption[]; clock?: [number, number][] };
-export type EpisodeProps = { id: string; telling: string; series: string | null; lang?: Lang; look?: Look | null; tail: number; scenes: Scene[]; audio: string; sounds?: string[] };
+export type EpisodeProps = { id: string; telling: string; series: string | null; lang?: Lang; look?: Look | null; art?: string | null; tail: number; scenes: Scene[]; audio: string; sounds?: string[] };
 
 const FADE = 12; // frames
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -165,7 +165,7 @@ const Words: React.FC<{ caption: Caption; big: boolean; length: number; lang?: L
   );
 };
 
-export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, lang, look, scenes, audio, sounds }) => {
+export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, lang, look, art, scenes, audio, sounds }) => {
   const own = look ? LOOKS[look] : null, turn = own ? own.turn : FADE;
   const local = lang ? SCRIPT[lang].load().fontFamily : own ? own.font() : null;
   const { fps, durationInFrames } = useVideoConfig();
@@ -181,7 +181,7 @@ export const Episode: React.FC<EpisodeProps> = ({ id, telling, series, lang, loo
         const until = i === scenes.length - 1 ? durationInFrames : at(scenes[i + 1].start) - LEAD + turn;
         return (
           <Sequence key={s.line} from={from} durationInFrames={until - from} name={s.line}>
-            {look ? <Slide id={id} look={look} scene={s} index={i} length={until - from} last={i === scenes.length - 1} /> : <Picture id={id} scene={s} index={i} length={until - from} />}
+            {look ? <Slide id={id} look={look} scene={s} index={i} length={until - from} last={i === scenes.length - 1} /> : <Picture id={art ?? id} scene={s} index={i} length={until - from} />}
           </Sequence>
         );
       })}

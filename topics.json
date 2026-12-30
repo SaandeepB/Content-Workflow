@@ -221,7 +221,8 @@
     "hook_type": "impossible-choice",
     "hook_text": "Heaven, or your dog? You can't have both.",
     "first_sound": "bell",
-    "status_kn": "rendered"
+    "status_kn": "rendered",
+    "art": "yudhishthira-dog-painted"
   },
   {
     "id": "rama-accepts-exile",
