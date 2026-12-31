@@ -1,85 +1,92 @@
 [
   {
     "line": "hook",
-    "english": "A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.",
-    "text": "ఒక పురుగు అతని తొడను తొలుస్తోంది. అతను కదలడు, ఎందుకంటే గురువు అతని ఒడిలో నిద్రపోతున్నాడు.",
-    "back": "A worm is boring into his thigh. He does not move, because the teacher is sleeping on his lap.",
+    "english": "A worm bores into Karna. He won't move.",
+    "text": "ఒక పురుగు కర్ణుడి శరీరాన్ని తొలుస్తోంది. అతను కదలడు.",
+    "back": "A worm is boring into Karna's body. He will not move.",
     "problems": []
   },
   {
     "line": "beat 1",
-    "english": "He is Karna, raised by a chariot driver. He wants a secret weapon, to fight his great rival, Arjuna.",
-    "text": "అతను ఒక సారథి పెంచిన కర్ణుడు. తన పెద్ద ప్రత్యర్థి అర్జునుడితో పోరాడటానికి అతనికి ఒక రహస్య అస్త్రం కావాలి.",
-    "back": "He is Karna, raised by a charioteer. To fight his great rival Arjuna, he needs a secret weapon.",
+    "english": "He must not wake the man asleep on his lap. This is Parashurama, his teacher.",
+    "text": "తన ఒడిలో నిద్రపోతున్న మనిషిని అతను లేపకూడదు. ఆయన పరశురాముడు, అతని గురువు.",
+    "back": "He should not wake the man sleeping on his lap. He is Parashurama, his teacher.",
     "problems": []
   },
   {
     "line": "beat 2",
-    "english": "His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, may learn it.",
-    "text": "అతని గురువు ద్రోణుడు కాదంటాడు. బ్రాహ్మణుడు, లేదా కఠిన తపస్సు చేసిన యోధుడు మాత్రమే దాన్ని నేర్చుకోవచ్చు.",
-    "back": "His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, can learn it.",
+    "english": "Karna wants a forbidden weapon, to fight his great rival, Arjuna.",
+    "text": "తన గొప్ప ప్రత్యర్థి అర్జునుడితో పోరాడటానికి, కర్ణుడికి ఒక నిషేధిత అస్త్రం కావాలి.",
+    "back": "To fight with his great rival Arjuna, Karna needs a forbidden weapon.",
     "problems": []
   },
   {
     "line": "beat 3",
-    "english": "So Karna finds another teacher, Parashurama, and tells him a lie. I am a Brahmin, he says.",
-    "text": "దాంతో కర్ణుడు పరశురాముడనే మరో గురువు దగ్గరికి వెళ్ళి, అబద్ధం చెప్తాడు. నేను బ్రాహ్మణుడిని, అంటాడు.",
-    "back": "So Karna goes to another teacher named Parashurama and tells a lie. I am a Brahmin, he says.",
+    "english": "His first teacher said no: only Brahmins, or warriors who had done hard penance, may learn it.",
+    "text": "అతని మొదటి గురువు కాదన్నాడు: బ్రాహ్మణులు, లేదా కఠిన తపస్సు చేసిన యోధులు మాత్రమే దాన్ని నేర్చుకోవచ్చు.",
+    "back": "His first teacher said no: Brahmins, or warriors who did hard penance, only they can learn it.",
     "problems": []
   },
   {
     "line": "beat 4",
-    "english": "Karna is strong, and serves him well. Parashurama grows fond of him, and teaches him the weapon.",
-    "text": "కర్ణుడు బలవంతుడు, బాగా సేవ చేస్తాడు. పరశురాముడికి అతనంటే ఇష్టం పెరిగి, ఆ అస్త్రం నేర్పిస్తాడు.",
-    "back": "Karna is strong, and does service well. Parashurama's fondness for him increased, and he teaches that weapon.",
+    "english": "So Karna came here, and lied. I am a Brahmin, he said.",
+    "text": "అందుకే కర్ణుడు ఇక్కడికి వచ్చి, అబద్ధం చెప్పాడు. నేను బ్రాహ్మణుడిని, అన్నాడు.",
+    "back": "That's why Karna came here and told a lie. I am a Brahmin, he said.",
     "problems": []
   },
   {
     "line": "beat 5",
-    "english": "Then comes the worm. The pain is terrible, but Karna will not wake him. His blood touches the sleeping man.",
-    "text": "అప్పుడు ఆ పురుగు వస్తుంది. నొప్పి భయంకరంగా ఉన్నా, కర్ణుడు గురువును లేపడు. అతని రక్తం నిద్రపోతున్న గురువుకు తగులుతుంది.",
-    "back": "Then that worm comes. Though the pain is terrible, Karna does not wake the teacher. His blood touches the sleeping teacher.",
+    "english": "Parashurama grew fond of him, and taught him the weapon.",
+    "text": "పరశురాముడికి అతని మీద ఇష్టం పెరిగింది, ఆ అస్త్రాన్ని నేర్పాడు.",
+    "back": "Parashurama grew fond of him, and taught that weapon.",
     "problems": []
   },
   {
     "line": "beat 6",
-    "english": "Parashurama wakes. No Brahmin could bear such pain, he says. Tell me the truth.",
-    "text": "పరశురాముడు మేల్కొంటాడు. ఏ బ్రాహ్మణుడూ ఇంత నొప్పి భరించలేడు, అంటాడు. నిజం చెప్పు.",
-    "back": "Parashurama wakes. No Brahmin can bear such pain, he says. Tell the truth.",
-    "problems": [
-      {
-        "kind": "meaning",
-        "words": "నిజం చెప్పు",
-        "issue": "The English says \"Tell me the truth\" but the Telugu omits the indirect object \"me\", making it a general command rather than directed at the speaker."
-      }
-    ]
+    "english": "Now Karna's blood touches him, and he wakes.",
+    "text": "ఇప్పుడు కర్ణుడి రక్తం ఆయనకు తగులుతుంది, ఆయన మేల్కొంటాడు.",
+    "back": "Now Karna's blood touches him, and he wakes.",
+    "problems": []
   },
   {
     "line": "beat 7",
-    "english": "Karna bows to the ground, shaking. I lied because I wanted the weapon, he says.",
-    "text": "కర్ణుడు వణుకుతూ నేలకు వంగి మొక్కుతాడు. అస్త్రం కోసమే అబద్ధం చెప్పాను, అంటాడు.",
-    "back": "Karna, shaking, bows to the ground and prostrates. I lied only for the sake of the weapon, he says.",
+    "english": "No Brahmin could bear such pain, he says. Tell me the truth.",
+    "text": "ఏ బ్రాహ్మణుడూ ఇంత నొప్పిని భరించలేడు, అంటాడు. నాకు నిజం చెప్పు.",
+    "back": "No Brahmin can bear such pain, he says. Tell me the truth.",
     "problems": []
   },
   {
     "line": "beat 8",
-    "english": "Then you will forget it when you fight your equal, says his teacher. Now go. This is no place for liars.",
-    "text": "అయితే నీకు సమానమైనవాడితో పోరాడేటప్పుడు దాన్ని మర్చిపోతావు, అంటాడు గురువు. ఇక వెళ్ళు. అబద్ధాలకోరులకు ఇక్కడ చోటు లేదు.",
-    "back": "Then when you fight someone equal to you, you will forget it, says the teacher. Now go. There is no place here for liars.",
+    "english": "Karna lies on the ground, shaking. I did it to get the weapon, he says.",
+    "text": "కర్ణుడు వణుకుతూ నేల మీద పడి ఉన్నాడు. ఆ అస్త్రం కోసమే ఇలా చేశాను, అంటాడు.",
+    "back": "Karna is lying on the ground shaking. I did it for that weapon only, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "కోసమే",
+        "issue": "Added 'only' which is not in the English."
+      }
+    ]
+  },
+  {
+    "line": "beat 9",
+    "english": "Then you will forget it, says his teacher, when you fight your equal. Go. This is no place for liars.",
+    "text": "అయితే నీకు సమానమైన వాడితో పోరాడేటప్పుడు, అంటాడు గురువు, నువ్వు దాన్ని మర్చిపోతావు. వెళ్ళు. అబద్ధాలకోరులకు ఇక్కడ చోటు లేదు.",
+    "back": "But when you fight with a person equal to you, says the teacher, you will forget it. Go. There is no place here for liars.",
     "problems": []
   },
   {
     "line": "closing question",
     "english": "Does one lie cancel everything you earned?",
-    "text": "ఒక్క అబద్ధం మీరు సంపాదించినదంతా రద్దు చేస్తుందా?",
-    "back": "Does one lie cancel everything you earned?",
+    "text": "ఒక్క అబద్ధం మీరు కష్టపడి సంపాదించినదంతా చెరిపేస్తుందా?",
+    "back": "Does one lie erase everything you earned with difficulty?",
     "problems": []
   },
   {
     "line": "teaser",
-    "english": "Next: Karna gives away the armour that keeps him alive.",
-    "text": "తర్వాతి కథ: తనను బతికించే కవచాన్ని కర్ణుడు ఇచ్చేస్తాడు.",
-    "back": "Next story: Karna gives away the armor that keeps him alive.",
+    "english": "Next: a god in disguise asks for Karna's armour.",
+    "text": "తర్వాతి కథ: మారువేషంలో వచ్చిన ఒక దేవుడు కర్ణుడి కవచం అడుగుతాడు.",
+    "back": "Next story: a god who came in disguise asks for Karna's armour.",
     "problems": []
   }
 ]

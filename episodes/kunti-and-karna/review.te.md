@@ -1,93 +1,97 @@
-# కర్ణుడికి కుంతి చెప్పిన నిజం
+# కుంతి, కర్ణుడు
 
-వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 137 words
+వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 116 words
 
 ## Hook
 
-**పుట్టగానే ఆమె అతన్ని వదిలేసింది. ఇప్పుడు ఆమెకు అతని అవసరం ఉంది.**
+**కర్ణా, నువ్వు నా కొడుకువి. ఇప్పుడు పక్షం మారు.**
 
-She gave him up when he was born. Now she needs him.
-
-Passages: `MB-05-144-002b`, `MB-05-146-002a`
-
-## Beat 1
-
-**కుంతి కొడుకులు పాండవులు యుద్ధానికి వెళ్తున్నారు. వాళ్ళ శత్రువు కర్ణుడంటేనే ఆమెకు అందరికంటే ఎక్కువ భయం.**
-
-Kunti's sons, the Pandavas, are going to war. The man she fears most is their enemy, Karna.
-
-Passages: `MB-05-144-002a`, `MB-05-144-002b`
-
-## Beat 2
-
-**ఆమెకు ఒక రహస్యం ఉంది. పెళ్ళికి ముందే, సూర్యదేవుడి వల్ల ఆమెకు ఒక కొడుకు పుట్టాడు. అతనే కర్ణుడు.**
-
-She has a secret. Before she was married, she had a son by the sun god. He is Karna.
-
-Passages: `MB-05-144-002c`, `MB-05-145-002a`
-
-## Beat 3
-
-**అతను ప్రార్థిస్తుండగా ఆమె నది ఒడ్డున ఎదురుచూస్తుంది. అతను తిరిగి చూసి, నమస్కరిస్తాడు. నేను కర్ణుడిని, రాధ కొడుకును, అంటాడు.**
-
-She waits by the river while he prays. He turns, and bows. I am Karna, he says, son of Radha.
-
-Passages: `MB-05-144-002d`, `MB-05-145-001`
-
-## Beat 4
-
-**కాదు, అంటుంది. నువ్వు నా కొడుకువి. పాండవులు నీ తమ్ముళ్ళు. వచ్చి వాళ్ళతో చేరు.**
-
-No, she says. You are my son. The Pandavas are your brothers. Come and join them.
-
-> FLAG: meaning: in English the line says 'brothers' but the Telugu specifies 'younger brothers' (పాండవులు నీ తమ్ముళ్ళు)
+Karna, you are my son. Now change sides.
 
 Passages: `MB-05-145-002a`, `MB-05-145-002b`
 
-## Beat 5
+## Beat 1
 
-**సూర్యుడి నుంచి ఒక గొంతు వినిపిస్తుంది. అది నిజమే, అంటాడు అతని తండ్రి. ఆమె చెప్పినట్టు చెయ్యి.**
+**ఆమె కుంతి, పాండవుల తల్లి. ఆమె అందరికంటే ఎక్కువగా భయపడే శత్రువు కర్ణుడు.**
+
+She is Kunti, mother of the Pandavas. Karna is the enemy she fears most.
+
+Passages: `MB-05-144-002a`, `MB-05-144-002b`, `MB-05-146-002d`
+
+## Beat 2
+
+**పెళ్ళికి ముందు, సూర్యదేవుడి వల్ల ఆమెకు ఒక బిడ్డ పుట్టాడు. ఆమె అతన్ని వదిలేసింది.**
+
+Before she was married, she had a child by the sun god. She gave him up.
+
+Passages: `MB-05-144-002c`, `MB-05-145-002a`, `MB-05-146-002a`
+
+## Beat 3
+
+**ఇప్పుడు, మహాయుద్ధానికి ముందు, ఆమె కర్ణుడికి చెప్తుంది. పాండవులు నీ తమ్ముళ్ళు. వాళ్ళతో చేరు.**
+
+Now, before the great war, she tells him. The Pandavas are your brothers. Join them.
+
+Passages: `MB-05-145-002a`, `MB-05-145-002b`, `MB-05-146-002b`
+
+## Beat 4
+
+**సూర్యుడి నుంచి ఒక గొంతు వినిపిస్తుంది. ఇది నిజమే, అంటాడు అతని తండ్రి. ఆమె చెప్పినట్టు చెయ్యి.**
 
 A voice comes from the sun. It is true, says his father. Do as she asks.
 
 Passages: `MB-05-146-001`, `MB-05-146-002a`
 
-## Beat 6
+## Beat 5
 
-**పుట్టగానే నన్ను పారేశావు, అంటాడు కర్ణుడు. ఏ శత్రువూ నన్ను ఇంతకంటే ఎక్కువ బాధపెట్టలేదు. ఈరోజు నీ మేలు కోసమే వచ్చావు.**
+**నన్ను పుట్టగానే వదిలేశావు, అంటాడు కర్ణుడు. ఇంతకంటే ఎక్కువగా నన్ను ఏ శత్రువు బాధపెట్టాడు?**
 
-You threw me away at birth, says Karna. No enemy has hurt me more. You came today for your own good.
+You left me at birth, says Karna. What enemy has hurt me more?
 
 Passages: `MB-05-146-002a`
 
-## Beat 7
+## Beat 6
 
-**దుర్యోధనుడు, అతని తమ్ముళ్ళు నన్ను గౌరవించారు. వాళ్ళు నా మీదే ఆధారపడ్డారు. ఇప్పుడు వాళ్ళను ఎలా వదిలేయను?**
+**దుర్యోధనుడి కుటుంబం నన్ను గౌరవించింది. వాళ్ళు నన్నే నమ్ముకున్నారు. నేను వాళ్ళ కోసం పోరాడతాను.**
 
-Duryodhana and his brothers honoured me. They are counting on me. How can I leave them now?
+Duryodhana's family honoured me. They are counting on me. I will fight for them.
+
+> FLAG: meaning: The English says 'They are counting on me' but the Telugu adds 'only' (నన్నే), making it 'They have trusted only me'. (నన్నే)
 
 Passages: `MB-05-146-002b`, `MB-05-146-002c`
 
+## Beat 7
+
+**కానీ అతను ఆమెకు ఒక మాట ఇస్తాడు. అర్జునుడిని తప్ప, ఆమె కొడుకుల్లో ఎవరినీ చంపడు.**
+
+But he makes her a promise. He will kill none of her sons, except Arjuna.
+
+Passages: `MB-05-146-002d`
+
 ## Beat 8
 
-**కానీ అతను ఆమెకు ఒక మాట ఇస్తాడు. అర్జునుడిని తప్ప అందరినీ వదిలేస్తాడు. ఎవరు గెలిచినా, ఆమెకు ఐదుగురు కొడుకులు ఉంటారు.**
+**మా ఇద్దరిలో ఒకరు చనిపోతారు, అంటాడు. అయినా నీకు ఐదుగురు కొడుకులు ఉంటారు.**
 
-But he makes her a promise. He will spare all but Arjuna. Whoever wins, she will still have five sons.
+One of us will die, he says. You will still have five sons.
 
 Passages: `MB-05-146-002d`
 
 ## Closing question
 
-**తనను వదిలేసిన తల్లికి అతను ఏం రుణపడి ఉన్నాడు?**
+**మిమ్మల్ని వదిలేసిన తల్లికి మీరు ఏం రుణపడి ఉంటారు?**
 
-What does he owe the mother who left him?
+What do you owe a mother who left you?
+
+> FLAG: meaning: The English uses present tense 'do you owe' but the Telugu uses future tense 'will you be indebted'. (ఏం రుణపడి ఉంటారు)
 
 ## Teaser
 
-**తర్వాతి కథ: ఒక వీరుడు చనిపోతాడు. అతని కుటుంబం ఏడుస్తుంది, కృష్ణుడు నాట్యం చేస్తాడు.**
+**తర్వాతి కథ: కర్ణుడి దగ్గర ఒకే ఒక్క ఈటె ఉంది, దాన్ని అర్జునుడి కోసం దాచి ఉంచాడు.**
 
-Next: a hero falls. His family weeps, and Krishna dances.
+Next: Karna has one spear, and he is saving it for Arjuna.
 
-> FLAG: meaning: in English the line says 'a hero falls' but the Telugu says 'a hero dies' (ఒక వీరుడు చనిపోతాడు)
+> FLAG: meaning: The English says 'Karna has one spear' but the Telugu adds 'only' (ఒకే ఒక్క). (ఒకే ఒక్క)
 
-Passages: `MB-07-179-004h`, `MB-07-180-001a`
+> FLAG: meaning: The English says 'he is saving it' (present continuous) but the Telugu uses past perfect 'has kept it saved' (దాచి ఉంచాడు). (దాచి ఉంచాడు)
+
+Passages: `MB-07-173-002a`, `MB-03-308-004a`

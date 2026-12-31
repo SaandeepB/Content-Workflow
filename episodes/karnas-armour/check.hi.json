@@ -1,66 +1,84 @@
 [
   {
     "line": "hook",
-    "english": "In this armour, no one can kill him. He cuts it off his own body, and gives it away.",
-    "text": "इस कवच में उसे कोई नहीं मार सकता। वह इसे अपने शरीर से काटकर दे देता है।",
-    "back": "In this armor, no one can kill him. He cuts it from his own body and gives it away.",
+    "english": "Give away this armour, Karna, and you die.",
+    "text": "यह कवच दे दोगे, कर्ण, तो मर जाओगे।",
+    "back": "If you give this armour, Karna, you will die.",
     "problems": []
   },
   {
     "line": "beat 1",
-    "english": "He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.",
-    "text": "वह कर्ण है, जो सोने के कवच और कुंडलों के साथ जन्मा था। उसका एक प्रण है। वह किसी ब्राह्मण को कभी मना नहीं करता।",
-    "back": "He is Karna, who was born with golden armor and earrings. He has a vow. He never refuses any Brahmin.",
+    "english": "The sun god warns him in a dream. Karna was born in golden armour and earrings. With them, no one can kill him.",
+    "text": "सूर्य देव उसे सपने में चेताते हैं। कर्ण सोने के कवच और कुंडलों के साथ जन्मा था। उनके रहते, कोई उसे मार नहीं सकता।",
+    "back": "The sun god warns him in a dream. Karna was born with golden armour and earrings. With them still present, no one can kill him.",
     "problems": []
   },
   {
     "line": "beat 2",
-    "english": "The god Indra is helping his enemies, the Pandavas. He will come dressed as a Brahmin, and ask for the armour.",
-    "text": "इंद्र देव उसके शत्रु पांडवों की मदद कर रहे हैं। वे ब्राह्मण के वेश में आएँगे, और कवच माँगेंगे।",
-    "back": "Indra god is helping his enemies, the Pandavas. He will come in the guise of a Brahmin, and will ask for the armor.",
+    "english": "But he never refuses a Brahmin. So Indra, a god who helps his enemies, will come dressed as one.",
+    "text": "लेकिन वह किसी ब्राह्मण को कभी मना नहीं करता। इसलिए उसके दुश्मनों की मदद करने वाले देवता इंद्र, ब्राह्मण बनकर आएँगे।",
+    "back": "But he never refuses any Brahmin. Therefore the god Indra, who helps his enemies, will come as a Brahmin.",
     "problems": []
   },
   {
     "line": "beat 3",
-    "english": "The sun god warns Karna in a dream. Give it away, and you will die.",
-    "text": "सूर्य देव सपने में कर्ण को चेताते हैं। इसे दे दोगे, तो मर जाओगे।",
-    "back": "Sun god warns Karna in a dream. Give it away, and you will die.",
+    "english": "I want fame, says Karna, even if it costs my life.",
+    "text": "मुझे यश चाहिए, कर्ण कहता है, चाहे मेरी जान चली जाए।",
+    "back": "I want fame, Karna says, even if my life is lost.",
     "problems": []
   },
   {
     "line": "beat 4",
-    "english": "I will have fame, says Karna. Fame on a dead man, says the god, is like flowers on a corpse.",
-    "text": "मुझे यश मिलेगा, कर्ण कहता है। मरे हुए का यश, देव कहते हैं, लाश पर चढ़े फूलों जैसा है।",
-    "back": "I will get fame, says Karna. The fame of a dead person, says the god, is like flowers on a corpse.",
+    "english": "Fame on a dead man, says the god, is like flowers on a corpse.",
+    "text": "मरे हुए आदमी का यश, सूर्य देव कहते हैं, लाश पर चढ़े फूलों जैसा है।",
+    "back": "The fame of a dead man, the sun god says, is like flowers on a corpse.",
     "problems": []
   },
   {
     "line": "beat 5",
-    "english": "Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.",
-    "text": "कर्ण मौत से ज़्यादा वचन तोड़ने से डरता है। तो बदले में एक अस्त्र माँगना, देव कहते हैं।",
-    "back": "Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.",
-    "problems": []
+    "english": "The stranger comes. Karna offers gold, land, even a kingdom. He wants only what Karna was born with.",
+    "text": "वह अजनबी आता है। कर्ण सोना, ज़मीन, यहाँ तक कि राज्य भी देने को तैयार है। उसे सिर्फ़ वही चाहिए, जिसके साथ कर्ण जन्मा था।",
+    "back": "The stranger comes. Karna is ready to give gold, land, even a kingdom. He wants only what Karna was born with.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "देने को तैयार है",
+        "issue": "The English says Karna 'offers' (active), but the Hindi says he 'is ready to give' (potential), which is weaker."
+      }
+    ]
   },
   {
     "line": "beat 6",
-    "english": "The stranger comes. Karna offers him gold, land, even a kingdom. He wants only the armour and the earrings.",
-    "text": "वह अजनबी आता है। कर्ण उसे सोना, ज़मीन, यहाँ तक कि राज्य भी पेश करता है। उसे केवल कवच और कुंडल चाहिए।",
-    "back": "That stranger comes. Karna offers him gold, land, even a kingdom. He wants only armor and earrings.",
+    "english": "I knew who you were, says Karna. Give me a weapon in return.",
+    "text": "मैं जानता था कि आप कौन हैं, कर्ण कहता है। बदले में मुझे एक अस्त्र दीजिए।",
+    "back": "I knew who you are, Karna says. In return, give me a weapon.",
     "problems": []
   },
   {
     "line": "beat 7",
-    "english": "So Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.",
-    "text": "तब कर्ण एक ऐसा भाला माँगता है जो कभी नहीं चूकता। इंद्र मान जाते हैं, पर वह केवल एक शत्रु को मारेगा।",
-    "back": "Then Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.",
-    "problems": []
+    "english": "Indra gives him a spear that never misses. But it will kill only one enemy.",
+    "text": "इंद्र उसे एक भाला देते हैं, जो कभी नहीं चूकता। लेकिन वह सिर्फ़ एक दुश्मन को मारेगा।",
+    "back": "Indra gives him a spear that never misses. But it will kill only one enemy.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "देते हैं",
+        "issue": "in English the subject Indra is singular, but the Hindi uses the plural verb form instead of the singular"
+      }
+    ]
   },
   {
     "line": "beat 8",
-    "english": "Karna smiles as he cuts the armour away. Indra smiles too. He thinks the Pandavas have already won.",
-    "text": "कवच काटते हुए कर्ण मुस्कुराता है। इंद्र भी मुस्कुराते हैं। उन्हें लगता है कि पांडव जीत ही चुके हैं।",
-    "back": "As he cuts the armor, Karna smiles. Indra also smiles. They think the Pandavas have already won.",
-    "problems": []
+    "english": "Karna cuts the armour from his body, smiling.",
+    "text": "कर्ण मुस्कुराते हुए अपने शरीर से कवच काटकर अलग कर देता है।",
+    "back": "Karna, smiling, cuts the armour from his body and separates it.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "काटकर अलग कर देता है",
+        "issue": "in English the line only says he cuts the armour from his body, but the Hindi adds that he separates it"
+      }
+    ]
   },
   {
     "line": "closing question",
@@ -71,15 +89,9 @@
   },
   {
     "line": "teaser",
-    "english": "Next: Karna's mother asks him to change sides.",
-    "text": "अगली कहानी: कर्ण की माँ उससे पक्ष बदलने को कहती है।",
-    "back": "Next story: Karna's mother tells him to change side.",
-    "problems": [
-      {
-        "kind": "meaning",
-        "words": "अगली कहानी: कर्ण की माँ उससे पक्ष बदलने को कहती है",
-        "issue": "English says 'Next:' and 'asks him to change sides', while Hindi adds 'story' and uses 'tells' (कहती है) instead of 'asks'."
-      }
-    ]
+    "english": "Next: his enemies' mother comes to Karna, with a secret.",
+    "text": "अगली कहानी: उसके दुश्मनों की माँ एक राज़ लेकर कर्ण के पास आती है।",
+    "back": "Next story: his enemies' mother comes to Karna with a secret.",
+    "problems": []
   }
 ]

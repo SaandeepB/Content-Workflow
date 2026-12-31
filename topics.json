@@ -931,7 +931,8 @@
     "hook_type": "shock",
     "hook_text": "They beat him with clubs. He sleeps on.",
     "look": "paper",
-    "first_sound": "drum"
+    "first_sound": "drum",
+    "status_kn": "script_review"
   },
   {
     "id": "bharatas-refusal",
@@ -1032,13 +1033,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
     "look": "paper",
     "hook_type": "cold-dialogue",
     "hook_text": "Your brother is banished. Now take his throne.",
-    "first_sound": "bell"
+    "first_sound": "bell",
+    "status_kn": "script_review"
   },
   {
     "id": "lakshmana-leaves-sita",
@@ -1091,13 +1093,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
     "hook_type": "impossible-choice",
     "hook_text": "Save your brother, or obey him?",
     "first_sound": "silence",
-    "art": "lakshmana-leaves-sita"
+    "art": "lakshmana-leaves-sita",
+    "status_kn": "script_review"
   },
   {
     "id": "the-middle-son",
@@ -1138,13 +1141,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
     "hook_type": "you-dilemma",
     "hook_text": "Which of your children would you sell?",
     "first_sound": "bell",
-    "art": "the-middle-son"
+    "art": "the-middle-son",
+    "status_kn": "script_review"
   },
   {
     "id": "karnas-lie",
@@ -1191,13 +1195,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
     "hook_type": "object-first",
     "hook_text": "A worm bores into Karna. He won't move.",
     "first_sound": "silence",
-    "art": "karnas-lie"
+    "art": "karnas-lie",
+    "status_kn": "script_review"
   },
   {
     "id": "karnas-armour",
@@ -1250,13 +1255,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
     "hook_type": "high-stakes",
     "hook_text": "Give away this armour, Karna, and you die.",
     "first_sound": "drum",
-    "art": "karnas-armour"
+    "art": "karnas-armour",
+    "status_kn": "script_review"
   },
   {
     "id": "kunti-and-karna",
@@ -1303,13 +1309,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
     "hook_type": "cold-dialogue",
     "hook_text": "Karna, you are my son. Now change sides.",
     "first_sound": "bell",
-    "art": "kunti-and-karna"
+    "art": "kunti-and-karna",
+    "status_kn": "script_review"
   },
   {
     "id": "krishna-dances",
@@ -1362,13 +1369,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
     "hook_type": "broken-expectation",
     "hook_text": "His friends are weeping. Krishna is dancing.",
     "first_sound": "drum",
-    "art": "krishna-dances"
+    "art": "krishna-dances",
+    "status_kn": "script_review"
   },
   {
     "id": "draupadis-justice",
@@ -1424,10 +1432,11 @@
     "hook_type": "high-stakes",
     "hook_text": "Draupadi will starve until her sons' killer dies.",
     "first_sound": "silence",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
-    "art": "draupadis-justice"
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
+    "art": "draupadis-justice",
+    "status_kn": "script_review"
   },
   {
     "id": "gandharis-curse",
@@ -1471,10 +1480,11 @@
     "hook_type": "cold-dialogue",
     "hook_text": "Krishna, you could have stopped this war.",
     "first_sound": "bell",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
-    "art": "gandharis-curse"
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
+    "art": "gandharis-curse",
+    "status_kn": "script_review"
   },
   {
     "id": "heaven-without-them",
@@ -1518,10 +1528,11 @@
     "hook_type": "broken-expectation",
     "hook_text": "He reaches heaven. His enemy is already there.",
     "first_sound": "silence",
-    "status_hi": "backlog",
-    "status_te": "backlog",
-    "status_ta": "backlog",
-    "art": "heaven-without-them"
+    "status_hi": "script_review",
+    "status_te": "script_review",
+    "status_ta": "script_review",
+    "art": "heaven-without-them",
+    "status_kn": "script_review"
   },
   {
     "id": "yayatis-youth",

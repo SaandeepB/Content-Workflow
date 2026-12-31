@@ -1,79 +1,108 @@
 [
   {
     "line": "hook",
-    "english": "He was told not to leave her. Now she is ordering him to go.",
-    "text": "அவளை விட்டுப் போகக் கூடாது என்று அவனிடம் சொல்லப்பட்டது. இப்போது அவளே அவனைப் போகச் சொல்லி ஆணையிடுகிறாள்.",
-    "back": "He was told not to leave her. Now she herself is ordering him to go.",
+    "english": "Save your brother, or obey him?",
+    "text": "அண்ணனைக் காப்பாற்றுவாயா, அவர் சொல்லைக் கேட்பாயா?",
+    "back": "Will you save the elder brother, or will you listen to his word?",
     "problems": []
   },
   {
     "line": "beat 1",
-    "english": "He is Lakshmana. His brother Rama is hunting a golden deer, and asked him to guard his wife, Sita.",
-    "text": "அவன் லட்சுமணன். அண்ணன் ராமர் பொன்மானை வேட்டையாடுகிறார், தன் மனைவி சீதையைக் காக்கும்படி அவனிடம் சொல்லியிருக்கிறார்.",
-    "back": "He is Lakshmana. His elder brother Rama is hunting a golden deer, and has told him to guard his wife Sita.",
+    "english": "Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.",
+    "text": "ராமர் வேட்டைக்குப் போயிருக்கிறார். தன் மனைவி சீதையைக் காக்கும்படி தம்பி லட்சுமணனிடம் சொன்னார்.",
+    "back": "Rama has gone for a hunt. He told younger brother Lakshmana to protect his own wife Sita.",
     "problems": []
   },
   {
     "line": "beat 2",
-    "english": "Then a cry comes from the forest, in Rama's voice. Run, says Sita. Save your brother.",
-    "text": "அப்போது காட்டிலிருந்து ராமரின் குரலில் ஒரு கூக்குரல் வருகிறது. ஓடு, என்கிறாள் சீதை. உன் அண்ணனைக் காப்பாற்று.",
-    "back": "Then a cry comes from the forest in Rama's voice. Run, says Sita. Save your brother.",
+    "english": "Then a cry comes, in Rama's voice. Run, says Sita. Save him.",
+    "text": "அப்போது ராமரின் குரலில் ஓர் அலறல் கேட்கிறது. ஓடு, என்கிறாள் சீதை. அவரைக் காப்பாற்று.",
+    "back": "Then a scream is heard in Rama's voice. Run, says Sita. Save him.",
     "problems": []
   },
   {
     "line": "beat 3",
     "english": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
-    "text": "லட்சுமணன் அசையவில்லை. உயிருள்ள யாராலும் ராமரை வெல்ல முடியாது, என்கிறான். அது அவர் குரல் இல்லை.",
-    "back": "Lakshmana did not move. No one alive can beat Rama, he says. That is not his voice.",
-    "problems": []
+    "text": "லட்சுமணன் அசையவில்லை. இந்த உலகில் ராமரை யாராலும் வெல்ல முடியாது, என்கிறான். அது அவர் குரல் அல்ல.",
+    "back": "Lakshmana does not move. In this world, no one can defeat Rama, he says. That is not his voice.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "இந்த உலகில்",
+        "issue": "The English says 'No one alive' but the Tamil adds 'in this world' and drops the word 'alive'."
+      },
+      {
+        "kind": "meaning",
+        "words": "அது அவர் குரல் அல்ல",
+        "issue": "The English uses past tense 'was' but the Tamil uses present tense 'is'."
+      }
+    ]
   },
   {
     "line": "beat 4",
-    "english": "It is a giant's trick. Rama left you in my care. I cannot go.",
-    "text": "இது ஓர் அரக்கனின் தந்திரம். ராமர் உங்களை என் பொறுப்பில் விட்டிருக்கிறார். என்னால் போக முடியாது.",
-    "back": "This is a demon's trick. Rama has left you in my care. I cannot go.",
+    "english": "It is a giant's trick. He left you in my care.",
+    "text": "இது ஒரு ராட்சதனின் சூழ்ச்சி. அவர் உங்களை என் பொறுப்பில் விட்டுச் சென்றார்.",
+    "back": "This is a demon's trick. He left you in my responsibility.",
     "problems": []
   },
   {
     "line": "beat 5",
-    "english": "Sita is shaking with fear. You want your brother dead, she says, so that you can have me.",
-    "text": "சீதை பயத்தில் நடுங்குகிறாள். என்னை அடைவதற்காக, உன் அண்ணன் சாக வேண்டும் என்று விரும்புகிறாய், என்கிறாள்.",
-    "back": "Sita is shaking with fear. In order to get me, you want your brother to die, she says.",
-    "problems": []
+    "english": "Sita is shaking with fear. You want him dead, she says, so that you can have me.",
+    "text": "சீதை பயத்தில் நடுங்குகிறாள். அவர் சாக வேண்டும் என்று விரும்புகிறாய், என்கிறாள், அப்போதுதான் என்னை அடையலாம் என்று.",
+    "back": "Sita is shaking in fear. You want him to die, she says, only then I can be obtained.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அப்போதுதான் என்னை அடையலாம் என்று",
+        "issue": "The English says 'so that you can have me' but the Tamil drops the subject 'you' and changes the meaning to 'only then I can be obtained', which is weaker and alters the agent."
+      }
+    ]
   },
   {
     "line": "beat 6",
-    "english": "If Rama dies, I will not live, she says. She weeps, and will not speak to him.",
-    "text": "ராமர் இறந்தால் நான் வாழ மாட்டேன், என்கிறாள். அவள் அழுகிறாள், அவனோடு பேச மறுக்கிறாள்.",
-    "back": "If Rama dies, I will not live, she says. She is weeping, and refuses to speak with him.",
+    "english": "Her words burn him like boiling water. He begs the gods of the forest to keep her safe.",
+    "text": "அவள் சொற்கள் கொதிக்கும் நீர்போல் அவனைச் சுடுகின்றன. அவளைப் பாதுகாக்கும்படி வனதேவதைகளை வேண்டுகிறான்.",
+    "back": "Her words burn him like boiling water. He prays to the forest deities to protect her.",
     "problems": []
   },
   {
     "line": "beat 7",
-    "english": "Her words burn him like boiling water. He asks the gods of the forest to keep her safe. Then he bows, and goes.",
-    "text": "அவள் வார்த்தைகள் கொதிக்கும் நீர்போல் அவனைச் சுடுகின்றன. அவளைக் காக்கும்படி வனதேவதைகளை வேண்டுகிறான். பிறகு வணங்கிவிட்டுப் போகிறான்.",
-    "back": "Her words burn him like boiling water. To protect her, he prays to the forest gods. Then having bowed, he goes.",
+    "english": "Then he bows, and goes.",
+    "text": "பிறகு வணங்கிவிட்டு, போகிறான்.",
+    "back": "Then after bowing, he goes.",
     "problems": []
   },
   {
     "line": "beat 8",
-    "english": "He was right. It was a trick. Now Ravana, the king of the giants, comes to her, dressed as a holy man.",
-    "text": "அவன் சொன்னது சரி. அது தந்திரம்தான். இப்போது அரக்கர்களின் மன்னன் ராவணன், துறவி வேடத்தில் அவளிடம் வருகிறான்.",
-    "back": "What he said is right. It is a trick indeed. Now Ravana, the king of demons, comes to her in the guise of an ascetic.",
-    "problems": []
+    "english": "But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.",
+    "text": "ஆனால் அவன் சொன்னதே சரி. அது ஒரு சூழ்ச்சி. இப்போது ஒரு துறவி அவளிடம் வருகிறார். அது மாறுவேடத்தில் இருக்கும் ராட்சதர்களின் மன்னன் ராவணன்.",
+    "back": "But what he said is right. It is a trick. Now a monk comes to her. It is the king of the giants who is in disguise, Ravana.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அவன் சொன்னதே சரி",
+        "issue": "The English says 'But he was right', but the Tamil says 'But what he said is right', shifting the focus from the person to his words."
+      }
+    ]
   },
   {
     "line": "closing question",
-    "english": "Should he have stayed?",
-    "text": "அவன் அங்கேயே இருந்திருக்க வேண்டுமா?",
-    "back": "Should he have stayed there?",
+    "english": "Would you have gone?",
+    "text": "நீங்களாக இருந்தால் போயிருப்பீர்களா?",
+    "back": "If you were in that position, would you have gone?",
     "problems": []
   },
   {
     "line": "teaser",
     "english": "Next: a king wants to buy a boy. One son says, take me.",
-    "text": "அடுத்த கதை: ஒரு மன்னன் ஒரு சிறுவனை விலைக்கு வாங்க விரும்புகிறான். ஒரு மகன், என்னை அழைத்துப் போங்கள், என்கிறான்.",
-    "back": "Next story: a king wants to buy a boy. One son, take me along, says.",
-    "problems": []
+    "text": "அடுத்த கதை: ஓர் அரசன் ஒரு சிறுவனை வாங்க விரும்புகிறான். ஒரு மகன், என்னை அழைத்துச் செல்லுங்கள், என்கிறான்.",
+    "back": "Next story: a king wants to buy a boy. One son, take me and go, says he.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "என்னை அழைத்துச் செல்லுங்கள்",
+        "issue": "The English says 'take me', but the Tamil adds 'and go', making it stronger than the original."
+      }
+    ]
   }
 ]

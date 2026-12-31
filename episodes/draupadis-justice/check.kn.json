@@ -1,0 +1,104 @@
+[
+  {
+    "line": "hook",
+    "english": "Draupadi will starve until her sons' killer dies.",
+    "text": "ಮಕ್ಕಳನ್ನು ಕೊಂದವನು ಸಾಯುವವರೆಗೆ ದ್ರೌಪದಿ ಒಂದು ತುತ್ತೂ ತಿನ್ನುವುದಿಲ್ಲ.",
+    "back": "Until the one who killed the children dies, Draupadi will not eat even one morsel.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Ashwatthama. He killed them in their camp at night.",
+    "text": "ಅವನು ಅಶ್ವತ್ಥಾಮ. ರಾತ್ರಿ ಅವರ ಶಿಬಿರದಲ್ಲೇ ಅವರನ್ನು ಕೊಂದ.",
+    "back": "He is Ashwatthama. He killed them at night in their camp itself.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He has gone to a far forest, says her husband, the king.",
+    "text": "ಅವನು ದೂರದ ಕಾಡಿಗೆ ಹೋಗಿದ್ದಾನೆ, ಎನ್ನುತ್ತಾನೆ ಅವಳ ಗಂಡನಾದ ರಾಜ.",
+    "back": "He has gone to a far forest, says her husband the king.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He was born with a jewel on his head, she says. Kill him, and bring it to me.",
+    "text": "ಅವನು ತಲೆಯ ಮೇಲೆ ಮಣಿಯೊಂದಿಗೆ ಹುಟ್ಟಿದವನು, ಎನ್ನುತ್ತಾಳೆ. ಅವನನ್ನು ಕೊಂದು, ಅದನ್ನು ನನಗೆ ತನ್ನಿ.",
+    "back": "He is one who was born with a jewel on his head, she says. Having killed him, bring that to me.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "ಅವನನ್ನು ಕೊಂದು",
+        "issue": "is a participial form meaning having killed him, not the imperative kill him"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "So the king's brother Bhima drives out to kill him.",
+    "text": "ಅದಕ್ಕೆ ರಾಜನ ತಮ್ಮ ಭೀಮ ಅವನನ್ನು ಕೊಲ್ಲಲು ರಥದಲ್ಲಿ ಹೊರಡುತ್ತಾನೆ.",
+    "back": "For that, the king's younger brother Bhima sets out in a chariot to kill him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Bhima gives her the jewel. We beat him, he says, but we let him go.",
+    "text": "ಭೀಮ ಅವಳಿಗೆ ಆ ಮಣಿ ಕೊಡುತ್ತಾನೆ. ಅವನನ್ನು ಸೋಲಿಸಿದೆವು, ಎನ್ನುತ್ತಾನೆ, ಆದರೆ ಬಿಟ್ಟುಬಿಟ್ಟೆವು.",
+    "back": "Bhima gives that jewel to her. We defeated him, he says, but we let him go.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "He is a Brahmin, and his father was our teacher.",
+    "text": "ಅವನು ಬ್ರಾಹ್ಮಣ, ಅವನ ತಂದೆ ನಮ್ಮ ಗುರು.",
+    "back": "He is a Brahmin, his father was our teacher.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "I only wanted the debt paid, says Draupadi. I honour him, as I honour his father.",
+    "text": "ನನಗೆ ಆ ಸಾಲ ತೀರಿದರೆ ಸಾಕಿತ್ತು, ಎನ್ನುತ್ತಾಳೆ ದ್ರೌಪದಿ. ಅವನ ತಂದೆಯನ್ನು ಗೌರವಿಸುವಂತೆ, ಅವನನ್ನೂ ಗೌರವಿಸುತ್ತೇನೆ.",
+    "back": "For me, if that debt is paid, it was enough, says Draupadi. As I honour his father, I honour him too.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The king puts on the jewel, and she ends her fast.",
+    "text": "ರಾಜ ಆ ಮಣಿ ಧರಿಸುತ್ತಾನೆ, ಅವಳು ಉಪವಾಸ ಮುಗಿಸುತ್ತಾಳೆ.",
+    "back": "The king wears that jewel, she ends her fast.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "But Krishna has cursed the killer, to walk the earth alone for three thousand years.",
+    "text": "ಆದರೆ ಮೂರು ಸಾವಿರ ವರ್ಷ ಭೂಮಿಯ ಮೇಲೆ ಒಂಟಿಯಾಗಿ ಅಲೆಯಲಿ ಎಂದು, ಕೃಷ್ಣ ಆ ಕೊಲೆಗಾರನನ್ನು ಶಪಿಸಿದ್ದಾನೆ.",
+    "back": "But Krishna has cursed that killer to wander alone on the earth for three thousand years.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅಲೆಯಲಿ",
+        "issue": "The English says 'to walk the earth', but the Kannada uses 'wander' (ಅಲೆಯಲಿ), which changes the action."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Was it mercy, or injustice?",
+    "text": "ಅದು ದಯೆಯೋ, ಅನ್ಯಾಯವೋ?",
+    "back": "Is it mercy, or injustice?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: another mother has lost her sons, and she blames Krishna.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಇನ್ನೊಬ್ಬ ತಾಯಿ ತನ್ನ ಮಕ್ಕಳನ್ನು ಕಳೆದುಕೊಂಡಿದ್ದಾಳೆ, ಅವಳು ಕೃಷ್ಣನನ್ನು ದೂರುತ್ತಾಳೆ.",
+    "back": "Next story: another mother has lost her children, she blames Krishna.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಮಕ್ಕಳನ್ನು",
+        "issue": "children is less specific than her sons"
+      }
+    ]
+  }
+]

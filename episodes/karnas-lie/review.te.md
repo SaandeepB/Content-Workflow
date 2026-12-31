@@ -1,91 +1,99 @@
-# గురువుతో కర్ణుడి అబద్ధం
+# కర్ణుడి అబద్ధం
 
-వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 126 words
+వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 115 words
 
 ## Hook
 
-**ఒక పురుగు అతని తొడను తొలుస్తోంది. అతను కదలడు, ఎందుకంటే గురువు అతని ఒడిలో నిద్రపోతున్నాడు.**
+**ఒక పురుగు కర్ణుడి శరీరాన్ని తొలుస్తోంది. అతను కదలడు.**
 
-A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.
+A worm bores into Karna. He won't move.
 
 Passages: `MB-12-003-001a`, `MB-12-003-001b`
 
 ## Beat 1
 
-**అతను ఒక సారథి పెంచిన కర్ణుడు. తన పెద్ద ప్రత్యర్థి అర్జునుడితో పోరాడటానికి అతనికి ఒక రహస్య అస్త్రం కావాలి.**
+**తన ఒడిలో నిద్రపోతున్న మనిషిని అతను లేపకూడదు. ఆయన పరశురాముడు, అతని గురువు.**
 
-He is Karna, raised by a chariot driver. He wants a secret weapon, to fight his great rival, Arjuna.
-
-Passages: `MB-03-307-001b`, `MB-03-307-001c`, `MB-12-002-002b`
-
-## Beat 2
-
-**అతని గురువు ద్రోణుడు కాదంటాడు. బ్రాహ్మణుడు, లేదా కఠిన తపస్సు చేసిన యోధుడు మాత్రమే దాన్ని నేర్చుకోవచ్చు.**
-
-His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, may learn it.
-
-Passages: `MB-12-002-002b`
-
-## Beat 3
-
-**దాంతో కర్ణుడు పరశురాముడనే మరో గురువు దగ్గరికి వెళ్ళి, అబద్ధం చెప్తాడు. నేను బ్రాహ్మణుడిని, అంటాడు.**
-
-So Karna finds another teacher, Parashurama, and tells him a lie. I am a Brahmin, he says.
-
-Passages: `MB-12-002-002c`, `MB-12-003-001d`
-
-## Beat 4
-
-**కర్ణుడు బలవంతుడు, బాగా సేవ చేస్తాడు. పరశురాముడికి అతనంటే ఇష్టం పెరిగి, ఆ అస్త్రం నేర్పిస్తాడు.**
-
-Karna is strong, and serves him well. Parashurama grows fond of him, and teaches him the weapon.
-
-Passages: `MB-12-003-001a`
-
-## Beat 5
-
-**అప్పుడు ఆ పురుగు వస్తుంది. నొప్పి భయంకరంగా ఉన్నా, కర్ణుడు గురువును లేపడు. అతని రక్తం నిద్రపోతున్న గురువుకు తగులుతుంది.**
-
-Then comes the worm. The pain is terrible, but Karna will not wake him. His blood touches the sleeping man.
+He must not wake the man asleep on his lap. This is Parashurama, his teacher.
 
 Passages: `MB-12-003-001a`, `MB-12-003-001b`
 
+## Beat 2
+
+**తన గొప్ప ప్రత్యర్థి అర్జునుడితో పోరాడటానికి, కర్ణుడికి ఒక నిషేధిత అస్త్రం కావాలి.**
+
+Karna wants a forbidden weapon, to fight his great rival, Arjuna.
+
+Passages: `MB-12-002-002b`, `MB-03-307-001c`
+
+## Beat 3
+
+**అతని మొదటి గురువు కాదన్నాడు: బ్రాహ్మణులు, లేదా కఠిన తపస్సు చేసిన యోధులు మాత్రమే దాన్ని నేర్చుకోవచ్చు.**
+
+His first teacher said no: only Brahmins, or warriors who had done hard penance, may learn it.
+
+Passages: `MB-12-002-002b`
+
+## Beat 4
+
+**అందుకే కర్ణుడు ఇక్కడికి వచ్చి, అబద్ధం చెప్పాడు. నేను బ్రాహ్మణుడిని, అన్నాడు.**
+
+So Karna came here, and lied. I am a Brahmin, he said.
+
+Passages: `MB-12-002-002c`, `MB-12-003-001d`, `MB-12-003-001e`
+
+## Beat 5
+
+**పరశురాముడికి అతని మీద ఇష్టం పెరిగింది, ఆ అస్త్రాన్ని నేర్పాడు.**
+
+Parashurama grew fond of him, and taught him the weapon.
+
+Passages: `MB-12-003-001a`
+
 ## Beat 6
 
-**పరశురాముడు మేల్కొంటాడు. ఏ బ్రాహ్మణుడూ ఇంత నొప్పి భరించలేడు, అంటాడు. నిజం చెప్పు.**
+**ఇప్పుడు కర్ణుడి రక్తం ఆయనకు తగులుతుంది, ఆయన మేల్కొంటాడు.**
 
-Parashurama wakes. No Brahmin could bear such pain, he says. Tell me the truth.
+Now Karna's blood touches him, and he wakes.
 
-> FLAG: meaning: The English says "Tell me the truth" but the Telugu omits the indirect object "me", making it a general command rather than directed at the speaker. (నిజం చెప్పు)
-
-Passages: `MB-12-003-001b`, `MB-12-003-001d`
+Passages: `MB-12-003-001b`
 
 ## Beat 7
 
-**కర్ణుడు వణుకుతూ నేలకు వంగి మొక్కుతాడు. అస్త్రం కోసమే అబద్ధం చెప్పాను, అంటాడు.**
+**ఏ బ్రాహ్మణుడూ ఇంత నొప్పిని భరించలేడు, అంటాడు. నాకు నిజం చెప్పు.**
 
-Karna bows to the ground, shaking. I lied because I wanted the weapon, he says.
+No Brahmin could bear such pain, he says. Tell me the truth.
 
-Passages: `MB-12-003-001d`, `MB-12-003-001e`
+Passages: `MB-12-003-001d`
 
 ## Beat 8
 
-**అయితే నీకు సమానమైనవాడితో పోరాడేటప్పుడు దాన్ని మర్చిపోతావు, అంటాడు గురువు. ఇక వెళ్ళు. అబద్ధాలకోరులకు ఇక్కడ చోటు లేదు.**
+**కర్ణుడు వణుకుతూ నేల మీద పడి ఉన్నాడు. ఆ అస్త్రం కోసమే ఇలా చేశాను, అంటాడు.**
 
-Then you will forget it when you fight your equal, says his teacher. Now go. This is no place for liars.
+Karna lies on the ground, shaking. I did it to get the weapon, he says.
+
+> FLAG: meaning: Added 'only' which is not in the English. (కోసమే)
+
+Passages: `MB-12-003-001d`, `MB-12-003-001e`
+
+## Beat 9
+
+**అయితే నీకు సమానమైన వాడితో పోరాడేటప్పుడు, అంటాడు గురువు, నువ్వు దాన్ని మర్చిపోతావు. వెళ్ళు. అబద్ధాలకోరులకు ఇక్కడ చోటు లేదు.**
+
+Then you will forget it, says his teacher, when you fight your equal. Go. This is no place for liars.
 
 Passages: `MB-12-003-001e`
 
 ## Closing question
 
-**ఒక్క అబద్ధం మీరు సంపాదించినదంతా రద్దు చేస్తుందా?**
+**ఒక్క అబద్ధం మీరు కష్టపడి సంపాదించినదంతా చెరిపేస్తుందా?**
 
 Does one lie cancel everything you earned?
 
 ## Teaser
 
-**తర్వాతి కథ: తనను బతికించే కవచాన్ని కర్ణుడు ఇచ్చేస్తాడు.**
+**తర్వాతి కథ: మారువేషంలో వచ్చిన ఒక దేవుడు కర్ణుడి కవచం అడుగుతాడు.**
 
-Next: Karna gives away the armour that keeps him alive.
+Next: a god in disguise asks for Karna's armour.
 
-Passages: `MB-03-298-002c`, `MB-03-308-002`, `MB-03-308-005a`
+Passages: `MB-03-298-002b`, `MB-03-308-001`

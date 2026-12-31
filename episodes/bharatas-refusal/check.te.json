@@ -1,107 +1,114 @@
 [
   {
     "line": "hook",
-    "english": "His mother wins him a throne. He goes into the forest to give it back.",
-    "text": "తల్లి అతనికి సింహాసనం సంపాదిస్తుంది. అతను దాన్ని తిరిగివ్వడానికి అడవికి వెళ్తాడు.",
-    "back": "His mother earns a throne for him. He goes to the forest to return it.",
+    "english": "Your brother is banished. Now take his throne.",
+    "text": "నీ అన్నను అడవికి పంపేశారు. ఇప్పుడు అతని సింహాసనం తీసుకో.",
+    "back": "Your elder brother has been sent to the forest. Now take his throne.",
     "problems": []
   },
   {
     "line": "beat 1",
-    "english": "He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.",
-    "text": "అతను భరతుడు. అతను ఊళ్ళో లేనప్పుడు, తల్లి అతని అన్న రాముడిని అడవికి పంపించి, సింహాసనం అతనికే ఇమ్మంది.",
-    "back": "He is Bharata. When he was not in the village, his mother sent his elder brother Rama to the forest, and asked for the throne to be given to him.",
-    "problems": [
-      {
-        "kind": "language",
-        "words": "సింహాసనం అతనికే ఇమ్మంది",
-        "issue": "The verb 'ఇమ్మంది' is not standard Telugu; a native speaker would say 'ఇవ్వాలని కోరింది' or 'అడిగింది'."
-      },
-      {
-        "kind": "meaning",
-        "words": "సింహాసనం అతనికే ఇమ్మంది",
-        "issue": "The English says the mother 'claimed the throne for him', but the Telugu says she 'asked for the throne to be given to him', which is weaker and changes the action."
-      }
-    ]
+    "english": "She is Bharata's mother. She had his elder brother Rama sent away, to make him king.",
+    "text": "ఆమె భరతుడి తల్లి. భరతుడిని రాజును చేయడానికి, అతని అన్న రాముడిని అడవికి పంపించింది.",
+    "back": "She is Bharata's mother. To make Bharata king, she sent his elder brother Rama to the forest.",
+    "problems": []
   },
   {
     "line": "beat 2",
-    "english": "The king, their father, died of grief. The throne is yours, a priest tells Bharata.",
-    "text": "వాళ్ళ తండ్రి అయిన రాజు దుఃఖంతో చనిపోయాడు. సింహాసనం నీదే, అని ఒక పురోహితుడు భరతుడితో అంటాడు.",
-    "back": "The king who is their father died of grief. The throne is yours, says a priest to Bharata.",
+    "english": "Their father has died of grief. The priests are ready to crown Bharata.",
+    "text": "వాళ్ళ తండ్రి దుఃఖంతో చనిపోయాడు. భరతుడికి పట్టాభిషేకం చేయడానికి పురోహితులు సిద్ధంగా ఉన్నారు.",
+    "back": "Their father died of grief. The priests are ready to crown Bharata.",
     "problems": []
   },
   {
     "line": "beat 3",
-    "english": "You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.",
-    "text": "నువ్వు నాకు దుఃఖమే ఇచ్చావు, అని తల్లితో అంటాడు. సింహాసనం పెద్దవాడైన రాముడిది.",
-    "back": "You gave me only grief, says to mother. The throne belongs to Rama, the elder one.",
-    "problems": []
+    "english": "Bharata calls out his army, and marches into the forest after Rama.",
+    "text": "భరతుడు తన సైన్యాన్ని పిలిచి, రాముడిని వెతుకుతూ అడవిలోకి బయలుదేరతాడు.",
+    "back": "Bharata calls his army, and sets out into the forest searching for Rama.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "వెతుకుతూ",
+        "issue": "The English says 'after Rama' but the Telugu says 'searching for Rama'."
+      },
+      {
+        "kind": "meaning",
+        "words": "బయలుదేరతాడు",
+        "issue": "The English says 'marches' but the Telugu says 'sets out'."
+      }
+    ]
   },
   {
     "line": "beat 4",
-    "english": "He finds Rama. This kingdom was given to me, he says. I give it to you.",
-    "text": "అతను రాముడిని కలుస్తాడు. ఈ రాజ్యం నాకు ఇచ్చారు, అంటాడు. దీన్ని నీకు ఇస్తున్నాను.",
-    "back": "He meets Rama. This kingdom was given to me, says he. I am giving this to you.",
+    "english": "From a treetop, another brother, Lakshmana, sees them coming.",
+    "text": "ఒక చెట్టు పైనుంచి, మరో తమ్ముడు లక్ష్మణుడు వాళ్ళు రావడం చూస్తాడు.",
+    "back": "From a tree top, another younger brother Lakshmana sees them coming.",
     "problems": []
   },
   {
     "line": "beat 5",
-    "english": "Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.",
-    "text": "రాముడు ఒప్పుకోడు. తండ్రి అతన్ని పద్నాలుగేళ్ళు అడవికి పంపాడు, ఆ తండ్రి మాట అతను నిలబెడతాడు.",
-    "back": "Rama will not agree. Father sent him to the forest for fourteen years, that father's word he will uphold.",
+    "english": "Bharata has taken the throne, he says. He has come to kill us.",
+    "text": "భరతుడు సింహాసనం తీసుకున్నాడు, అంటాడు. మనల్ని చంపడానికి వచ్చాడు.",
+    "back": "Bharata has taken the throne, he says. He has come to kill us.",
     "problems": []
   },
   {
     "line": "beat 6",
-    "english": "So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.",
-    "text": "దాంతో భరతుడు రాముడి కుటీరం బయట పడుకుని, రాముడు ఒప్పుకునేదాకా తిననంటాడు. లే, అంటాడు రాముడు.",
-    "back": "With that, Bharata lies down outside Rama's hut, and says he will not eat until Rama agrees. Get up, says Rama.",
+    "english": "No throne is worth a brother's life, says Rama.",
+    "text": "ఏ సింహాసనమూ సోదరుడి ప్రాణం కంటే గొప్పది కాదు, అంటాడు రాముడు.",
+    "back": "No throne is greater than a brother's life, says Rama.",
     "problems": [
       {
         "kind": "meaning",
-        "words": "తిననంటాడు",
-        "issue": "will not eat is rendered as says he will not eat, adding a speech verb"
+        "words": "సోదరుడి ప్రాణం కంటే గొప్పది కాదు",
+        "issue": "The English says a throne is not worth a brother's life (an idiom), but the Telugu says no throne is greater than a brother's life (a literal comparison), which is a weaker/different meaning."
       }
     ]
   },
   {
     "line": "beat 7",
-    "english": "Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.",
-    "text": "అప్పుడు భరతుడు రాముడి బంగారు పాదుకలు అడుగుతాడు. వాటిని తల మీద ఇంటికి మోసుకెళ్ళి, సింహాసనం మీద పెడతాడు.",
-    "back": "Then Bharata asks for Rama's golden sandals. Having carried them home on the head, he puts them on the throne.",
+    "english": "Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.",
+    "text": "అప్పుడు భరతుడు ఏడుస్తూ రాముడి పాదాల మీద తల పెడతాడు. సింహాసనం నీదే, అంటాడు.",
+    "back": "Then Bharata, weeping, puts his head on Rama's feet. The throne is yours, he says.",
     "problems": []
   },
   {
     "line": "beat 8",
-    "english": "For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.",
-    "text": "పద్నాలుగేళ్ళు వాటి పేరు మీదే రాజ్యం నడుపుతాడు. మునిలా బట్టలు కట్టుకుని, అన్న కోసం ఎదురుచూస్తాడు.",
-    "back": "For fourteen years, he will run the kingdom in their name only. Like a sage, having put on clothes, he waits for elder brother.",
+    "english": "Rama says no. He promised their father fourteen years in the forest.",
+    "text": "రాముడు వద్దంటాడు. పద్నాలుగేళ్ళు అడవిలో ఉంటానని తండ్రికి మాటిచ్చాడు.",
+    "back": "Rama says no. He had promised his father that he would stay in the forest for fourteen years.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.",
+    "text": "అందుకే భరతుడు రాముడి పాదుకలు తీసుకుంటాడు. వాటిని సింహాసనం మీద పెట్టి, వాటి పేరు మీద రాజ్యం నడుపుతాడు.",
+    "back": "That is why Bharata takes Rama's sandals. He places them on the throne, and rules the kingdom in their name.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Would you give back a throne you never asked for?",
+    "text": "మీరు ఎప్పుడూ అడగని సింహాసనాన్ని తిరిగి ఇచ్చేస్తారా?",
+    "back": "Will you give back a throne that you never asked for?",
     "problems": [
       {
-        "kind": "language",
-        "words": "వాటి పేరు మీదే",
-        "issue": "their should be వారి (respectful plural for people), not వాటి (neuter for things)"
+        "kind": "meaning",
+        "words": "తిరిగి ఇచ్చేస్తారా?",
+        "issue": "The English asks a hypothetical question ('Would you'), but the Telugu asks a direct future question ('Will you')."
       }
     ]
   },
   {
-    "line": "closing question",
-    "english": "Would you keep a prize won by a wrong?",
-    "text": "తప్పు చేసి గెలిచిన బహుమతిని మీరు ఉంచుకుంటారా?",
-    "back": "Would you keep the prize won by doing a wrong?",
-    "problems": []
-  },
-  {
     "line": "teaser",
-    "english": "Next: a man must guard a woman. Then she orders him to go.",
-    "text": "తర్వాతి కథ: ఒక వ్యక్తి ఒక స్త్రీకి కాపలా ఉండాలి. తర్వాత ఆమే అతన్ని వెళ్ళిపొమ్మని ఆజ్ఞాపిస్తుంది.",
-    "back": "Next story: a man must be a guard to a woman. Then she orders him to go.",
+    "english": "Next: a man must guard Sita. Then she orders him to go.",
+    "text": "తర్వాతి కథ: ఒక వ్యక్తి సీతకు కాపలా ఉండాలి. తర్వాత ఆమే అతన్ని వెళ్ళమని ఆజ్ఞాపిస్తుంది.",
+    "back": "Next story: a person must guard Sita. Then she herself orders him to go.",
     "problems": [
       {
-        "kind": "language",
-        "words": "వెళ్ళిపొమ్మని",
-        "issue": "The standard form is వెళ్ళిపోమని; the extra మ్ is a spelling error."
+        "kind": "meaning",
+        "words": "ఆమే",
+        "issue": "The English does not include 'herself', but the Telugu adds 'ఆమే' (she herself), which is an extra emphasis."
       }
     ]
   }

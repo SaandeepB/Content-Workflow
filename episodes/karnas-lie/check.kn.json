@@ -1,0 +1,104 @@
+[
+  {
+    "line": "hook",
+    "english": "A worm bores into Karna. He won't move.",
+    "text": "ಒಂದು ಹುಳು ಕರ್ಣನ ದೇಹವನ್ನು ಕೊರೆಯುತ್ತಿದೆ. ಅವನು ಕದಲುವುದಿಲ್ಲ.",
+    "back": "A worm is boring into Karna's body. He will not move.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಕರ್ಣನ ದೇಹವನ್ನು",
+        "issue": "English says 'bores into Karna' without specifying body"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "He must not wake the man asleep on his lap. This is Parashurama, his teacher.",
+    "text": "ತನ್ನ ತೊಡೆಯ ಮೇಲೆ ಮಲಗಿರುವವರನ್ನು ಅವನು ಎಬ್ಬಿಸಬಾರದು. ಇವರು ಪರಶುರಾಮ, ಅವನ ಗುರು.",
+    "back": "He should not wake the person sleeping on his thigh. This is Parashurama, his teacher.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Karna wants a forbidden weapon, to fight his great rival, Arjuna.",
+    "text": "ತನ್ನ ದೊಡ್ಡ ಎದುರಾಳಿ ಅರ್ಜುನನ ಜೊತೆ ಹೋರಾಡಲು, ಕರ್ಣನಿಗೆ ಒಂದು ನಿಷೇಧಿತ ಅಸ್ತ್ರ ಬೇಕು.",
+    "back": "To fight with his great rival Arjuna, Karna needs a forbidden weapon.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಒಂದು ನಿಷೇಧಿತ ಅಸ್ತ್ರ ಬೇಕು",
+        "issue": "English says 'wants' but Kannada says 'needs'"
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "His first teacher said no: only Brahmins, or warriors who had done hard penance, may learn it.",
+    "text": "ಅವನ ಮೊದಲ ಗುರು ಇಲ್ಲ ಎಂದರು: ಬ್ರಾಹ್ಮಣರು, ಇಲ್ಲವೇ ಕಠಿಣ ತಪಸ್ಸು ಮಾಡಿದ ಯೋಧರು ಮಾತ್ರ ಅದನ್ನು ಕಲಿಯಬಹುದು.",
+    "back": "His first teacher said no: Brahmins, or warriors who have done hard penance, only they can learn it.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So Karna came here, and lied. I am a Brahmin, he said.",
+    "text": "ಅದಕ್ಕೆ ಕರ್ಣ ಇಲ್ಲಿಗೆ ಬಂದು, ಸುಳ್ಳು ಹೇಳಿದ. ನಾನು ಬ್ರಾಹ್ಮಣ, ಎಂದ.",
+    "back": "For that reason Karna came here and lied. I am a Brahmin, he said.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Parashurama grew fond of him, and taught him the weapon.",
+    "text": "ಪರಶುರಾಮರಿಗೆ ಅವನ ಮೇಲೆ ಪ್ರೀತಿ ಬೆಳೆಯಿತು, ಆ ಅಸ್ತ್ರವನ್ನು ಕಲಿಸಿದರು.",
+    "back": "Parashurama grew love for him, and taught that weapon.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಆ ಅಸ್ತ್ರವನ್ನು ಕಲಿಸಿದರು",
+        "issue": "English says 'taught him the weapon' but Kannada omits the indirect object 'him'"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "Now Karna's blood touches him, and he wakes.",
+    "text": "ಈಗ ಕರ್ಣನ ರಕ್ತ ಅವರಿಗೆ ತಾಗುತ್ತದೆ, ಅವರು ಎಚ್ಚರವಾಗುತ್ತಾರೆ.",
+    "back": "Now Karna's blood touches them, they wake up.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "No Brahmin could bear such pain, he says. Tell me the truth.",
+    "text": "ಯಾವ ಬ್ರಾಹ್ಮಣನೂ ಇಂಥ ನೋವು ಸಹಿಸಲಾರ, ಎನ್ನುತ್ತಾರೆ. ನನಗೆ ನಿಜ ಹೇಳು.",
+    "back": "No Brahmin can bear such pain, he says. Tell me the truth.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Karna lies on the ground, shaking. I did it to get the weapon, he says.",
+    "text": "ಕರ್ಣ ನಡುಗುತ್ತಾ ನೆಲದ ಮೇಲೆ ಬಿದ್ದಿದ್ದಾನೆ. ಅಸ್ತ್ರ ಪಡೆಯಲು ಹೀಗೆ ಮಾಡಿದೆ, ಎನ್ನುತ್ತಾನೆ.",
+    "back": "Karna is lying on the ground, shaking. I did it to get the weapon, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "Then you will forget it, says his teacher, when you fight your equal. Go. This is no place for liars.",
+    "text": "ಹಾಗಾದರೆ ನಿನಗೆ ಸಮನಾದವನ ಜೊತೆ ಹೋರಾಡುವಾಗ, ಎನ್ನುತ್ತಾರೆ ಗುರು, ನೀನು ಅದನ್ನು ಮರೆತುಬಿಡುತ್ತೀಯ. ಹೋಗು. ಸುಳ್ಳುಗಾರರಿಗೆ ಇಲ್ಲಿ ಜಾಗವಿಲ್ಲ.",
+    "back": "Then when you fight with someone equal to you, says the teacher, you will forget it. Go. There is no place for liars here.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does one lie cancel everything you earned?",
+    "text": "ಒಂದು ಸುಳ್ಳು ನೀವು ಗಳಿಸಿದ್ದೆಲ್ಲವನ್ನೂ ಅಳಿಸಿಬಿಡುತ್ತದೆಯೇ?",
+    "back": "Does one lie erase everything you have earned?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a god in disguise asks for Karna's armour.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ವೇಷ ಮರೆಸಿದ ಒಬ್ಬ ದೇವತೆ ಕರ್ಣನ ಕವಚ ಕೇಳುತ್ತಾನೆ.",
+    "back": "Next story: a god in disguise asks for Karna's armour.",
+    "problems": []
+  }
+]

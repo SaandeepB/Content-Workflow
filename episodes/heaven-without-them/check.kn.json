@@ -1,0 +1,79 @@
+[
+  {
+    "line": "hook",
+    "english": "He reaches heaven. His enemy is already there.",
+    "text": "ಅವನು ಸ್ವರ್ಗ ತಲುಪುತ್ತಾನೆ. ಅವನ ಶತ್ರು ಆಗಲೇ ಅಲ್ಲಿದ್ದಾನೆ.",
+    "back": "He reaches heaven. His enemy is already there.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Yudhishthira blames Duryodhana for the great war. Now Duryodhana shines like the sun.",
+    "text": "ರಾಜ ಯುಧಿಷ್ಠಿರ ಮಹಾಯುದ್ಧಕ್ಕೆ ದುರ್ಯೋಧನನನ್ನು ದೂರುತ್ತಾನೆ. ಈಗ ದುರ್ಯೋಧನ ಸೂರ್ಯನಂತೆ ಹೊಳೆಯುತ್ತಿದ್ದಾನೆ.",
+    "back": "King Yudhishthira blames Duryodhana for the great war. Now Duryodhana shines like the sun.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "There are no enemies in heaven, a sage tells him.",
+    "text": "ಸ್ವರ್ಗದಲ್ಲಿ ಶತ್ರುಗಳಿಲ್ಲ, ಎಂದು ಒಬ್ಬ ಮುನಿ ಅವನಿಗೆ ಹೇಳುತ್ತಾನೆ.",
+    "back": "There are no enemies in heaven, a sage tells him.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Where are my brothers, he asks. Without them, this is not heaven.",
+    "text": "ನನ್ನ ತಮ್ಮಂದಿರು ಎಲ್ಲಿ, ಎಂದು ಕೇಳುತ್ತಾನೆ. ಅವರಿಲ್ಲದೆ ಇದು ಸ್ವರ್ಗವಲ್ಲ.",
+    "back": "Where are my brothers, he asks. Without them, this is not heaven.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So a messenger leads him along a dark road, past the dead.",
+    "text": "ಅದಕ್ಕೆ ಒಬ್ಬ ದೂತ ಅವನನ್ನು ಕತ್ತಲ ದಾರಿಯಲ್ಲಿ, ಶವಗಳ ಪಕ್ಕದಿಂದ ಕರೆದೊಯ್ಯುತ್ತಾನೆ.",
+    "back": "Therefore a messenger leads him in a dark road, past the dead.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "He turns back. Then voices cry out. Stay. When you are near, our pain stops.",
+    "text": "ಅವನು ಹಿಂದೆ ತಿರುಗುತ್ತಾನೆ. ಆಗ ಧ್ವನಿಗಳು ಮೊರೆಯಿಡುತ್ತವೆ. ನಿಲ್ಲು. ನೀನು ಹತ್ತಿರವಿದ್ದರೆ, ನಮ್ಮ ನೋವು ನಿಲ್ಲುತ್ತದೆ.",
+    "back": "He turns back. Then voices cry out. Stop. If you are near, our pain stops.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Who are you, he asks. I am Karna. I am Bhima. I am Arjuna. I am Draupadi.",
+    "text": "ನೀವು ಯಾರು, ಎಂದು ಕೇಳುತ್ತಾನೆ. ನಾನು ಕರ್ಣ. ನಾನು ಭೀಮ. ನಾನು ಅರ್ಜುನ. ನಾನು ದ್ರೌಪದಿ.",
+    "back": "Who are you, he asks. I am Karna. I am Bhima. I am Arjuna. I am Draupadi.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Tell your gods I am not coming back, he says. I am staying here.",
+    "text": "ನಾನು ಮರಳಿ ಬರುವುದಿಲ್ಲ ಎಂದು ನಿನ್ನ ದೇವತೆಗಳಿಗೆ ಹೇಳು, ಎನ್ನುತ್ತಾನೆ. ನಾನು ಇಲ್ಲೇ ಇರುತ್ತೇನೆ.",
+    "back": "Tell your gods I am not coming back, he says. I am staying here.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Then the gods come, and the darkness is gone. It was a test, and the price of one old lie. His family is in heaven.",
+    "text": "ಆಗ ದೇವತೆಗಳು ಬರುತ್ತಾರೆ, ಕತ್ತಲು ಮಾಯವಾಗುತ್ತದೆ. ಅದು ಒಂದು ಪರೀಕ್ಷೆಯಾಗಿತ್ತು, ಮತ್ತು ಒಂದು ಹಳೆಯ ಸುಳ್ಳಿನ ಬೆಲೆ. ಅವನ ಕುಟುಂಬ ಸ್ವರ್ಗದಲ್ಲಿದೆ.",
+    "back": "Then the gods come, and the darkness disappears. It was a test, and the price of one old lie. His family is in heaven.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it heaven without the people you love?",
+    "text": "ನೀವು ಪ್ರೀತಿಸುವವರಿಲ್ಲದೆ ಅದು ಸ್ವರ್ಗವೇ?",
+    "back": "Is it heaven without the people you love?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Now watch episode five, for the lie he told.",
+    "text": "ಅವನು ಹೇಳಿದ ಆ ಸುಳ್ಳಿಗಾಗಿ, ಈಗ ಐದನೇ ಸಂಚಿಕೆ ನೋಡಿ.",
+    "back": "For that lie he told, now watch the fifth episode.",
+    "problems": []
+  }
+]

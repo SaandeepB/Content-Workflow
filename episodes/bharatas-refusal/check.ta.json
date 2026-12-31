@@ -1,90 +1,91 @@
 [
   {
     "line": "hook",
-    "english": "His mother wins him a throne. He goes into the forest to give it back.",
-    "text": "தாய் அவனுக்கு அரியணையைப் பெற்றுத் தருகிறாள். அவன் அதைத் திருப்பிக் கொடுக்கக் காட்டுக்குப் போகிறான்.",
-    "back": "His mother gets a throne for him. He goes to the forest to give it back.",
+    "english": "Your brother is banished. Now take his throne.",
+    "text": "உன் அண்ணனைக் காட்டுக்கு அனுப்பிவிட்டார்கள். இப்போது அவருடைய அரியணையை எடுத்துக்கொள்.",
+    "back": "Your elder brother has been sent to the forest. Now take his throne.",
     "problems": []
   },
   {
     "line": "beat 1",
-    "english": "He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.",
-    "text": "அவன் பரதன். அவன் ஊரில் இல்லாதபோது, அவன் தாய் அண்ணன் ராமரை நாடு கடத்த வைத்து, அவனுக்காக அரியணையைக் கேட்டாள்.",
-    "back": "He is Bharata. When he was not in the village, his mother had his elder brother Rama exiled, and asked for the throne for him.",
+    "english": "She is Bharata's mother. She had his elder brother Rama sent away, to make him king.",
+    "text": "அவள் பரதனின் தாய். பரதனை அரசனாக்க, அவன் அண்ணன் ராமரைக் காட்டுக்கு அனுப்ப வைத்தாள்.",
+    "back": "She is Bharata's mother. To make Bharata king, she had his elder brother Rama sent to the forest.",
     "problems": []
   },
   {
     "line": "beat 2",
-    "english": "The king, their father, died of grief. The throne is yours, a priest tells Bharata.",
-    "text": "அவர்கள் தந்தையான மன்னர் துக்கத்தால் இறந்தார். அரியணை உன்னுடையது, என்று ஒரு புரோகிதர் பரதனிடம் சொல்கிறார்.",
-    "back": "Their father the king died of grief. The throne is yours, a priest tells Bharata.",
+    "english": "Their father has died of grief. The priests are ready to crown Bharata.",
+    "text": "அவர்கள் தந்தை துக்கத்தால் இறந்துவிட்டார். பரதனுக்கு முடிசூட்டப் புரோகிதர்கள் தயாராக இருக்கிறார்கள்.",
+    "back": "Their father has died of grief. The priests are ready to crown Bharata.",
     "problems": []
   },
   {
     "line": "beat 3",
-    "english": "You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.",
-    "text": "நீ எனக்குத் துக்கத்தை மட்டுமே தந்தாய், என்று தாயிடம் சொல்கிறான். அரியணை மூத்தவரான ராமருக்கே உரியது.",
-    "back": "You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.",
+    "english": "Bharata calls out his army, and marches into the forest after Rama.",
+    "text": "பரதன் தன் படையைத் திரட்டி, ராமரைத் தேடிக் காட்டுக்குள் புறப்படுகிறான்.",
+    "back": "Bharata gathers his army, and sets out into the forest to search for Rama.",
     "problems": []
   },
   {
     "line": "beat 4",
-    "english": "He finds Rama. This kingdom was given to me, he says. I give it to you.",
-    "text": "அவன் ராமரைக் கண்டுபிடிக்கிறான். இந்த நாடு எனக்குக் கொடுக்கப்பட்டது, என்கிறான். இதை உங்களுக்குத் தருகிறேன்.",
-    "back": "He finds Rama. This country was given to me, he says. I give it to you.",
+    "english": "From a treetop, another brother, Lakshmana, sees them coming.",
+    "text": "ஒரு மரத்தின் உச்சியிலிருந்து, இன்னொரு தம்பி லட்சுமணன் அவர்கள் வருவதைப் பார்க்கிறான்.",
+    "back": "From a treetop, another younger brother, Lakshmana, sees them coming.",
     "problems": []
   },
   {
     "line": "beat 5",
-    "english": "Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.",
-    "text": "ராமர் மறுக்கிறார். தந்தை அவரைப் பதினான்கு ஆண்டுகள் அனுப்பினார், அந்தத் தந்தையின் சொல்லை அவர் காப்பார்.",
-    "back": "Rama refuses. Father sent him for fourteen years, that father's word he will keep.",
+    "english": "Bharata has taken the throne, he says. He has come to kill us.",
+    "text": "பரதன் அரியணையை எடுத்துக்கொண்டான், என்கிறான். நம்மைக் கொல்ல வந்திருக்கிறான்.",
+    "back": "Bharata has taken the throne, he says. He has come to kill us.",
     "problems": []
   },
   {
     "line": "beat 6",
-    "english": "So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.",
-    "text": "அதனால் பரதன் ராமரின் குடிசைக்கு வெளியே படுத்து, ராமர் சம்மதிக்கும்வரை சாப்பிட மாட்டேன் என்கிறான். எழுந்திரு, என்கிறார் ராமர்.",
-    "back": "Therefore Bharata lies down outside Rama's hut, and says he will not eat until Rama agrees. Get up, says Rama.",
-    "problems": [
-      {
-        "kind": "meaning",
-        "words": "சாப்பிட மாட்டேன் என்கிறான்",
-        "issue": "in English the line is third-person narration 'will not eat', but the Tamil adds a speech verb 'says'"
-      }
-    ]
+    "english": "No throne is worth a brother's life, says Rama.",
+    "text": "எந்த அரியணையும் ஒரு சகோதரனின் உயிருக்கு ஈடாகாது, என்கிறார் ராமர்.",
+    "back": "No throne is equal to a brother's life, says Rama.",
+    "problems": []
   },
   {
     "line": "beat 7",
-    "english": "Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.",
-    "text": "பிறகு ராமரின் பொன் பாதுகைகளைப் பரதன் கேட்கிறான். அவற்றைத் தலையில் சுமந்து வீட்டுக்குக் கொண்டுபோய், அரியணையில் வைக்கிறான்.",
-    "back": "Then Bharata asks for Rama's golden sandals. He carries them on his head to home, and puts them on the throne.",
+    "english": "Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.",
+    "text": "பிறகு பரதன் அழுதபடி ராமரின் பாதங்களில் தலை வைக்கிறான். அரியணை உங்களுடையது, என்கிறான்.",
+    "back": "Then Bharata, weeping, places his head at Rama's feet. The throne is yours, he says.",
     "problems": []
   },
   {
     "line": "beat 8",
-    "english": "For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.",
-    "text": "பதினான்கு ஆண்டுகள் அவற்றின் பெயரிலேயே ஆட்சி செய்வான். முனிவர்போல் உடுத்தி, அண்ணனுக்காகக் காத்திருக்கிறான்.",
-    "back": "For fourteen years, he will rule in their name. Dressing like a sage, he waits for his brother.",
+    "english": "Rama says no. He promised their father fourteen years in the forest.",
+    "text": "ராமர் மறுக்கிறார். பதினான்கு ஆண்டுகள் காட்டில் இருப்பதாகத் தந்தைக்கு வாக்குக் கொடுத்திருக்கிறார்.",
+    "back": "Rama refuses. He has given a promise to the father that he is in the forest for fourteen years.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.",
+    "text": "அதனால் பரதன் ராமரின் பாதுகைகளை எடுத்துக்கொள்கிறான். அவற்றை அரியணையில் வைத்து, அவற்றின் பெயரிலேயே ஆட்சி செய்கிறான்.",
+    "back": "Therefore Bharata takes Rama's sandals. Having placed them on the throne, he rules in their name.",
     "problems": []
   },
   {
     "line": "closing question",
-    "english": "Would you keep a prize won by a wrong?",
-    "text": "தவறான வழியில் கிடைத்த பரிசை நீங்கள் வைத்துக்கொள்வீர்களா?",
-    "back": "Would you keep a prize obtained by a wrong way?",
+    "english": "Would you give back a throne you never asked for?",
+    "text": "நீங்கள் கேட்காமலே கிடைத்த அரியணையைத் திருப்பிக் கொடுப்பீர்களா?",
+    "back": "Would you give back a throne that you got without asking?",
     "problems": []
   },
   {
     "line": "teaser",
-    "english": "Next: a man must guard a woman. Then she orders him to go.",
-    "text": "அடுத்த கதை: ஒருவன் ஒரு பெண்ணைக் காக்க வேண்டும். பிறகு அவளே அவனைப் போகச் சொல்லி ஆணையிடுகிறாள்.",
-    "back": "Next story: a man must guard a woman. Then she herself orders him to go.",
+    "english": "Next: a man must guard Sita. Then she orders him to go.",
+    "text": "அடுத்த கதை: ஒருவன் சீதையைக் காக்க வேண்டும். பிறகு அவளே அவனைப் போகச் சொல்லி ஆணையிடுகிறாள்.",
+    "back": "Next story: a man must guard Sita. Then she herself orders him to go.",
     "problems": [
       {
         "kind": "meaning",
         "words": "அவளே",
-        "issue": "The English says 'she orders him to go' without emphasis, but the Tamil adds 'herself', making the subject stronger."
+        "issue": "The English says 'she orders him to go' but the Tamil adds the emphasis 'herself'."
       }
     ]
   }

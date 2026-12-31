@@ -1,0 +1,104 @@
+[
+  {
+    "line": "hook",
+    "english": "Your brother is banished. Now take his throne.",
+    "text": "ನಿನ್ನ ಅಣ್ಣನನ್ನು ಕಾಡಿಗೆ ಕಳಿಸಿದ್ದಾರೆ. ಈಗ ಅವನ ಸಿಂಹಾಸನ ತೆಗೆದುಕೋ.",
+    "back": "Your elder brother has been sent to the forest. Now take his throne.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅಣ್ಣನನ್ನು",
+        "issue": "English says 'brother' but Kannada specifies 'elder brother'"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "She is Bharata's mother. She had his elder brother Rama sent away, to make him king.",
+    "text": "ಅವಳು ಭರತನ ತಾಯಿ. ಭರತನನ್ನು ರಾಜನಾಗಿಸಲು, ಅವನ ಅಣ್ಣ ರಾಮನನ್ನು ಕಾಡಿಗೆ ಕಳಿಸುವಂತೆ ಮಾಡಿದಳು.",
+    "back": "She is Bharata's mother. To make Bharata king, she had his elder brother Rama sent to the forest.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Their father has died of grief. The priests are ready to crown Bharata.",
+    "text": "ಅವರ ತಂದೆ ದುಃಖದಿಂದ ಸತ್ತಿದ್ದಾನೆ. ಭರತನಿಗೆ ಪಟ್ಟಾಭಿಷೇಕ ಮಾಡಲು ಪುರೋಹಿತರು ಸಿದ್ಧರಾಗಿದ್ದಾರೆ.",
+    "back": "Their father has died of grief. The priests are ready to perform coronation for Bharata.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Bharata calls out his army, and marches into the forest after Rama.",
+    "text": "ಭರತ ತನ್ನ ಸೈನ್ಯವನ್ನು ಕರೆದು, ರಾಮನನ್ನು ಹುಡುಕುತ್ತಾ ಕಾಡಿಗೆ ಹೊರಡುತ್ತಾನೆ.",
+    "back": "Bharata calls his army and, searching for Rama, sets out to the forest.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "From a treetop, another brother, Lakshmana, sees them coming.",
+    "text": "ಒಂದು ಮರದ ಮೇಲಿನಿಂದ, ಇನ್ನೊಬ್ಬ ತಮ್ಮ ಲಕ್ಷ್ಮಣ ಅವರು ಬರುವುದನ್ನು ನೋಡುತ್ತಾನೆ.",
+    "back": "From on top of a tree, another younger brother Lakshmana sees them coming.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ತಮ್ಮ ಲಕ್ಷ್ಮಣ ಅವರು",
+        "issue": "English says 'another brother' but Kannada specifies 'younger brother'"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Bharata has taken the throne, he says. He has come to kill us.",
+    "text": "ಭರತ ಸಿಂಹಾಸನ ತೆಗೆದುಕೊಂಡಿದ್ದಾನೆ, ಎನ್ನುತ್ತಾನೆ. ನಮ್ಮನ್ನು ಕೊಲ್ಲಲು ಬಂದಿದ್ದಾನೆ.",
+    "back": "Bharata has taken the throne, he says. He has come to kill us.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "No throne is worth a brother's life, says Rama.",
+    "text": "ಯಾವ ಸಿಂಹಾಸನವೂ ಸಹೋದರನ ಪ್ರಾಣಕ್ಕಿಂತ ದೊಡ್ಡದಲ್ಲ, ಎನ್ನುತ್ತಾನೆ ರಾಮ.",
+    "back": "No throne is greater than a brother's life, says Rama.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಪ್ರಾಣಕ್ಕಿಂತ ದೊಡ್ಡದಲ್ಲ",
+        "issue": "English says 'worth a brother's life' but Kannada says 'greater than a brother's life'"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.",
+    "text": "ಆಗ ಭರತ ಅಳುತ್ತಾ ರಾಮನ ಪಾದಗಳ ಮೇಲೆ ತಲೆ ಇಡುತ್ತಾನೆ. ಸಿಂಹಾಸನ ನಿನ್ನದೇ, ಎನ್ನುತ್ತಾನೆ.",
+    "back": "Then Bharata, weeping, places his head on Rama's feet. The throne is yours, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Rama says no. He promised their father fourteen years in the forest.",
+    "text": "ರಾಮ ಬೇಡ ಎನ್ನುತ್ತಾನೆ. ಹದಿನಾಲ್ಕು ವರ್ಷ ಕಾಡಿನಲ್ಲಿರುವುದಾಗಿ ತಂದೆಗೆ ಮಾತು ಕೊಟ್ಟಿದ್ದಾನೆ.",
+    "back": "Rama says no. He has given word to the father to stay in the forest for fourteen years.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.",
+    "text": "ಅದಕ್ಕೆ ಭರತ ರಾಮನ ಪಾದುಕೆಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತಾನೆ. ಅವನ್ನು ಸಿಂಹಾಸನದ ಮೇಲಿಟ್ಟು, ಅವುಗಳ ಹೆಸರಿನಲ್ಲೇ ಆಳುತ್ತಾನೆ.",
+    "back": "Therefore Bharata takes Rama's sandals. Having placed them on the throne, he rules in their name.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Would you give back a throne you never asked for?",
+    "text": "ನೀವು ಎಂದೂ ಕೇಳದ ಸಿಂಹಾಸನವನ್ನು ಹಿಂತಿರುಗಿಸುತ್ತೀರಾ?",
+    "back": "Would you return a throne you never asked for?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a man must guard Sita. Then she orders him to go.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಒಬ್ಬನು ಸೀತೆಯನ್ನು ಕಾಯಬೇಕು. ನಂತರ ಅವಳೇ ಅವನಿಗೆ ಹೋಗಲು ಆಜ್ಞಾಪಿಸುತ್ತಾಳೆ.",
+    "back": "Next story: a man must guard Sita. Then she orders him to go.",
+    "problems": []
+  }
+]

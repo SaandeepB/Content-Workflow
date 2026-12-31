@@ -1,93 +1,99 @@
 # அரியணையை மறுத்த பரதன்
 
-வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 129 words
+வால்மீகியின் ராமாயணம் | தர்மத்தின் விலை | 109 words
 
 ## Hook
 
-**தாய் அவனுக்கு அரியணையைப் பெற்றுத் தருகிறாள். அவன் அதைத் திருப்பிக் கொடுக்கக் காட்டுக்குப் போகிறான்.**
+**உன் அண்ணனைக் காட்டுக்கு அனுப்பிவிட்டார்கள். இப்போது அவருடைய அரியணையை எடுத்துக்கொள்.**
 
-His mother wins him a throne. He goes into the forest to give it back.
+Your brother is banished. Now take his throne.
 
-Passages: `RM-02-072-011b`, `RM-02-079-002b`, `RM-02-105-001a`
+Passages: `RM-02-072-009`, `RM-02-072-011b`, `RM-02-072-011c`
 
 ## Beat 1
 
-**அவன் பரதன். அவன் ஊரில் இல்லாதபோது, அவன் தாய் அண்ணன் ராமரை நாடு கடத்த வைத்து, அவனுக்காக அரியணையைக் கேட்டாள்.**
+**அவள் பரதனின் தாய். பரதனை அரசனாக்க, அவன் அண்ணன் ராமரைக் காட்டுக்கு அனுப்ப வைத்தாள்.**
 
-He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.
+She is Bharata's mother. She had his elder brother Rama sent away, to make him king.
 
-Passages: `RM-02-072-002a`, `RM-02-072-011b`, `RM-02-079-002b`
+Passages: `RM-02-072-011b`, `RM-02-079-002b`
 
 ## Beat 2
 
-**அவர்கள் தந்தையான மன்னர் துக்கத்தால் இறந்தார். அரியணை உன்னுடையது, என்று ஒரு புரோகிதர் பரதனிடம் சொல்கிறார்.**
+**அவர்கள் தந்தை துக்கத்தால் இறந்துவிட்டார். பரதனுக்கு முடிசூட்டப் புரோகிதர்கள் தயாராக இருக்கிறார்கள்.**
 
-The king, their father, died of grief. The throne is yours, a priest tells Bharata.
+Their father has died of grief. The priests are ready to crown Bharata.
 
-Passages: `RM-02-072-011c`, `RM-02-082-001a`, `RM-02-082-001b`
+Passages: `RM-02-072-011c`, `RM-02-079-001b`, `RM-02-079-001c`
 
 ## Beat 3
 
-**நீ எனக்குத் துக்கத்தை மட்டுமே தந்தாய், என்று தாயிடம் சொல்கிறான். அரியணை மூத்தவரான ராமருக்கே உரியது.**
+**பரதன் தன் படையைத் திரட்டி, ராமரைத் தேடிக் காட்டுக்குள் புறப்படுகிறான்.**
 
-You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.
+Bharata calls out his army, and marches into the forest after Rama.
 
-Passages: `RM-02-073-001b`, `RM-02-073-001i`, `RM-02-082-001e`, `RM-02-082-001f`
+Passages: `RM-02-079-002b`, `RM-02-083-001b`, `RM-02-093-001a`
 
 ## Beat 4
 
-**அவன் ராமரைக் கண்டுபிடிக்கிறான். இந்த நாடு எனக்குக் கொடுக்கப்பட்டது, என்கிறான். இதை உங்களுக்குத் தருகிறேன்.**
+**ஒரு மரத்தின் உச்சியிலிருந்து, இன்னொரு தம்பி லட்சுமணன் அவர்கள் வருவதைப் பார்க்கிறான்.**
 
-He finds Rama. This kingdom was given to me, he says. I give it to you.
+From a treetop, another brother, Lakshmana, sees them coming.
 
-Passages: `RM-02-100-003d`, `RM-02-100-003e`, `RM-02-105-001a`
+Passages: `RM-02-097-002`, `RM-02-097-003b`, `RM-02-098-003`
 
 ## Beat 5
 
-**ராமர் மறுக்கிறார். தந்தை அவரைப் பதினான்கு ஆண்டுகள் அனுப்பினார், அந்தத் தந்தையின் சொல்லை அவர் காப்பார்.**
+**பரதன் அரியணையை எடுத்துக்கொண்டான், என்கிறான். நம்மைக் கொல்ல வந்திருக்கிறான்.**
 
-Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.
+Bharata has taken the throne, he says. He has come to kill us.
 
-Passages: `RM-02-107-001b`, `RM-02-107-001c`, `RM-02-112-005b`
+Passages: `RM-02-097-003a`
 
 ## Beat 6
 
-**அதனால் பரதன் ராமரின் குடிசைக்கு வெளியே படுத்து, ராமர் சம்மதிக்கும்வரை சாப்பிட மாட்டேன் என்கிறான். எழுந்திரு, என்கிறார் ராமர்.**
+**எந்த அரியணையும் ஒரு சகோதரனின் உயிருக்கு ஈடாகாது, என்கிறார் ராமர்.**
 
-So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.
+No throne is worth a brother's life, says Rama.
 
-> FLAG: meaning: in English the line is third-person narration 'will not eat', but the Tamil adds a speech verb 'says' (சாப்பிட மாட்டேன் என்கிறான்)
-
-Passages: `RM-02-111-003`, `RM-02-111-004a`, `RM-02-111-004b`
+Passages: `RM-02-098-001a`, `RM-02-098-001b`
 
 ## Beat 7
 
-**பிறகு ராமரின் பொன் பாதுகைகளைப் பரதன் கேட்கிறான். அவற்றைத் தலையில் சுமந்து வீட்டுக்குக் கொண்டுபோய், அரியணையில் வைக்கிறான்.**
+**பிறகு பரதன் அழுதபடி ராமரின் பாதங்களில் தலை வைக்கிறான். அரியணை உங்களுடையது, என்கிறான்.**
 
-Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.
+Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.
 
-Passages: `RM-02-112-006`, `RM-02-113-001a`, `RM-02-113-004a`, `RM-02-115-004a`
+Passages: `RM-02-101-002c`, `RM-02-101-003a`, `RM-02-105-001a`
 
 ## Beat 8
 
-**பதினான்கு ஆண்டுகள் அவற்றின் பெயரிலேயே ஆட்சி செய்வான். முனிவர்போல் உடுத்தி, அண்ணனுக்காகக் காத்திருக்கிறான்.**
+**ராமர் மறுக்கிறார். பதினான்கு ஆண்டுகள் காட்டில் இருப்பதாகத் தந்தைக்கு வாக்குக் கொடுத்திருக்கிறார்.**
 
-For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.
+Rama says no. He promised their father fourteen years in the forest.
 
-Passages: `RM-02-112-007a`, `RM-02-112-007b`, `RM-02-115-004a`
+Passages: `RM-02-098-001a`, `RM-02-101-003f`, `RM-02-112-005b`
+
+## Beat 9
+
+**அதனால் பரதன் ராமரின் பாதுகைகளை எடுத்துக்கொள்கிறான். அவற்றை அரியணையில் வைத்து, அவற்றின் பெயரிலேயே ஆட்சி செய்கிறான்.**
+
+So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.
+
+Passages: `RM-02-112-006`, `RM-02-113-001a`, `RM-02-115-004a`
 
 ## Closing question
 
-**தவறான வழியில் கிடைத்த பரிசை நீங்கள் வைத்துக்கொள்வீர்களா?**
+**நீங்கள் கேட்காமலே கிடைத்த அரியணையைத் திருப்பிக் கொடுப்பீர்களா?**
 
-Would you keep a prize won by a wrong?
+Would you give back a throne you never asked for?
 
 ## Teaser
 
-**அடுத்த கதை: ஒருவன் ஒரு பெண்ணைக் காக்க வேண்டும். பிறகு அவளே அவனைப் போகச் சொல்லி ஆணையிடுகிறாள்.**
+**அடுத்த கதை: ஒருவன் சீதையைக் காக்க வேண்டும். பிறகு அவளே அவனைப் போகச் சொல்லி ஆணையிடுகிறாள்.**
 
-Next: a man must guard a woman. Then she orders him to go.
+Next: a man must guard Sita. Then she orders him to go.
 
-> FLAG: meaning: The English says 'she orders him to go' without emphasis, but the Tamil adds 'herself', making the subject stronger. (அவளே)
+> FLAG: meaning: The English says 'she orders him to go' but the Tamil adds the emphasis 'herself'. (அவளே)
 
 Passages: `RM-03-043-005k`, `RM-03-045-001a`, `RM-03-045-001b`

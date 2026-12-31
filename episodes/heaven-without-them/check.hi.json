@@ -1,0 +1,90 @@
+[
+  {
+    "line": "hook",
+    "english": "He reaches heaven. His enemy is already there.",
+    "text": "वे स्वर्ग पहुँचते हैं। उनका दुश्मन वहाँ पहले से है।",
+    "back": "They reach heaven. Their enemy is already there.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Yudhishthira blames Duryodhana for the great war. Now Duryodhana shines like the sun.",
+    "text": "राजा युधिष्ठिर महायुद्ध के लिए दुर्योधन को दोषी मानते हैं। अब दुर्योधन सूरज की तरह चमक रहा है।",
+    "back": "King Yudhishthira considers Duryodhana guilty for the great war. Now Duryodhana is shining like the sun.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "There are no enemies in heaven, a sage tells him.",
+    "text": "स्वर्ग में कोई दुश्मन नहीं होता, एक ऋषि उनसे कहते हैं।",
+    "back": "In heaven there is no enemy, a sage tells them.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Where are my brothers, he asks. Without them, this is not heaven.",
+    "text": "मेरे भाई कहाँ हैं, वे पूछते हैं। उनके बिना यह स्वर्ग नहीं है।",
+    "back": "Where are my brothers, they ask. Without them, this is not heaven.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So a messenger leads him along a dark road, past the dead.",
+    "text": "तो एक दूत उन्हें एक अँधेरे रास्ते पर, लाशों के पास से ले जाता है।",
+    "back": "So a messenger takes them on a dark road, past the dead bodies.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "He turns back. Then voices cry out. Stay. When you are near, our pain stops.",
+    "text": "वे वापस मुड़ते हैं। तभी आवाज़ें पुकार उठती हैं। यहीं ठहरिए। आप पास होते हैं, तो हमारा दर्द रुक जाता है।",
+    "back": "They turn back. Then voices call out. Stay right here. When you are near, our pain stops.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "वे",
+        "issue": "The English uses singular 'He' but the Hindi uses plural 'वे' (they)."
+      },
+      {
+        "kind": "meaning",
+        "words": "यहीं",
+        "issue": "The English says 'Stay' but the Hindi adds 'right here'."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "Who are you, he asks. I am Karna. I am Bhima. I am Arjuna. I am Draupadi.",
+    "text": "तुम कौन हो, वे पूछते हैं। मैं कर्ण हूँ। मैं भीम हूँ। मैं अर्जुन हूँ। मैं द्रौपदी हूँ।",
+    "back": "Who are you, they ask. I am Karna. I am Bhima. I am Arjuna. I am Draupadi.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Tell your gods I am not coming back, he says. I am staying here.",
+    "text": "अपने देवताओं से कह दो कि मैं वापस नहीं आ रहा, वे कहते हैं। मैं यहीं रहूँगा।",
+    "back": "Tell your gods that I am not coming back, they say. I will stay right here.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Then the gods come, and the darkness is gone. It was a test, and the price of one old lie. His family is in heaven.",
+    "text": "तब देवता आते हैं, और अँधेरा मिट जाता है। यह एक परीक्षा थी, और एक पुराने झूठ की क़ीमत। उनका परिवार स्वर्ग में है।",
+    "back": "Then the gods come, and the darkness is erased. This was a test, and the price of an old lie. Their family is in heaven.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it heaven without the people you love?",
+    "text": "जिनसे आप प्यार करते हैं, क्या उनके बिना वह स्वर्ग है?",
+    "back": "Whom you love, is it heaven without them?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Now watch episode five, for the lie he told.",
+    "text": "अब पाँचवाँ एपिसोड देखिए, उनके उस झूठ के लिए।",
+    "back": "Now watch the fifth episode, for that lie of theirs.",
+    "problems": []
+  }
+]

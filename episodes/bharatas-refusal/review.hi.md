@@ -1,97 +1,101 @@
 # भरत ने राजगद्दी लौटाई
 
-वाल्मीकि कृत रामायण | धर्म का मूल्य | 210 words
+वाल्मीकि कृत रामायण | धर्म का मूल्य | 185 words
 
 ## Hook
 
-**माँ उसे राजगद्दी दिलाती है। वह उसे लौटाने जंगल चला जाता है।**
+**तुम्हारे भाई को वनवास मिला है। अब उसकी राजगद्दी ले लो।**
 
-His mother wins him a throne. He goes into the forest to give it back.
+Your brother is banished. Now take his throne.
 
-Passages: `RM-02-072-011b`, `RM-02-079-002b`, `RM-02-105-001a`
+Passages: `RM-02-072-009`, `RM-02-072-011b`, `RM-02-072-011c`
 
 ## Beat 1
 
-**वह भरत है। जब वह बाहर था, उसकी माँ ने उसके भाई राम को वनवास दिलाया, और उसके लिए राजगद्दी माँग ली।**
+**यह भरत की माँ है। भरत को राजा बनाने के लिए, इसने उसके बड़े भाई राम को वन भिजवा दिया।**
 
-He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.
+She is Bharata's mother. She had his elder brother Rama sent away, to make him king.
 
-Passages: `RM-02-072-002a`, `RM-02-072-011b`, `RM-02-079-002b`
+Passages: `RM-02-072-011b`, `RM-02-079-002b`
 
 ## Beat 2
 
-**उनके पिता, राजा, दुख से चल बसे। राजगद्दी आपकी है, एक पुरोहित भरत से कहता है।**
+**उनके पिता दुख से चल बसे हैं। पुरोहित भरत का राजतिलक करने को तैयार हैं।**
 
-The king, their father, died of grief. The throne is yours, a priest tells Bharata.
+Their father has died of grief. The priests are ready to crown Bharata.
 
-Passages: `RM-02-072-011c`, `RM-02-082-001a`, `RM-02-082-001b`
+Passages: `RM-02-072-011c`, `RM-02-079-001b`, `RM-02-079-001c`
 
 ## Beat 3
 
-**आपने मुझे सिर्फ़ दुख दिया है, वह माँ से कहता है। राजगद्दी सबसे बड़े भाई राम की है।**
+**भरत अपनी सेना बुलाता है, और राम के पीछे जंगल में चल पड़ता है।**
 
-You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.
+Bharata calls out his army, and marches into the forest after Rama.
 
-> FLAG: language: in English the line uses simple past 'gave', but Hindi uses present perfect (दिया है)
-
-Passages: `RM-02-073-001b`, `RM-02-073-001i`, `RM-02-082-001e`, `RM-02-082-001f`
+Passages: `RM-02-079-002b`, `RM-02-083-001b`, `RM-02-093-001a`
 
 ## Beat 4
 
-**वह राम को ढूँढ लेता है। यह राज्य मुझे दिया गया था, वह कहता है। मैं इसे आपको देता हूँ।**
+**एक पेड़ के ऊपर से, दूसरा भाई लक्ष्मण उन्हें आते देखता है।**
 
-He finds Rama. This kingdom was given to me, he says. I give it to you.
+From a treetop, another brother, Lakshmana, sees them coming.
 
-Passages: `RM-02-100-003d`, `RM-02-100-003e`, `RM-02-105-001a`
+Passages: `RM-02-097-002`, `RM-02-097-003b`, `RM-02-098-003`
 
 ## Beat 5
 
-**राम मना कर देते हैं। पिता ने उन्हें चौदह साल के लिए भेजा है, और वे पिता का वचन निभाएँगे।**
+**भरत ने राजगद्दी ले ली है, वह कहता है। वह हमें मारने आया है।**
 
-Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.
+Bharata has taken the throne, he says. He has come to kill us.
 
-> FLAG: language: in English the line uses simple past 'sent', but Hindi uses present perfect (भेजा है)
-
-Passages: `RM-02-107-001b`, `RM-02-107-001c`, `RM-02-112-005b`
+Passages: `RM-02-097-003a`
 
 ## Beat 6
 
-**तब भरत राम की कुटिया के बाहर लेट जाता है, और ठान लेता है कि राम के मानने तक कुछ नहीं खाएगा। उठो, राम कहते हैं।**
+**कोई राजगद्दी भाई की जान से बढ़कर नहीं, राम कहते हैं।**
 
-So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.
+No throne is worth a brother's life, says Rama.
 
-> FLAG: meaning: in English the line does not include the idea of resolving; it simply states he will not eat until Rama agrees (थान लेता है)
+> FLAG: meaning: The Hindi says 'greater than a brother's life' while the English says 'worth a brother's life', changing the meaning from value to comparison. (भाई की जान से बढ़कर)
 
-Passages: `RM-02-111-003`, `RM-02-111-004a`, `RM-02-111-004b`
+Passages: `RM-02-098-001a`, `RM-02-098-001b`
 
 ## Beat 7
 
-**फिर भरत राम की सोने से सजी खड़ाऊँ माँगता है। वह उन्हें सिर पर रखकर घर ले जाता है, और राजगद्दी पर रख देता है।**
+**तब भरत रोते हुए राम के पैरों पर सिर रख देता है। राजगद्दी आपकी है, वह कहता है।**
 
-Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.
+Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.
 
-Passages: `RM-02-112-006`, `RM-02-113-001a`, `RM-02-113-004a`, `RM-02-115-004a`
+Passages: `RM-02-101-002c`, `RM-02-101-003a`, `RM-02-105-001a`
 
 ## Beat 8
 
-**चौदह साल तक वह उन्हीं के नाम पर राज करेगा। वह साधु जैसे कपड़े पहनता है, और भाई की राह देखता है।**
+**राम मना कर देते हैं। उन्होंने पिता को चौदह साल वन में रहने का वचन दिया है।**
 
-For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.
+Rama says no. He promised their father fourteen years in the forest.
 
-Passages: `RM-02-112-007a`, `RM-02-112-007b`, `RM-02-115-004a`
+Passages: `RM-02-098-001a`, `RM-02-101-003f`, `RM-02-112-005b`
+
+## Beat 9
+
+**इसलिए भरत राम की खड़ाऊँ ले जाता है। वह उन्हें राजगद्दी पर रखता है, और उन्हीं के नाम पर राज करता है।**
+
+So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.
+
+Passages: `RM-02-112-006`, `RM-02-113-001a`, `RM-02-115-004a`
 
 ## Closing question
 
-**क्या आप ग़लत तरीक़े से मिला इनाम रखेंगे?**
+**जो राजगद्दी आपने कभी माँगी ही नहीं, क्या आप उसे लौटा देते?**
 
-Would you keep a prize won by a wrong?
+Would you give back a throne you never asked for?
 
 ## Teaser
 
-**अगली कहानी: एक आदमी को एक स्त्री की रक्षा करनी है। फिर वही स्त्री उसे चले जाने का हुक्म देती है।**
+**अगली कहानी: एक आदमी को सीता की रक्षा करनी है। फिर सीता ही उसे जाने का हुक्म देती हैं।**
 
-Next: a man must guard a woman. Then she orders him to go.
+Next: a man must guard Sita. Then she orders him to go.
 
-> FLAG: meaning: English says 'Next:' but Hindi adds 'story' (अगली कहानी)
+> FLAG: meaning: The Hindi adds 'herself' (ही) which is not in the English, making the statement stronger than the original. (सीता ही)
 
 Passages: `RM-03-043-005k`, `RM-03-045-001a`, `RM-03-045-001b`

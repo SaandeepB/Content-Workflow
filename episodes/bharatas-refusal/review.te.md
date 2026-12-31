@@ -1,99 +1,107 @@
 # సింహాసనాన్ని వద్దన్న భరతుడు
 
-వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 126 words
+వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 112 words
 
 ## Hook
 
-**తల్లి అతనికి సింహాసనం సంపాదిస్తుంది. అతను దాన్ని తిరిగివ్వడానికి అడవికి వెళ్తాడు.**
+**నీ అన్నను అడవికి పంపేశారు. ఇప్పుడు అతని సింహాసనం తీసుకో.**
 
-His mother wins him a throne. He goes into the forest to give it back.
+Your brother is banished. Now take his throne.
 
-Passages: `RM-02-072-011b`, `RM-02-079-002b`, `RM-02-105-001a`
+Passages: `RM-02-072-009`, `RM-02-072-011b`, `RM-02-072-011c`
 
 ## Beat 1
 
-**అతను భరతుడు. అతను ఊళ్ళో లేనప్పుడు, తల్లి అతని అన్న రాముడిని అడవికి పంపించి, సింహాసనం అతనికే ఇమ్మంది.**
+**ఆమె భరతుడి తల్లి. భరతుడిని రాజును చేయడానికి, అతని అన్న రాముడిని అడవికి పంపించింది.**
 
-He is Bharata. While he was away, his mother had his brother Rama banished, and claimed the throne for him.
+She is Bharata's mother. She had his elder brother Rama sent away, to make him king.
 
-> FLAG: language: The verb 'ఇమ్మంది' is not standard Telugu; a native speaker would say 'ఇవ్వాలని కోరింది' or 'అడిగింది'. (సింహాసనం అతనికే ఇమ్మంది)
-
-> FLAG: meaning: The English says the mother 'claimed the throne for him', but the Telugu says she 'asked for the throne to be given to him', which is weaker and changes the action. (సింహాసనం అతనికే ఇమ్మంది)
-
-Passages: `RM-02-072-002a`, `RM-02-072-011b`, `RM-02-079-002b`
+Passages: `RM-02-072-011b`, `RM-02-079-002b`
 
 ## Beat 2
 
-**వాళ్ళ తండ్రి అయిన రాజు దుఃఖంతో చనిపోయాడు. సింహాసనం నీదే, అని ఒక పురోహితుడు భరతుడితో అంటాడు.**
+**వాళ్ళ తండ్రి దుఃఖంతో చనిపోయాడు. భరతుడికి పట్టాభిషేకం చేయడానికి పురోహితులు సిద్ధంగా ఉన్నారు.**
 
-The king, their father, died of grief. The throne is yours, a priest tells Bharata.
+Their father has died of grief. The priests are ready to crown Bharata.
 
-Passages: `RM-02-072-011c`, `RM-02-082-001a`, `RM-02-082-001b`
+Passages: `RM-02-072-011c`, `RM-02-079-001b`, `RM-02-079-001c`
 
 ## Beat 3
 
-**నువ్వు నాకు దుఃఖమే ఇచ్చావు, అని తల్లితో అంటాడు. సింహాసనం పెద్దవాడైన రాముడిది.**
+**భరతుడు తన సైన్యాన్ని పిలిచి, రాముడిని వెతుకుతూ అడవిలోకి బయలుదేరతాడు.**
 
-You gave me only grief, he tells his mother. The throne belongs to Rama, the eldest.
+Bharata calls out his army, and marches into the forest after Rama.
 
-Passages: `RM-02-073-001b`, `RM-02-073-001i`, `RM-02-082-001e`, `RM-02-082-001f`
+> FLAG: meaning: The English says 'after Rama' but the Telugu says 'searching for Rama'. (వెతుకుతూ)
+
+> FLAG: meaning: The English says 'marches' but the Telugu says 'sets out'. (బయలుదేరతాడు)
+
+Passages: `RM-02-079-002b`, `RM-02-083-001b`, `RM-02-093-001a`
 
 ## Beat 4
 
-**అతను రాముడిని కలుస్తాడు. ఈ రాజ్యం నాకు ఇచ్చారు, అంటాడు. దీన్ని నీకు ఇస్తున్నాను.**
+**ఒక చెట్టు పైనుంచి, మరో తమ్ముడు లక్ష్మణుడు వాళ్ళు రావడం చూస్తాడు.**
 
-He finds Rama. This kingdom was given to me, he says. I give it to you.
+From a treetop, another brother, Lakshmana, sees them coming.
 
-Passages: `RM-02-100-003d`, `RM-02-100-003e`, `RM-02-105-001a`
+Passages: `RM-02-097-002`, `RM-02-097-003b`, `RM-02-098-003`
 
 ## Beat 5
 
-**రాముడు ఒప్పుకోడు. తండ్రి అతన్ని పద్నాలుగేళ్ళు అడవికి పంపాడు, ఆ తండ్రి మాట అతను నిలబెడతాడు.**
+**భరతుడు సింహాసనం తీసుకున్నాడు, అంటాడు. మనల్ని చంపడానికి వచ్చాడు.**
 
-Rama says no. Their father sent him away for fourteen years, and he will keep his father's word.
+Bharata has taken the throne, he says. He has come to kill us.
 
-Passages: `RM-02-107-001b`, `RM-02-107-001c`, `RM-02-112-005b`
+Passages: `RM-02-097-003a`
 
 ## Beat 6
 
-**దాంతో భరతుడు రాముడి కుటీరం బయట పడుకుని, రాముడు ఒప్పుకునేదాకా తిననంటాడు. లే, అంటాడు రాముడు.**
+**ఏ సింహాసనమూ సోదరుడి ప్రాణం కంటే గొప్పది కాదు, అంటాడు రాముడు.**
 
-So Bharata lies down outside Rama's hut, and will not eat until Rama agrees. Get up, says Rama.
+No throne is worth a brother's life, says Rama.
 
-> FLAG: meaning: will not eat is rendered as says he will not eat, adding a speech verb (తిననంటాడు)
+> FLAG: meaning: The English says a throne is not worth a brother's life (an idiom), but the Telugu says no throne is greater than a brother's life (a literal comparison), which is a weaker/different meaning. (సోదరుడి ప్రాణం కంటే గొప్పది కాదు)
 
-Passages: `RM-02-111-003`, `RM-02-111-004a`, `RM-02-111-004b`
+Passages: `RM-02-098-001a`, `RM-02-098-001b`
 
 ## Beat 7
 
-**అప్పుడు భరతుడు రాముడి బంగారు పాదుకలు అడుగుతాడు. వాటిని తల మీద ఇంటికి మోసుకెళ్ళి, సింహాసనం మీద పెడతాడు.**
+**అప్పుడు భరతుడు ఏడుస్తూ రాముడి పాదాల మీద తల పెడతాడు. సింహాసనం నీదే, అంటాడు.**
 
-Then Bharata asks for Rama's golden sandals. He carries them home on his head, and puts them on the throne.
+Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.
 
-Passages: `RM-02-112-006`, `RM-02-113-001a`, `RM-02-113-004a`, `RM-02-115-004a`
+Passages: `RM-02-101-002c`, `RM-02-101-003a`, `RM-02-105-001a`
 
 ## Beat 8
 
-**పద్నాలుగేళ్ళు వాటి పేరు మీదే రాజ్యం నడుపుతాడు. మునిలా బట్టలు కట్టుకుని, అన్న కోసం ఎదురుచూస్తాడు.**
+**రాముడు వద్దంటాడు. పద్నాలుగేళ్ళు అడవిలో ఉంటానని తండ్రికి మాటిచ్చాడు.**
 
-For fourteen years, he will rule in their name. He dresses like a hermit, and waits for his brother.
+Rama says no. He promised their father fourteen years in the forest.
 
-> FLAG: language: their should be వారి (respectful plural for people), not వాటి (neuter for things) (వాటి పేరు మీదే)
+Passages: `RM-02-098-001a`, `RM-02-101-003f`, `RM-02-112-005b`
 
-Passages: `RM-02-112-007a`, `RM-02-112-007b`, `RM-02-115-004a`
+## Beat 9
+
+**అందుకే భరతుడు రాముడి పాదుకలు తీసుకుంటాడు. వాటిని సింహాసనం మీద పెట్టి, వాటి పేరు మీద రాజ్యం నడుపుతాడు.**
+
+So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.
+
+Passages: `RM-02-112-006`, `RM-02-113-001a`, `RM-02-115-004a`
 
 ## Closing question
 
-**తప్పు చేసి గెలిచిన బహుమతిని మీరు ఉంచుకుంటారా?**
+**మీరు ఎప్పుడూ అడగని సింహాసనాన్ని తిరిగి ఇచ్చేస్తారా?**
 
-Would you keep a prize won by a wrong?
+Would you give back a throne you never asked for?
+
+> FLAG: meaning: The English asks a hypothetical question ('Would you'), but the Telugu asks a direct future question ('Will you'). (తిరిగి ఇచ్చేస్తారా?)
 
 ## Teaser
 
-**తర్వాతి కథ: ఒక వ్యక్తి ఒక స్త్రీకి కాపలా ఉండాలి. తర్వాత ఆమే అతన్ని వెళ్ళిపొమ్మని ఆజ్ఞాపిస్తుంది.**
+**తర్వాతి కథ: ఒక వ్యక్తి సీతకు కాపలా ఉండాలి. తర్వాత ఆమే అతన్ని వెళ్ళమని ఆజ్ఞాపిస్తుంది.**
 
-Next: a man must guard a woman. Then she orders him to go.
+Next: a man must guard Sita. Then she orders him to go.
 
-> FLAG: language: The standard form is వెళ్ళిపోమని; the extra మ్ is a spelling error. (వెళ్ళిపొమ్మని)
+> FLAG: meaning: The English does not include 'herself', but the Telugu adds 'ఆమే' (she herself), which is an extra emphasis. (ఆమే)
 
 Passages: `RM-03-043-005k`, `RM-03-045-001a`, `RM-03-045-001b`

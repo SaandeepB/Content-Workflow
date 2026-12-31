@@ -1,95 +1,105 @@
 # మధ్య కొడుకు
 
-వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 127 words
+వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 115 words
 
 ## Hook
 
-**తండ్రి పెద్ద కొడుకును అమ్మనంటాడు. తల్లి చిన్న కొడుకును వదలనంటుంది. అప్పుడు మధ్యవాడు, నన్ను తీసుకెళ్ళండి, అంటాడు.**
+**మీ పిల్లల్లో ఎవరిని అమ్ముతారు?**
 
-Father will not sell the eldest. Mother will not give up the youngest. So the middle son says, take me.
+Which of your children would you sell?
 
-Passages: `RM-01-061-006a`, `RM-01-061-006b`, `RM-01-061-007`
+> FLAG: meaning: The English uses a conditional 'would', but the Telugu uses a direct future 'will'. (అమ్ముతారు)
+
+Passages: `RM-01-061-005a`, `RM-01-061-005b`, `RM-01-061-006a`
 
 ## Beat 1
 
-**ఒక రాజు యాగ గుర్రాన్ని ఇంద్రుడు ఎత్తుకుపోతాడు. గుర్రాన్ని తీసుకురండి, అంటాడు పురోహితుడు, లేదా దాని బదులు బలికి ఒక మనిషిని తెండి.**
+**ఒక దేవుడు రాజుగారి యాగం గుర్రాన్ని దొంగిలించాడు. ఇప్పుడు దాని బదులు ఒక మనిషి చావాలి, అంటాడు పురోహితుడు.**
 
-The god Indra steals a king's sacrificial horse. Bring back the horse, says the priest, or bring a man to die instead.
-
-> FLAG: language: Spelling error: should be 'తీండి' (bring). (తెండి)
+A god stole a king's sacrificial horse. Now a man must die in its place, says the priest.
 
 Passages: `RM-01-061-003a`, `RM-01-061-003b`
 
 ## Beat 2
 
-**రాజు ఎన్నో దేశాలు వెతుకుతాడు. చివరికి ఒక మునికి, ఒక కొడుకు కోసం లక్ష ఆవులు ఇస్తానంటాడు.**
+**ఒక కొడుకు కోసం లక్ష ఆవులు ఇస్తానని రాజు ఒక మునితో అంటాడు.**
 
-The king searches many lands. At last he offers a hermit a hundred thousand cows for one son.
+The king offers a hermit a hundred thousand cows for one son.
 
-> FLAG: meaning: The English uses third-person narration ('he offers'), but the Telugu renders it as first-person direct speech ('I will give'). (ఇస్తానంటాడు)
+> FLAG: meaning: The English says the king offers, but the Telugu says the king says. (అంటాడు)
 
-Passages: `RM-01-061-004a`, `RM-01-061-004b`, `RM-01-061-005a`, `RM-01-061-005b`
+Passages: `RM-01-061-004b`, `RM-01-061-005a`, `RM-01-061-005b`
 
 ## Beat 3
 
-**మధ్యవాడి పేరు శునఃశేపుడు. ఎవరూ బలవంతం చేయలేదు. అమ్మేది మధ్య కొడుకునే, అంటాడు.**
+**పెద్ద కొడుకును ఎప్పటికీ ఇవ్వను, అంటాడు తండ్రి. చిన్న కొడుకును ఇవ్వను, అంటుంది తల్లి.**
 
-The middle boy is Shunahshepa. No one forces him. The son in between, he says, is the one they sell.
+Never my eldest, says the father. Not my youngest, says the mother.
 
-Passages: `RM-01-061-006a`, `RM-01-061-006b`, `RM-01-061-007`
+Passages: `RM-01-061-006a`, `RM-01-061-006b`
 
 ## Beat 4
 
-**రాజు అతన్ని తీసుకెళ్తాడు. విశ్రాంతి కోసం ఆగినప్పుడు, అతనికి తన మేనమామ విశ్వామిత్ర మహర్షి కనిపిస్తాడు.**
+**దాంతో మధ్య కొడుకు మాట్లాడతాడు. అయితే మీరు అమ్మేది నన్నే. నన్ను తీసుకెళ్ళండి.**
 
-The king takes him away. When they stop to rest, he sees his uncle, the sage Vishvamitra.
+So the middle son speaks. Then I am the one you sell. Take me.
 
-Passages: `RM-01-061-007`, `RM-01-062-001`
+Passages: `RM-01-061-007`
 
 ## Beat 5
 
-**అబ్బాయి పరుగెత్తి అతన్ని హత్తుకుంటాడు. నాకు తండ్రి లేడు, అంటాడు, తల్లీ లేదు. నన్ను కాపాడండి.**
+**దారిలో మునిగా ఉన్న తన మేనమామ కనిపిస్తాడు, అతను ఏడుస్తూ ఆయన దగ్గరకు పరుగెత్తుతాడు.**
 
-The boy runs into his arms. I have no father, he says, and no mother. Save me.
+On the road, he sees his uncle, a sage, and runs to him, weeping.
 
-Passages: `RM-01-062-002a`
+> FLAG: meaning: The English says he sees his uncle, but the Telugu uses a passive form meaning his uncle is seen, dropping the agent. (కనిపిస్తాడు)
+
+Passages: `RM-01-062-001`, `RM-01-062-002a`, `RM-01-062-003a`
 
 ## Beat 6
 
-**అతని బదులు చనిపొమ్మని విశ్వామిత్రుడు తన కొడుకులనే అడుగుతాడు. వాళ్ళు ఎగతాళి చేస్తారు. వేరేవాళ్ళ కొడుకును కాపాడి, మీ కొడుకులను వదిలేస్తారా?**
+**నాకు తండ్రి లేడు, అంటాడు, తల్లి కూడా లేదు. నన్ను కాపాడండి.**
 
-Vishvamitra asks his own sons to die instead. They mock him. Would you save another man's son, and not your own?
+I have no father, he says, and no mother. Save me.
 
-Passages: `RM-01-062-003a`, `RM-01-062-003b`, `RM-01-062-004`
+Passages: `RM-01-062-002a`
 
 ## Beat 7
 
-**అతను వాళ్ళను శపిస్తాడు. తర్వాత యాగం కోసం అబ్బాయికి రెండు స్తోత్రాలు నేర్పిస్తాడు.**
+**ఆ అబ్బాయి బదులు చావమని ముని తన కొడుకులకు చెప్తాడు. వాళ్ళు ఆయన్ని ఎగతాళి చేస్తారు. ఆయన వాళ్ళను శపిస్తాడు.**
 
-He curses them. Then he teaches the boy two hymns for the sacrifice.
+The sage tells his own sons to die in the boy's place. They mock him. He curses them.
 
-Passages: `RM-01-062-005`, `RM-01-062-006`
+Passages: `RM-01-062-003a`, `RM-01-062-003b`, `RM-01-062-004`, `RM-01-062-005`
 
 ## Beat 8
 
-**అబ్బాయిని స్తంభానికి కడతారు. అతను పాడతాడు. దేవతలు సంతోషించి, అతన్ని బతకనిస్తారు.**
+**తర్వాత ఆ అబ్బాయికి రెండు స్తోత్రాలు నేర్పుతాడు.**
 
-The boy is tied to the post. He sings. The gods are pleased, and let him live.
+Then he teaches the boy two hymns.
 
-> FLAG: language: Non-standard or misspelled verb; standard form is 'బతికిస్తారు'. (బతకనిస్తారు)
+Passages: `RM-01-062-006`
+
+## Beat 9
+
+**స్తంభానికి కట్టేసి ఉండగా, అతను పాడతాడు. దేవుళ్ళు అతన్ని బతకనిస్తారు.**
+
+Tied to the post, he sings. And the gods let him live.
 
 Passages: `RM-01-062-008a`, `RM-01-062-008b`
 
 ## Closing question
 
-**అతనికి అందరికంటే ఎక్కువ అన్యాయం చేసింది ఎవరు?**
+**అతనికి ఎక్కువ అన్యాయం చేసింది ఎవరు: తండ్రా, తల్లా?**
 
-Who failed him most?
+Who failed him more: his father, or his mother?
+
+> FLAG: meaning: The English asks who failed him more, but the Telugu asks who did him more injustice. (ఎక్కువ అన్యాయం చేసింది)
 
 ## Teaser
 
-**తర్వాతి కథ: రహస్య అస్త్రం నేర్చుకోవాలని కర్ణుడు గురువుతో అబద్ధం చెప్తాడు.**
+**తర్వాతి కథ: నిషేధించిన అస్త్రం నేర్చుకోవడానికి, కర్ణుడు తన గురువుతో అబద్ధం చెప్తాడు.**
 
-Next: Karna lies to his teacher, to learn a secret weapon.
+Next: Karna lies to his teacher, to learn a forbidden weapon.
 
 Passages: `MB-12-002-002b`, `MB-12-002-002c`, `MB-12-003-001e`

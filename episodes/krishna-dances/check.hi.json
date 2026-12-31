@@ -1,85 +1,79 @@
 [
   {
     "line": "hook",
-    "english": "Bhima's son is dead. His family is weeping. And Krishna is dancing for joy.",
-    "text": "भीम का बेटा मर चुका है। उसका परिवार रो रहा है। और कृष्ण ख़ुशी से नाच रहे हैं।",
-    "back": "Bhima's son is dead. His family is weeping. And Krishna is dancing with happiness.",
+    "english": "His friends are weeping. Krishna is dancing.",
+    "text": "उनके दोस्त रो रहे हैं। कृष्ण नाच रहे हैं।",
+    "back": "Their friends are weeping. Krishna is dancing.",
     "problems": []
   },
   {
     "line": "beat 1",
-    "english": "The son is Ghatotkacha, a giant. He came to fight for his father's family, the Pandavas.",
-    "text": "वह बेटा है घटोत्कच, एक राक्षस। वह पिता के परिवार, पांडवों के लिए लड़ने आया था।",
-    "back": "That son is Ghatotkacha, a demon. He came to fight for his father's family, the Pandavas.",
+    "english": "Bhima's son Ghatotkacha has just been killed. He was a giant, fighting for the Pandavas, his father's family.",
+    "text": "भीम का बेटा घटोत्कच अभी-अभी मारा गया है। वह एक विशालकाय राक्षस था, जो अपने पिता के परिवार, पांडवों के लिए लड़ रहा था।",
+    "back": "Bhima's son Ghatotkacha has just been killed. He was a giant demon, who was fighting for his father's family, the Pandavas.",
     "problems": []
   },
   {
     "line": "beat 2",
-    "english": "Their enemy Karna has a spear from the god Indra. It can kill one person. He is saving it for Arjuna.",
-    "text": "उनके शत्रु कर्ण के पास इंद्र देव का दिया एक भाला है। वह एक ही व्यक्ति को मार सकता है। वह उसे अर्जुन के लिए बचा रहा है।",
-    "back": "Their enemy Karna has a spear given by god Indra. It can kill one person. He is saving it for Arjuna.",
+    "english": "Their enemy Karna had a spear from the god Indra. It could kill one person. He was saving it for Arjuna.",
+    "text": "उनके दुश्मन कर्ण के पास इंद्र देव का दिया एक भाला था। वह एक ही आदमी को मार सकता था। कर्ण उसे अर्जुन के लिए बचा रहा था।",
+    "back": "Their enemy Karna had a spear given by the god Indra. It could kill only one man. Karna was saving it for Arjuna.",
     "problems": []
   },
   {
     "line": "beat 3",
-    "english": "So Krishna will not let Arjuna face him. He sends for Ghatotkacha. Here I am, says Ghatotkacha. Command me.",
-    "text": "इसलिए कृष्ण अर्जुन को उसके सामने नहीं जाने देते। वे घटोत्कच को बुलवाते हैं। मैं आ गया, घटोत्कच कहता है। आज्ञा दीजिए।",
-    "back": "So Krishna does not let Arjuna go in front of him. They call Ghatotkacha. I have come, says Ghatotkacha. Give command.",
+    "english": "Krishna kept Arjuna away from him, and sent Ghatotkacha.",
+    "text": "कृष्ण ने अर्जुन को उससे दूर रखा, और घटोत्कच को भेजा।",
+    "back": "Krishna kept Arjuna away from him, and sent Ghatotkacha.",
     "problems": []
   },
   {
     "line": "beat 4",
-    "english": "He fights so fiercely that Karna's side runs away. Use the spear, they cry, or he will kill us all.",
-    "text": "वह इतने ज़ोर से लड़ता है कि कर्ण की सेना भागती है। भाला चलाओ, वे चिल्लाते हैं, वरना यह हम सबको मार डालेगा।",
-    "back": "He fights so much with force that Karna's army runs away. Use the spear, they shout, otherwise this will kill all of us.",
+    "english": "In the dead of night, the giant broke Karna's army. Use the spear, they cried, or we all die.",
+    "text": "आधी रात में, उस राक्षस ने कर्ण की सेना को तोड़ डाला। भाला चलाओ, वे चिल्लाए, नहीं तो हम सब मारे जाएँगे।",
+    "back": "At midnight, that demon broke Karna's army. Use the spear, they shouted, otherwise we all will be killed.",
     "problems": []
   },
   {
     "line": "beat 5",
-    "english": "Karna throws it. Ghatotkacha falls, and even as he dies, his huge body crushes part of their army.",
-    "text": "कर्ण भाला फेंकता है। घटोत्कच गिरता है, और मरते हुए भी उसका विशाल शरीर उनकी सेना का एक हिस्सा कुचल देता है।",
-    "back": "Karna throws the spear. Ghatotkacha falls, and even while dying, his huge body crushes a part of their army.",
+    "english": "So Karna threw it. Ghatotkacha fell, and crushed part of their army as he died.",
+    "text": "तो कर्ण ने उसे फेंका। घटोत्कच गिरा, और मरते-मरते उसने उनकी सेना का एक हिस्सा कुचल दिया।",
+    "back": "So Karna threw it. Ghatotkacha fell, and while dying he crushed a part of their army.",
     "problems": []
   },
   {
     "line": "beat 6",
-    "english": "The Pandavas are in tears. But Krishna shouts, hugs Arjuna and dances. Arjuna asks him why.",
-    "text": "पांडव रो रहे हैं। पर कृष्ण गरजते हैं, अर्जुन को गले लगाकर नाचते हैं। अर्जुन उनसे कारण पूछता है।",
-    "back": "The Pandavas are weeping. But Krishna roars, hugging Arjuna and dancing. Arjuna asks them the reason.",
-    "problems": [
-      {
-        "kind": "meaning",
-        "words": "गरजते हैं",
-        "issue": "in English the line says 'shouts', but the Hindi uses 'roars' which is stronger"
-      }
-    ]
+    "english": "Now Krishna shouts for joy, and hugs Arjuna. Why, asks Arjuna.",
+    "text": "अब कृष्ण ख़ुशी से चिल्लाते हैं, और अर्जुन को गले लगाते हैं। क्यों, अर्जुन पूछता है।",
+    "back": "Now Krishna shouts with joy, and hugs Arjuna. Why, asks Arjuna.",
+    "problems": []
   },
   {
     "line": "beat 7",
-    "english": "The spear is gone, says Krishna. With it, Karna could not be beaten. Now he is like any other man.",
-    "text": "भाला चला गया, कृष्ण कहते हैं। भाले के रहते कर्ण को हराया नहीं जा सकता था। अब वह बाक़ी आदमियों जैसा है।",
-    "back": "The spear has gone, Krishna says. With the spear remaining, Karna could not be defeated. Now he is like the rest of the men.",
+    "english": "The spear is gone, says Krishna. Now Karna is only a man.",
+    "text": "भाला जा चुका है, कृष्ण कहते हैं। अब कर्ण बस एक इंसान है।",
+    "back": "The spear is gone, says Krishna. Now Karna is just a human.",
     "problems": []
   },
   {
     "line": "beat 8",
-    "english": "Krishna had planned it. He sent Ghatotkacha so that Karna would waste the spear, and Arjuna would live.",
-    "text": "यह कृष्ण की योजना थी। घटोत्कच को भेजा, ताकि कर्ण का भाला बेकार जाए और अर्जुन जीवित रहे।",
-    "back": "This was Krishna's plan. Ghatotkacha was sent, so that Karna's spear would go to waste and Arjuna would remain alive.",
+    "english": "That was his plan. He sent the giant to use up the spear, and Arjuna lived.",
+    "text": "यही उनकी योजना थी। उन्होंने भाला ख़र्च करवाने के लिए उस राक्षस को भेजा, और अर्जुन बच गया।",
+    "back": "This was their plan. He sent that demon to have the spear used up, and Arjuna was saved.",
     "problems": []
   },
   {
     "line": "closing question",
     "english": "Can a death ever be good news?",
-    "text": "क्या मौत कभी अच्छी ख़बर हो सकती है?",
-    "back": "Can death ever be good news?",
+    "text": "क्या किसी की मौत कभी अच्छी ख़बर हो सकती है?",
+    "back": "Can anyone's death ever be good news?",
     "problems": []
   },
   {
     "line": "teaser",
-    "english": "Next: Draupadi's sons are dead. She wants their killer's life.",
-    "text": "अगली कहानी: द्रौपदी के बेटे मारे गए हैं। उसे उनके हत्यारे की जान चाहिए।",
-    "back": "Next story: Draupadi's sons are dead. She wants their killer's life.",
+    "english": "Next: Draupadi's sons are dead, and she wants justice.",
+    "text": "अगली कहानी: द्रौपदी के बेटे मारे गए हैं, और उसे न्याय चाहिए।",
+    "back": "Next story: Draupadi's sons have been killed, and she needs justice.",
     "problems": []
   }
 ]

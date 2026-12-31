@@ -1,0 +1,108 @@
+[
+  {
+    "line": "hook",
+    "english": "Krishna, you could have stopped this war.",
+    "text": "ಕೃಷ್ಣ, ನೀನು ಈ ಯುದ್ಧವನ್ನು ನಿಲ್ಲಿಸಬಹುದಿತ್ತು.",
+    "back": "Krishna, you could have stopped this war.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "She is Gandhari. The great war is over, and her sons are dead.",
+    "text": "ಅವಳು ಗಾಂಧಾರಿ. ಮಹಾಯುದ್ಧ ಮುಗಿದಿದೆ, ಅವಳ ಮಕ್ಕಳು ಸತ್ತಿದ್ದಾರೆ.",
+    "back": "She is Gandhari. The great war is over, and her children are dead.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅವಳ ಮಕ್ಕಳು",
+        "issue": "English says 'her sons', but Kannada says 'her children'."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "Krishna had tried to make peace, and failed.",
+    "text": "ಕೃಷ್ಣ ಶಾಂತಿಗಾಗಿ ಪ್ರಯತ್ನಿಸಿ, ವಿಫಲನಾದ.",
+    "back": "Krishna tried for peace and failed.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "But you had an army, she says. You had the words. You had the power. And you let them kill each other.",
+    "text": "ಆದರೆ ನಿನ್ನ ಬಳಿ ಸೈನ್ಯವಿತ್ತು, ಎನ್ನುತ್ತಾಳೆ. ನಿನ್ನ ಬಳಿ ಮಾತುಗಳಿದ್ದವು. ನಿನ್ನ ಬಳಿ ಶಕ್ತಿಯಿತ್ತು. ಆದರೂ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಕೊಲ್ಲಲು ಅವರನ್ನು ಬಿಟ್ಟೆ.",
+    "back": "But you had an army, she says. You had words. You had power. Yet you let them kill each other.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಆದರೂ",
+        "issue": "in English: 'And' is additive, but the Kannada uses 'ಆದರೂ' (yet/still) which implies contrast."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "So she curses him, with the merit she has earned as a faithful wife.",
+    "text": "ಅದಕ್ಕೆ ಪತಿವ್ರತೆಯಾಗಿ ಗಳಿಸಿದ ಪುಣ್ಯದಿಂದ, ಅವಳು ಅವನನ್ನು ಶಪಿಸುತ್ತಾಳೆ.",
+    "back": "Therefore, with the merit earned as a faithful wife, she curses him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "In thirty-six years, you will kill your own family. Then you will die in the wilderness. And your women will weep, as ours do now.",
+    "text": "ಮೂವತ್ತಾರು ವರ್ಷಗಳಲ್ಲಿ, ನಿನ್ನ ಕುಟುಂಬವನ್ನು ನೀನೇ ಕೊಲ್ಲುತ್ತೀಯ. ನಂತರ ನೀನು ಕಾಡಿನಲ್ಲಿ ಸಾಯುತ್ತೀಯ. ಈಗ ನಮ್ಮ ಹೆಂಗಸರು ಅಳುವಂತೆ, ನಿಮ್ಮ ಹೆಂಗಸರೂ ಅಳುತ್ತಾರೆ.",
+    "back": "In thirty-six years, you will kill your own family. Then you will die in the wilderness. As our women weep now, your women also weep.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ನಿಮ್ಮ ಹೆಂಗಸರೂ ಅಳುತ್ತಾರೆ",
+        "issue": "English says 'will weep' (future), but Kannada uses present tense 'ಅಳುತ್ತಾರೆ'."
+      },
+      {
+        "kind": "language",
+        "words": "ನಿನ್ನ ... ನಿಮ್ಮ",
+        "issue": "Inconsistent use of intimate 'ನಿನ್ನ' and respectful 'ನಿಮ್ಮ' for the same addressee."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "Krishna gives a faint smile.",
+    "text": "ಕೃಷ್ಣ ಸಣ್ಣಗೆ ನಗುತ್ತಾನೆ.",
+    "back": "Krishna smiles slightly.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "No one but me can destroy my people, he says. I was already bringing it about. You have helped me.",
+    "text": "ನನ್ನವರನ್ನು ನನ್ನ ಹೊರತು ಯಾರೂ ನಾಶ ಮಾಡಲಾರರು, ಎನ್ನುತ್ತಾನೆ. ನಾನು ಆಗಲೇ ಅದನ್ನು ಮಾಡುತ್ತಿದ್ದೆ. ನೀವು ನನಗೆ ಸಹಾಯ ಮಾಡಿದ್ದೀರಿ.",
+    "back": "No one but me can destroy my people, he says. I was already doing that. You have helped me.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "They will die by each other's hands.",
+    "text": "ಅವರು ಪರಸ್ಪರರ ಕೈಯಿಂದಲೇ ಸಾಯುತ್ತಾರೆ.",
+    "back": "They will die by each other's hands indeed.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಕೈಯಿಂದಲೇ",
+        "issue": "in English: adds emphasis ('indeed/only') not present in the English."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Are you guilty of what you didn't stop?",
+    "text": "ನೀವು ತಡೆಯದೇ ಹೋದದ್ದಕ್ಕೆ ನೀವು ಅಪರಾಧಿಯೇ?",
+    "back": "You, for what went without stopping, are you guilty?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king reaches heaven, and refuses to stay.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಒಬ್ಬ ರಾಜ ಸ್ವರ್ಗ ತಲುಪಿ, ಅಲ್ಲಿರಲು ಒಪ್ಪುವುದಿಲ್ಲ.",
+    "back": "Next story: one king reaches heaven, and does not agree to stay there.",
+    "problems": []
+  }
+]

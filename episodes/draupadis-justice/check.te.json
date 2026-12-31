@@ -1,0 +1,110 @@
+[
+  {
+    "line": "hook",
+    "english": "Draupadi will starve until her sons' killer dies.",
+    "text": "కొడుకులను చంపినవాడు చచ్చేదాకా ద్రౌపది ఏమీ తినదు.",
+    "back": "The one who killed the sons, until he dies, Draupadi will not eat anything.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Ashwatthama. He killed them in their camp at night.",
+    "text": "అతను అశ్వత్థామ. రాత్రిపూట వాళ్ళ శిబిరంలోనే వాళ్ళను చంపాడు.",
+    "back": "He is Ashwatthama. At night in their camp itself he killed them.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He has gone to a far forest, says her husband, the king.",
+    "text": "అతను దూరంగా ఉన్న అడవికి వెళ్ళిపోయాడు, అంటాడు ఆమె భర్త అయిన రాజు.",
+    "back": "He has gone to a far forest, says her husband who is the king.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He was born with a jewel on his head, she says. Kill him, and bring it to me.",
+    "text": "అతను తల మీద మణితో పుట్టాడు, అంటుంది ఆమె. అతన్ని చంపి, దాన్ని నాకు తీసుకురండి.",
+    "back": "He was born with a jewel on his head, she says. Kill him, and bring it to me.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So the king's brother Bhima drives out to kill him.",
+    "text": "దాంతో రాజు తమ్ముడు భీముడు అతన్ని చంపడానికి రథంలో బయలుదేరతాడు.",
+    "back": "With that, the king's younger brother Bhima departs in a chariot to kill him.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "రాజు తమ్ముడు",
+        "issue": "in English the approved line says 'the king's brother', but the Telugu specifies 'younger brother'."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Bhima gives her the jewel. We beat him, he says, but we let him go.",
+    "text": "భీముడు ఆమెకు ఆ మణి ఇస్తాడు. అతన్ని ఓడించాం, అంటాడు, కానీ వదిలేశాం.",
+    "back": "Bhima gives that jewel to her. We defeated him, he says, but we let him go.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "He is a Brahmin, and his father was our teacher.",
+    "text": "అతను బ్రాహ్మణుడు, అతని తండ్రి మా గురువు.",
+    "back": "He is a Brahmin, and his father is our teacher.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మా గురువు",
+        "issue": "in English the approved line uses past tense 'was our teacher', but the Telugu uses present tense 'is our teacher'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "I only wanted the debt paid, says Draupadi. I honour him, as I honour his father.",
+    "text": "నాకు ఆ బాకీ తీరితే చాలనుకున్నాను, అంటుంది ద్రౌపది. అతని తండ్రిని గౌరవించినట్టే, అతన్నీ గౌరవిస్తాను.",
+    "back": "I wanted that debt to be paid, says Draupadi. As I honoured his father, I honour him too.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "నాకు ఆ బాకీ తీరితే చాలనుకున్నాను",
+        "issue": "in English the approved line includes 'only', but the Telugu does not convey that restriction."
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "The king puts on the jewel, and she ends her fast.",
+    "text": "రాజు ఆ మణిని ధరిస్తాడు, ఆమె తన ఉపవాసం విరమిస్తుంది.",
+    "back": "The king puts on that jewel, and she ends her fast.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "But Krishna has cursed the killer, to walk the earth alone for three thousand years.",
+    "text": "కానీ మూడు వేల ఏళ్ళు భూమి మీద ఒంటరిగా తిరగమని, కృష్ణుడు ఆ హంతకుడిని శపించాడు.",
+    "back": "But to walk alone on the earth for three thousand years, Krishna cursed that killer.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was it mercy, or injustice?",
+    "text": "అది దయా, అన్యాయమా?",
+    "back": "Is that mercy, injustice?",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "దయా",
+        "issue": "in English the approved line uses 'mercy', but the Telugu uses the non-standard form 'దయా' instead of the correct 'దయ'."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: another mother has lost her sons, and she blames Krishna.",
+    "text": "తర్వాతి కథ: మరో తల్లి తన కొడుకులను పోగొట్టుకుంది, ఆమె కృష్ణుడిని నిందిస్తుంది.",
+    "back": "Next story: another mother has lost her sons, she blames Krishna.",
+    "problems": []
+  }
+]

@@ -1,91 +1,99 @@
-# गुरु से कर्ण का झूठ
+# कर्ण का झूठ
 
-व्यास कृत महाभारत | धर्म का मूल्य | 208 words
+व्यास कृत महाभारत | धर्म का मूल्य | 180 words
 
 ## Hook
 
-**एक कीड़ा उसकी जाँघ में छेद कर रहा है। वह नहीं हिलता, क्योंकि उसके गुरु उसकी गोद में सो रहे हैं।**
+**एक कीड़ा कर्ण के शरीर में छेद कर रहा है। वह हिलेगा नहीं।**
 
-A worm is boring into his thigh. He does not move, because his teacher is asleep on his lap.
+A worm bores into Karna. He won't move.
 
 Passages: `MB-12-003-001a`, `MB-12-003-001b`
 
 ## Beat 1
 
-**वह कर्ण है, जिसे एक सारथी ने पाला। अपने सबसे बड़े प्रतिद्वंद्वी अर्जुन से लड़ने के लिए उसे एक गुप्त अस्त्र चाहिए।**
+**उसकी गोद में सोए आदमी की नींद नहीं टूटनी चाहिए। ये परशुराम हैं, उसके गुरु।**
 
-He is Karna, raised by a chariot driver. He wants a secret weapon, to fight his great rival, Arjuna.
-
-Passages: `MB-03-307-001b`, `MB-03-307-001c`, `MB-12-002-002b`
-
-## Beat 2
-
-**उसके गुरु द्रोण मना कर देते हैं। इसे केवल ब्राह्मण सीख सकता है, या वह योद्धा जिसने कठोर तप किया हो।**
-
-His teacher Drona says no. Only a Brahmin, or a warrior who has done hard penance, may learn it.
-
-> FLAG: language: The clause is a sentence fragment lacking a main verb such as 'can learn', making the sentence incomplete. (या वह योद्धा जिसने कठोर तप किया हो)
-
-Passages: `MB-12-002-002b`
-
-## Beat 3
-
-**तब कर्ण दूसरे गुरु, परशुराम के पास जाता है, और उनसे झूठ बोलता है। मैं ब्राह्मण हूँ, वह कहता है।**
-
-So Karna finds another teacher, Parashurama, and tells him a lie. I am a Brahmin, he says.
-
-Passages: `MB-12-002-002c`, `MB-12-003-001d`
-
-## Beat 4
-
-**कर्ण बलवान है, और उनकी ख़ूब सेवा करता है। परशुराम को उससे लगाव हो जाता है, और वे उसे वह अस्त्र सिखा देते हैं।**
-
-Karna is strong, and serves him well. Parashurama grows fond of him, and teaches him the weapon.
-
-Passages: `MB-12-003-001a`
-
-## Beat 5
-
-**फिर वह कीड़ा आता है। दर्द भयानक है, पर कर्ण उन्हें नहीं जगाता। उसका ख़ून सोते हुए गुरु को छू जाता है।**
-
-Then comes the worm. The pain is terrible, but Karna will not wake him. His blood touches the sleeping man.
+He must not wake the man asleep on his lap. This is Parashurama, his teacher.
 
 Passages: `MB-12-003-001a`, `MB-12-003-001b`
 
+## Beat 2
+
+**कर्ण को एक वर्जित अस्त्र चाहिए, अपने सबसे बड़े प्रतिद्वंद्वी अर्जुन से लड़ने के लिए।**
+
+Karna wants a forbidden weapon, to fight his great rival, Arjuna.
+
+Passages: `MB-12-002-002b`, `MB-03-307-001c`
+
+## Beat 3
+
+**उसके पहले गुरु ने मना कर दिया: इसे सिर्फ़ ब्राह्मण सीख सकते हैं, या वे योद्धा जिन्होंने कठोर तप किया हो।**
+
+His first teacher said no: only Brahmins, or warriors who had done hard penance, may learn it.
+
+Passages: `MB-12-002-002b`
+
+## Beat 4
+
+**इसलिए कर्ण यहाँ आया, और झूठ बोला। मैं ब्राह्मण हूँ, उसने कहा।**
+
+So Karna came here, and lied. I am a Brahmin, he said.
+
+Passages: `MB-12-002-002c`, `MB-12-003-001d`, `MB-12-003-001e`
+
+## Beat 5
+
+**परशुराम को उससे लगाव हो गया, और उन्होंने उसे वह अस्त्र सिखा दिया।**
+
+Parashurama grew fond of him, and taught him the weapon.
+
+Passages: `MB-12-003-001a`
+
 ## Beat 6
 
-**परशुराम जागते हैं। कोई ब्राह्मण इतना दर्द नहीं सह सकता, वे कहते हैं। मुझे सच बताओ।**
+**अब कर्ण का ख़ून उन्हें छूता है, और वे जाग जाते हैं।**
 
-Parashurama wakes. No Brahmin could bear such pain, he says. Tell me the truth.
+Now Karna's blood touches him, and he wakes.
 
-Passages: `MB-12-003-001b`, `MB-12-003-001d`
+Passages: `MB-12-003-001b`
 
 ## Beat 7
 
-**कर्ण काँपते हुए ज़मीन पर झुक जाता है। मैंने अस्त्र पाने के लिए झूठ बोला, वह कहता है।**
+**कोई ब्राह्मण ऐसा दर्द नहीं सह सकता, वे कहते हैं। मुझे सच बताओ।**
 
-Karna bows to the ground, shaking. I lied because I wanted the weapon, he says.
+No Brahmin could bear such pain, he says. Tell me the truth.
 
-Passages: `MB-12-003-001d`, `MB-12-003-001e`
+Passages: `MB-12-003-001d`
 
 ## Beat 8
 
-**तो अपनी बराबरी वाले से लड़ते समय तुम इसे भूल जाओगे, गुरु कहते हैं। अब जाओ। यहाँ झूठों के लिए जगह नहीं।**
+**कर्ण ज़मीन पर पड़ा काँप रहा है। मैंने यह अस्त्र पाने के लिए किया, वह कहता है।**
 
-Then you will forget it when you fight your equal, says his teacher. Now go. This is no place for liars.
+Karna lies on the ground, shaking. I did it to get the weapon, he says.
+
+Passages: `MB-12-003-001d`, `MB-12-003-001e`
+
+## Beat 9
+
+**तो तुम इसे भूल जाओगे, गुरु कहते हैं, जब अपने बराबर के योद्धा से लड़ोगे। जाओ। यह जगह झूठों के लिए नहीं है।**
+
+Then you will forget it, says his teacher, when you fight your equal. Go. This is no place for liars.
 
 Passages: `MB-12-003-001e`
 
 ## Closing question
 
-**क्या एक झूठ आपकी सारी कमाई मिटा देता है?**
+**क्या एक झूठ वह सब मिटा देता है, जो आपने मेहनत से पाया?**
 
 Does one lie cancel everything you earned?
 
+> FLAG: meaning: The English does not include the detail that the earnings were made with effort. (मेहनत से)
+
 ## Teaser
 
-**अगली कहानी: कर्ण वह कवच दे देता है जो उसे ज़िंदा रखता है।**
+**अगली कहानी: भेष बदलकर आया एक देवता कर्ण से उसका कवच माँगता है।**
 
-Next: Karna gives away the armour that keeps him alive.
+Next: a god in disguise asks for Karna's armour.
 
-Passages: `MB-03-298-002c`, `MB-03-308-002`, `MB-03-308-005a`
+Passages: `MB-03-298-002b`, `MB-03-308-001`

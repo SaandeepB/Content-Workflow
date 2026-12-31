@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "Krishna, you could have stopped this war.",
+    "text": "కృష్ణా, నువ్వు ఈ యుద్ధాన్ని ఆపగలిగేవాడివి.",
+    "back": "Krishna, you could have stopped this war.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "She is Gandhari. The great war is over, and her sons are dead.",
+    "text": "ఆమె గాంధారి. మహాయుద్ధం ముగిసింది, ఆమె కొడుకులు చనిపోయారు.",
+    "back": "She is Gandhari. The great war has ended, and her sons have died.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Krishna had tried to make peace, and failed.",
+    "text": "కృష్ణుడు శాంతి కోసం ప్రయత్నించి, విఫలమయ్యాడు.",
+    "back": "Krishna tried for peace and failed.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "But you had an army, she says. You had the words. You had the power. And you let them kill each other.",
+    "text": "కానీ నీకు సైన్యం ఉంది, అంటుంది. నీకు మాటలు ఉన్నాయి. నీకు శక్తి ఉంది. అయినా వాళ్ళు ఒకరినొకరు చంపుకుంటుంటే ఊరుకున్నావు.",
+    "back": "But you have an army, she says. You have words. You have power. Yet when they were killing each other, you remained silent.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So she curses him, with the merit she has earned as a faithful wife.",
+    "text": "అందుకే పతివ్రతగా సంపాదించిన పుణ్యంతో, ఆమె అతన్ని శపిస్తుంది.",
+    "back": "Therefore, with the merit earned as a faithful wife, she curses him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "In thirty-six years, you will kill your own family. Then you will die in the wilderness. And your women will weep, as ours do now.",
+    "text": "ముప్పై ఆరేళ్ళలో, నీ కుటుంబాన్ని నువ్వే చంపుతావు. తర్వాత నువ్వు అడవిలో చనిపోతావు. ఇప్పుడు మా ఆడవాళ్ళు ఏడుస్తున్నట్టే, మీ ఆడవాళ్ళూ ఏడుస్తారు.",
+    "back": "In thirty-six years, you yourself will kill your family. After that you will die in the forest. Now as our women are weeping, your women will weep.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Krishna gives a faint smile.",
+    "text": "కృష్ణుడు చిన్నగా నవ్వుతాడు.",
+    "back": "Krishna smiles a little.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "No one but me can destroy my people, he says. I was already bringing it about. You have helped me.",
+    "text": "నా వాళ్ళను నేను తప్ప ఎవరూ నాశనం చేయలేరు, అంటాడు. నేను ముందునుంచే అది జరిగేలా చేస్తూ వచ్చాను. మీరు నాకు సాయం చేశారు.",
+    "back": "No one except me can destroy my people, he says. I was already making it happen from before. You have helped me.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "They will die by each other's hands.",
+    "text": "వాళ్ళు ఒకరి చేతిలో ఒకరు చనిపోతారు.",
+    "back": "They will die in each other's hands.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Are you guilty of what you didn't stop?",
+    "text": "మీరు ఆపని దానికి మీరు దోషులా?",
+    "back": "Are you guilty for that which you didn't stop?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king reaches heaven, and refuses to stay.",
+    "text": "తర్వాతి కథ: ఒక రాజు స్వర్గానికి చేరుకుని, అక్కడ ఉండటానికి ఒప్పుకోడు.",
+    "back": "Next story: a king reaches heaven and does not agree to stay there.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "తర్వాతి కథ",
+        "issue": "The English says 'Next:' but the Telugu adds 'story' (కథ), which is not in the approved line."
+      }
+    ]
+  }
+]

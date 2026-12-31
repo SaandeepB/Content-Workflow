@@ -1,91 +1,89 @@
 # கர்ணனின் கவசம்
 
-வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 123 words
+வியாசரின் மகாபாரதம் | தர்மத்தின் விலை | 113 words
 
 ## Hook
 
-**இந்தக் கவசம் இருந்தால் அவனை யாராலும் கொல்ல முடியாது. அதைத் தன் உடலிலிருந்து வெட்டியெடுத்துக் கொடுத்துவிடுகிறான்.**
+**இந்தக் கவசத்தைக் கொடுத்தால், கர்ணா, நீ இறப்பாய்.**
 
-In this armour, no one can kill him. He cuts it off his own body, and gives it away.
+Give away this armour, Karna, and you die.
 
-Passages: `MB-03-298-002c`, `MB-03-308-002`, `MB-03-308-005a`
+Passages: `MB-03-298-002b`, `MB-03-298-002c`
 
 ## Beat 1
 
-**அவன் பொன் கவசத்தோடும் குண்டலங்களோடும் பிறந்த கர்ணன். அவனுக்கு ஒரு விரதம் உண்டு. எந்தப் பிராமணரிடமும் இல்லை என்று சொல்ல மாட்டான்.**
+**சூரியதேவன் அவனைக் கனவில் எச்சரிக்கிறார். கர்ணன் பொற்கவசத்தோடும் குண்டலங்களோடும் பிறந்தவன். அவை இருக்கும்வரை, யாராலும் அவனைக் கொல்ல முடியாது.**
 
-He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.
+The sun god warns him in a dream. Karna was born in golden armour and earrings. With them, no one can kill him.
 
-Passages: `MB-03-298-002b`, `MB-03-298-003a`, `MB-03-298-003c`, `MB-03-307-001a`
+Passages: `MB-03-298-002a`, `MB-03-298-002c`, `MB-03-307-001a`, `MB-03-308-002`
 
 ## Beat 2
 
-**இந்திரன் அவன் எதிரிகளான பாண்டவர்களுக்கு உதவுகிறான். பிராமணர் வேடத்தில் வந்து, கவசத்தைக் கேட்பான்.**
+**ஆனால் அவன் எந்தப் பிராமணருக்கும் இல்லை என்று சொல்வதில்லை. அதனால் அவன் எதிரிகளுக்கு உதவும் தேவனான இந்திரன், பிராமணர் வேடத்தில் வருவான்.**
 
-The god Indra is helping his enemies, the Pandavas. He will come dressed as a Brahmin, and ask for the armour.
+But he never refuses a Brahmin. So Indra, a god who helps his enemies, will come dressed as one.
 
-Passages: `MB-03-298-002a`, `MB-03-298-002b`
+Passages: `MB-03-298-002a`, `MB-03-298-002b`, `MB-03-298-003b`, `MB-03-307-001c`
 
 ## Beat 3
 
-**சூரியதேவன் கனவில் கர்ணனை எச்சரிக்கிறார். அதைக் கொடுத்தால் இறந்துவிடுவாய்.**
+**எனக்குப் புகழ் வேண்டும், என்கிறான் கர்ணன், என் உயிரே போனாலும் சரி.**
 
-The sun god warns Karna in a dream. Give it away, and you will die.
+I want fame, says Karna, even if it costs my life.
 
-> FLAG: meaning: The English is an imperative warning 'Give it away, and you will die,' while the Tamil states a conditional 'If you give it, you will die.' (அதைக் கொடுத்தால் இறந்துவிடுவாய்)
-
-Passages: `MB-03-298-002a`, `MB-03-298-002c`
+Passages: `MB-03-298-003c`
 
 ## Beat 4
 
-**எனக்குப் புகழ் கிடைக்கும், என்கிறான் கர்ணன். இறந்தவனின் புகழ், பிணத்தின்மேல் போட்ட பூக்கள் போன்றது, என்கிறார் சூரியதேவன்.**
+**இறந்தவனின் புகழ், என்கிறார் சூரியதேவன், பிணத்தின்மேல் வைத்த பூக்களைப் போன்றது.**
 
-I will have fame, says Karna. Fame on a dead man, says the god, is like flowers on a corpse.
+Fame on a dead man, says the god, is like flowers on a corpse.
 
-Passages: `MB-03-298-003c`, `MB-03-299-001a`, `MB-03-299-001b`
+Passages: `MB-03-299-001b`
 
 ## Beat 5
 
-**சாவைவிடச் சொல் தவறுவதற்கே கர்ணன் அதிகம் அஞ்சுகிறான். அப்படியானால் பதிலுக்கு ஓர் ஆயுதம் கேள், என்கிறார் சூரியதேவன்.**
+**அந்த அந்நியன் வருகிறான். கர்ணன் பொன், நிலம், ஒரு நாட்டையே தருவதாகச் சொல்கிறான். கர்ணன் பிறக்கும்போதே கொண்டுவந்தது மட்டுமே அவனுக்கு வேண்டும்.**
 
-Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.
-
-Passages: `MB-03-300-001a`, `MB-03-300-002a`
-
-## Beat 6
-
-**அந்த அந்நியன் வருகிறான். கர்ணன் பொன், நிலம், ஒரு ராஜ்யத்தையே தருவதாகச் சொல்கிறான். அவனுக்குக் கவசமும் குண்டலங்களும் மட்டுமே வேண்டும்.**
-
-The stranger comes. Karna offers him gold, land, even a kingdom. He wants only the armour and the earrings.
+The stranger comes. Karna offers gold, land, even a kingdom. He wants only what Karna was born with.
 
 Passages: `MB-03-308-001`, `MB-03-308-002`
 
-## Beat 7
+## Beat 6
 
-**அதனால் குறி தவறாத ஓர் ஈட்டியைக் கர்ணன் கேட்கிறான். இந்திரன் சம்மதிக்கிறான், ஆனால் அது ஒரே ஓர் எதிரியைத்தான் கொல்லும்.**
+**நீங்கள் யார் என்று எனக்கு முன்பே தெரியும், என்கிறான் கர்ணன். பதிலாக எனக்கு ஓர் ஆயுதம் கொடுங்கள்.**
 
-So Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.
+I knew who you were, says Karna. Give me a weapon in return.
 
 Passages: `MB-03-308-003a`, `MB-03-308-004a`
 
+## Beat 7
+
+**ஒருபோதும் குறி தவறாத ஓர் ஈட்டியை இந்திரன் கொடுக்கிறான். ஆனால் அது ஒரே ஓர் எதிரியைத்தான் கொல்லும்.**
+
+Indra gives him a spear that never misses. But it will kill only one enemy.
+
+Passages: `MB-03-308-004a`, `MB-03-308-004b`
+
 ## Beat 8
 
-**கவசத்தை வெட்டும்போது கர்ணன் புன்னகைக்கிறான். இந்திரனும் புன்னகைக்கிறான். பாண்டவர்கள் ஏற்கனவே வென்றுவிட்டார்கள் என்று நினைக்கிறான்.**
+**கர்ணன் புன்னகைத்தபடி தன் உடலிலிருந்து கவசத்தை அறுத்தெடுக்கிறான்.**
 
-Karna smiles as he cuts the armour away. Indra smiles too. He thinks the Pandavas have already won.
+Karna cuts the armour from his body, smiling.
 
 Passages: `MB-03-308-005a`
 
 ## Closing question
 
-**இது வள்ளல்தன்மையா, கர்வமா?**
+**இது கொடையா, கர்வமா?**
 
 Is it generosity, or pride?
 
 ## Teaser
 
-**அடுத்த கதை: பக்கம் மாறும்படி கர்ணனை அவன் தாய் கேட்கிறாள்.**
+**அடுத்த கதை: அவன் எதிரிகளின் தாய் ஒரு ரகசியத்தோடு கர்ணனிடம் வருகிறாள்.**
 
-Next: Karna's mother asks him to change sides.
+Next: his enemies' mother comes to Karna, with a secret.
 
-Passages: `MB-05-145-002a`, `MB-05-145-002b`
+Passages: `MB-05-144-002b`, `MB-05-144-002d`, `MB-05-145-002a`

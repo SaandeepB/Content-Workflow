@@ -1,88 +1,90 @@
-# సీతను ఒంటరిగా వదిలిన లక్ష్మణుడు
+# సీతను వదిలి వెళ్ళిన లక్ష్మణుడు
 
-వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 119 words
+వాల్మీకి రామాయణం | ధర్మానికి మూల్యం | 107 words
 
 ## Hook
 
-**ఆమెను వదిలి వెళ్ళొద్దని అతనికి చెప్పారు. ఇప్పుడు ఆమే అతన్ని వెళ్ళమని ఆజ్ఞాపిస్తోంది.**
+**అన్నను కాపాడతావా, అతని మాట వింటావా?**
 
-He was told not to leave her. Now she is ordering him to go.
+Save your brother, or obey him?
 
-Passages: `RM-03-043-005k`, `RM-03-043-005l`, `RM-03-045-001b`
+Passages: `RM-03-043-005k`, `RM-03-045-001b`, `RM-03-045-005d`
 
 ## Beat 1
 
-**అతను లక్ష్మణుడు. అన్న రాముడు బంగారు జింకను వేటాడుతూ, తన భార్య సీతకు కాపలా ఉండమని అతనికి చెప్పాడు.**
+**రాముడు వేటకు వెళ్ళాడు. తన భార్య సీతకు కాపలా ఉండమని తమ్ముడు లక్ష్మణుడికి చెప్పాడు.**
 
-He is Lakshmana. His brother Rama is hunting a golden deer, and asked him to guard his wife, Sita.
+Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.
 
-> FLAG: meaning: English says 'asked him' but Telugu uses 'told him' (చెప్పాడు), which is a stronger instruction. (అతనికి చెప్పాడు)
-
-Passages: `RM-03-043-003a`, `RM-03-043-005k`, `RM-03-043-005l`
+Passages: `RM-03-043-005k`, `RM-03-043-005l`, `RM-03-044-001a`
 
 ## Beat 2
 
-**అప్పుడు అడవిలోంచి రాముడి గొంతుతో ఒక కేక వినిపిస్తుంది. పరుగెత్తు, అంటుంది సీత. నీ అన్నను కాపాడు.**
+**అప్పుడు రాముడి గొంతుతో ఒక కేక వినిపిస్తుంది. పరుగెత్తు, అంటుంది సీత. అతన్ని కాపాడు.**
 
-Then a cry comes from the forest, in Rama's voice. Run, says Sita. Save your brother.
+Then a cry comes, in Rama's voice. Run, says Sita. Save him.
 
 Passages: `RM-03-044-001h`, `RM-03-045-001a`, `RM-03-045-001b`
 
 ## Beat 3
 
-**లక్ష్మణుడు కదలడు. ప్రాణమున్న ఎవరూ రాముడిని ఓడించలేరు, అంటాడు. అది అతని గొంతు కాదు.**
+**లక్ష్మణుడు కదలడు. ఈ లోకంలో రాముడిని ఎవరూ ఓడించలేరు, అంటాడు. అది అతని గొంతు కాదు.**
 
 Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.
+
+> FLAG: meaning: The English says 'No one alive can beat Rama' but the Telugu adds the phrase 'In this world' which is not in the approved line. (ఈ లోకంలో)
+
+> FLAG: meaning: The English specifies 'No one alive' but the Telugu just says 'no one' (ఎవరూ), dropping the word 'alive'. (ఎవరూ)
 
 Passages: `RM-03-045-002`, `RM-03-045-005a`, `RM-03-045-005c`
 
 ## Beat 4
 
-**ఇది ఒక రాక్షసుడి మాయ. రాముడు మిమ్మల్ని నాకు అప్పగించాడు. నేను వెళ్ళలేను.**
+**ఇది ఒక రాక్షసుడి మోసం. అన్న మిమ్మల్ని నాకు అప్పగించి వెళ్ళాడు.**
 
-It is a giant's trick. Rama left you in my care. I cannot go.
+It is a giant's trick. He left you in my care.
 
-Passages: `RM-03-045-005b`, `RM-03-045-005c`, `RM-03-045-005d`
+Passages: `RM-03-045-005c`, `RM-03-045-005d`
 
 ## Beat 5
 
-**సీత భయంతో వణికిపోతోంది. నన్ను దక్కించుకోవడానికి, నీ అన్న చనిపోవాలని కోరుకుంటున్నావు, అంటుంది.**
+**సీత భయంతో వణుకుతోంది. అతను చావాలని నీ కోరిక, అంటుంది, అప్పుడు నన్ను దక్కించుకోవచ్చని.**
 
-Sita is shaking with fear. You want your brother dead, she says, so that you can have me.
+Sita is shaking with fear. You want him dead, she says, so that you can have me.
+
+> FLAG: meaning: The English says 'so that you can have me' but the Telugu renders it as 'then I can be obtained', dropping the 'you' and the purpose clause. (అప్పుడు నన్ను దక్కించుకోవచ్చని)
 
 Passages: `RM-03-045-003a`, `RM-03-045-004`, `RM-03-045-006a`
 
 ## Beat 6
 
-**రాముడు చనిపోతే నేనూ బతకను, అంటుంది. ఆమె ఏడుస్తుంది, అతనితో మాట్లాడదు.**
+**ఆమె మాటలు మరిగే నీళ్ళలా అతన్ని కాలుస్తాయి. ఆమెను క్షేమంగా ఉంచమని అడవి దేవతలను వేడుకుంటాడు.**
 
-If Rama dies, I will not live, she says. She weeps, and will not speak to him.
+Her words burn him like boiling water. He begs the gods of the forest to keep her safe.
 
-Passages: `RM-03-045-006d`, `RM-03-045-009`, `RM-03-045-010b`
+Passages: `RM-03-045-008b`, `RM-03-045-008c`
 
 ## Beat 7
 
-**ఆమె మాటలు మరిగే నీళ్ళలా అతన్ని కాలుస్తాయి. ఆమెను కాపాడమని వనదేవతలను వేడుకుంటాడు. తర్వాత నమస్కరించి వెళ్తాడు.**
+**తర్వాత అతను నమస్కరించి, వెళ్ళిపోతాడు.**
 
-Her words burn him like boiling water. He asks the gods of the forest to keep her safe. Then he bows, and goes.
+Then he bows, and goes.
 
-> FLAG: meaning: English says 'asks' but Telugu uses 'begs/pleads' (వేడుకుంటాడు), which is stronger. (వేడుకుంటాడు)
-
-Passages: `RM-03-045-008b`, `RM-03-045-008c`, `RM-03-045-010b`
+Passages: `RM-03-045-010b`
 
 ## Beat 8
 
-**అతను చెప్పింది నిజమే. అది మాయే. ఇప్పుడు రాక్షసుల రాజు రావణుడు, సాధువు వేషంలో ఆమె దగ్గరికి వస్తాడు.**
+**కానీ అతను చెప్పిందే నిజం. అది మోసమే. ఇప్పుడు ఒక సన్యాసి ఆమె దగ్గరకు వస్తాడు. అతను మారువేషంలో ఉన్న రాక్షసుల రాజు రావణుడు.**
 
-He was right. It was a trick. Now Ravana, the king of the giants, comes to her, dressed as a holy man.
+But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.
 
-Passages: `RM-03-044-001g`, `RM-03-044-001h`, `RM-03-046-002a`, `RM-03-046-002d`
+Passages: `RM-03-044-001g`, `RM-03-044-001h`, `RM-03-046-002a`, `RM-03-046-002d`, `RM-03-051-001k`
 
 ## Closing question
 
-**అతను అక్కడే ఉండాల్సిందా?**
+**మీరైతే వెళ్ళేవారా?**
 
-Should he have stayed?
+Would you have gone?
 
 ## Teaser
 

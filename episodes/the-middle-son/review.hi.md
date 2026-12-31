@@ -1,101 +1,103 @@
-# बीच का बेटा
+# मँझला बेटा
 
-वाल्मीकि कृत रामायण | धर्म का मूल्य | 207 words
+वाल्मीकि कृत रामायण | धर्म का मूल्य | 174 words
 
 ## Hook
 
-**पिता बड़े बेटे को नहीं बेचेंगे। माँ सबसे छोटे को नहीं छोड़ेगी। तब मँझला बेटा कहता है, मुझे ले चलिए।**
+**आप अपने किस बच्चे को बेचेंगे?**
 
-Father will not sell the eldest. Mother will not give up the youngest. So the middle son says, take me.
+Which of your children would you sell?
 
-Passages: `RM-01-061-006a`, `RM-01-061-006b`, `RM-01-061-007`
+> FLAG: meaning: in English the line uses conditional 'would you sell' but the Hindi uses future 'will you sell' (बेचेंगे)
+
+Passages: `RM-01-061-005a`, `RM-01-061-005b`, `RM-01-061-006a`
 
 ## Beat 1
 
-**इंद्र देव एक राजा के यज्ञ का घोड़ा चुरा लेते हैं। घोड़ा वापस लाइए, पुरोहित कहता है, या उसकी जगह मरने के लिए एक आदमी लाइए।**
+**एक देवता ने राजा का यज्ञ का घोड़ा चुरा लिया। अब उसकी जगह एक आदमी को मरना होगा, पुरोहित कहता है।**
 
-The god Indra steals a king's sacrificial horse. Bring back the horse, says the priest, or bring a man to die instead.
-
-> FLAG: language: in English, a native speaker would say 'देव इंद्र' or 'इंद्र देवता' (इंद्र देव)
+A god stole a king's sacrificial horse. Now a man must die in its place, says the priest.
 
 Passages: `RM-01-061-003a`, `RM-01-061-003b`
 
 ## Beat 2
 
-**राजा कई देशों में खोजता है। आख़िर वह एक ऋषि के सामने एक बेटे के बदले एक लाख गायों का प्रस्ताव रखता है।**
+**राजा एक मुनि को एक बेटे के बदले एक लाख गायें देने का प्रस्ताव रखता है।**
 
-The king searches many lands. At last he offers a hermit a hundred thousand cows for one son.
+The king offers a hermit a hundred thousand cows for one son.
 
-> FLAG: meaning: The English says 'for one son' implying the offer is to obtain a son, but the Hindi says 'in exchange for one son' which implies trading a son for cows. (एक बेटे के बदले)
-
-Passages: `RM-01-061-004a`, `RM-01-061-004b`, `RM-01-061-005a`, `RM-01-061-005b`
+Passages: `RM-01-061-004b`, `RM-01-061-005a`, `RM-01-061-005b`
 
 ## Beat 3
 
-**मँझले लड़के का नाम शुनःशेप है। कोई उसे मजबूर नहीं करता। बीच वाला बेटा ही बिकता है, वह कहता है।**
+**सबसे बड़ा कभी नहीं दूँगा, पिता कहते हैं। सबसे छोटा नहीं दूँगी, माँ कहती है।**
 
-The middle boy is Shunahshepa. No one forces him. The son in between, he says, is the one they sell.
+Never my eldest, says the father. Not my youngest, says the mother.
 
-> FLAG: meaning: in English, the active voice 'they sell' is used; the Hindi drops the agent and uses passive 'is sold' (बिकता है)
-
-Passages: `RM-01-061-006a`, `RM-01-061-006b`, `RM-01-061-007`
+Passages: `RM-01-061-006a`, `RM-01-061-006b`
 
 ## Beat 4
 
-**राजा उसे ले जाता है। जब वे आराम करने रुकते हैं, उसे अपने मामा, ऋषि विश्वामित्र दिखते हैं।**
+**तब मँझला बेटा बोलता है। तो आप मुझे ही बेच रहे हैं। मुझे ले चलिए।**
 
-The king takes him away. When they stop to rest, he sees his uncle, the sage Vishvamitra.
+So the middle son speaks. Then I am the one you sell. Take me.
 
-> FLAG: meaning: in English, the active subject is 'he sees'; the Hindi uses passive 'are seen by him', changing the grammatical person of the main verb (उसे अपने मामा, ऋषि विश्वामित्र दिखते हैं)
-
-Passages: `RM-01-061-007`, `RM-01-062-001`
+Passages: `RM-01-061-007`
 
 ## Beat 5
 
-**लड़का दौड़कर उनसे लिपट जाता है। मेरे पिता नहीं हैं, वह कहता है, माँ भी नहीं। मुझे बचाइए।**
+**रास्ते में उसे अपने मामा दिखते हैं, जो एक ऋषि हैं, और वह रोते हुए उनके पास दौड़ता है।**
 
-The boy runs into his arms. I have no father, he says, and no mother. Save me.
+On the road, he sees his uncle, a sage, and runs to him, weeping.
 
-Passages: `RM-01-062-002a`
+> FLAG: meaning: in English the line says 'uncle' but the Hindi specifies 'maternal uncle' (मामा)
+
+Passages: `RM-01-062-001`, `RM-01-062-002a`, `RM-01-062-003a`
 
 ## Beat 6
 
-**विश्वामित्र अपने ही बेटों से उसकी जगह मरने को कहते हैं। वे उनका मज़ाक उड़ाते हैं। क्या आप दूसरे के बेटे को बचाएँगे, अपनों को नहीं?**
+**मेरा न कोई पिता है, वह कहता है, न कोई माँ। मुझे बचाइए।**
 
-Vishvamitra asks his own sons to die instead. They mock him. Would you save another man's son, and not your own?
+I have no father, he says, and no mother. Save me.
 
-> FLAG: meaning: in English, the verb is 'asks', which is weaker than the Hindi 'tells' (कहते हैं)
-
-Passages: `RM-01-062-003a`, `RM-01-062-003b`, `RM-01-062-004`
+Passages: `RM-01-062-002a`
 
 ## Beat 7
 
-**वे उन्हें शाप देते हैं। फिर वे लड़के को यज्ञ के लिए दो स्तुतियाँ सिखाते हैं।**
+**ऋषि अपने बेटों से कहते हैं कि वे लड़के की जगह मरें। वे उनका मज़ाक उड़ाते हैं। ऋषि उन्हें शाप देते हैं।**
 
-He curses them. Then he teaches the boy two hymns for the sacrifice.
+The sage tells his own sons to die in the boy's place. They mock him. He curses them.
 
-Passages: `RM-01-062-005`, `RM-01-062-006`
+Passages: `RM-01-062-003a`, `RM-01-062-003b`, `RM-01-062-004`, `RM-01-062-005`
 
 ## Beat 8
 
-**लड़के को खंभे से बाँधा जाता है। वह गाता है। देवता प्रसन्न होते हैं, और उसे जीने देते हैं।**
+**फिर वे लड़के को दो स्तुतियाँ सिखाते हैं।**
 
-The boy is tied to the post. He sings. The gods are pleased, and let him live.
+Then he teaches the boy two hymns.
+
+Passages: `RM-01-062-006`
+
+## Beat 9
+
+**खंभे से बँधा हुआ, वह गाता है। और देवता उसे जीने देते हैं।**
+
+Tied to the post, he sings. And the gods let him live.
 
 Passages: `RM-01-062-008a`, `RM-01-062-008b`
 
 ## Closing question
 
-**उसका साथ सबसे ज़्यादा किसने छोड़ा?**
+**उसके साथ ज़्यादा ग़लत किसने किया: पिता ने, या माँ ने?**
 
-Who failed him most?
+Who failed him more: his father, or his mother?
 
-> FLAG: meaning: in English, the concept is 'failed him', while the Hindi means 'left his company/abandoned him' (उसका साथ सबसे ज़्यादा किसने छोड़ा)
+> FLAG: meaning: in English the line asks who failed him more, but the Hindi asks who did more wrong (ज़्यादा ग़लत किसने किया)
 
 ## Teaser
 
-**अगली कहानी: एक गुप्त अस्त्र सीखने के लिए कर्ण अपने गुरु से झूठ बोलता है।**
+**अगली कहानी: एक वर्जित अस्त्र सीखने के लिए, कर्ण अपने गुरु से झूठ बोलता है।**
 
-Next: Karna lies to his teacher, to learn a secret weapon.
+Next: Karna lies to his teacher, to learn a forbidden weapon.
 
 Passages: `MB-12-002-002b`, `MB-12-002-002c`, `MB-12-003-001e`

@@ -1,99 +1,89 @@
-# కృష్ణుడు ఎందుకు నాట్యం చేశాడు
+# కృష్ణుడు నాట్యం చేసిన రాత్రి
 
-వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 126 words
+వ్యాసుని మహాభారతం | ధర్మానికి మూల్యం | 113 words
 
 ## Hook
 
-**భీముడి కొడుకు చనిపోయాడు. అతని కుటుంబం ఏడుస్తోంది. కృష్ణుడు ఆనందంతో నాట్యం చేస్తున్నాడు.**
+**అతని స్నేహితులు ఏడుస్తున్నారు. కృష్ణుడు నాట్యం చేస్తున్నాడు.**
 
-Bhima's son is dead. His family is weeping. And Krishna is dancing for joy.
+His friends are weeping. Krishna is dancing.
 
-Passages: `MB-07-179-004i`, `MB-07-180-001a`
+Passages: `MB-07-180-001a`
 
 ## Beat 1
 
-**ఆ కొడుకు ఘటోత్కచుడనే రాక్షసుడు. తండ్రి కుటుంబమైన పాండవుల కోసం పోరాడటానికి వచ్చాడు.**
+**భీముడి కొడుకు ఘటోత్కచుడిని ఇప్పుడే చంపేశారు. అతను తన తండ్రి కుటుంబమైన పాండవుల కోసం పోరాడిన మహాకాయుడు.**
 
-The son is Ghatotkacha, a giant. He came to fight for his father's family, the Pandavas.
+Bhima's son Ghatotkacha has just been killed. He was a giant, fighting for the Pandavas, his father's family.
 
-> FLAG: meaning: English says 'giant' but Telugu says 'demon' (రాక్షసుడు)
-
-Passages: `MB-07-173-002a`, `MB-07-173-002b`
+Passages: `MB-07-179-004i`, `MB-07-173-002a`, `MB-07-180-001a`
 
 ## Beat 2
 
-**వాళ్ళ శత్రువు కర్ణుడి దగ్గర ఇంద్రుడు ఇచ్చిన ఈటె ఉంది. అది ఒక్కరినే చంపగలదు. దాన్ని అర్జునుడి కోసం దాచుకున్నాడు.**
+**వాళ్ళ శత్రువు కర్ణుడి దగ్గర ఇంద్రదేవుడు ఇచ్చిన ఒక ఈటె ఉండేది. అది ఒక్కరినే చంపగలదు. దాన్ని అర్జునుడి కోసం దాచి ఉంచాడు.**
 
-Their enemy Karna has a spear from the god Indra. It can kill one person. He is saving it for Arjuna.
+Their enemy Karna had a spear from the god Indra. It could kill one person. He was saving it for Arjuna.
 
-Passages: `MB-07-173-002a`, `MB-07-173-002b`, `MB-03-308-004a`
+Passages: `MB-07-173-002a`, `MB-03-308-004a`
 
 ## Beat 3
 
-**అందుకే కృష్ణుడు అర్జునుడిని అతని ముందుకు వెళ్ళనివ్వడు. ఘటోత్కచుడిని పిలిపిస్తాడు. ఇదిగో వచ్చాను, అంటాడు ఘటోత్కచుడు. ఆజ్ఞాపించండి.**
+**కృష్ణుడు అర్జునుడిని అతనికి దూరంగా ఉంచి, ఘటోత్కచుడిని పంపాడు.**
 
-So Krishna will not let Arjuna face him. He sends for Ghatotkacha. Here I am, says Ghatotkacha. Command me.
-
-> FLAG: meaning: English says 'sends for' but Telugu says 'calls' (పిలిపిస్తాడు)
+Krishna kept Arjuna away from him, and sent Ghatotkacha.
 
 Passages: `MB-07-173-002a`, `MB-07-173-002b`
 
 ## Beat 4
 
-**అతని భీకర పోరుకు కర్ణుడి సైన్యం పారిపోతుంది. ఈటె విసురు, అని అరుస్తారు, లేదంటే మనందరినీ చంపేస్తాడు.**
+**అర్ధరాత్రి, ఆ మహాకాయుడు కర్ణుడి సైన్యాన్ని చెదరగొట్టాడు. ఈటె వాడు, అని వాళ్ళు అరిచారు, లేదంటే అందరం చస్తాం.**
 
-He fights so fiercely that Karna's side runs away. Use the spear, they cry, or he will kill us all.
-
-> FLAG: meaning: English says 'Use the spear' but Telugu says 'Throw the spear' (విసురు)
+In the dead of night, the giant broke Karna's army. Use the spear, they cried, or we all die.
 
 Passages: `MB-07-179-004f`
 
 ## Beat 5
 
-**కర్ణుడు దాన్ని విసురుతాడు. ఘటోత్కచుడు కూలి, చనిపోతూ కూడా తన భారీ శరీరంతో వాళ్ళ సైన్యంలో కొంత నలిపేస్తాడు.**
+**దాంతో కర్ణుడు దాన్ని విసిరాడు. ఘటోత్కచుడు కూలిపోయి, చనిపోతూ వాళ్ళ సైన్యంలో కొంత భాగాన్ని నలిపేశాడు.**
 
-Karna throws it. Ghatotkacha falls, and even as he dies, his huge body crushes part of their army.
+So Karna threw it. Ghatotkacha fell, and crushed part of their army as he died.
 
 Passages: `MB-07-179-004g`, `MB-07-179-004h`, `MB-07-179-004i`
 
 ## Beat 6
 
-**పాండవులు ఏడుస్తున్నారు. కానీ కృష్ణుడు కేకలు వేసి, అర్జునుడిని హత్తుకుని నాట్యం చేస్తాడు. ఎందుకని అర్జునుడు అడుగుతాడు.**
+**ఇప్పుడు కృష్ణుడు ఆనందంతో కేక వేసి, అర్జునుడిని కౌగిలించుకుంటాడు. ఎందుకు, అని అడుగుతాడు అర్జునుడు.**
 
-The Pandavas are in tears. But Krishna shouts, hugs Arjuna and dances. Arjuna asks him why.
+Now Krishna shouts for joy, and hugs Arjuna. Why, asks Arjuna.
 
 Passages: `MB-07-180-001a`, `MB-07-180-001b`
 
 ## Beat 7
 
-**ఈటె పోయింది, అంటాడు కృష్ణుడు. అది ఉండగా కర్ణుడిని ఓడించలేం. ఇప్పుడు అతనూ మామూలు మనిషే.**
+**ఆ ఈటె పోయింది, అంటాడు కృష్ణుడు. ఇప్పుడు కర్ణుడు మామూలు మనిషే.**
 
-The spear is gone, says Krishna. With it, Karna could not be beaten. Now he is like any other man.
-
-> FLAG: meaning: English says 'With it, Karna could not be beaten' (passive) but Telugu says 'While it is there, we cannot defeat Karna' (active with 'we') (అది ఉండగా కర్ణుడిని ఓడించలేం)
+The spear is gone, says Krishna. Now Karna is only a man.
 
 Passages: `MB-07-180-002a`, `MB-07-180-002c`
 
 ## Beat 8
 
-**ఇది కృష్ణుడి పథకమే. కర్ణుడు ఈటెను వృథా చేయాలని, అర్జునుడు బతకాలని ఘటోత్కచుడిని పంపాడు.**
+**అదే అతని పథకం. ఈటె వాడేసేలా చేయడానికి ఆ మహాకాయుడిని పంపాడు, అర్జునుడు బతికాడు.**
 
-Krishna had planned it. He sent Ghatotkacha so that Karna would waste the spear, and Arjuna would live.
+That was his plan. He sent the giant to use up the spear, and Arjuna lived.
 
-> FLAG: language: The accusative form should be ఘటోత్కచుడిని; a native speaker would not say ఘటోత్కచని. (ఘటోత్కచని)
-
-Passages: `MB-07-173-002a`, `MB-07-182-002`
+Passages: `MB-07-182-002`
 
 ## Closing question
 
-**ఒక మరణం ఎప్పుడైనా శుభవార్త కాగలదా?**
+**ఒక చావు ఎప్పుడైనా శుభవార్త కాగలదా?**
 
 Can a death ever be good news?
 
 ## Teaser
 
-**తర్వాతి కథ: ద్రౌపది కొడుకులు చనిపోయారు. వాళ్ళ హంతకుడి ప్రాణం ఆమెకు కావాలి.**
+**తర్వాతి కథ: ద్రౌపది కొడుకులు చనిపోయారు, ఆమెకు న్యాయం కావాలి.**
 
-Next: Draupadi's sons are dead. She wants their killer's life.
+Next: Draupadi's sons are dead, and she wants justice.
 
-Passages: `MB-10-011-003b`, `MB-10-010-008`
+Passages: `MB-10-011-002`, `MB-10-011-003b`

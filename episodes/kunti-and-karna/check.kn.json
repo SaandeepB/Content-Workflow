@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "Karna, you are my son. Now change sides.",
+    "text": "ಕರ್ಣ, ನೀನು ನನ್ನ ಮಗ. ಈಗ ಪಕ್ಷ ಬದಲಿಸು.",
+    "back": "Karna, you are my son. Now change sides.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "She is Kunti, mother of the Pandavas. Karna is the enemy she fears most.",
+    "text": "ಅವಳು ಕುಂತಿ, ಪಾಂಡವರ ತಾಯಿ. ಅವಳಿಗೆ ಅತಿ ಹೆಚ್ಚು ಭಯ ಹುಟ್ಟಿಸುವ ಶತ್ರು ಕರ್ಣ.",
+    "back": "She is Kunti, mother of the Pandavas. The enemy that instills the most fear in her is Karna.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Before she was married, she had a child by the sun god. She gave him up.",
+    "text": "ಮದುವೆಗೆ ಮೊದಲು, ಸೂರ್ಯದೇವನಿಂದ ಅವಳಿಗೆ ಒಂದು ಮಗು ಹುಟ್ಟಿತ್ತು. ಅವಳು ಅದನ್ನು ತೊರೆದಳು.",
+    "back": "Before marriage, by the sun god a child was born to her. She abandoned it.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Now, before the great war, she tells him. The Pandavas are your brothers. Join them.",
+    "text": "ಈಗ, ಮಹಾಯುದ್ಧಕ್ಕೆ ಮೊದಲು, ಅವಳು ಕರ್ಣನಿಗೆ ಹೇಳುತ್ತಾಳೆ. ಪಾಂಡವರು ನಿನ್ನ ತಮ್ಮಂದಿರು. ಅವರ ಜೊತೆ ಸೇರು.",
+    "back": "Now, before the great war, she tells Karna. The Pandavas are your younger brothers. Join with them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ತಮ್ಮಂದಿರು",
+        "issue": "The Kannada says 'younger brothers' instead of 'brothers'."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+    "text": "ಸೂರ್ಯನಿಂದ ಒಂದು ಧ್ವನಿ ಬರುತ್ತದೆ. ಇದು ನಿಜ, ಎನ್ನುತ್ತಾನೆ ಅವನ ತಂದೆ. ಅವಳು ಹೇಳಿದಂತೆ ಮಾಡು.",
+    "back": "A voice comes from the sun. This is true, says his father. Do as she said.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "You left me at birth, says Karna. What enemy has hurt me more?",
+    "text": "ಹುಟ್ಟಿದಾಗಲೇ ನೀನು ನನ್ನನ್ನು ತೊರೆದೆ, ಎನ್ನುತ್ತಾನೆ ಕರ್ಣ. ಇದಕ್ಕಿಂತ ಹೆಚ್ಚು ನೋವು ಯಾವ ಶತ್ರು ಕೊಟ್ಟಿದ್ದಾನೆ?",
+    "back": "You left me at birth, says Karna. What enemy has given more pain than this?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Duryodhana's family honoured me. They are counting on me. I will fight for them.",
+    "text": "ದುರ್ಯೋಧನನ ಕುಟುಂಬ ನನ್ನನ್ನು ಗೌರವಿಸಿತು. ಅವರು ನನ್ನನ್ನೇ ನಂಬಿದ್ದಾರೆ. ನಾನು ಅವರಿಗಾಗಿ ಹೋರಾಡುತ್ತೇನೆ.",
+    "back": "Duryodhana's family honored me. They have believed me only. I will fight for them.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "But he makes her a promise. He will kill none of her sons, except Arjuna.",
+    "text": "ಆದರೆ ಅವಳಿಗೆ ಒಂದು ಮಾತು ಕೊಡುತ್ತಾನೆ. ಅರ್ಜುನನನ್ನು ಬಿಟ್ಟು, ಅವಳ ಯಾವ ಮಗನನ್ನೂ ಕೊಲ್ಲುವುದಿಲ್ಲ.",
+    "back": "But to her a word he gives. Except Arjuna, her any son he will not kill.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "One of us will die, he says. You will still have five sons.",
+    "text": "ನಮ್ಮಿಬ್ಬರಲ್ಲಿ ಒಬ್ಬ ಸಾಯುತ್ತಾನೆ, ಎನ್ನುತ್ತಾನೆ. ಆದರೂ ನಿನಗೆ ಐವರು ಪುತ್ರರು ಇರುತ್ತಾರೆ.",
+    "back": "One among us two will die, says he. Yet you will still have five sons.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What do you owe a mother who left you?",
+    "text": "ನಿಮ್ಮನ್ನು ತೊರೆದ ತಾಯಿಗೆ ನಿಮ್ಮ ಋಣವೇನು?",
+    "back": "To the mother who left you, what is your debt?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna has one spear, and he is saving it for Arjuna.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಕರ್ಣನ ಬಳಿ ಒಂದೇ ಈಟಿ ಇದೆ, ಅದನ್ನು ಅರ್ಜುನನಿಗಾಗಿ ಉಳಿಸಿಟ್ಟಿದ್ದಾನೆ.",
+    "back": "Next story: Karna has only one spear, and he has saved it for Arjuna.",
+    "problems": []
+  }
+]

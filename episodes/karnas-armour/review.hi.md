@@ -1,76 +1,82 @@
 # कर्ण का कवच
 
-व्यास कृत महाभारत | धर्म का मूल्य | 191 words
+व्यास कृत महाभारत | धर्म का मूल्य | 168 words
 
 ## Hook
 
-**इस कवच में उसे कोई नहीं मार सकता। वह इसे अपने शरीर से काटकर दे देता है।**
+**यह कवच दे दोगे, कर्ण, तो मर जाओगे।**
 
-In this armour, no one can kill him. He cuts it off his own body, and gives it away.
+Give away this armour, Karna, and you die.
 
-Passages: `MB-03-298-002c`, `MB-03-308-002`, `MB-03-308-005a`
+Passages: `MB-03-298-002b`, `MB-03-298-002c`
 
 ## Beat 1
 
-**वह कर्ण है, जो सोने के कवच और कुंडलों के साथ जन्मा था। उसका एक प्रण है। वह किसी ब्राह्मण को कभी मना नहीं करता।**
+**सूर्य देव उसे सपने में चेताते हैं। कर्ण सोने के कवच और कुंडलों के साथ जन्मा था। उनके रहते, कोई उसे मार नहीं सकता।**
 
-He is Karna, born with golden armour and earrings. He has a vow. He never refuses a Brahmin.
+The sun god warns him in a dream. Karna was born in golden armour and earrings. With them, no one can kill him.
 
-Passages: `MB-03-298-002b`, `MB-03-298-003a`, `MB-03-298-003c`, `MB-03-307-001a`
+Passages: `MB-03-298-002a`, `MB-03-298-002c`, `MB-03-307-001a`, `MB-03-308-002`
 
 ## Beat 2
 
-**इंद्र देव उसके शत्रु पांडवों की मदद कर रहे हैं। वे ब्राह्मण के वेश में आएँगे, और कवच माँगेंगे।**
+**लेकिन वह किसी ब्राह्मण को कभी मना नहीं करता। इसलिए उसके दुश्मनों की मदद करने वाले देवता इंद्र, ब्राह्मण बनकर आएँगे।**
 
-The god Indra is helping his enemies, the Pandavas. He will come dressed as a Brahmin, and ask for the armour.
+But he never refuses a Brahmin. So Indra, a god who helps his enemies, will come dressed as one.
 
-Passages: `MB-03-298-002a`, `MB-03-298-002b`
+Passages: `MB-03-298-002a`, `MB-03-298-002b`, `MB-03-298-003b`, `MB-03-307-001c`
 
 ## Beat 3
 
-**सूर्य देव सपने में कर्ण को चेताते हैं। इसे दे दोगे, तो मर जाओगे।**
+**मुझे यश चाहिए, कर्ण कहता है, चाहे मेरी जान चली जाए।**
 
-The sun god warns Karna in a dream. Give it away, and you will die.
+I want fame, says Karna, even if it costs my life.
 
-Passages: `MB-03-298-002a`, `MB-03-298-002c`
+Passages: `MB-03-298-003c`
 
 ## Beat 4
 
-**मुझे यश मिलेगा, कर्ण कहता है। मरे हुए का यश, देव कहते हैं, लाश पर चढ़े फूलों जैसा है।**
+**मरे हुए आदमी का यश, सूर्य देव कहते हैं, लाश पर चढ़े फूलों जैसा है।**
 
-I will have fame, says Karna. Fame on a dead man, says the god, is like flowers on a corpse.
+Fame on a dead man, says the god, is like flowers on a corpse.
 
-Passages: `MB-03-298-003c`, `MB-03-299-001a`, `MB-03-299-001b`
+Passages: `MB-03-299-001b`
 
 ## Beat 5
 
-**कर्ण मौत से ज़्यादा वचन तोड़ने से डरता है। तो बदले में एक अस्त्र माँगना, देव कहते हैं।**
+**वह अजनबी आता है। कर्ण सोना, ज़मीन, यहाँ तक कि राज्य भी देने को तैयार है। उसे सिर्फ़ वही चाहिए, जिसके साथ कर्ण जन्मा था।**
 
-Karna fears breaking his word more than death. Then ask for a weapon in return, says the god.
+The stranger comes. Karna offers gold, land, even a kingdom. He wants only what Karna was born with.
 
-Passages: `MB-03-300-001a`, `MB-03-300-002a`
-
-## Beat 6
-
-**वह अजनबी आता है। कर्ण उसे सोना, ज़मीन, यहाँ तक कि राज्य भी पेश करता है। उसे केवल कवच और कुंडल चाहिए।**
-
-The stranger comes. Karna offers him gold, land, even a kingdom. He wants only the armour and the earrings.
+> FLAG: meaning: The English says Karna 'offers' (active), but the Hindi says he 'is ready to give' (potential), which is weaker. (देने को तैयार है)
 
 Passages: `MB-03-308-001`, `MB-03-308-002`
 
-## Beat 7
+## Beat 6
 
-**तब कर्ण एक ऐसा भाला माँगता है जो कभी नहीं चूकता। इंद्र मान जाते हैं, पर वह केवल एक शत्रु को मारेगा।**
+**मैं जानता था कि आप कौन हैं, कर्ण कहता है। बदले में मुझे एक अस्त्र दीजिए।**
 
-So Karna asks for a spear that never misses. Indra agrees, but it will kill only one enemy.
+I knew who you were, says Karna. Give me a weapon in return.
 
 Passages: `MB-03-308-003a`, `MB-03-308-004a`
 
+## Beat 7
+
+**इंद्र उसे एक भाला देते हैं, जो कभी नहीं चूकता। लेकिन वह सिर्फ़ एक दुश्मन को मारेगा।**
+
+Indra gives him a spear that never misses. But it will kill only one enemy.
+
+> FLAG: language: in English the subject Indra is singular, but the Hindi uses the plural verb form instead of the singular (देते हैं)
+
+Passages: `MB-03-308-004a`, `MB-03-308-004b`
+
 ## Beat 8
 
-**कवच काटते हुए कर्ण मुस्कुराता है। इंद्र भी मुस्कुराते हैं। उन्हें लगता है कि पांडव जीत ही चुके हैं।**
+**कर्ण मुस्कुराते हुए अपने शरीर से कवच काटकर अलग कर देता है।**
 
-Karna smiles as he cuts the armour away. Indra smiles too. He thinks the Pandavas have already won.
+Karna cuts the armour from his body, smiling.
+
+> FLAG: meaning: in English the line only says he cuts the armour from his body, but the Hindi adds that he separates it (काटकर अलग कर देता है)
 
 Passages: `MB-03-308-005a`
 
@@ -82,10 +88,8 @@ Is it generosity, or pride?
 
 ## Teaser
 
-**अगली कहानी: कर्ण की माँ उससे पक्ष बदलने को कहती है।**
+**अगली कहानी: उसके दुश्मनों की माँ एक राज़ लेकर कर्ण के पास आती है।**
 
-Next: Karna's mother asks him to change sides.
+Next: his enemies' mother comes to Karna, with a secret.
 
-> FLAG: meaning: English says 'Next:' and 'asks him to change sides', while Hindi adds 'story' and uses 'tells' (कहती है) instead of 'asks'. (अगली कहानी: कर्ण की माँ उससे पक्ष बदलने को कहती है)
-
-Passages: `MB-05-145-002a`, `MB-05-145-002b`
+Passages: `MB-05-144-002b`, `MB-05-144-002d`, `MB-05-145-002a`
