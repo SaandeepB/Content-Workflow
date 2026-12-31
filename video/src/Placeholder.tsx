@@ -26,7 +26,15 @@ import { vishvamitraStartsAgain } from "./scenes/vishvamitra-starts-again";
 import { yakshaAtTheLake } from "./scenes/yaksha-at-the-lake";
 import { yayatisYouth } from "./scenes/yayatis-youth";
 import { yudhishthiraDog } from "./scenes/yudhishthira-dog";
+import { draupadisJustice } from "./scenes/draupadis-justice";
+import { gandharisCurse } from "./scenes/gandharis-curse";
 import { heavenWithoutThem } from "./scenes/heaven-without-them";
+import { karnasArmour } from "./scenes/karnas-armour";
+import { karnasLie } from "./scenes/karnas-lie";
+import { krishnaDances } from "./scenes/krishna-dances";
+import { kuntiAndKarna } from "./scenes/kunti-and-karna";
+import { lakshmanaLeavesSita } from "./scenes/lakshmana-leaves-sita";
+import { theMiddleSon } from "./scenes/the-middle-son";
 import { yudhishthiraDogPainted } from "./scenes/yudhishthira-dog-painted";
 import { GOLD, LIGHT, type P, Puppets } from "./scenes/parts";
 
@@ -99,7 +107,7 @@ export const BlockScene: React.FC<P & { id: string }> = ({ id, ...p }) => (
 );
 
 // Whole pictures made from SB's own characters, chosen by `art` in topics.json. They fill the frame and bring their own paper.
-const painted: Record<string, ((p: P) => React.ReactNode)[]> = { "heaven-without-them": heavenWithoutThem, "yudhishthira-dog-painted": yudhishthiraDogPainted };
+const painted: Record<string, ((p: P) => React.ReactNode)[]> = { "draupadis-justice": draupadisJustice, "gandharis-curse": gandharisCurse, "heaven-without-them": heavenWithoutThem, "karnas-armour": karnasArmour, "karnas-lie": karnasLie, "krishna-dances": krishnaDances, "kunti-and-karna": kuntiAndKarna, "lakshmana-leaves-sita": lakshmanaLeavesSita, "the-middle-son": theMiddleSon, "yudhishthira-dog-painted": yudhishthiraDogPainted };
 
 export const Placeholder: React.FC<P & { id: string }> = ({ id, ...p }) => painted[id]?.[p.index] ? <>{painted[id][p.index](p)}</> : (
   <svg viewBox="0 0 1080 1920" width="100%" height="100%">

@@ -3,7 +3,7 @@
 import { AbsoluteFill, Img, interpolate, random, staticFile } from "remotion";
 
 export const INK = "#1d130d", GOLD = "#e2ae4a";
-export type Who = "yudhishthira" | "bhima" | "arjuna" | "nakula" | "sahadeva" | "draupadi" | "dog" | "indra" | "dharma" | "rama";
+export type Who = string; // a name in data/cast/: SB's ten sheets, and the people engine/wardrobe.py makes from them
 export type Pose = "front" | "turn" | "side" | "back" | "face1" | "face2" | "face3" | "face4";
 
 // One cut-out. (x, y) is the middle of its lower edge. The others and the dog face right from the side; `flip` turns them.
