@@ -1,0 +1,322 @@
+{
+  "flags": [
+    {
+      "line": "hook",
+      "problem": "changed: Yayati addresses his son as \"Son\".. The passages show Yayati addressing his sons as \"O Yadu\", \"O Turvasu\", and \"O Puru\", and referring to Puru as \"my youngest son\", but not using \"Son\" as a direct form of address."
+    },
+    {
+      "line": "hook",
+      "problem": "missing: The exact words spoken are \"Son, give me your youth.\".. The exact phrase does not appear in the provided passages."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Son, give me your youth.",
+      "passage_ids": [
+        "MB-01-084-003",
+        "MB-01-084-006",
+        "MB-01-084-001"
+      ],
+      "claims": [
+        {
+          "claim": "Yayati is the speaker of the line.",
+          "evidence": "Yayati at last turned to his youngest child, Puru, and addressing him said",
+          "verdict": "supported",
+          "reason": "The passage identifies Yayati as the one speaking to his son about transferring decrepitude and youth."
+        },
+        {
+          "claim": "Yayati addresses his son as \"Son\".",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passages show Yayati addressing his sons as \"O Yadu\", \"O Turvasu\", and \"O Puru\", and referring to Puru as \"my youngest son\", but not using \"Son\" as a direct form of address."
+        },
+        {
+          "claim": "Yayati asks his son to give him the son's youth.",
+          "evidence": "With thy youth I shall enjoy for some years the pleasures of life.",
+          "verdict": "supported",
+          "reason": "The passage shows Yayati stating he will enjoy with the son's youth after the son takes his decrepitude."
+        },
+        {
+          "claim": "The exact words spoken are \"Son, give me your youth.\".",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The exact phrase does not appear in the provided passages."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "King Yayati has secret children with another woman. His wife's father curses him with old age.",
+      "passage_ids": [
+        "MB-01-083-002",
+        "MB-01-083-004",
+        "MB-01-083-008",
+        "MB-01-083-009",
+        "MB-01-083-010"
+      ],
+      "claims": [
+        {
+          "claim": "King Yayati has children with another woman.",
+          "evidence": "And Sarmishtha, the daughter of Vrishaparvan, became through the royal sage the mother of three sons in all, named Drahyu, Anu, and Puru.",
+          "verdict": "supported",
+          "reason": "The passage states that Sarmishtha became mother of three sons by the royal sage Yayati."
+        },
+        {
+          "claim": "The children are secret.",
+          "evidence": "But Devayani, marking the affection of the children for the king learnt the secret",
+          "verdict": "supported",
+          "reason": "The passage indicates Devayani learned the secret regarding the children."
+        },
+        {
+          "claim": "His wife's father curses him with old age.",
+          "evidence": "Yayati, the son of Nahusha, thus cursed by the angry Usanas, was then divested of his youth and immediately overcome by decrepitude.",
+          "verdict": "supported",
+          "reason": "The passage states Yayati was cursed by Usanas and divested of his youth, i.e., old age."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "At once, his hair turns white and his skin wrinkles.",
+      "passage_ids": [
+        "MB-01-083-010",
+        "MB-01-084-001",
+        "MB-01-084-006"
+      ],
+      "claims": [
+        {
+          "claim": "Yayati's hair turns white",
+          "evidence": "whiteness of hair have come over me",
+          "verdict": "supported",
+          "reason": "The passage states that whiteness of hair has come over Yayati as a result of the curse."
+        },
+        {
+          "claim": "Yayati's skin wrinkles",
+          "evidence": "decrepitude and wrinkles and whiteness of hair have come over me",
+          "verdict": "supported",
+          "reason": "The passage explicitly mentions wrinkles coming over Yayati."
+        },
+        {
+          "claim": "The changes happen immediately",
+          "evidence": "was then divested of his youth and immediately overcome by decrepitude",
+          "verdict": "supported",
+          "reason": "The passage says Yayati was immediately overcome by decrepitude after being divested of his youth."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "But he can swap. His old age, for someone else's youth.",
+      "passage_ids": [
+        "MB-01-083-010",
+        "MB-01-084-001"
+      ],
+      "claims": [
+        {
+          "claim": "Yayati can transfer his decrepitude to another person.",
+          "evidence": "But if thou likest, thou art competent to transfer this thy decrepitude to another.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Yayati is competent to transfer his decrepitude to another."
+        },
+        {
+          "claim": "Yayati will give his old age to another person in exchange for that person's youth.",
+          "evidence": "Do thou, O Yadu, take this my weakness along with my decrepitude. I shall enjoy with thy youth.",
+          "verdict": "supported",
+          "reason": "Yayati asks Yadu to take his decrepitude and says he will enjoy with Yadu's youth, confirming the exchange."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "He asks his sons. Just for a thousand years, he says.",
+      "passage_ids": [
+        "MB-01-084-001",
+        "MB-01-084-003",
+        "MB-01-084-005a",
+        "MB-01-084-006"
+      ],
+      "claims": [
+        {
+          "claim": "Yayati asks his sons",
+          "evidence": "summoning his eldest son Yadu who was also the most accomplished, addressed him thus",
+          "verdict": "supported",
+          "reason": "The passage shows Yayati addressing his son with a request to take his decrepitude."
+        },
+        {
+          "claim": "The term is a thousand years",
+          "evidence": "And when a full thousand years will have elapsed",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the duration as a full thousand years."
+        },
+        {
+          "claim": "Yayati says the term is a thousand years",
+          "evidence": "And when a full thousand years will have elapsed, returning to thee thy youth, I shall take back my weakness with this decrepitude!",
+          "verdict": "supported",
+          "reason": "The passage records Yayati speaking these words directly."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Four sons refuse. He curses them all.",
+      "passage_ids": [
+        "MB-01-084-002",
+        "MB-01-084-003",
+        "MB-01-084-004",
+        "MB-01-084-005a",
+        "MB-01-084-005b"
+      ],
+      "claims": [
+        {
+          "claim": "Four sons refuse to take Yayati's decrepitude.",
+          "evidence": "Therefore, O king, I shall not take thy decrepitude.",
+          "verdict": "supported",
+          "reason": "The passages show Yadu, Turvasu, Drahyu, and Anu each refusing in turn."
+        },
+        {
+          "claim": "Yayati curses the sons who refused.",
+          "evidence": "Therefore, thy children shall never be kings.",
+          "verdict": "supported",
+          "reason": "The passages show Yayati cursing each son who refused."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "The youngest, Puru, says yes. He turns old, so that his father can be young.",
+      "passage_ids": [
+        "MB-01-084-006",
+        "MB-01-084-007",
+        "MB-01-084-008",
+        "MB-01-085-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Puru is the youngest child",
+          "evidence": "Yayati at last turned to his youngest child, Puru",
+          "verdict": "supported",
+          "reason": "The passage explicitly identifies Puru as the youngest child."
+        },
+        {
+          "claim": "Puru agrees to take the old age",
+          "evidence": "Puru answered with humility, 'I shall do, O monarch, as thou bidest me.",
+          "verdict": "supported",
+          "reason": "Puru's response is an agreement to the king's request to take the decrepitude."
+        },
+        {
+          "claim": "Puru turns old",
+          "evidence": "transferred his decrepitude unto the body of the high-souled Puru.",
+          "verdict": "supported",
+          "reason": "Yayati transferred his decrepitude to Puru, making Puru old."
+        },
+        {
+          "claim": "The purpose is that his father can be young",
+          "evidence": "With thy youth I shall enjoy for some years the pleasures of life.",
+          "verdict": "supported",
+          "reason": "Yayati states he will enjoy life with Puru's youth, which is the motive for the transfer."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "A thousand years of pleasure go by. Then the king calls his son back.",
+      "passage_ids": [
+        "MB-01-085-001a",
+        "MB-01-085-001b"
+      ],
+      "claims": [
+        {
+          "claim": "A thousand years of pleasure go by.",
+          "evidence": "My heart hath for a full thousand years been fixed upon the objects of desires.",
+          "verdict": "supported",
+          "reason": "The passage states the king's heart was fixed on desires for a full thousand years, indicating a thousand years of pleasure passed."
+        },
+        {
+          "claim": "The king calls his son back.",
+          "evidence": "he summoned his son, Puru",
+          "verdict": "supported",
+          "reason": "The passage states that when the thousand years were full, the king summoned his son Puru, matching the claim that he calls his son back."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "I enjoyed everything, and I still want more, he says. Desire grows like a fed fire.",
+      "passage_ids": [
+        "MB-01-085-001b",
+        "MB-01-085-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Yayati states that he enjoyed the pleasures of life to the full extent of his desires",
+          "evidence": "I have enjoyed the pleasures of life, each according to its season to the full extent of my desires, to the limit of my powers",
+          "verdict": "supported",
+          "reason": "The passage records Yayati saying he enjoyed the pleasures of life to the full extent of his desires and to the limit of his powers."
+        },
+        {
+          "claim": "Yayati states that his thirst for desires increaseth day by day without abating",
+          "evidence": "My thirst for these, however, increaseth day by day without abating",
+          "verdict": "supported",
+          "reason": "The passage records Yayati stating that his thirst for desires increaseth day by day without abating."
+        },
+        {
+          "claim": "Yayati states that desire grows like a fed fire",
+          "evidence": "they only flame up like fire with libations of sacrificial butter",
+          "verdict": "supported",
+          "reason": "The passage records Yayati saying that with indulgence desires flame up like fire with libations of sacrificial butter."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "He gives the youth back, takes his old age, and leaves for the forest.",
+      "passage_ids": [
+        "MB-01-085-001c",
+        "MB-01-085-002",
+        "MB-01-085-005"
+      ],
+      "claims": [
+        {
+          "claim": "He gives the youth back.",
+          "evidence": "Receive back this thy youth!",
+          "verdict": "supported",
+          "reason": "The king addresses Puru and tells him to receive back his youth, indicating the transfer of youth."
+        },
+        {
+          "claim": "He takes his old age.",
+          "evidence": "received back his decrepitude",
+          "verdict": "supported",
+          "reason": "The passage states Yayati received back his decrepitude, which is his old age."
+        },
+        {
+          "claim": "He leaves for the forest.",
+          "evidence": "he left his capital, followed by Brahmanas and ascetics",
+          "verdict": "supported",
+          "reason": "The passage states the monarch left his capital to retire into the woods."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: an elephant with six faces and twelve feet.",
+      "passage_ids": [
+        "MB-11-005-002b"
+      ],
+      "claims": [
+        {
+          "claim": "An elephant is described as having six faces.",
+          "evidence": "That elephant, dark in complexion, had six faces and twelve feet.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the elephant had six faces."
+        },
+        {
+          "claim": "The elephant is described as having twelve feet.",
+          "evidence": "That elephant, dark in complexion, had six faces and twelve feet.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the elephant had twelve feet."
+        }
+      ]
+    }
+  ]
+}

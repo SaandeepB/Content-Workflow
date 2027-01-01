@@ -1,0 +1,289 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: The brother is named Lakshmana.. The name Lakshmana does not appear in any of the provided passages."
+    },
+    {
+      "line": "beat 8",
+      "problem": "missing: He is king of the giants.. The passage identifies him as Rāvaṇ but does not call him king of the giants."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Save your brother, or obey him?",
+      "passage_ids": [
+        "RM-03-043-005k",
+        "RM-03-045-001b",
+        "RM-03-045-005d"
+      ],
+      "claims": [
+        {
+          "claim": "A person is urged to save their brother.",
+          "evidence": "save thy brother in his need",
+          "verdict": "supported",
+          "reason": "The passage contains the exact phrase urging the addressee to save the brother."
+        },
+        {
+          "claim": "A person is urged to obey the brother.",
+          "evidence": "Keeping each word of my behest",
+          "verdict": "supported",
+          "reason": "The passage records the brother giving a command that the addressee must follow."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.",
+      "passage_ids": [
+        "RM-03-043-005k",
+        "RM-03-043-005l",
+        "RM-03-044-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Rama has gone hunting.",
+          "evidence": "I go, and hunting through the brake",
+          "verdict": "supported",
+          "reason": "The passage states Rama is going hunting through the brake."
+        },
+        {
+          "claim": "Rama told his brother to guard the Maithil lady.",
+          "evidence": "To guard the Maithil lady stand",
+          "verdict": "supported",
+          "reason": "The passage records the instruction to guard the Maithil lady."
+        },
+        {
+          "claim": "The brother is named Lakshmana.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The name Lakshmana does not appear in any of the provided passages."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Then a cry comes, in Rama's voice. Run, says Sita. Save him.",
+      "passage_ids": [
+        "RM-03-044-001h",
+        "RM-03-045-001a",
+        "RM-03-045-001b"
+      ],
+      "claims": [
+        {
+          "claim": "A cry comes in Rama's voice",
+          "evidence": "and the tone He borrowed was like Ráma’s own",
+          "verdict": "supported",
+          "reason": "The monster called aloud with a cry in a tone like Rama's own, and Sita hears her husband's cry."
+        },
+        {
+          "claim": "Sita says 'Run'",
+          "evidence": "Called to her guardian, “Lakshmaṇ, run",
+          "verdict": "supported",
+          "reason": "Sita called to her guardian, 'Lakshmaṇ, run'."
+        },
+        {
+          "claim": "Sita says to save him",
+          "evidence": "And save thy brother in his need",
+          "verdict": "supported",
+          "reason": "Sita's words include 'And save thy brother in his need.'"
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
+      "passage_ids": [
+        "RM-03-045-002",
+        "RM-03-045-005a",
+        "RM-03-045-005c"
+      ],
+      "claims": [
+        {
+          "claim": "Lakshmana does not move",
+          "evidence": "Deaf to her prayer, no step he stirred",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "No one alive can beat Rama",
+          "evidence": "There lives not one whose heart would dare To meet thy Ráma in the fight",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "The cry was not Rama's voice",
+          "evidence": "Not his, not his that mournful cry",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "It is a giant's trick. He left you in my care.",
+      "passage_ids": [
+        "RM-03-045-005c",
+        "RM-03-045-005d"
+      ],
+      "claims": [
+        {
+          "claim": "The speaker says it is a giant's trick",
+          "evidence": "Some giant’s art was busy there",
+          "verdict": "supported",
+          "reason": "The passage states that some giant's art was busy there, supporting the claim of a giant's trick."
+        },
+        {
+          "claim": "The speaker says he left you in my care",
+          "evidence": "A precious pledge art thou, consigned To me by him of noblest mind",
+          "verdict": "supported",
+          "reason": "The passage states that the woman was consigned to the speaker by Rama, supporting the claim that he left her in his care."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Sita is shaking with fear. You want him dead, she says, so that you can have me.",
+      "passage_ids": [
+        "RM-03-045-003a",
+        "RM-03-045-004",
+        "RM-03-045-006a"
+      ],
+      "claims": [
+        {
+          "claim": "Sita is shaking with fear.",
+          "evidence": "Still trembling like a captured doe",
+          "verdict": "supported",
+          "reason": "The passage describes the lady as still trembling like a captured doe and sad with fear."
+        },
+        {
+          "claim": "Lakshmana wants his brother dead.",
+          "evidence": "Thy brother’s death thou fain wouldst see",
+          "verdict": "supported",
+          "reason": "The passage records Sita stating that Lakshmana would fain see his brother's death."
+        },
+        {
+          "claim": "The motive is to have Sita.",
+          "evidence": "smit with love of me",
+          "verdict": "supported",
+          "reason": "The passage states that Lakshmana is smit with love of her, giving the motive for wanting his brother dead."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Her words burn him like boiling water. He begs the gods of the forest to keep her safe.",
+      "passage_ids": [
+        "RM-03-045-008b",
+        "RM-03-045-008c"
+      ],
+      "claims": [
+        {
+          "claim": "Her words burn him like boiling water",
+          "evidence": "Thy words intolerably keen. Mine ears thy fierce reproaches pain As boiling water seethes the brain",
+          "verdict": "supported",
+          "reason": "The passage states that her words and reproaches pain as boiling water seethes the brain, which directly supports the claim."
+        },
+        {
+          "claim": "He begs the gods of the forest to keep her safe",
+          "evidence": "May all attendant wood-gods screen Thy head from harm, O large-eyed Queen!",
+          "verdict": "supported",
+          "reason": "The passage has him praying that the wood-gods screen her head from harm, which is a direct paraphrase of begging the forest gods to keep her safe."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Then he bows, and goes.",
+      "passage_ids": [
+        "RM-03-045-010b"
+      ],
+      "claims": [
+        {
+          "claim": "Lakshmana bows",
+          "evidence": "His head he slightly bent",
+          "verdict": "supported",
+          "reason": "The passage describes him slightly bending his head, which corresponds to bowing."
+        },
+        {
+          "claim": "Lakshmana goes toward Rama",
+          "evidence": "And then toward Ráma went",
+          "verdict": "supported",
+          "reason": "The passage states that he went toward Rama."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.",
+      "passage_ids": [
+        "RM-03-044-001g",
+        "RM-03-044-001h",
+        "RM-03-046-002a",
+        "RM-03-046-002d",
+        "RM-03-051-001k"
+      ],
+      "claims": [
+        {
+          "claim": "He (Lakshmana) was right.",
+          "evidence": "And the wise words that Lakshmaṇ said, That this was false Márícha’s art, Returned again upon his heart.",
+          "verdict": "supported",
+          "reason": "The passage states that Lakshmana's wise words that it was false Márícha's art returned to Rama's heart, confirming he was right."
+        },
+        {
+          "claim": "It was a trick.",
+          "evidence": "and the tone He borrowed was like Ráma’s own",
+          "verdict": "supported",
+          "reason": "The passage says the tone was borrowed like Rama's own, indicating the cry was deceptive."
+        },
+        {
+          "claim": "A holy man walks up to her.",
+          "evidence": "A mendicant in guise he came And stood before the Maithil dame.",
+          "verdict": "supported",
+          "reason": "The passage describes a mendicant coming and standing before the Maithil dame."
+        },
+        {
+          "claim": "He is Rāvaṇ.",
+          "evidence": "Then ten necked Rávaṇ saw the time",
+          "verdict": "supported",
+          "reason": "The passage names Rāvaṇ as the one who came in mendicant guise."
+        },
+        {
+          "claim": "He is king of the giants.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passage identifies him as Rāvaṇ but does not call him king of the giants."
+        },
+        {
+          "claim": "He is in disguise.",
+          "evidence": "In mendicant’s apparel dressed",
+          "verdict": "supported",
+          "reason": "The passage says he was dressed in mendicant's apparel, i.e., in disguise."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a king wants to buy a boy. One son says, take me.",
+      "passage_ids": [
+        "RM-01-061-005a",
+        "RM-01-061-007"
+      ],
+      "claims": [
+        {
+          "claim": "A king wants to buy a boy.",
+          "evidence": "Bought with a hundred thousand kine, Give me, O Sage, a son of thine",
+          "verdict": "supported",
+          "reason": "The sainted king offers a hundred thousand kine in exchange for a son of the sage, showing he wants to buy a boy."
+        },
+        {
+          "claim": "One son says \"take me\".",
+          "evidence": "Then take me with thee, King: I ween The son is sold who comes between.",
+          "verdict": "supported",
+          "reason": "The midmost son cries out to the king to take him, directly matching the claim."
+        }
+      ]
+    }
+  ]
+}

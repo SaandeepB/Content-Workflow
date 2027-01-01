@@ -1,0 +1,92 @@
+[
+  {
+    "line": "hook",
+    "english": "A worm bores into Karna. He won't move.",
+    "text": "एक कीड़ा कर्ण के शरीर में छेद कर रहा है। वह हिलेगा नहीं।",
+    "back": "A worm is making a hole in Karna's body. He will not move.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He must not wake the man asleep on his lap. This is Parashurama, his teacher.",
+    "text": "उसकी गोद में सोए आदमी की नींद नहीं टूटनी चाहिए। ये परशुराम हैं, उसके गुरु।",
+    "back": "The sleep of the man sleeping in his lap should not break. These are Parashurama, his guru.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Karna wants a forbidden weapon, to fight his great rival, Arjuna.",
+    "text": "कर्ण को एक वर्जित अस्त्र चाहिए, अपने सबसे बड़े प्रतिद्वंद्वी अर्जुन से लड़ने के लिए।",
+    "back": "Karna needs a forbidden weapon, to fight his biggest rival, Arjuna.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "His first teacher said no: only Brahmins, or warriors who had done hard penance, may learn it.",
+    "text": "उसके पहले गुरु ने मना कर दिया: इसे सिर्फ़ ब्राह्मण सीख सकते हैं, या वे योद्धा जिन्होंने कठोर तप किया हो।",
+    "back": "His first guru refused: only Brahmins can learn this, or those warriors who have done hard penance.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So Karna came here, and lied. I am a Brahmin, he said.",
+    "text": "इसलिए कर्ण यहाँ आया, और झूठ बोला। मैं ब्राह्मण हूँ, उसने कहा।",
+    "back": "Therefore Karna came here, and lied. I am a Brahmin, he said.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Parashurama grew fond of him, and taught him the weapon.",
+    "text": "परशुराम को उससे लगाव हो गया, और उन्होंने उसे वह अस्त्र सिखा दिया।",
+    "back": "Parashurama became fond of him, and taught him that weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Now Karna's blood touches him, and he wakes.",
+    "text": "अब कर्ण का ख़ून उन्हें छूता है, और वे जाग जाते हैं।",
+    "back": "Now Karna's blood touches them, and they wake up.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "No Brahmin could bear such pain, he says. Tell me the truth.",
+    "text": "कोई ब्राह्मण ऐसा दर्द नहीं सह सकता, वे कहते हैं। मुझे सच बताओ।",
+    "back": "No Brahmin can bear such pain, they say. Tell me the truth.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Karna lies on the ground, shaking. I did it to get the weapon, he says.",
+    "text": "कर्ण ज़मीन पर पड़ा काँप रहा है। मैंने यह अस्त्र पाने के लिए किया, वह कहता है।",
+    "back": "Karna is lying on the ground, shaking. I did this to get the weapon, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "Then you will forget it, says his teacher, when you fight your equal. Go. This is no place for liars.",
+    "text": "तो तुम इसे भूल जाओगे, गुरु कहते हैं, जब अपने बराबर के योद्धा से लड़ोगे। जाओ। यह जगह झूठों के लिए नहीं है।",
+    "back": "Then you will forget it, guru says, when you fight a warrior equal to yourself. Go. This place is not for liars.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does one lie cancel everything you earned?",
+    "text": "क्या एक झूठ वह सब मिटा देता है, जो आपने मेहनत से पाया?",
+    "back": "Does one lie erase all that you have earned with effort?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "मेहनत से",
+        "issue": "The English does not include the detail that the earnings were made with effort."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a god in disguise asks for Karna's armour.",
+    "text": "अगली कहानी: भेष बदलकर आया एक देवता कर्ण से उसका कवच माँगता है।",
+    "back": "Next story: a god who came in disguise asks Karna for his armour.",
+    "problems": []
+  }
+]

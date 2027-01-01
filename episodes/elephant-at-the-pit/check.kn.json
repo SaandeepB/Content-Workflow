@@ -1,0 +1,92 @@
+[
+  {
+    "line": "hook",
+    "english": "Twelve feet. Six faces. It's coming for you.",
+    "text": "ಹನ್ನೆರಡು ಕಾಲುಗಳು. ಆರು ಮುಖಗಳು. ಅದು ನಿಮಗಾಗಿಯೇ ಬರುತ್ತಿದೆ.",
+    "back": "Twelve feet. Six faces. It is coming for you.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "A man runs through a forest full of beasts. He falls into a hidden pit.",
+    "text": "ಕ್ರೂರ ಮೃಗಗಳು ತುಂಬಿದ ಕಾಡಿನಲ್ಲಿ ಒಬ್ಬ ಮನುಷ್ಯ ಓಡುತ್ತಿದ್ದಾನೆ. ಅವನು ಮರೆಯಾಗಿದ್ದ ಗುಂಡಿಯಲ್ಲಿ ಬೀಳುತ್ತಾನೆ.",
+    "back": "In a forest filled with cruel beasts, a man is running. He falls into a hidden pit.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಕ್ರೂರ ಮೃಗಗಳು",
+        "issue": "The English says 'beasts' without the adjective 'cruel', which is added in the Kannada."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "Creepers catch him. He hangs there, head down.",
+    "text": "ಬಳ್ಳಿಗಳು ಅವನನ್ನು ಹಿಡಿಯುತ್ತವೆ. ಅವನು ತಲೆಕೆಳಗಾಗಿ ನೇತಾಡುತ್ತಾನೆ.",
+    "back": "Creepers catch him. He hangs head-down.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Below, a huge snake. Above, an elephant comes closer, with six faces and twelve feet.",
+    "text": "ಕೆಳಗೆ ಒಂದು ದೊಡ್ಡ ಹಾವು. ಮೇಲೆ ಆರು ಮುಖ, ಹನ್ನೆರಡು ಕಾಲುಗಳಿರುವ ಆನೆ ಹತ್ತಿರ ಬರುತ್ತಿದೆ.",
+    "back": "Below, a big snake. Above, an elephant with six faces and twelve feet is coming closer.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Rats, black and white, gnaw the roots of the tree above him.",
+    "text": "ಕಪ್ಪು, ಬಿಳಿ ಇಲಿಗಳು ಅವನ ಮೇಲಿರುವ ಮರದ ಬೇರುಗಳನ್ನು ಕಡಿಯುತ್ತಿವೆ.",
+    "back": "Black, white rats are gnawing the roots of the tree above him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Honey falls from a comb. He drinks, and always wants more.",
+    "text": "ಜೇನುಗೂಡಿನಿಂದ ಜೇನು ತೊಟ್ಟಿಕ್ಕುತ್ತದೆ. ಅವನು ಕುಡಿಯುತ್ತಾನೆ, ಯಾವಾಗಲೂ ಇನ್ನೂ ಬೇಕು ಅನ್ನಿಸುತ್ತದೆ.",
+    "back": "Honey drips from a honeycomb. He drinks, always feels like wanting more.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "That is what life is like, Vidura tells his king.",
+    "text": "ಜೀವನ ಹೀಗೇ ಇರುತ್ತದೆ, ಎಂದು ವಿದುರ ತನ್ನ ರಾಜನಿಗೆ ಹೇಳುತ್ತಾನೆ.",
+    "back": "Life is like this, thus Vidura tells his king.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "The pit is your body. The snake is time.",
+    "text": "ಆ ಗುಂಡಿ ನಿಮ್ಮ ದೇಹ. ಆ ಹಾವು ಕಾಲ.",
+    "back": "That pit is your body. That snake is time.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The rats are days and nights, eating your life away. The honey is pleasure.",
+    "text": "ಇಲಿಗಳು ಹಗಲು ಮತ್ತು ರಾತ್ರಿ, ಅವು ನಿಮ್ಮ ಆಯುಷ್ಯವನ್ನು ಕಡಿಯುತ್ತಿವೆ. ಜೇನು ಎಂದರೆ ಸುಖ.",
+    "back": "The rats are day and night, they are gnawing your lifespan. Honey means pleasure.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "And the elephant is the year. Six faces for the seasons. Twelve feet for the months.",
+    "text": "ಇನ್ನು ಆ ಆನೆಯೇ ವರ್ಷ. ಆರು ಮುಖ ಆರು ಋತುಗಳು. ಹನ್ನೆರಡು ಕಾಲು ಹನ್ನೆರಡು ತಿಂಗಳುಗಳು.",
+    "back": "And that elephant is the year. Six faces six seasons. Twelve feet twelve months.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Tonight, a new one sets out. What was your honey this year?",
+    "text": "ಇಂದು ರಾತ್ರಿ ಹೊಸ ಆನೆಯೊಂದು ಹೊರಡುತ್ತಿದೆ. ಈ ವರ್ಷ ನಿಮ್ಮ ಜೇನು ಯಾವುದಾಗಿತ್ತು?",
+    "back": "Tonight a new elephant is setting out. What was your honey this year?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king vows to become a saint, fails, and starts again.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಒಬ್ಬ ರಾಜ ಮಹರ್ಷಿಯಾಗಲು ಪಣ ತೊಟ್ಟು, ಸೋತು, ಮತ್ತೆ ಆರಂಭಿಸುತ್ತಾನೆ.",
+    "back": "Next story: a king vows to become a great sage, loses, and starts again.",
+    "problems": []
+  }
+]

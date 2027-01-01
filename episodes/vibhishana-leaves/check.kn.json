@@ -1,0 +1,113 @@
+[
+  {
+    "line": "hook",
+    "english": "Your brother the king is wrong. Betray him?",
+    "text": "ರಾಜನಾದ ನಿಮ್ಮ ಅಣ್ಣ ತಪ್ಪು ಮಾಡುತ್ತಿದ್ದಾನೆ. ಅವನಿಗೆ ದ್ರೋಹ ಮಾಡುತ್ತೀರಾ?",
+    "back": "Your brother who is a king is doing wrong. Will you betray him?",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The king is Ravana of Lanka. He stole Rama's wife, Sita, and now Rama's army is closing in.",
+    "text": "ಆ ರಾಜ ಲಂಕೆಯ ರಾವಣ. ಅವನು ರಾಮನ ಹೆಂಡತಿ ಸೀತೆಯನ್ನು ಕದ್ದಿದ್ದಾನೆ, ಈಗ ರಾಮನ ಸೈನ್ಯ ಬರುತ್ತಿದೆ.",
+    "back": "That king is Ravana of Lanka. He has stolen Rama's wife Sita, and now Rama's army is coming.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಈಗ ರಾಮನ ಸೈನ್ಯ ಬರುತ್ತಿದೆ",
+        "issue": "now Rama's army is coming is weaker than now Rama's army is closing in"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "His brother Vibhishana warns him. Give Sita back, or lose your city, your people and your life.",
+    "text": "ತಮ್ಮ ವಿಭೀಷಣ ಅವನನ್ನು ಎಚ್ಚರಿಸುತ್ತಾನೆ. ಸೀತೆಯನ್ನು ಮರಳಿ ಕೊಡು, ಇಲ್ಲದಿದ್ದರೆ ನಗರ, ಪ್ರಜೆ, ಪ್ರಾಣ ಎಲ್ಲವೂ ಹೋಗುತ್ತದೆ.",
+    "back": "Younger brother Vibhishana warns him. Give Sita back, otherwise city, people, life all will go.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ತಮ್ಮ ವಿಭೀಷಣ",
+        "issue": "younger brother is added; the English just says his brother"
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Ravana is furious. Better to live with a snake, he says, than with a false friend. Anyone else would die for this advice.",
+    "text": "ರಾವಣ ಕೆರಳುತ್ತಾನೆ. ಕಪಟ ಸ್ನೇಹಿತನಿಗಿಂತ ಹಾವಿನ ಜೊತೆ ಬದುಕುವುದು ಮೇಲು, ಎನ್ನುತ್ತಾನೆ. ಬೇರೆ ಯಾರಾದರೂ ಈ ಸಲಹೆ ಕೊಟ್ಟಿದ್ದರೆ ಸಾಯುತ್ತಿದ್ದರು.",
+    "back": "Ravana gets angry. Living with a snake is better than with a false friend, he says. If anyone else had given this advice, they would have died.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಬೇರೆ ಯಾರಾದರೂ ಈ ಸಲಹೆ ಕೊಟ್ಟಿದ್ದರೆ ಸಾಯುತ್ತಿದ್ದರು.",
+        "issue": "The English says 'Anyone else would die for this advice', but the Kannada frames it as a conditional 'If anyone else had given this advice, they would have died', shifting the meaning."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Vibhishana is angry too. Many will flatter you, he says. Few will speak the bitter truth, or hear it.",
+    "text": "ವಿಭೀಷಣನಿಗೂ ಕೋಪ ಬರುತ್ತದೆ. ನಿನ್ನನ್ನು ಹೊಗಳುವವರು ಅನೇಕರು, ಎನ್ನುತ್ತಾನೆ. ಕಹಿ ಸತ್ಯ ಹೇಳುವವರೂ ಕೆಲವರೇ, ಕೇಳುವವರೂ ಕೆಲವರೇ.",
+    "back": "Vibhishana also gets angry. Those who praise you are many, he says. Those who tell the bitter truth are few, and those who hear are few.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಹೊಗಳುವವರು",
+        "issue": "those who praise is weaker than those who flatter"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "He leaves his wife and children behind, and flies over the sea to Rama.",
+    "text": "ಹೆಂಡತಿ ಮಕ್ಕಳನ್ನು ಬಿಟ್ಟು, ಸಮುದ್ರದ ಮೇಲೆ ಹಾರಿ ರಾಮನ ಬಳಿ ಹೋಗುತ್ತಾನೆ.",
+    "back": "Leaving wife and children, having flown over the sea, he goes to Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Rama's ally Sugriva is suspicious. This one left his brother when danger came, he says. How can he be a true friend?",
+    "text": "ರಾಮನ ಮಿತ್ರ ಸುಗ್ರೀವನಿಗೆ ಅನುಮಾನ. ಅಪಾಯ ಬಂದಾಗ ಅಣ್ಣನನ್ನೇ ಬಿಟ್ಟವನು, ಎನ್ನುತ್ತಾನೆ. ಇವನು ನಿಜವಾದ ಸ್ನೇಹಿತ ಹೇಗಾಗುತ್ತಾನೆ?",
+    "back": "Rama's friend to Sugriva suspicion. He who left his own brother when danger came, he says. How can this person become a true friend?",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "ರಾಮನ ಮಿತ್ರ ಸುಗ್ರೀವನಿಗೆ ಅನುಮಾನ.",
+        "issue": "The phrase is ungrammatical or unidiomatic; a native speaker would say 'ಸುಗ್ರೀವನಿಗೆ ಅನುಮಾನವಿದೆ' or 'ಸುಗ್ರೀವನು ಅನುಮಾನಿಸುತ್ತಾನೆ'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Rama smiles. He may want his brother's throne, he says. But I never refuse anyone who asks for shelter, friend or enemy.",
+    "text": "ರಾಮ ಮುಗುಳ್ನಗುತ್ತಾನೆ. ಅವನಿಗೆ ಅಣ್ಣನ ಸಿಂಹಾಸನ ಬೇಕಿರಬಹುದು, ಎನ್ನುತ್ತಾನೆ. ಆದರೆ ಆಶ್ರಯ ಕೇಳಿದವರನ್ನು, ಮಿತ್ರರಾಗಲಿ ಶತ್ರುವಾಗಲಿ, ನಾನು ಎಂದೂ ತಿರಸ್ಕರಿಸುವುದಿಲ್ಲ.",
+    "back": "Rama smiles. He may want his brother's throne, he says. But I never reject those who ask for shelter, whether friend or enemy.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Vibhishana offers to guide Rama's army against his own city. And while Ravana is still alive, Rama crowns him king of Lanka.",
+    "text": "ತನ್ನ ನಗರದ ವಿರುದ್ಧವೇ ರಾಮನ ಸೈನ್ಯಕ್ಕೆ ದಾರಿ ತೋರಿಸುವುದಾಗಿ ವಿಭೀಷಣ ಹೇಳುತ್ತಾನೆ. ರಾವಣ ಬದುಕಿರುವಾಗಲೇ, ರಾಮ ವಿಭೀಷಣನಿಗೆ ಲಂಕೆಯ ರಾಜನಾಗಿ ಪಟ್ಟ ಕಟ್ಟುತ್ತಾನೆ.",
+    "back": "Vibhishana says he will guide Rama's army against his own city itself. While Ravana is still alive, Rama crowns Vibhishana as king of Lanka.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ವಿರುದ್ಧವೇ",
+        "issue": "the suffix 'ವೇ' (itself) is added; the English does not include 'itself'"
+      },
+      {
+        "kind": "language",
+        "words": "ಪಟ್ಟ ಕಟ್ಟುತ್ತಾನೆ",
+        "issue": "this phrase is not natural in Kannada for crowning a king"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Traitor, or the only honest brother?",
+    "text": "ಅವನು ದ್ರೋಹಿಯೋ, ಪ್ರಾಮಾಣಿಕನಾದ ಏಕೈಕ ಸಹೋದರನೋ?",
+    "back": "Is he a traitor, or the only honest brother?",
+    "problems": []
+  }
+]

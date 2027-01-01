@@ -1,0 +1,72 @@
+{
+  "hook": {
+    "text": "Krishna, you could have stopped this war.",
+    "passage_ids": [
+      "MB-11-025-003a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "She is Gandhari. The great war is over, and her sons are dead.",
+      "passage_ids": [
+        "MB-11-025-001f",
+        "MB-11-025-002",
+        "MB-11-025-003a"
+      ]
+    },
+    {
+      "text": "Krishna had tried to make peace, and failed.",
+      "passage_ids": [
+        "MB-11-025-001f",
+        "MB-10-016-008"
+      ]
+    },
+    {
+      "text": "But you had an army, she says. You had the words. You had the power. And you let them kill each other.",
+      "passage_ids": [
+        "MB-11-025-003a"
+      ]
+    },
+    {
+      "text": "So she curses him, with the merit she has earned as a faithful wife.",
+      "passage_ids": [
+        "MB-11-025-003a"
+      ]
+    },
+    {
+      "text": "In thirty-six years, you will kill your own family. Then you will die in the wilderness. And your women will weep, as ours do now.",
+      "passage_ids": [
+        "MB-11-025-003a",
+        "MB-11-025-003b"
+      ]
+    },
+    {
+      "text": "Krishna gives a faint smile.",
+      "passage_ids": [
+        "MB-11-025-004"
+      ]
+    },
+    {
+      "text": "No one but me can destroy my people, he says. I was already bringing it about. You have helped me.",
+      "passage_ids": [
+        "MB-11-025-004"
+      ]
+    },
+    {
+      "text": "They will die by each other's hands.",
+      "passage_ids": [
+        "MB-11-025-004"
+      ]
+    }
+  ],
+  "closing_question": "Are you guilty of what you didn't stop?",
+  "teaser": {
+    "text": "Next: a king reaches heaven, and refuses to stay.",
+    "passage_ids": [
+      "MB-18-001-003",
+      "MB-18-001-004",
+      "MB-18-002-001b"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

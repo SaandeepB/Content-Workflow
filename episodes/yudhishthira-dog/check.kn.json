@@ -1,0 +1,84 @@
+[
+  {
+    "line": "hook",
+    "english": "Heaven, or your dog? You can't have both.",
+    "text": "ಸ್ವರ್ಗವೋ, ನಿಮ್ಮ ನಾಯಿಯೋ? ಎರಡೂ ಸಿಗುವುದಿಲ್ಲ.",
+    "back": "Heaven, or your dog? Both are not available.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The five Pandava brothers and Draupadi give up their kingdom and leave the world behind. A dog follows them.",
+    "text": "ಐವರು ಪಾಂಡವರು ಮತ್ತು ದ್ರೌಪದಿ ತಮ್ಮ ರಾಜ್ಯವನ್ನೂ, ಲೋಕವನ್ನೂ ಬಿಟ್ಟು ಹೊರಡುತ್ತಾರೆ. ಒಂದು ನಾಯಿ ಅವರ ಹಿಂದೆ ಬರುತ್ತದೆ.",
+    "back": "The five Pandavas and Draupadi leave their kingdom and the world behind and go out. A dog comes behind them.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Beyond the Himalayas, they fall one by one. Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Only Yudhishthira and the dog walk on.",
+    "text": "ಹಿಮಾಲಯ ದಾಟಿದ ಮೇಲೆ, ಅವರು ಒಬ್ಬೊಬ್ಬರಾಗಿ ಬೀಳುತ್ತಾರೆ. ದ್ರೌಪದಿ, ಸಹದೇವ, ನಕುಲ, ಅರ್ಜುನ, ಭೀಮ. ಯುಧಿಷ್ಠಿರ ಮತ್ತು ಆ ನಾಯಿ ಮಾತ್ರ ಮುಂದೆ ನಡೆಯುತ್ತಾರೆ.",
+    "back": "After crossing the Himalayas, they fall one by one. Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Only Yudhishthira and that dog walk forward.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Then Indra, lord of the gods, comes with a chariot to take him to heaven, alive.",
+    "text": "ಆಗ ದೇವತೆಗಳ ರಾಜ ಇಂದ್ರ, ಅವನನ್ನು ಜೀವಂತವಾಗಿಯೇ ಸ್ವರ್ಗಕ್ಕೆ ಕರೆದೊಯ್ಯಲು ರಥದೊಂದಿಗೆ ಬರುತ್ತಾನೆ.",
+    "back": "Then the king of gods Indra comes with a chariot to take him to heaven alive.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "This dog is devoted to me, says Yudhishthira. He should come too.",
+    "text": "ಈ ನಾಯಿಗೆ ನನ್ನ ಮೇಲೆ ತುಂಬಾ ಭಕ್ತಿ, ಎನ್ನುತ್ತಾನೆ ಯುಧಿಷ್ಠಿರ. ಇದೂ ಬರಬೇಕು.",
+    "back": "This dog has great devotion to me, says Yudhishthira. This too should come.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Indra refuses. Heaven has no place for people with dogs. You left your brothers behind. Why not a dog?",
+    "text": "ಇಂದ್ರ ಒಪ್ಪುವುದಿಲ್ಲ. ನಾಯಿ ಇರುವವರಿಗೆ ಸ್ವರ್ಗದಲ್ಲಿ ಜಾಗವಿಲ್ಲ. ನಿನ್ನ ತಮ್ಮಂದಿರನ್ನು ಬಿಟ್ಟು ಬಂದೆ. ನಾಯಿಯನ್ನು ಏಕೆ ಬಿಡಬಾರದು?",
+    "back": "Indra does not agree. In heaven there is no place for those who have dogs. You left your younger brothers and came. Why should the dog not be left?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ನಿನ್ನ ತಮ್ಮಂದಿರನ್ನು ಬಿಟ್ಟು ಬಂದೆ",
+        "issue": "adds 'and came' (ಬಂದೆ) which is not in the English 'You left your brothers behind.'"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "They were dead, he answers. I could not bring them back. But I never left them while they lived. I will not abandon this dog for my own happiness.",
+    "text": "ಅವರು ಸತ್ತಿದ್ದರು, ಎಂದು ಅವನು ಉತ್ತರಿಸುತ್ತಾನೆ. ಅವರನ್ನು ಮರಳಿ ತರಲು ನನ್ನಿಂದ ಆಗಲಿಲ್ಲ. ಆದರೆ ಬದುಕಿರುವಾಗ ಅವರನ್ನು ಎಂದೂ ಬಿಡಲಿಲ್ಲ. ನನ್ನ ಸುಖಕ್ಕಾಗಿ ಈ ನಾಯಿಯನ್ನು ಬಿಡುವುದಿಲ್ಲ.",
+    "back": "They were dead, thus he answers. To bring them back was not possible for me. But while they were alive, I never left them. For my own happiness, I will not leave this dog.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then the dog changes. He is Dharma, the god of righteousness. He tells Yudhishthira: no one in heaven is your equal.",
+    "text": "ಆಗ ಆ ನಾಯಿಯ ರೂಪ ಬದಲಾಗುತ್ತದೆ. ಅವನೇ ಧರ್ಮದೇವ, ನೀತಿಯ ದೇವರು. ಅವನು ಯುಧಿಷ್ಠಿರನಿಗೆ ಹೇಳುತ್ತಾನೆ: ಸ್ವರ್ಗದಲ್ಲಿ ನಿನಗೆ ಸಮಾನರು ಯಾರೂ ಇಲ್ಲ.",
+    "back": "Then that dog's form changes. He himself is Dharmadeva, the god of morality. He tells Yudhishthira: in heaven no one equal to you is there.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Would you refuse heaven for a dog?",
+    "text": "ನೀವಾಗಿದ್ದರೆ ಒಂದು ನಾಯಿಗಾಗಿ ಸ್ವರ್ಗವನ್ನೇ ಬೇಡ ಎನ್ನುತ್ತಿದ್ದಿರಾ?",
+    "back": "If you were [in that position], for a dog would you say no to heaven itself?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next, from the Ramayana: Rama is told to give up his throne for fourteen years in the forest.",
+    "text": "ಮುಂದಿನ ಕಥೆ, ರಾಮಾಯಣದಿಂದ: ಸಿಂಹಾಸನ ಬಿಟ್ಟು ಹದಿನಾಲ್ಕು ವರ್ಷ ಕಾಡಿನಲ್ಲಿರಲು ರಾಮನಿಗೆ ಹೇಳುತ್ತಾರೆ.",
+    "back": "Next story, from the Ramayana: leaving the throne, to live in the forest for fourteen years, they tell Rama.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ರಾಮನಿಗೆ ಹೇಳುತ್ತಾರೆ",
+        "issue": "The English is passive 'Rama is told', but the Kannada uses active voice with an implied agent 'they tell Rama', adding a different person."
+      }
+    ]
+  }
+]

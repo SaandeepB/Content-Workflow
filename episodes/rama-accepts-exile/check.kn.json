@@ -1,0 +1,105 @@
+[
+  {
+    "line": "hook",
+    "english": "Rama should be king today. He's banished instead.",
+    "text": "ಇಂದು ರಾಮ ರಾಜನಾಗಬೇಕಿತ್ತು. ಆದರೆ ಅವನನ್ನು ಕಾಡಿಗೆ ಕಳುಹಿಸುತ್ತಾರೆ.",
+    "back": "Today Rama was to become king. But he is being sent to the forest.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Rama finds his father, the king, in tears. The king says his name, and cannot say another word.",
+    "text": "ರಾಮ ತನ್ನ ತಂದೆ ರಾಜನನ್ನು ಕಣ್ಣೀರಿನಲ್ಲಿ ಕಾಣುತ್ತಾನೆ. ರಾಜ ಅವನ ಹೆಸರು ಹೇಳಿ, ಮತ್ತೊಂದು ಮಾತನ್ನೂ ಆಡಲಾರ.",
+    "back": "Rama sees his father the king in tears. The king says his name, and cannot say another word.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Queen Kaikeyi will explain, but only if Rama first swears to keep his father's promise. He gives his word.",
+    "text": "ರಾಣಿ ಕೈಕೇಯಿ ವಿವರಿಸುತ್ತಾಳೆ, ಆದರೆ ಮೊದಲು ತಂದೆಯ ಮಾತನ್ನು ಉಳಿಸುವುದಾಗಿ ರಾಮ ಪ್ರಮಾಣ ಮಾಡಬೇಕು. ಅವನು ಮಾತು ಕೊಡುತ್ತಾನೆ.",
+    "back": "Queen Kaikeyi explains, but first Rama must swear to keep the father's word. He gives his word.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Years ago she saved the king's life, and he promised her two wishes. Now she names them. Her son Bharat will be king. Rama will spend fourteen years in the forest.",
+    "text": "ವರ್ಷಗಳ ಹಿಂದೆ ಅವಳು ರಾಜನ ಜೀವ ಉಳಿಸಿದ್ದಳು, ಅವನು ಎರಡು ವರ ಕೊಡುವುದಾಗಿ ಮಾತು ಕೊಟ್ಟಿದ್ದ. ಈಗ ಅವಳು ಅವುಗಳನ್ನು ಕೇಳುತ್ತಾಳೆ. ಅವಳ ಮಗ ಭರತ ರಾಜನಾಗಬೇಕು. ರಾಮ ಹದಿನಾಲ್ಕು ವರ್ಷ ಕಾಡಿನಲ್ಲಿರಬೇಕು.",
+    "back": "Years ago she saved the king's life, he had promised to give two boons. Now she asks them. Her son Bharat must become king. Rama must spend fourteen years in the forest.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಈಗ ಅವಳು ಅವುಗಳನ್ನು ಕೇಳುತ್ತಾಳೆ",
+        "issue": "The English says she names the two wishes, but the Kannada says she asks for them."
+      },
+      {
+        "kind": "meaning",
+        "words": "ಅವಳ ಮಗ ಭರತ ರಾಜನಾಗಬೇಕು",
+        "issue": "The English says her son Bharat will be king, but the Kannada uses an obligation marker making it stronger."
+      },
+      {
+        "kind": "meaning",
+        "words": "ರಾಮ ಹದಿನಾಲ್ಕು ವರ್ಷ ಕಾಡಿನಲ್ಲಿರಬೇಕು",
+        "issue": "The English says Rama will spend fourteen years in the forest, but the Kannada uses an obligation marker making it stronger."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Only one thing hurts Rama. His father did not tell him himself.",
+    "text": "ರಾಮನಿಗೆ ಒಂದೇ ಒಂದು ನೋವು. ತಂದೆ ತಾವಾಗಿಯೇ ತನಗೆ ಹೇಳಲಿಲ್ಲ.",
+    "back": "To Rama only one pain. Father by themselves to him did not tell.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ರಾಮನಿಗೆ ಒಂದೇ ಒಂದು ನೋವು",
+        "issue": "in English the line says 'Only one thing hurts Rama', but the Kannada just states 'To Rama only one pain', dropping the verb 'hurts' and the word 'thing', so it reads as Rama having a single pain rather than one thing causing him pain"
+      },
+      {
+        "kind": "language",
+        "words": "ತಾವಾಗಿಯೇ",
+        "issue": "in English the line says 'His father did not tell him himself', but the Kannada uses 'ತಾವಾಗಿಯೇ' which is an unnatural reflexive for a singular male and more means 'on his own' rather than 'himself'"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "I would have given Bharat everything without being asked, he says. I will leave today.",
+    "text": "ಕೇಳದಿದ್ದರೂ ಭರತನಿಗೆ ಎಲ್ಲವನ್ನೂ ಕೊಡುತ್ತಿದ್ದೆ, ಎನ್ನುತ್ತಾನೆ. ನಾನು ಇಂದೇ ಹೊರಡುತ್ತೇನೆ.",
+    "back": "Even if not asked, I would have given everything to Bharat, he says. I will leave today itself.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The king cries out and faints. Rama lifts him up. A son's first duty, he says, is to keep his father's word.",
+    "text": "ರಾಜ ಕೂಗಿ ಮೂರ್ಛೆ ಹೋಗುತ್ತಾನೆ. ರಾಮ ಅವನನ್ನು ಎತ್ತುತ್ತಾನೆ. ತಂದೆಯ ಮಾತನ್ನು ಉಳಿಸುವುದೇ ಮಗನ ಮೊದಲ ಕರ್ತವ್ಯ, ಎನ್ನುತ್ತಾನೆ.",
+    "back": "The king cries out and faints. Rama lifts him up. To keep the father's word is the son's first duty, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then he walks out, past the vessels set ready for his crowning. Nobody can tell from his face that anything has changed.",
+    "text": "ನಂತರ ಪಟ್ಟಾಭಿಷೇಕಕ್ಕೆ ಸಿದ್ಧವಾಗಿಟ್ಟ ಕಲಶಗಳನ್ನು ದಾಟಿ ಹೊರಗೆ ನಡೆಯುತ್ತಾನೆ. ಏನಾದರೂ ಬದಲಾಗಿದೆ ಎಂದು ಅವನ ಮುಖ ನೋಡಿ ಯಾರೂ ಹೇಳಲಾರರು.",
+    "back": "Then crossing the vessels kept ready for the coronation he walks out. Having seen his face, no one can say that anything has changed.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is obeying an unfair order a virtue?",
+    "text": "ಅನ್ಯಾಯದ ಆಜ್ಞೆಯನ್ನು ಪಾಲಿಸುವುದು ಸದ್ಗುಣವೇ?",
+    "back": "Is obeying an unfair order a virtue?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Rama shoots Vali from hiding.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ರಾಮ ಮರೆಯಲ್ಲಿ ನಿಂತು ವಾಲಿಯ ಮೇಲೆ ಬಾಣ ಬಿಡುತ್ತಾನೆ.",
+    "back": "Next story: Rama standing in hiding shoots an arrow on Vali.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಬಾಣ ಬಿಡುತ್ತಾನೆ",
+        "issue": "The English says Rama shoots Vali from hiding, but the Kannada adds the detail of an arrow being shot."
+      }
+    ]
+  }
+]

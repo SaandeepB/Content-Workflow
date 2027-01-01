@@ -1,0 +1,86 @@
+[
+  {
+    "line": "hook",
+    "english": "Son, give me your youth.",
+    "text": "மகனே, உன் இளமையை எனக்குக் கொடு.",
+    "back": "Son, give your youth to me.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Yayati has secret children with another woman. His wife's father curses him with old age.",
+    "text": "யயாதி மன்னனுக்கு வேறொரு பெண்ணுடன் ரகசியமாகக் குழந்தைகள் இருக்கிறார்கள். அவன் மனைவியின் தந்தை அவனுக்கு முதுமையைச் சாபமாகக் கொடுக்கிறார்.",
+    "back": "King Yayati has secret children with another woman. His wife's father gives him old age as a curse.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "At once, his hair turns white and his skin wrinkles.",
+    "text": "அந்தக் கணமே அவன் முடி நரைக்கிறது, தோல் சுருங்குகிறது.",
+    "back": "At that very moment, his hair turns grey, skin wrinkles.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "But he can swap. His old age, for someone else's youth.",
+    "text": "ஆனால் அவன் மாற்றிக்கொள்ளலாம். தன் முதுமையைக் கொடுத்து, வேறொருவரின் இளமையைப் பெறலாம்.",
+    "back": "But he can exchange. Giving his old age, he can get another's youth.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "He asks his sons. Just for a thousand years, he says.",
+    "text": "அவன் தன் மகன்களிடம் கேட்கிறான். ஆயிரம் ஆண்டுகளுக்கு மட்டும், என்கிறான்.",
+    "back": "He asks his sons. Only for a thousand years, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Four sons refuse. He curses them all.",
+    "text": "நான்கு மகன்கள் மறுக்கிறார்கள். அவர்கள் எல்லோரையும் அவன் சபிக்கிறான்.",
+    "back": "Four sons refuse. He curses all of them.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The youngest, Puru, says yes. He turns old, so that his father can be young.",
+    "text": "கடைசி மகன் புரு சம்மதிக்கிறான். தந்தை இளமையாக இருக்க, அவன் முதியவனாகிறான்.",
+    "back": "The last son Puru agrees. For the father to be young, he becomes old.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "A thousand years of pleasure go by. Then the king calls his son back.",
+    "text": "இன்பத்தில் ஆயிரம் ஆண்டுகள் கழிகின்றன. பிறகு மன்னன் தன் மகனைத் திரும்ப அழைக்கிறான்.",
+    "back": "In pleasure, a thousand years pass. Then the king calls his son back.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "I enjoyed everything, and I still want more, he says. Desire grows like a fed fire.",
+    "text": "எல்லாவற்றையும் அனுபவித்தேன், இன்னும் வேண்டும், என்கிறான். நெய் ஊற்றிய நெருப்பைப் போல ஆசை வளர்கிறது.",
+    "back": "I experienced everything, still want, he says. Like fire to which ghee is poured, desire grows.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "He gives the youth back, takes his old age, and leaves for the forest.",
+    "text": "அவன் இளமையைத் திருப்பிக் கொடுத்து, தன் முதுமையை ஏற்று, காட்டுக்குப் போகிறான்.",
+    "back": "He gives back the youth, accepts his old age, and goes to the forest.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "The year is almost over. Would more time be enough?",
+    "text": "ஆண்டு முடியப் போகிறது. இன்னும் நேரம் கிடைத்தால் போதுமா?",
+    "back": "The year is about to end. If more time is obtained, will it be enough?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: an elephant with six faces and twelve feet.",
+    "text": "அடுத்த கதை: ஆறு முகங்களும் பன்னிரண்டு கால்களும் கொண்ட ஒரு யானை.",
+    "back": "Next story: an elephant with six faces and twelve feet.",
+    "problems": []
+  }
+]

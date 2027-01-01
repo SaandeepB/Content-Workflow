@@ -1,0 +1,92 @@
+[
+  {
+    "line": "hook",
+    "english": "A worm bores into Karna. He won't move.",
+    "text": "ఒక పురుగు కర్ణుడి శరీరాన్ని తొలుస్తోంది. అతను కదలడు.",
+    "back": "A worm is boring into Karna's body. He will not move.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He must not wake the man asleep on his lap. This is Parashurama, his teacher.",
+    "text": "తన ఒడిలో నిద్రపోతున్న మనిషిని అతను లేపకూడదు. ఆయన పరశురాముడు, అతని గురువు.",
+    "back": "He should not wake the man sleeping on his lap. He is Parashurama, his teacher.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Karna wants a forbidden weapon, to fight his great rival, Arjuna.",
+    "text": "తన గొప్ప ప్రత్యర్థి అర్జునుడితో పోరాడటానికి, కర్ణుడికి ఒక నిషేధిత అస్త్రం కావాలి.",
+    "back": "To fight with his great rival Arjuna, Karna needs a forbidden weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "His first teacher said no: only Brahmins, or warriors who had done hard penance, may learn it.",
+    "text": "అతని మొదటి గురువు కాదన్నాడు: బ్రాహ్మణులు, లేదా కఠిన తపస్సు చేసిన యోధులు మాత్రమే దాన్ని నేర్చుకోవచ్చు.",
+    "back": "His first teacher said no: Brahmins, or warriors who did hard penance, only they can learn it.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So Karna came here, and lied. I am a Brahmin, he said.",
+    "text": "అందుకే కర్ణుడు ఇక్కడికి వచ్చి, అబద్ధం చెప్పాడు. నేను బ్రాహ్మణుడిని, అన్నాడు.",
+    "back": "That's why Karna came here and told a lie. I am a Brahmin, he said.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Parashurama grew fond of him, and taught him the weapon.",
+    "text": "పరశురాముడికి అతని మీద ఇష్టం పెరిగింది, ఆ అస్త్రాన్ని నేర్పాడు.",
+    "back": "Parashurama grew fond of him, and taught that weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Now Karna's blood touches him, and he wakes.",
+    "text": "ఇప్పుడు కర్ణుడి రక్తం ఆయనకు తగులుతుంది, ఆయన మేల్కొంటాడు.",
+    "back": "Now Karna's blood touches him, and he wakes.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "No Brahmin could bear such pain, he says. Tell me the truth.",
+    "text": "ఏ బ్రాహ్మణుడూ ఇంత నొప్పిని భరించలేడు, అంటాడు. నాకు నిజం చెప్పు.",
+    "back": "No Brahmin can bear such pain, he says. Tell me the truth.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Karna lies on the ground, shaking. I did it to get the weapon, he says.",
+    "text": "కర్ణుడు వణుకుతూ నేల మీద పడి ఉన్నాడు. ఆ అస్త్రం కోసమే ఇలా చేశాను, అంటాడు.",
+    "back": "Karna is lying on the ground shaking. I did it for that weapon only, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "కోసమే",
+        "issue": "Added 'only' which is not in the English."
+      }
+    ]
+  },
+  {
+    "line": "beat 9",
+    "english": "Then you will forget it, says his teacher, when you fight your equal. Go. This is no place for liars.",
+    "text": "అయితే నీకు సమానమైన వాడితో పోరాడేటప్పుడు, అంటాడు గురువు, నువ్వు దాన్ని మర్చిపోతావు. వెళ్ళు. అబద్ధాలకోరులకు ఇక్కడ చోటు లేదు.",
+    "back": "But when you fight with a person equal to you, says the teacher, you will forget it. Go. There is no place here for liars.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does one lie cancel everything you earned?",
+    "text": "ఒక్క అబద్ధం మీరు కష్టపడి సంపాదించినదంతా చెరిపేస్తుందా?",
+    "back": "Does one lie erase everything you earned with difficulty?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a god in disguise asks for Karna's armour.",
+    "text": "తర్వాతి కథ: మారువేషంలో వచ్చిన ఒక దేవుడు కర్ణుడి కవచం అడుగుతాడు.",
+    "back": "Next story: a god who came in disguise asks for Karna's armour.",
+    "problems": []
+  }
+]

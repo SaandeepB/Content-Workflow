@@ -1,0 +1,104 @@
+[
+  {
+    "line": "hook",
+    "english": "Which of your children would you sell?",
+    "text": "आप अपने किस बच्चे को बेचेंगे?",
+    "back": "Which of your children will you sell?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "बेचेंगे",
+        "issue": "in English the line uses conditional 'would you sell' but the Hindi uses future 'will you sell'"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "A god stole a king's sacrificial horse. Now a man must die in its place, says the priest.",
+    "text": "एक देवता ने राजा का यज्ञ का घोड़ा चुरा लिया। अब उसकी जगह एक आदमी को मरना होगा, पुरोहित कहता है।",
+    "back": "A god stole the king's sacrificial horse. Now a man must die in its place, the priest says.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "The king offers a hermit a hundred thousand cows for one son.",
+    "text": "राजा एक मुनि को एक बेटे के बदले एक लाख गायें देने का प्रस्ताव रखता है।",
+    "back": "The king places a proposal to give a hermit one hundred thousand cows in exchange for one son.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Never my eldest, says the father. Not my youngest, says the mother.",
+    "text": "सबसे बड़ा कभी नहीं दूँगा, पिता कहते हैं। सबसे छोटा नहीं दूँगी, माँ कहती है।",
+    "back": "I will never give the eldest, says the father. I will not give the youngest, says the mother.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So the middle son speaks. Then I am the one you sell. Take me.",
+    "text": "तब मँझला बेटा बोलता है। तो आप मुझे ही बेच रहे हैं। मुझे ले चलिए।",
+    "back": "Then the middle son speaks. So you are selling me only. Take me.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "On the road, he sees his uncle, a sage, and runs to him, weeping.",
+    "text": "रास्ते में उसे अपने मामा दिखते हैं, जो एक ऋषि हैं, और वह रोते हुए उनके पास दौड़ता है।",
+    "back": "On the road, he sees his maternal uncle, who is a sage, and he runs to him weeping.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "मामा",
+        "issue": "in English the line says 'uncle' but the Hindi specifies 'maternal uncle'"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "I have no father, he says, and no mother. Save me.",
+    "text": "मेरा न कोई पिता है, वह कहता है, न कोई माँ। मुझे बचाइए।",
+    "back": "I have no father, he says, nor any mother. Save me.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "The sage tells his own sons to die in the boy's place. They mock him. He curses them.",
+    "text": "ऋषि अपने बेटों से कहते हैं कि वे लड़के की जगह मरें। वे उनका मज़ाक उड़ाते हैं। ऋषि उन्हें शाप देते हैं।",
+    "back": "The sage tells his sons to die in the boy's place. They mock him. The sage curses them.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Then he teaches the boy two hymns.",
+    "text": "फिर वे लड़के को दो स्तुतियाँ सिखाते हैं।",
+    "back": "Then they teach the boy two hymns.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "Tied to the post, he sings. And the gods let him live.",
+    "text": "खंभे से बँधा हुआ, वह गाता है। और देवता उसे जीने देते हैं।",
+    "back": "Tied to the post, he sings. And the gods let him live.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Who failed him more: his father, or his mother?",
+    "text": "उसके साथ ज़्यादा ग़लत किसने किया: पिता ने, या माँ ने?",
+    "back": "Who did more wrong to him: the father, or the mother?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ज़्यादा ग़लत किसने किया",
+        "issue": "in English the line asks who failed him more, but the Hindi asks who did more wrong"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna lies to his teacher, to learn a forbidden weapon.",
+    "text": "अगली कहानी: एक वर्जित अस्त्र सीखने के लिए, कर्ण अपने गुरु से झूठ बोलता है।",
+    "back": "Next story: to learn a forbidden weapon, Karna lies to his teacher.",
+    "problems": []
+  }
+]

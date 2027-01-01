@@ -1,0 +1,79 @@
+{
+  "hook": {
+    "text": "Leave her, or let her starve with you?",
+    "passage_ids": [
+      "MB-03-061-001b",
+      "MB-03-062-002b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "King Nala has lost his kingdom at dice. His wife, Damayanti, leaves the city with him.",
+      "passage_ids": [
+        "MB-03-059-001a",
+        "MB-03-059-001b",
+        "MB-03-061-001a"
+      ]
+    },
+    {
+      "text": "Anyone who helps them will be put to death.",
+      "passage_ids": [
+        "MB-03-061-001b"
+      ]
+    },
+    {
+      "text": "Starving, he throws his only cloth over some birds. They fly away with it.",
+      "passage_ids": [
+        "MB-03-061-001b",
+        "MB-03-061-001c"
+      ]
+    },
+    {
+      "text": "He keeps showing her the road to her father's land. Do you mean to leave me, she asks.",
+      "passage_ids": [
+        "MB-03-061-001d",
+        "MB-03-061-001e"
+      ]
+    },
+    {
+      "text": "I could leave myself, he says, but never you.",
+      "passage_ids": [
+        "MB-03-061-001e"
+      ]
+    },
+    {
+      "text": "They lie down on the bare ground. She sleeps. He cannot rest.",
+      "passage_ids": [
+        "MB-03-062-002a"
+      ]
+    },
+    {
+      "text": "With me, she will only suffer, he thinks. Alone, she may find her family.",
+      "passage_ids": [
+        "MB-03-062-002b"
+      ]
+    },
+    {
+      "text": "A dark spirit pulls him away. Love pulls him back. Again and again, he returns.",
+      "passage_ids": [
+        "MB-03-062-002b",
+        "MB-03-062-002d"
+      ]
+    },
+    {
+      "text": "Then he is gone, and she is alone in the forest.",
+      "passage_ids": [
+        "MB-03-062-002d"
+      ]
+    }
+  ],
+  "closing_question": "Can leaving someone be an act of love?",
+  "teaser": {
+    "text": "Next: a queen drowns her babies, and the king says nothing.",
+    "passage_ids": [
+      "MB-01-098-001b",
+      "MB-01-098-001c"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

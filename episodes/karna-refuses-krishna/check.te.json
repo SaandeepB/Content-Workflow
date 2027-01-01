@@ -1,0 +1,84 @@
+[
+  {
+    "line": "hook",
+    "english": "Karna is offered the whole earth. He thinks the war is already lost. He still says no.",
+    "text": "కర్ణుడికి భూమి మొత్తం ఇస్తామంటున్నారు. యుద్ధం ఓడిపోయినట్టేనని అతను అనుకుంటాడు. అయినా వద్దంటాడు.",
+    "back": "They are offering the whole earth to Karna. He thinks the war is as good as lost. Still he says no.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "War is coming. Krishna takes Karna out in his chariot. You are Kunti's son, he says, born before Yudhishthira. The Pandavas are your brothers.",
+    "text": "యుద్ధం రాబోతోంది. కృష్ణుడు కర్ణుడిని రథంలో తీసుకెళ్తాడు. నువ్వు కుంతి కొడుకువి, అంటాడు, యుధిష్ఠిరుడి కంటే ముందు పుట్టావు. పాండవులు నీ తమ్ముళ్ళు.",
+    "back": "War is coming. Krishna takes Karna in the chariot. You are Kunti's son, he says, born before Yudhishthira. The Pandavas are your younger brothers.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Come with me today. Yudhishthira will be your heir. Arjuna will drive your chariot. You will rule the whole earth.",
+    "text": "ఈరోజే నాతో రా. యుధిష్ఠిరుడు నీకు యువరాజు అవుతాడు. అర్జునుడు నీ రథం నడుపుతాడు. భూమి మొత్తాన్ని నువ్వు పాలిస్తావు.",
+    "back": "Come with me today. Yudhishthira will become your crown prince. Arjuna will drive your chariot. You will rule the whole earth.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "యుధిష్ఠిరుడు నీకు యువరాజు అవుతాడు",
+        "issue": "The Telugu says Yudhishthira will become your crown prince, but the English says Yudhishthira will be your heir."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Karna already knows. But Kunti abandoned him at birth. Adhiratha and Radha raised him with love. He will not break those bonds for the whole earth.",
+    "text": "కర్ణుడికి ఇది ముందే తెలుసు. కానీ కుంతి అతన్ని పుట్టగానే వదిలేసింది. అధిరథుడు, రాధ ప్రేమగా పెంచారు. భూమంతా ఇచ్చినా ఆ బంధాలు తెంచుకోడు.",
+    "back": "Karna knows this beforehand. But Kunti abandoned him as soon as he was born. Adhiratha and Radha raised with love. Even if the whole earth is given, he will not break those bonds.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "And Duryodhana is counting on him to fight Arjuna. Karna will not betray him.",
+    "text": "అర్జునుడితో కర్ణుడు పోరాడతాడని దుర్యోధనుడు నమ్ముకున్నాడు. కర్ణుడు అతనికి ద్రోహం చేయడు.",
+    "back": "Duryodhana has believed that Karna will fight with Arjuna. Karna will not betray him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Keep this secret, he says. If Yudhishthira learns the truth, he will refuse the throne. And if the empire comes to me, I will give it to Duryodhana.",
+    "text": "దీన్ని రహస్యంగా ఉంచండి, అంటాడు. నిజం తెలిస్తే, యుధిష్ఠిరుడు సింహాసనం వద్దంటాడు. రాజ్యం నాకొస్తే, దాన్ని దుర్యోధనుడికి ఇచ్చేస్తాను.",
+    "back": "Keep this secret, he says. If the truth is known, Yudhishthira will refuse the throne. If the kingdom comes to me, I will give it to Duryodhana.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Yet Karna calls Yudhishthira fit to rule. He regrets his harsh words to the Pandavas. He even foresees Arjuna killing him.",
+    "text": "అయినా యుధిష్ఠిరుడు పాలనకు తగినవాడని కర్ణుడు అంటాడు. పాండవులను అన్న కఠిన మాటలకు బాధపడతాడు. అర్జునుడి చేతిలో తన చావు ముందే కనిపిస్తుంది.",
+    "back": "Yet Yudhishthira is fit to rule, Karna says. He feels pain for the harsh words said to the Pandavas. His death is seen beforehand in Arjuna's hand.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "పాండవులను అన్న",
+        "issue": "The accusative case is used instead of the dative for the indirect object; a native speaker would say పాండవులకు అన్న."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Still, he asks Krishna for one thing. Bring Arjuna to me for battle.",
+    "text": "అయినా కృష్ణుడిని ఒక్కటే అడుగుతాడు. యుద్ధానికి అర్జునుడిని నా ముందుకు తీసుకురండి.",
+    "back": "Yet he asks Krishna for only one thing. Bring Arjuna to me for battle.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is loyalty a virtue when your side is wrong?",
+    "text": "మీ పక్షం తప్పైతే, విశ్వాసంగా ఉండటం మంచి గుణమేనా?",
+    "back": "If your side is wrong, is being loyal a good quality?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: one lie breaks the great Drona.",
+    "text": "తర్వాతి కథ: ఒక్క అబద్ధం మహా ద్రోణుడిని కూల్చేస్తుంది.",
+    "back": "Next story: one lie topples the great Drona.",
+    "problems": []
+  }
+]

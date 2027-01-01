@@ -1,0 +1,96 @@
+[
+  {
+    "line": "hook",
+    "english": "Save your brother, or obey him?",
+    "text": "అన్నను కాపాడతావా, అతని మాట వింటావా?",
+    "back": "Will you save the brother, or will you listen to his word?",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.",
+    "text": "రాముడు వేటకు వెళ్ళాడు. తన భార్య సీతకు కాపలా ఉండమని తమ్ముడు లక్ష్మణుడికి చెప్పాడు.",
+    "back": "Rama went to hunt. He told his younger brother Lakshmana to stand guard for his wife Sita.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Then a cry comes, in Rama's voice. Run, says Sita. Save him.",
+    "text": "అప్పుడు రాముడి గొంతుతో ఒక కేక వినిపిస్తుంది. పరుగెత్తు, అంటుంది సీత. అతన్ని కాపాడు.",
+    "back": "Then a cry is heard with Rama's voice. Run, says Sita. Save him.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
+    "text": "లక్ష్మణుడు కదలడు. ఈ లోకంలో రాముడిని ఎవరూ ఓడించలేరు, అంటాడు. అది అతని గొంతు కాదు.",
+    "back": "Lakshmana does not move. In this world no one can defeat Rama, he says. That is not his voice.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఈ లోకంలో",
+        "issue": "The English says 'No one alive can beat Rama' but the Telugu adds the phrase 'In this world' which is not in the approved line."
+      },
+      {
+        "kind": "meaning",
+        "words": "ఎవరూ",
+        "issue": "The English specifies 'No one alive' but the Telugu just says 'no one' (ఎవరూ), dropping the word 'alive'."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "It is a giant's trick. He left you in my care.",
+    "text": "ఇది ఒక రాక్షసుడి మోసం. అన్న మిమ్మల్ని నాకు అప్పగించి వెళ్ళాడు.",
+    "back": "This is a demon's trick. Brother has handed you over to me and left.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Sita is shaking with fear. You want him dead, she says, so that you can have me.",
+    "text": "సీత భయంతో వణుకుతోంది. అతను చావాలని నీ కోరిక, అంటుంది, అప్పుడు నన్ను దక్కించుకోవచ్చని.",
+    "back": "Sita is shaking with fear. Your desire is for him to die, she says, then I can be obtained.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "అప్పుడు నన్ను దక్కించుకోవచ్చని",
+        "issue": "The English says 'so that you can have me' but the Telugu renders it as 'then I can be obtained', dropping the 'you' and the purpose clause."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "Her words burn him like boiling water. He begs the gods of the forest to keep her safe.",
+    "text": "ఆమె మాటలు మరిగే నీళ్ళలా అతన్ని కాలుస్తాయి. ఆమెను క్షేమంగా ఉంచమని అడవి దేవతలను వేడుకుంటాడు.",
+    "back": "Her words burn him like boiling water. He begs the forest gods to keep her safe.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then he bows, and goes.",
+    "text": "తర్వాత అతను నమస్కరించి, వెళ్ళిపోతాడు.",
+    "back": "Then he bows, and goes.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.",
+    "text": "కానీ అతను చెప్పిందే నిజం. అది మోసమే. ఇప్పుడు ఒక సన్యాసి ఆమె దగ్గరకు వస్తాడు. అతను మారువేషంలో ఉన్న రాక్షసుల రాజు రావణుడు.",
+    "back": "But what he said is true. It is a trick. Now a holy man comes near her. He is Ravana, the demon king, in disguise.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Would you have gone?",
+    "text": "మీరైతే వెళ్ళేవారా?",
+    "back": "If you are [in that position], would you have gone?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king wants to buy a boy. One son says, take me.",
+    "text": "తర్వాతి కథ: ఒక రాజు ఒక అబ్బాయిని కొనాలనుకుంటాడు. ఒక కొడుకు, నన్ను తీసుకెళ్ళండి, అంటాడు.",
+    "back": "Next story: a king wants to buy a boy. One son says, take me.",
+    "problems": []
+  }
+]

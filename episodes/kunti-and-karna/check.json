@@ -1,0 +1,288 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: She is the mother of the Pandavas. The passages mention Kunti and 'her sons' and separately mention the Pandavas, but never explicitly state that Kunti is the mother of the Pandavas."
+    },
+    {
+      "line": "beat 3",
+      "problem": "missing: The telling occurs before the great war.. The provided passages do not mention the great war or the timing of this conversation relative to it."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Karna, you are my son. Now change sides.",
+      "passage_ids": [
+        "MB-05-145-002a",
+        "MB-05-145-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Kunti tells Karna that he is her son.",
+          "evidence": "Thou art Kunti's son, and not Radha's.",
+          "verdict": "supported",
+          "reason": "The passage records Kunti directly stating that Karna is her son and not Radha's."
+        },
+        {
+          "claim": "Kunti tells Karna to change sides and join the Pandavas.",
+          "evidence": "Snatching it back from Dhritarashtra's sons, do thou enjoy that prosperity.",
+          "verdict": "supported",
+          "reason": "The passage commands Karna to take back what was lost from Dhritarashtra's sons, which is a direct call to switch allegiance to the Pandavas."
+        },
+        {
+          "claim": "The speaker of the line is Kunti.",
+          "evidence": "Kunti said, 'Thou art Kunti's son, and not Radha's.",
+          "verdict": "supported",
+          "reason": "The passage attributes the speech to Kunti."
+        },
+        {
+          "claim": "The addressee of the line is Karna.",
+          "evidence": "O Karna, that divine Surya who blazeth forth in light and maketh everything visible, O foremost of all wielders of weapons, begat thee upon me.",
+          "verdict": "supported",
+          "reason": "The passage directly addresses Karna by name."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "She is Kunti, mother of the Pandavas. Karna is the enemy she fears most.",
+      "passage_ids": [
+        "MB-05-144-002a",
+        "MB-05-144-002b",
+        "MB-05-146-002d"
+      ],
+      "claims": [
+        {
+          "claim": "She is Kunti",
+          "evidence": "Kunti began to sigh heavily",
+          "verdict": "supported",
+          "reason": "The passage names Kunti as the one sighing and thinking within herself."
+        },
+        {
+          "claim": "She is the mother of the Pandavas",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages mention Kunti and 'her sons' and separately mention the Pandavas, but never explicitly state that Kunti is the mother of the Pandavas."
+        },
+        {
+          "claim": "Karna is the enemy she fears most",
+          "evidence": "It is this which burneth me at present",
+          "verdict": "supported",
+          "reason": "The passage singles out Karna as the one who 'burneth me at present', indicating he is the primary source of Kunti's fear."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Before she was married, she had a child by the sun god. She gave him up.",
+      "passage_ids": [
+        "MB-05-144-002c",
+        "MB-05-145-002a",
+        "MB-05-146-002a"
+      ],
+      "claims": [
+        {
+          "claim": "Kunti had a child by the sun god before she was married",
+          "evidence": "I summoned, during my maidenhood, the god Surya. He, therefore, who was held in my womb during my maidenhood",
+          "verdict": "supported",
+          "reason": "The passage states she summoned Surya during her maidenhood and he was held in her womb, which is before marriage."
+        },
+        {
+          "claim": "Kunti gave the child up",
+          "evidence": "I was abandoned by thee as soon as I was born.",
+          "verdict": "supported",
+          "reason": "Karna states in the passage that he was abandoned by Kunti as soon as he was born, confirming she gave him up."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Now, before the great war, she tells him. The Pandavas are your brothers. Join them.",
+      "passage_ids": [
+        "MB-05-145-002a",
+        "MB-05-145-002b",
+        "MB-05-146-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Kunti tells Karna that the Pandavas are his brothers.",
+          "evidence": "That thou, without knowing thy brothers, shouldst, therefore, from ignorance, wait upon Dhritarashtra's son",
+          "verdict": "supported",
+          "reason": "Kunti refers to Karna's brothers and implies they are the Pandavas by contrasting his current service to Dhritarashtra's son with his true lineage."
+        },
+        {
+          "claim": "Kunti tells Karna to join the Pandavas.",
+          "evidence": "Let the Kurus behold today the union of Karna and Arjuna.",
+          "verdict": "supported",
+          "reason": "Kunti explicitly calls for the union of Karna and Arjuna, which is a direct appeal to join the Pandava side."
+        },
+        {
+          "claim": "The telling occurs before the great war.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The provided passages do not mention the great war or the timing of this conversation relative to it."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+      "passage_ids": [
+        "MB-05-146-001",
+        "MB-05-146-002a"
+      ],
+      "claims": [
+        {
+          "claim": "A voice comes from the sun.",
+          "evidence": "Karna heard an affectionate voice issued out of the solar circle.",
+          "verdict": "supported",
+          "reason": "The passage describes a voice issued out of the solar circle, which corresponds to the sun."
+        },
+        {
+          "claim": "His father says the words are true.",
+          "evidence": "The words said by Pritha are true.",
+          "verdict": "supported",
+          "reason": "The voice uttered by Surya states that the words said by Pritha are true."
+        },
+        {
+          "claim": "His father tells Karna to do as she asks.",
+          "evidence": "O Karna, act according to the words of thy mother.",
+          "verdict": "supported",
+          "reason": "The voice instructs Karna to act according to the words of his mother, matching the command to do as she asks."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "You left me at birth, says Karna. What enemy has hurt me more?",
+      "passage_ids": [
+        "MB-05-146-002a"
+      ],
+      "claims": [
+        {
+          "claim": "Karna says that Kunti abandoned him as soon as he was born.",
+          "evidence": "O mother, I was abandoned by thee as soon as I was born.",
+          "verdict": "supported",
+          "reason": "The passage records Karna stating he was abandoned by Kunti immediately after birth."
+        },
+        {
+          "claim": "Karna describes the abandonment as a great injury involving risk to life.",
+          "evidence": "This great injury, involving risk to life itself, that thou didst me",
+          "verdict": "supported",
+          "reason": "The passage explicitly labels the abandonment a great injury."
+        },
+        {
+          "claim": "Karna asks what enemy would have done him a greater injury.",
+          "evidence": "What enemy would have done me a greater injury?",
+          "verdict": "supported",
+          "reason": "The passage contains this direct question from Karna."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Duryodhana's family honoured me. They are counting on me. I will fight for them.",
+      "passage_ids": [
+        "MB-05-146-002b",
+        "MB-05-146-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana's family honoured Karna",
+          "evidence": "they always wait on me respectfully, and always bow down to me",
+          "verdict": "supported",
+          "reason": "The passage states that Dhritarashtra's sons wait on and bow down to Karna, which constitutes honour."
+        },
+        {
+          "claim": "They are counting on him",
+          "evidence": "With me as their boat, they desire to cross the impassable ocean of battle",
+          "verdict": "supported",
+          "reason": "The passage indicates they rely on him to cross the battle."
+        },
+        {
+          "claim": "He will fight for them",
+          "evidence": "I shall certainly act for them, reckless of even my life",
+          "verdict": "supported",
+          "reason": "The passage explicitly says he will act for them and fight for Dhritarashtra's son."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "But he makes her a promise. He will kill none of her sons, except Arjuna.",
+      "passage_ids": [
+        "MB-05-146-002d"
+      ],
+      "claims": [
+        {
+          "claim": "Karna makes a promise to Kunti.",
+          "evidence": "Thou hast, however, O grinder of foes, granted to four of thy brothers the pledge of safety.",
+          "verdict": "supported",
+          "reason": "Kunti acknowledges in the passage that Karna granted a pledge of safety to her sons."
+        },
+        {
+          "claim": "He will not slay Kunti's other sons.",
+          "evidence": "and the twins, though capable of being withstood by me in tight and capable also of being slain, shall not yet be slain by me.",
+          "verdict": "supported",
+          "reason": "The passage states that Kunti's other sons shall not yet be slain by Karna."
+        },
+        {
+          "claim": "The exception is Arjuna, with whom he will fight.",
+          "evidence": "It is with Arjuna alone, among all the combatants of Yudhishthira, that I will fight.",
+          "verdict": "supported",
+          "reason": "The passage states that Karna will fight Arjuna alone among the combatants."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "One of us will die, he says. You will still have five sons.",
+      "passage_ids": [
+        "MB-05-146-002d"
+      ],
+      "claims": [
+        {
+          "claim": "Karna says that one of the two will die.",
+          "evidence": "either with me, or with Arjuna, and myself slain",
+          "verdict": "supported",
+          "reason": "The passage is a direct speech by Karna stating that either he or Arjuna will be slain."
+        },
+        {
+          "claim": "One of the two will die (slain).",
+          "evidence": "either with me, or with Arjuna, and myself slain",
+          "verdict": "supported",
+          "reason": "The phrase indicates one of the two combatants will be slain."
+        },
+        {
+          "claim": "Kunti will still have five sons.",
+          "evidence": "the number of thy sons will never be less than five. Five it will always be",
+          "verdict": "supported",
+          "reason": "The passage states the number of Kunti's sons will never be less than five and will always be five."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Karna has one spear, and he is saving it for Arjuna.",
+      "passage_ids": [
+        "MB-07-173-002a",
+        "MB-03-308-004a"
+      ],
+      "claims": [
+        {
+          "claim": "Karna has one spear",
+          "evidence": "The blazing dart, resembling a mighty meteor, given him by Vasava, is still with him",
+          "verdict": "supported",
+          "reason": "The passage states the blazing dart is still with Karna."
+        },
+        {
+          "claim": "He is saving it for Arjuna",
+          "evidence": "kept for thee with care, by the Suta's son",
+          "verdict": "supported",
+          "reason": "The passage says the dart is kept for thee (Arjuna) with care by the Suta's son."
+        }
+      ]
+    }
+  ]
+}

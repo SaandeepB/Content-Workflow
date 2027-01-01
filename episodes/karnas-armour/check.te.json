@@ -1,0 +1,79 @@
+[
+  {
+    "line": "hook",
+    "english": "Give away this armour, Karna, and you die.",
+    "text": "ఈ కవచం ఇచ్చేస్తే, కర్ణా, నువ్వు చనిపోతావు.",
+    "back": "If you give away this armour, Karna, you will die.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The sun god warns him in a dream. Karna was born in golden armour and earrings. With them, no one can kill him.",
+    "text": "సూర్యదేవుడు అతన్ని కలలో హెచ్చరిస్తాడు. కర్ణుడు బంగారు కవచం, కుండలాలతో పుట్టాడు. అవి ఉండగా, అతన్ని ఎవరూ చంపలేరు.",
+    "back": "The sun god warns him in a dream. Karna was born with golden armour and earrings. While they are there, no one can kill him.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "But he never refuses a Brahmin. So Indra, a god who helps his enemies, will come dressed as one.",
+    "text": "కానీ అతను ఏ బ్రాహ్మణుడికీ కాదనడు. అందుకే అతని శత్రువులకు సాయం చేసే దేవుడు ఇంద్రుడు, బ్రాహ్మణుడి వేషంలో వస్తాడు.",
+    "back": "But he never refuses any Brahmin. That is why Indra, the god who helps his enemies, comes in the form of a Brahmin.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "I want fame, says Karna, even if it costs my life.",
+    "text": "నాకు కీర్తి కావాలి, అంటాడు కర్ణుడు, నా ప్రాణం పోయినా సరే.",
+    "back": "I want fame, says Karna, even if my life is lost.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Fame on a dead man, says the god, is like flowers on a corpse.",
+    "text": "చనిపోయినవాడి కీర్తి, అంటాడు సూర్యదేవుడు, శవం మీద పూల లాంటిది.",
+    "back": "The fame of a dead person, says the sun god, is like flowers on a corpse.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "The stranger comes. Karna offers gold, land, even a kingdom. He wants only what Karna was born with.",
+    "text": "ఆ అపరిచితుడు వస్తాడు. కర్ణుడు బంగారం, భూమి, చివరికి రాజ్యం కూడా ఇస్తానంటాడు. అతనికి కావాల్సింది కర్ణుడు పుట్టుకతో తెచ్చుకున్నది మాత్రమే.",
+    "back": "That stranger comes. Karna says he will give gold, land, finally even a kingdom. What he wants is only what Karna brought with birth.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "I knew who you were, says Karna. Give me a weapon in return.",
+    "text": "మీరెవరో నాకు ముందే తెలుసు, అంటాడు కర్ణుడు. బదులుగా నాకు ఒక ఆయుధం ఇవ్వండి.",
+    "back": "Who you are I knew before, says Karna. In return give me a weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Indra gives him a spear that never misses. But it will kill only one enemy.",
+    "text": "ఎప్పుడూ గురి తప్పని ఈటెను ఇంద్రుడు అతనికి ఇస్తాడు. కానీ అది ఒక్క శత్రువునే చంపుతుంది.",
+    "back": "Indra gives him a spear that never misses. But it will kill only one enemy.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Karna cuts the armour from his body, smiling.",
+    "text": "కర్ణుడు నవ్వుతూ తన శరీరం నుంచి కవచాన్ని కోసి తీస్తాడు.",
+    "back": "Karna, smiling, cuts the armour from his body and takes it out.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it generosity, or pride?",
+    "text": "ఇది దానగుణమా, గర్వమా?",
+    "back": "Is this generosity, or pride?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: his enemies' mother comes to Karna, with a secret.",
+    "text": "తర్వాతి కథ: అతని శత్రువుల తల్లి ఒక రహస్యంతో కర్ణుడి దగ్గరకు వస్తుంది.",
+    "back": "Next story: his enemies' mother comes to Karna with a secret.",
+    "problems": []
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "hook": {
+    "text": "Karna, you are my son. Now change sides.",
+    "passage_ids": [
+      "MB-05-145-002a",
+      "MB-05-145-002b"
+    ]
+  },
+  "beats": [
+    {
+      "text": "She is Kunti, mother of the Pandavas. Karna is the enemy she fears most.",
+      "passage_ids": [
+        "MB-05-144-002a",
+        "MB-05-144-002b",
+        "MB-05-146-002d"
+      ]
+    },
+    {
+      "text": "Before she was married, she had a child by the sun god. She gave him up.",
+      "passage_ids": [
+        "MB-05-144-002c",
+        "MB-05-145-002a",
+        "MB-05-146-002a"
+      ]
+    },
+    {
+      "text": "Now, before the great war, she tells him. The Pandavas are your brothers. Join them.",
+      "passage_ids": [
+        "MB-05-145-002a",
+        "MB-05-145-002b",
+        "MB-05-146-002b"
+      ]
+    },
+    {
+      "text": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+      "passage_ids": [
+        "MB-05-146-001",
+        "MB-05-146-002a"
+      ]
+    },
+    {
+      "text": "You left me at birth, says Karna. What enemy has hurt me more?",
+      "passage_ids": [
+        "MB-05-146-002a"
+      ]
+    },
+    {
+      "text": "Duryodhana's family honoured me. They are counting on me. I will fight for them.",
+      "passage_ids": [
+        "MB-05-146-002b",
+        "MB-05-146-002c"
+      ]
+    },
+    {
+      "text": "But he makes her a promise. He will kill none of her sons, except Arjuna.",
+      "passage_ids": [
+        "MB-05-146-002d"
+      ]
+    },
+    {
+      "text": "One of us will die, he says. You will still have five sons.",
+      "passage_ids": [
+        "MB-05-146-002d"
+      ]
+    }
+  ],
+  "closing_question": "What do you owe a mother who left you?",
+  "teaser": {
+    "text": "Next: Karna has one spear, and he is saving it for Arjuna.",
+    "passage_ids": [
+      "MB-07-173-002a",
+      "MB-03-308-004a"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

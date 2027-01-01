@@ -1,0 +1,75 @@
+{
+  "hook": {
+    "text": "His friends are weeping. Krishna is dancing.",
+    "passage_ids": [
+      "MB-07-180-001a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Bhima's son Ghatotkacha has just been killed. He was a giant, fighting for the Pandavas, his father's family.",
+      "passage_ids": [
+        "MB-07-179-004i",
+        "MB-07-173-002a",
+        "MB-07-180-001a"
+      ]
+    },
+    {
+      "text": "Their enemy Karna had a spear from the god Indra. It could kill one person. He was saving it for Arjuna.",
+      "passage_ids": [
+        "MB-07-173-002a",
+        "MB-03-308-004a"
+      ]
+    },
+    {
+      "text": "Krishna kept Arjuna away from him, and sent Ghatotkacha.",
+      "passage_ids": [
+        "MB-07-173-002a",
+        "MB-07-173-002b"
+      ]
+    },
+    {
+      "text": "In the dead of night, the giant broke Karna's army. Use the spear, they cried, or we all die.",
+      "passage_ids": [
+        "MB-07-179-004f"
+      ]
+    },
+    {
+      "text": "So Karna threw it. Ghatotkacha fell, and crushed part of their army as he died.",
+      "passage_ids": [
+        "MB-07-179-004g",
+        "MB-07-179-004h",
+        "MB-07-179-004i"
+      ]
+    },
+    {
+      "text": "Now Krishna shouts for joy, and hugs Arjuna. Why, asks Arjuna.",
+      "passage_ids": [
+        "MB-07-180-001a",
+        "MB-07-180-001b"
+      ]
+    },
+    {
+      "text": "The spear is gone, says Krishna. Now Karna is only a man.",
+      "passage_ids": [
+        "MB-07-180-002a",
+        "MB-07-180-002c"
+      ]
+    },
+    {
+      "text": "That was his plan. He sent the giant to use up the spear, and Arjuna lived.",
+      "passage_ids": [
+        "MB-07-182-002"
+      ]
+    }
+  ],
+  "closing_question": "Can a death ever be good news?",
+  "teaser": {
+    "text": "Next: Draupadi's sons are dead, and she wants justice.",
+    "passage_ids": [
+      "MB-10-011-002",
+      "MB-10-011-003b"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

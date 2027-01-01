@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "You will break your resolution. So did he.",
+    "text": "आपका संकल्प टूटेगा। उनका भी टूटा था।",
+    "back": "Your resolution will be broken. His was also broken.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "आपका संकल्प टूटेगा। उनका भी टूटा था।",
+        "issue": "The first sentence is passive ('Your resolution will be broken') rather than active ('You will break your resolution'). The second sentence is passive ('His was also broken') rather than active ('So did he')."
+      },
+      {
+        "kind": "language",
+        "words": "उनका भी टूटा था",
+        "issue": "A native speaker would more naturally say 'उनका भी संकल्प टूट गया था' or repeat the subject; using a possessive pronoun with a bare verb is awkward."
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "King Vishvamitra attacks a holy man, and loses. He vows to become a great saint too.",
+    "text": "राजा विश्वामित्र एक ऋषि पर हमला करते हैं, और हार जाते हैं। वे भी एक महान ऋषि बनने का प्रण लेते हैं।",
+    "back": "King Vishvamitra attacks a holy man, and loses. He also takes a vow to become a great sage.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He fasts for a thousand years. Then he falls in love, and forgets his vow for ten.",
+    "text": "वे एक हज़ार साल उपवास करते हैं। फिर उन्हें प्रेम हो जाता है, और वे दस साल तक अपना प्रण भूल जाते हैं।",
+    "back": "He fasts for a thousand years. Then he falls in love, and for ten years he forgets his vow.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Ashamed, he starts again.",
+    "text": "शर्मिंदा होकर, वे फिर से शुरू करते हैं।",
+    "back": "Having become ashamed, he starts again.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Another thousand years. Enough? Not yet, says the god Brahma.",
+    "text": "एक हज़ार साल और। क्या इतना काफ़ी है? अभी नहीं, ब्रह्मा कहते हैं।",
+    "back": "Another thousand years. Is this much enough? Not yet, Brahma says.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "The gods fear him, and send a nymph to tempt him. In a rage, he turns her to stone.",
+    "text": "देवता उनसे डरते हैं, और उन्हें लुभाने के लिए एक अप्सरा भेजते हैं। क्रोध में वे उसे पत्थर बना देते हैं।",
+    "back": "The gods fear him, and to tempt him they send a nymph. In anger, he turns her into stone.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "That rage ruins all his work.",
+    "text": "वह क्रोध उनकी सारी तपस्या नष्ट कर देता है।",
+    "back": "That anger destroys all his penance.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "He starts again. A thousand years without food, without a word.",
+    "text": "वे फिर से शुरू करते हैं। एक हज़ार साल, बिना भोजन, बिना एक शब्द बोले।",
+    "back": "He starts again. A thousand years, without food, without speaking a word.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "At last he sits down to eat. A god in disguise asks for his food. He gives it all, in silence.",
+    "text": "आख़िर वे खाने बैठते हैं। भेष बदलकर आया एक देवता उनका भोजन माँगता है। वे चुपचाप सब दे देते हैं।",
+    "back": "Finally he sits to eat. A god who came in disguise asks for his food. He silently gives all.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "The gods give him the title. The holy man he attacked now calls him friend.",
+    "text": "देवता उन्हें वह पद दे देते हैं। जिस ऋषि पर उन्होंने हमला किया था, वही अब उन्हें मित्र कहते हैं।",
+    "back": "The gods give him that title. The sage on whom he had attacked, the same one now calls him friend.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What are you starting again this year?",
+    "text": "इस साल आप क्या फिर से शुरू कर रहे हैं?",
+    "back": "This year what are you starting again?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Rama shoots Vali from hiding.",
+    "text": "अगली कहानी: राम छिपकर बाली पर बाण चलाते हैं।",
+    "back": "Next story: Rama shoots arrows at Vali from hiding.",
+    "problems": []
+  }
+]

@@ -1,0 +1,331 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: The ravisher is named Ravana.. The passages do not mention the name Ravana."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "One old bird stands in Ravana's way.",
+      "passage_ids": [
+        "RM-03-050-001a",
+        "RM-03-050-001i",
+        "RM-03-051-001k"
+      ],
+      "claims": [
+        {
+          "claim": "A bird is present.",
+          "evidence": "The vulture from his slumber woke",
+          "verdict": "supported",
+          "reason": "The passage states a vulture woke, indicating a bird is present."
+        },
+        {
+          "claim": "The bird is old.",
+          "evidence": "I, worn by years, am older far",
+          "verdict": "supported",
+          "reason": "The speaker says he is worn by years and older far."
+        },
+        {
+          "claim": "The bird is one (singular).",
+          "evidence": "The vulture king supreme in air",
+          "verdict": "supported",
+          "reason": "The passage refers to a single vulture king."
+        },
+        {
+          "claim": "The bird stands in Ravana's way.",
+          "evidence": "Hung in the way the fiend would take",
+          "verdict": "supported",
+          "reason": "The passage says the champion hung in the way the fiend would take."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Ravana is carrying off Sita, Rama's wife. Jatayu, king of the vultures, wakes and hears her.",
+      "passage_ids": [
+        "RM-03-050-001a",
+        "RM-03-050-001b"
+      ],
+      "claims": [
+        {
+          "claim": "A giant ravisher is carrying off Sita.",
+          "evidence": "He raised his eye and looked on her, Looked on her giant ravisher.",
+          "verdict": "supported",
+          "reason": "The passage describes a giant ravisher in relation to Sita."
+        },
+        {
+          "claim": "Sita is Rama's wife.",
+          "evidence": "Is the dear consort and the dame Of Ráma, Daśaratha’s heir",
+          "verdict": "supported",
+          "reason": "The passage states she is the dear consort and dame of Rama."
+        },
+        {
+          "claim": "The ravisher is named Ravana.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not mention the name Ravana."
+        },
+        {
+          "claim": "Jatayu is king of the vultures.",
+          "evidence": "The vulture king supreme in air, Jaṭáyus is the name I bear.",
+          "verdict": "supported",
+          "reason": "The passage identifies Jaṭáyus as the vulture king."
+        },
+        {
+          "claim": "Jatayu wakes.",
+          "evidence": "The vulture from his slumber woke",
+          "verdict": "supported",
+          "reason": "The passage states the vulture woke from his slumber."
+        },
+        {
+          "claim": "Jatayu hears her (Sita).",
+          "evidence": "And heard the words which Sítá spoke",
+          "verdict": "supported",
+          "reason": "The passage states the vulture heard the words which Sita spoke."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Let her go, he says. No king may touch another man's wife.",
+      "passage_ids": [
+        "RM-03-050-001c",
+        "RM-03-050-001g"
+      ],
+      "claims": [
+        {
+          "claim": "He says to let her go.",
+          "evidence": "Let Ráma’s consort go in peace,",
+          "verdict": "supported",
+          "reason": "The passage records this command in his speech."
+        },
+        {
+          "claim": "No king may touch another man's wife.",
+          "evidence": "No king to touch another’s spouse,",
+          "verdict": "supported",
+          "reason": "The passage states the same prohibition."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "I am old. You are young, and armed. But you will not take her without a fight.",
+      "passage_ids": [
+        "RM-03-050-001i"
+      ],
+      "claims": [
+        {
+          "claim": "The speaker states that he is old.",
+          "evidence": "I, worn by years, am older far",
+          "verdict": "supported",
+          "reason": "The passage explicitly says the speaker is worn by years and older."
+        },
+        {
+          "claim": "The speaker states that the other is young.",
+          "evidence": "Than thou, young lord of bow and car,",
+          "verdict": "supported",
+          "reason": "The passage calls the addressee young."
+        },
+        {
+          "claim": "The speaker states that the other is armed.",
+          "evidence": "And armed with arrows at thy waist,",
+          "verdict": "supported",
+          "reason": "The passage says the addressee is armed with arrows."
+        },
+        {
+          "claim": "The speaker states that the other will not take her without a fight.",
+          "evidence": "But not unchallenged shalt thou go, Or steal the dame without a blow.",
+          "verdict": "supported",
+          "reason": "The passage says the other will not go unchallenged or steal the dame without a blow."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Ravana's arrows pierce him. He breaks Ravana's bow. Then he breaks the chariot.",
+      "passage_ids": [
+        "RM-03-051-001d",
+        "RM-03-051-001e",
+        "RM-03-051-001f",
+        "RM-03-051-001h"
+      ],
+      "claims": [
+        {
+          "claim": "Ravana's arrows pierce the vulture.",
+          "evidence": "And pierced by every iron head The vulture’s mangled body bled.",
+          "verdict": "supported",
+          "reason": "The passage states the arrows pierced the vulture's mangled body."
+        },
+        {
+          "claim": "The vulture breaks Ravana's bow.",
+          "evidence": "Then with his talons snapped in two The mighty bow which Rávaṇ drew.",
+          "verdict": "supported",
+          "reason": "The passage says the vulture snapped the mighty bow which Ravaṇ drew."
+        },
+        {
+          "claim": "The vulture breaks the chariot.",
+          "evidence": "And broke the glorious chariot, broke The golden steps and pole and yoke.",
+          "verdict": "supported",
+          "reason": "The passage says he broke the glorious chariot and its parts."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "But he is growing tired. Ravana rises into the air with Sita.",
+      "passage_ids": [
+        "RM-03-051-001j",
+        "RM-03-051-001k"
+      ],
+      "claims": [
+        {
+          "claim": "The vulture is growing tired",
+          "evidence": "But weak with length of days, at last The vulture’s strength was failing fast",
+          "verdict": "supported",
+          "reason": "The passage states the vulture's strength was failing fast due to length of days."
+        },
+        {
+          "claim": "Ravana rises into the air with Sita",
+          "evidence": "But when the vulture saw him rise Triumphant with his trembling prize",
+          "verdict": "supported",
+          "reason": "The passage describes the vulture seeing Ravana rise triumphant with his trembling prize, which is Sita."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "The old bird flies up again, and blocks his path.",
+      "passage_ids": [
+        "RM-03-051-001k"
+      ],
+      "claims": [
+        {
+          "claim": "The old bird flies up again",
+          "evidence": "Once more, impatient of repose, Swift from the earth her champion rose",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "The old bird blocks his path",
+          "evidence": "Hung in the way the fiend would take",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "So Ravana draws his sword, and strikes his wings. He falls.",
+      "passage_ids": [
+        "RM-03-051-002d",
+        "RM-03-051-002e"
+      ],
+      "claims": [
+        {
+          "claim": "Ravana draws his sword",
+          "evidence": "But Rávaṇ seized his sword",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Ravana strikes his wings",
+          "evidence": "But Rávaṇ seized his sword and smote His wings and side and feet and throat.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "He falls",
+          "evidence": "He fell, and life was almost fled.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Sita puts her arms around him, and weeps.",
+      "passage_ids": [
+        "RM-03-051-002e",
+        "RM-03-051-002f"
+      ],
+      "claims": [
+        {
+          "claim": "Sita puts her arms around him",
+          "evidence": "Her soft arms locked in strict embrace / Around his neck she kept",
+          "verdict": "supported",
+          "reason": "The source describes the lady locking her arms in strict embrace around his neck."
+        },
+        {
+          "claim": "Sita weeps",
+          "evidence": "Bent o’er her friend and wept",
+          "verdict": "supported",
+          "reason": "The source states she bent over her friend and wept."
+        },
+        {
+          "claim": "The one she puts her arms around is the vulture (Jatayu)",
+          "evidence": "The royal bird, her true ally / Whom Rávaṇ’s might had slain",
+          "verdict": "supported",
+          "reason": "The source identifies the one she embraces as the royal bird (vulture)."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "When Rama comes, he is still alive, just long enough to say who took her.",
+      "passage_ids": [
+        "RM-03-068-005",
+        "RM-03-068-006a",
+        "RM-03-068-008a"
+      ],
+      "claims": [
+        {
+          "claim": "Rama comes to the bird.",
+          "evidence": "And rushing near the bird surveyed",
+          "verdict": "supported",
+          "reason": "The passage describes Rama rushing near the bird and surveying it."
+        },
+        {
+          "claim": "He is still alive.",
+          "evidence": "The dying bird essayed to speak",
+          "verdict": "supported",
+          "reason": "The bird is described as dying, which means it is still alive."
+        },
+        {
+          "claim": "He says who took her.",
+          "evidence": "is fierce Rávaṇ’s prey",
+          "verdict": "supported",
+          "reason": "The bird states that the lady is Rāvaṇ's prey and that Rāvaṇ took her away."
+        },
+        {
+          "claim": "The abductor is Rāvaṇa.",
+          "evidence": "By Rávaṇ’s might which none could stay",
+          "verdict": "supported",
+          "reason": "The bird explicitly names Rāvaṇa as the one who bore Sita away."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a hawk wants a king's flesh, in place of a pigeon.",
+      "passage_ids": [
+        "MB-03-131-002"
+      ],
+      "claims": [
+        {
+          "claim": "A hawk wants a king's flesh.",
+          "evidence": "then do thou give it unto me, and that will be to my satisfaction.",
+          "verdict": "supported",
+          "reason": "The hawk explicitly requests that the flesh be given to him in the passage."
+        },
+        {
+          "claim": "The hawk wants the king's flesh in place of a pigeon.",
+          "evidence": "cut off a portion of thine own flesh, and weigh it in a balance, against this pigeon.",
+          "verdict": "supported",
+          "reason": "The passage requires the flesh to be weighed against the pigeon, indicating the flesh serves as a substitute for the pigeon."
+        }
+      ]
+    }
+  ]
+}

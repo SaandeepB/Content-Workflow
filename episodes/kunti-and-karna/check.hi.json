@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "Karna, you are my son. Now change sides.",
+    "text": "कर्ण, तुम मेरे बेटे हो। अब पक्ष बदल लो।",
+    "back": "Karna, you are my son. Now change sides.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "She is Kunti, mother of the Pandavas. Karna is the enemy she fears most.",
+    "text": "वह कुंती है, पांडवों की माँ। कर्ण वह दुश्मन है, जिससे वह सबसे ज़्यादा डरती है।",
+    "back": "She is Kunti, mother of the Pandavas. Karna is the enemy, from whom she fears the most.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Before she was married, she had a child by the sun god. She gave him up.",
+    "text": "शादी से पहले, सूर्य देव से उसका एक बच्चा हुआ था। उसने उसे त्याग दिया।",
+    "back": "Before marriage, she had a child with the sun god. She gave him up.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Now, before the great war, she tells him. The Pandavas are your brothers. Join them.",
+    "text": "अब, महायुद्ध से पहले, वह कर्ण को बताती है। पांडव तुम्हारे भाई हैं। उनके साथ आ जाओ।",
+    "back": "Now, before the great war, she tells Karna. The Pandavas are your brothers. Come with them.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+    "text": "सूर्य से एक आवाज़ आती है। यह सच है, उसके पिता कहते हैं। जैसा वह कहती है, वैसा करो।",
+    "back": "A voice comes from the sun. It is true, his father says. Do as she says.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "You left me at birth, says Karna. What enemy has hurt me more?",
+    "text": "आपने मुझे जन्म पर ही छोड़ दिया, कर्ण कहता है। किस दुश्मन ने मुझे इससे ज़्यादा दुख दिया है?",
+    "back": "You left me at birth, Karna says. Which enemy has given me more pain than this?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Duryodhana's family honoured me. They are counting on me. I will fight for them.",
+    "text": "दुर्योधन के परिवार ने मुझे सम्मान दिया। वे मेरे भरोसे हैं। मैं उन्हीं के लिए लड़ूँगा।",
+    "back": "Duryodhana's family gave me respect. They are in my trust. I will fight for them only.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "वे मेरे भरोसे हैं",
+        "issue": "in English"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "But he makes her a promise. He will kill none of her sons, except Arjuna.",
+    "text": "पर वह उसे एक वचन देता है। अर्जुन को छोड़कर, वह उसके किसी बेटे को नहीं मारेगा।",
+    "back": "But he gives her a promise. Except Arjuna, he will not kill any of her sons.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "One of us will die, he says. You will still have five sons.",
+    "text": "हम दोनों में से एक मरेगा, वह कहता है। फिर भी आपके पाँच बेटे रहेंगे।",
+    "back": "One of us two will die, he says. Still you will have five sons.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What do you owe a mother who left you?",
+    "text": "जो माँ आपको छोड़ गई, उसके प्रति आपका क्या फ़र्ज़ है?",
+    "back": "What duty is yours towards the mother who left you?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna has one spear, and he is saving it for Arjuna.",
+    "text": "अगली कहानी: कर्ण के पास एक ही भाला है, और वह उसे अर्जुन के लिए बचाकर रख रहा है।",
+    "back": "Next story: Karna has only one spear, and he is saving it for Arjuna.",
+    "problems": []
+  }
+]

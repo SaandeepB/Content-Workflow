@@ -1,0 +1,86 @@
+[
+  {
+    "line": "hook",
+    "english": "Son, give me your youth.",
+    "text": "నాయనా, నీ యవ్వనం నాకు ఇవ్వు.",
+    "back": "Son, give me your youth.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Yayati has secret children with another woman. His wife's father curses him with old age.",
+    "text": "యయాతి రాజుకు మరొక స్త్రీతో రహస్యంగా పిల్లలున్నారు. అతని భార్య తండ్రి అతనికి ముసలితనం శాపంగా ఇస్తాడు.",
+    "back": "King Yayati has children secretly with another woman. His wife's father gives him old age as a curse.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "At once, his hair turns white and his skin wrinkles.",
+    "text": "ఆ క్షణమే అతని జుట్టు తెల్లబడి, చర్మం ముడతలు పడుతుంది.",
+    "back": "At that moment his hair becomes white, and his skin gets wrinkles.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "But he can swap. His old age, for someone else's youth.",
+    "text": "కానీ అతను మార్చుకోవచ్చు. తన ముసలితనం ఇచ్చి, మరొకరి యవ్వనం తీసుకోవచ్చు.",
+    "back": "But he can exchange. Giving his old age, he can take another's youth.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "He asks his sons. Just for a thousand years, he says.",
+    "text": "అతను తన కొడుకులను అడుగుతాడు. వెయ్యి సంవత్సరాలకే, అంటాడు.",
+    "back": "He asks his sons. He says for a thousand years only.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Four sons refuse. He curses them all.",
+    "text": "నలుగురు కొడుకులు కాదంటారు. అతను వాళ్ళందరినీ శపిస్తాడు.",
+    "back": "Four sons say no. He curses all of them.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The youngest, Puru, says yes. He turns old, so that his father can be young.",
+    "text": "చిన్న కొడుకు పూరుడు సరే అంటాడు. తండ్రి యవ్వనంగా ఉండాలని, అతను ముసలివాడవుతాడు.",
+    "back": "The youngest son Puru says okay. So that the father can be young, he becomes old.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "A thousand years of pleasure go by. Then the king calls his son back.",
+    "text": "సుఖాల్లో వెయ్యి సంవత్సరాలు గడుస్తాయి. అప్పుడు రాజు కొడుకును తిరిగి పిలుస్తాడు.",
+    "back": "In pleasures, a thousand years pass. Then the king calls the son back.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "I enjoyed everything, and I still want more, he says. Desire grows like a fed fire.",
+    "text": "అన్నీ అనుభవించాను, అయినా ఇంకా కావాలి, అంటాడు. నెయ్యి పోసిన నిప్పులా కోరిక పెరుగుతుంది.",
+    "back": "I experienced everything, but still more is needed, he says. Like fire to which ghee is poured, desire grows.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "He gives the youth back, takes his old age, and leaves for the forest.",
+    "text": "అతను యవ్వనం తిరిగి ఇచ్చి, తన ముసలితనం తీసుకుని, అడవికి వెళ్ళిపోతాడు.",
+    "back": "He gives youth back, takes his old age, and goes to the forest.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "The year is almost over. Would more time be enough?",
+    "text": "సంవత్సరం అయిపోతోంది. ఇంకా సమయం దొరికితే సరిపోతుందా?",
+    "back": "The year is ending. If more time is found, will it be enough?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: an elephant with six faces and twelve feet.",
+    "text": "తర్వాతి కథ: ఆరు ముఖాలు, పన్నెండు కాళ్ళు ఉన్న ఏనుగు.",
+    "back": "Next story: an elephant with six faces and twelve feet.",
+    "problems": []
+  }
+]

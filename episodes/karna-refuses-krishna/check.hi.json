@@ -1,0 +1,72 @@
+[
+  {
+    "line": "hook",
+    "english": "Karna is offered the whole earth. He thinks the war is already lost. He still says no.",
+    "hindi": "कर्ण को पूरी धरती दी जा रही है। उसे लगता है कि युद्ध पहले ही हारा जा चुका है। फिर भी वह मना कर देता है।",
+    "back": "Karna is being given the whole earth. He feels that the war has already been lost. Still he refuses.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "War is coming. Krishna takes Karna out in his chariot. You are Kunti's son, he says, born before Yudhishthira. The Pandavas are your brothers.",
+    "hindi": "युद्ध होने वाला है। कृष्ण कर्ण को अपने रथ में ले जाते हैं। तुम कुंती के बेटे हो, वे कहते हैं, युधिष्ठिर से पहले जन्मे। पांडव तुम्हारे भाई हैं।",
+    "back": "War is about to happen. Krishna takes Karna in his chariot. You are Kunti's son, he says, born before Yudhishthira. The Pandavas are your brothers.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Come with me today. Yudhishthira will be your heir. Arjuna will drive your chariot. You will rule the whole earth.",
+    "hindi": "आज मेरे साथ चलो। युधिष्ठिर तुम्हारे युवराज होंगे। अर्जुन तुम्हारा रथ चलाएगा। पूरी धरती पर तुम्हारा राज होगा।",
+    "back": "Come with me today. Yudhishthira will be your crown prince. Arjuna will drive your chariot. Your rule will be on the whole earth.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Karna already knows. But Kunti abandoned him at birth. Adhiratha and Radha raised him with love. He will not break those bonds for the whole earth.",
+    "hindi": "कर्ण यह जानता है। लेकिन कुंती ने उसे जन्म पर ही छोड़ दिया था। अधिरथ और राधा ने उसे प्यार से पाला। वह पूरी धरती के लिए भी ये रिश्ते नहीं तोड़ेगा।",
+    "back": "Karna knows this. But Kunti had left him at birth itself. Adhiratha and Radha had raised him with love. He will not break these relations even for the whole earth.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "And Duryodhana is counting on him to fight Arjuna. Karna will not betray him.",
+    "hindi": "और दुर्योधन को भरोसा है कि कर्ण अर्जुन से लड़ेगा। कर्ण उसे धोखा नहीं देगा।",
+    "back": "And Duryodhana has trust that Karna will fight Arjuna. Karna will not betray him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Keep this secret, he says. If Yudhishthira learns the truth, he will refuse the throne. And if the empire comes to me, I will give it to Duryodhana.",
+    "hindi": "यह राज़ अपने तक रखिए, वह कहता है। युधिष्ठिर को सच पता चला, तो वे राजगद्दी नहीं लेंगे। और राज्य मुझे मिला, तो मैं दुर्योधन को दे दूँगा।",
+    "back": "Keep this secret to yourself, he says. If Yudhishthira learns the truth, they will not take the throne. And if the kingdom comes to me, I will give it to Duryodhana.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Yet Karna calls Yudhishthira fit to rule. He regrets his harsh words to the Pandavas. He even foresees Arjuna killing him.",
+    "hindi": "पर कर्ण युधिष्ठिर को राज के योग्य मानता है। पांडवों से कहे कड़वे शब्दों पर उसे पछतावा है। उसे अर्जुन के हाथों अपनी मौत दिखती है।",
+    "back": "But Karna considers Yudhishthira worthy of rule. He regrets the bitter words said to the Pandavas. He sees his death at the hands of Arjuna.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Still, he asks Krishna for one thing. Bring Arjuna to me for battle.",
+    "hindi": "वह कृष्ण से एक ही चीज़ माँगता है। अर्जुन को युद्ध के लिए मेरे सामने लाइए।",
+    "back": "He asks Krishna for one thing only. Bring Arjuna in front of me for battle.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is loyalty a virtue when your side is wrong?",
+    "hindi": "अपना पक्ष ग़लत हो, तब भी क्या वफ़ादारी गुण है?",
+    "back": "When your side is wrong, is loyalty still a virtue?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: one lie breaks the great Drona.",
+    "hindi": "अगली कहानी: एक झूठ महान द्रोण को तोड़ देता है।",
+    "back": "Next story: one lie breaks the great Drona.",
+    "problems": []
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "line": "hook",
+    "english": "Which of your children would you sell?",
+    "text": "ನಿಮ್ಮ ಮಕ್ಕಳಲ್ಲಿ ಯಾರನ್ನು ಮಾರುತ್ತೀರಿ?",
+    "back": "Which of your children will you sell?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಮಾರುತ್ತೀರಿ",
+        "issue": "English uses conditional 'would you sell' but Kannada uses direct future 'will you sell'"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "A god stole a king's sacrificial horse. Now a man must die in its place, says the priest.",
+    "text": "ಒಬ್ಬ ದೇವತೆ ರಾಜನ ಯಜ್ಞದ ಕುದುರೆಯನ್ನು ಕದ್ದ. ಈಗ ಅದರ ಬದಲು ಒಬ್ಬ ಮನುಷ್ಯ ಸಾಯಬೇಕು, ಎನ್ನುತ್ತಾನೆ ಪುರೋಹಿತ.",
+    "back": "A god stole the king's sacrificial horse. Now in its place a man must die, says the priest.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "The king offers a hermit a hundred thousand cows for one son.",
+    "text": "ಒಬ್ಬ ಮಗನಿಗೆ ಒಂದು ಲಕ್ಷ ಹಸು ಕೊಡುವುದಾಗಿ ರಾಜ ಒಬ್ಬ ಮುನಿಗೆ ಹೇಳುತ್ತಾನೆ.",
+    "back": "The king tells a sage that he will give one lakh cows for one son.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಹೇಳುತ್ತಾನೆ",
+        "issue": "English says the king offers a hundred thousand cows, but Kannada says the king tells a sage that he will give them"
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Never my eldest, says the father. Not my youngest, says the mother.",
+    "text": "ಹಿರಿಯ ಮಗನನ್ನು ಎಂದೂ ಕೊಡುವುದಿಲ್ಲ, ಎನ್ನುತ್ತಾನೆ ತಂದೆ. ಕಿರಿಯ ಮಗನನ್ನು ಕೊಡುವುದಿಲ್ಲ, ಎನ್ನುತ್ತಾಳೆ ತಾಯಿ.",
+    "back": "The father says he will never give the elder son. The mother says she will not give the younger son.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So the middle son speaks. Then I am the one you sell. Take me.",
+    "text": "ಆಗ ನಡುವಿನ ಮಗ ಮಾತನಾಡುತ್ತಾನೆ. ಹಾಗಾದರೆ ನೀವು ಮಾರುವುದು ನನ್ನನ್ನೇ. ನನ್ನನ್ನು ಕರೆದೊಯ್ಯಿರಿ.",
+    "back": "Then the middle son speaks. Then what you sell is me only. Take me away.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "On the road, he sees his uncle, a sage, and runs to him, weeping.",
+    "text": "ದಾರಿಯಲ್ಲಿ ಮುನಿಯಾದ ತನ್ನ ಸೋದರಮಾವನನ್ನು ಕಂಡು, ಅಳುತ್ತಾ ಅವನ ಬಳಿ ಓಡುತ್ತಾನೆ.",
+    "back": "On the way, having seen his uncle who is a sage, he runs to him weeping.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "I have no father, he says, and no mother. Save me.",
+    "text": "ನನಗೆ ತಂದೆ ಇಲ್ಲ, ಎನ್ನುತ್ತಾನೆ, ತಾಯಿಯೂ ಇಲ್ಲ. ನನ್ನನ್ನು ಕಾಪಾಡಿ.",
+    "back": "I have no father, he says, and no mother either. Save me.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "The sage tells his own sons to die in the boy's place. They mock him. He curses them.",
+    "text": "ಹುಡುಗನ ಬದಲು ಸಾಯಲು ಮುನಿ ತನ್ನ ಮಕ್ಕಳಿಗೆ ಹೇಳುತ್ತಾನೆ. ಅವರು ಅವನನ್ನು ಅಪಹಾಸ್ಯ ಮಾಡುತ್ತಾರೆ. ಅವನು ಅವರನ್ನು ಶಪಿಸುತ್ತಾನೆ.",
+    "back": "The sage tells his own children to die in place of the boy. They mock him. He curses them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ತನ್ನ ಮಕ್ಕಳಿಗೆ",
+        "issue": "The English specifies 'his own sons', but the Kannada says 'his own children', which is broader and does not match the specific relationship."
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Then he teaches the boy two hymns.",
+    "text": "ನಂತರ ಹುಡುಗನಿಗೆ ಎರಡು ಸ್ತುತಿಗಳನ್ನು ಕಲಿಸುತ್ತಾನೆ.",
+    "back": "Then he teaches the boy two hymns.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "Tied to the post, he sings. And the gods let him live.",
+    "text": "ಕಂಬಕ್ಕೆ ಕಟ್ಟಿದ್ದಾಗ, ಅವನು ಹಾಡುತ್ತಾನೆ. ದೇವತೆಗಳು ಅವನನ್ನು ಬದುಕಲು ಬಿಡುತ್ತಾರೆ.",
+    "back": "When tied to the post, he sings. The gods let him to live.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Who failed him more: his father, or his mother?",
+    "text": "ಅವನಿಗೆ ಹೆಚ್ಚು ಅನ್ಯಾಯ ಮಾಡಿದ್ದು ಯಾರು: ತಂದೆಯೋ, ತಾಯಿಯೋ?",
+    "back": "Who did more injustice to him: father or mother?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅನ್ಯಾಯ ಮಾಡಿದ್ದು",
+        "issue": "English asks who failed him more, but Kannada asks who did more injustice to him"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna lies to his teacher, to learn a forbidden weapon.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ನಿಷೇಧಿತ ಅಸ್ತ್ರ ಕಲಿಯಲು, ಕರ್ಣ ತನ್ನ ಗುರುವಿಗೆ ಸುಳ್ಳು ಹೇಳುತ್ತಾನೆ.",
+    "back": "Next story: to learn a forbidden weapon, Karna tells a lie to his teacher.",
+    "problems": []
+  }
+]

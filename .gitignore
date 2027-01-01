@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.context/
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+# Downloaded source texts and the search index: rebuilt by the ingest step
+data/
+# Generated audio and video
+audio/
+out/

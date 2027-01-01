@@ -1,0 +1,90 @@
+{
+  "hook": {
+    "text": "They beat him with clubs. He sleeps on.",
+    "passage_ids": [
+      "RM-06-060-004c",
+      "RM-06-060-004d"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The city is surrounded, and the king needs this giant awake.",
+      "passage_ids": [
+        "RM-06-060-003c",
+        "RM-06-062-002a",
+        "RM-06-062-002b"
+      ]
+    },
+    {
+      "text": "He is Kumbhakarna, the king's brother, cursed to sleep for months.",
+      "passage_ids": [
+        "RM-06-060-003c",
+        "RM-06-061-002f",
+        "RM-06-063-003a"
+      ]
+    },
+    {
+      "text": "So they send in elephants. They walk on him, and he wakes. But will he fight?",
+      "passage_ids": [
+        "RM-06-060-004e",
+        "RM-06-060-004f"
+      ]
+    },
+    {
+      "text": "King Ravana stole Rama's wife, Sita. That is Rama's army outside.",
+      "passage_ids": [
+        "RM-06-017-003a",
+        "RM-06-060-003b",
+        "RM-06-062-002a",
+        "RM-06-063-001b"
+      ]
+    },
+    {
+      "text": "The giant laughs. We warned you, he says. Give her back.",
+      "passage_ids": [
+        "RM-06-063-001a",
+        "RM-06-063-001b"
+      ]
+    },
+    {
+      "text": "Another brother said the same, then left to join Rama.",
+      "passage_ids": [
+        "RM-06-017-003a",
+        "RM-06-017-003b",
+        "RM-06-017-003c",
+        "RM-06-063-001b"
+      ]
+    },
+    {
+      "text": "Ravana is angry. Do not blame me now, he says. Help me.",
+      "passage_ids": [
+        "RM-06-063-002"
+      ]
+    },
+    {
+      "text": "Then the giant gives his answer. Forget the past. For you, I would fight the gods.",
+      "passage_ids": [
+        "RM-06-063-003a",
+        "RM-06-063-003b"
+      ]
+    },
+    {
+      "text": "Rama's soldiers run in terror. He fights on, until Rama kills him.",
+      "passage_ids": [
+        "RM-06-066-001a",
+        "RM-06-067-001j",
+        "RM-06-067-009d",
+        "RM-06-067-010"
+      ]
+    }
+  ],
+  "closing_question": "Who is the better brother: the one who left, or the one who stayed?",
+  "teaser": {
+    "text": "Next: a prince is handed the throne meant for his brother.",
+    "passage_ids": [
+      "RM-02-072-011b",
+      "RM-02-082-001b"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

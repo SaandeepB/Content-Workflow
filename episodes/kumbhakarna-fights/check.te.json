@@ -1,0 +1,86 @@
+[
+  {
+    "line": "hook",
+    "english": "They beat him with clubs. He sleeps on.",
+    "text": "వాళ్ళు అతన్ని గదలతో కొడతారు. అతను నిద్రపోతూనే ఉంటాడు.",
+    "back": "They beat him with clubs. He keeps sleeping.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The city is surrounded, and the king needs this giant awake.",
+    "text": "నగరం ముట్టడిలో ఉంది, ఈ మహాకాయుడు మేల్కోవడం రాజుకు అవసరం.",
+    "back": "The city is under siege, and this giant's waking is necessary for the king.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He is Kumbhakarna, the king's brother, cursed to sleep for months.",
+    "text": "అతను కుంభకర్ణుడు, రాజు తమ్ముడు, నెలల తరబడి నిద్రపోయే శాపం ఉన్నవాడు.",
+    "back": "He is Kumbhakarna, the king's younger brother, one who has a curse to sleep for months.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "So they send in elephants. They walk on him, and he wakes. But will he fight?",
+    "text": "అందుకే ఏనుగులను పంపుతారు. అవి అతని మీద నడుస్తాయి, అతను మేల్కొంటాడు. కానీ అతను పోరాడతాడా?",
+    "back": "That's why they send elephants. They walk on him, and he wakes. But will he fight?",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "King Ravana stole Rama's wife, Sita. That is Rama's army outside.",
+    "text": "రాజు రావణుడు రాముడి భార్య సీతను ఎత్తుకొచ్చాడు. బయట ఉన్నది రాముడి సైన్యం.",
+    "back": "King Ravana kidnapped Rama's wife Sita. What is outside is Rama's army.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "The giant laughs. We warned you, he says. Give her back.",
+    "text": "కుంభకర్ణుడు నవ్వుతాడు. మేము నిన్ను హెచ్చరించాం, అంటాడు. ఆమెను తిరిగి ఇచ్చెయ్యి.",
+    "back": "Kumbhakarna laughs. We warned you, he says. Give her back.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Another brother said the same, then left to join Rama.",
+    "text": "ఇంకో తమ్ముడు కూడా ఇదే చెప్పాడు, తర్వాత వెళ్ళి రాముడితో చేరాడు.",
+    "back": "Another younger brother also said the same thing, then went and joined with Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Ravana is angry. Do not blame me now, he says. Help me.",
+    "text": "రావణుడికి కోపం వస్తుంది. ఇప్పుడు నన్ను నిందించకు, అంటాడు. నాకు సాయం చెయ్యి.",
+    "back": "Ravana gets angry. Do not blame me now, he says. Do help me.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Then the giant gives his answer. Forget the past. For you, I would fight the gods.",
+    "text": "అప్పుడు కుంభకర్ణుడు తన జవాబు చెప్తాడు. జరిగింది మర్చిపో. నీ కోసం దేవుళ్ళతోనైనా పోరాడతాను.",
+    "back": "Then Kumbhakarna gives his answer. Forget what happened. For you, I would fight even with gods.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "Rama's soldiers run in terror. He fights on, until Rama kills him.",
+    "text": "రాముడి సైనికులు భయంతో పారిపోతారు. రాముడు చంపేదాకా అతను పోరాడుతూనే ఉంటాడు.",
+    "back": "Rama's soldiers run away in fear. Until Rama kills him, he keeps fighting.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Who is the better brother: the one who left, or the one who stayed?",
+    "text": "ఇద్దరిలో ఎవరు మంచి సోదరుడు: వదిలి వెళ్ళినవాడా, తోడుగా ఉన్నవాడా?",
+    "back": "Among the two, who is the good brother: the one who left, or the one who stayed?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a prince is handed the throne meant for his brother.",
+    "text": "తర్వాతి కథ: అన్నకు దక్కాల్సిన సింహాసనం ఒక రాకుమారుడికి ఇస్తారు.",
+    "back": "Next story: a throne that should have gone to the elder brother is given to a prince.",
+    "problems": []
+  }
+]

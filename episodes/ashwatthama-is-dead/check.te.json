@@ -1,0 +1,84 @@
+[
+  {
+    "line": "hook",
+    "english": "Yudhishthira is famous for telling the truth. Today, one lie could save his army.",
+    "text": "యుధిష్ఠిరుడు నిజం చెప్పడానికి పేరు పొందినవాడు. ఈ రోజు ఒక్క అబద్ధం అతని సైన్యాన్ని కాపాడగలదు.",
+    "back": "Yudhishthira is a person who has gained fame for telling the truth. Today, one lie can save his army.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Drona is destroying the Pandava army, and nobody can beat him while he is armed. Krishna sees one way. Tell him his son, Ashwatthama, is dead.",
+    "text": "ద్రోణుడు పాండవ సైన్యాన్ని నాశనం చేస్తున్నాడు, చేతిలో ఆయుధం ఉన్నంతవరకు అతన్ని ఎవరూ ఓడించలేరు. కృష్ణుడికి ఒక దారి కనిపిస్తుంది. కొడుకు అశ్వత్థామ చనిపోయాడని ద్రోణుడికి చెప్పండి.",
+    "back": "Drona is destroying the Pandava army, and as long as he has a weapon in his hand no one can defeat him. Krishna sees a way. Tell Drona that his son Ashwatthama is dead.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Arjuna does not approve. But Bhima kills an elephant that is also named Ashwatthama. Then he shouts it: Ashwatthama is dead!",
+    "text": "అర్జునుడికి ఇది నచ్చదు. కానీ భీముడు అశ్వత్థామ అనే పేరే ఉన్న ఒక ఏనుగును చంపుతాడు. తర్వాత అరుస్తాడు: అశ్వత్థామ చనిపోయాడు!",
+    "back": "Arjuna does not like this. But Bhima kills an elephant that has the name Ashwatthama. After that he shouts: Ashwatthama is dead!",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "అర్జునుడికి ఇది నచ్చదు",
+        "issue": "The English says 'Arjuna does not approve,' which is stronger than the Telugu 'Arjuna does not like this.'"
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Drona goes weak. Then he remembers how strong his son is, and doubts it. So he asks the one man he trusts to be honest: Yudhishthira.",
+    "text": "ద్రోణుడు నీరసపడతాడు. తర్వాత తన కొడుకు ఎంత బలవంతుడో గుర్తొచ్చి, అనుమానిస్తాడు. అందుకే నిజం చెబుతాడని తాను నమ్మే ఒక్కడినే అడుగుతాడు: యుధిష్ఠిరుడిని.",
+    "back": "Drona becomes weak. After that, remembering how strong his son is, he doubts. Therefore he asks the one person he believes tells the truth: Yudhishthira.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Krishna tells Yudhishthira that a lie to save a life is no sin.",
+    "text": "ప్రాణం కాపాడటానికి చెప్పే అబద్ధం పాపం కాదని కృష్ణుడు యుధిష్ఠిరుడితో అంటాడు.",
+    "back": "A lie told to save a life is not a sin, Krishna says to Yudhishthira.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "So Yudhishthira says it clearly. Ashwatthama is dead. Then he mumbles one more word: elephant.",
+    "text": "దాంతో యుధిష్ఠిరుడు స్పష్టంగా చెబుతాడు. అశ్వత్థామ చనిపోయాడు. తర్వాత ఇంకో మాట గొణుగుతాడు: ఏనుగు.",
+    "back": "With that, Yudhishthira says clearly. Ashwatthama is dead. After that he mumbles one more word: elephant.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Until that moment, his chariot had floated four fingers above the ground. Now it touches the earth.",
+    "text": "ఆ క్షణం వరకు, అతని రథం నేలకు నాలుగు వేళ్ళ ఎత్తులో తేలుతూ ఉండేది. ఇప్పుడు అది నేలను తాకుతుంది.",
+    "back": "Until that moment, his chariot was floating four fingers above the ground. Now it touches the ground.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Drona is broken by grief. In the end he lays down his weapons, sits in his chariot, and closes his eyes. That is how he is killed.",
+    "text": "ద్రోణుడు దుఃఖంతో కుంగిపోతాడు. చివరికి ఆయుధాలు వదిలేసి, రథంలో కూర్చుని, కళ్ళు మూసుకుంటాడు. అలా ఉండగానే అతన్ని చంపేస్తారు.",
+    "back": "Drona sinks with grief. Finally, having left weapons, sitting in the chariot, he closes his eyes. While he is in that state, he is killed.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "అలా ఉండగానే అతన్ని చంపేస్తారు",
+        "issue": "The English says 'That is how he is killed,' summarizing the manner of death, while the Telugu says 'While he is in that state, he is killed,' which frames it as a temporal clause rather than a summary of method."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Is a half-truth a lie?",
+    "text": "సగం నిజం అబద్ధమేనా?",
+    "back": "Is half truth a lie?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the earth swallows Karna's chariot wheel.",
+    "text": "తర్వాతి కథ: భూమి కర్ణుడి రథచక్రాన్ని మింగేస్తుంది.",
+    "back": "Next story: the earth swallows Karna's chariot wheel.",
+    "problems": []
+  }
+]

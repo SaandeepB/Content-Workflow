@@ -1,0 +1,102 @@
+[
+  {
+    "line": "hook",
+    "english": "Karna, you are my son. Now change sides.",
+    "text": "కర్ణా, నువ్వు నా కొడుకువి. ఇప్పుడు పక్షం మారు.",
+    "back": "Karna, you are my son. Now change side.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "She is Kunti, mother of the Pandavas. Karna is the enemy she fears most.",
+    "text": "ఆమె కుంతి, పాండవుల తల్లి. ఆమె అందరికంటే ఎక్కువగా భయపడే శత్రువు కర్ణుడు.",
+    "back": "She is Kunti, mother of the Pandavas. The enemy she fears the most among all is Karna.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Before she was married, she had a child by the sun god. She gave him up.",
+    "text": "పెళ్ళికి ముందు, సూర్యదేవుడి వల్ల ఆమెకు ఒక బిడ్డ పుట్టాడు. ఆమె అతన్ని వదిలేసింది.",
+    "back": "Before marriage, by the sun god a child was born to her. She left him.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Now, before the great war, she tells him. The Pandavas are your brothers. Join them.",
+    "text": "ఇప్పుడు, మహాయుద్ధానికి ముందు, ఆమె కర్ణుడికి చెప్తుంది. పాండవులు నీ తమ్ముళ్ళు. వాళ్ళతో చేరు.",
+    "back": "Now, before the great war, she tells Karna. The Pandavas are your younger brothers. Join with them.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+    "text": "సూర్యుడి నుంచి ఒక గొంతు వినిపిస్తుంది. ఇది నిజమే, అంటాడు అతని తండ్రి. ఆమె చెప్పినట్టు చెయ్యి.",
+    "back": "From the sun a voice is heard. This is true, says his father. Do as she said.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "You left me at birth, says Karna. What enemy has hurt me more?",
+    "text": "నన్ను పుట్టగానే వదిలేశావు, అంటాడు కర్ణుడు. ఇంతకంటే ఎక్కువగా నన్ను ఏ శత్రువు బాధపెట్టాడు?",
+    "back": "You left me as soon as I was born, says Karna. What enemy has hurt me more than this?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Duryodhana's family honoured me. They are counting on me. I will fight for them.",
+    "text": "దుర్యోధనుడి కుటుంబం నన్ను గౌరవించింది. వాళ్ళు నన్నే నమ్ముకున్నారు. నేను వాళ్ళ కోసం పోరాడతాను.",
+    "back": "Duryodhana's family honoured me. They have trusted only me. I will fight for them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "నన్నే",
+        "issue": "The English says 'They are counting on me' but the Telugu adds 'only' (నన్నే), making it 'They have trusted only me'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "But he makes her a promise. He will kill none of her sons, except Arjuna.",
+    "text": "కానీ అతను ఆమెకు ఒక మాట ఇస్తాడు. అర్జునుడిని తప్ప, ఆమె కొడుకుల్లో ఎవరినీ చంపడు.",
+    "back": "But he gives her a word. Except Arjuna, he will not kill any of her sons.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "One of us will die, he says. You will still have five sons.",
+    "text": "మా ఇద్దరిలో ఒకరు చనిపోతారు, అంటాడు. అయినా నీకు ఐదుగురు కొడుకులు ఉంటారు.",
+    "back": "Among the two of us, one will die, he says. Yet you will have five sons.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What do you owe a mother who left you?",
+    "text": "మిమ్మల్ని వదిలేసిన తల్లికి మీరు ఏం రుణపడి ఉంటారు?",
+    "back": "To a mother who left you, what will you be indebted?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఏం రుణపడి ఉంటారు",
+        "issue": "The English uses present tense 'do you owe' but the Telugu uses future tense 'will you be indebted'."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna has one spear, and he is saving it for Arjuna.",
+    "text": "తర్వాతి కథ: కర్ణుడి దగ్గర ఒకే ఒక్క ఈటె ఉంది, దాన్ని అర్జునుడి కోసం దాచి ఉంచాడు.",
+    "back": "Next story: Karna has only one spear, and he has kept it saved for Arjuna.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఒకే ఒక్క",
+        "issue": "The English says 'Karna has one spear' but the Telugu adds 'only' (ఒకే ఒక్క)."
+      },
+      {
+        "kind": "meaning",
+        "words": "దాచి ఉంచాడు",
+        "issue": "The English says 'he is saving it' (present continuous) but the Telugu uses past perfect 'has kept it saved' (దాచి ఉంచాడు)."
+      }
+    ]
+  }
+]

@@ -1,0 +1,745 @@
+date,step,what,inr_before_gst,basis
+2026-12-24,prototype,Retired prototype: logged script and check calls,18.58,computed from API token counts
+2026-12-24,prototype,Retired prototype: failed and debug runs that were not logged,10.00,rough estimate; confirm on the Sarvam dashboard
+2026-12-24,script+check,ekalavya-thumb (1 calls),0.24,computed from API token counts
+2026-12-24,script+check,ekalavya-thumb (19 calls),3.11,computed from API token counts
+2026-12-24,script+check,ekalavya-thumb (12 calls),1.56,computed from API token counts
+2026-12-24,script+check,ekalavya-thumb (16 calls),2.20,computed from API token counts
+2026-12-24,script+check,ekalavya-thumb (20 calls),1.91,computed from API token counts
+2026-12-24,check,ekalavya-thumb (8 calls),1.43,computed from API token counts
+2026-12-24,check,ekalavya-thumb (2 calls),0.28,computed from API token counts
+2026-12-24,voice,ekalavya-thumb samples (9 calls),1.49,computed from API usage
+2026-12-24,voice,ekalavya-thumb (9 calls),1.75,computed from API usage
+2026-12-24,check,karna-refuses-krishna (10 calls),2.33,computed from API usage
+2026-12-24,check,karna-refuses-krishna (3 calls),0.73,computed from API usage
+2026-12-24,voice,karna-refuses-krishna (9 calls),1.90,computed from API usage
+2026-12-24,check,draupadis-question (9 calls),1.72,computed from API usage
+2026-12-24,check,ekalavya-thumb (1 calls),0.22,computed from API usage
+2026-12-24,check,karna-refuses-krishna (2 calls),0.40,computed from API usage
+2026-12-24,check,draupadis-question (1 calls),0.13,computed from API usage
+2026-12-24,check,ekalavya-thumb (1 calls),0.26,computed from API usage
+2026-12-24,voice,draupadis-question (10 calls),1.80,computed from API usage
+2026-12-24,voice,ekalavya-thumb (1 calls),0.07,computed from API usage
+2026-12-24,voice,karna-refuses-krishna (1 calls),0.07,computed from API usage
+2026-12-24,check,yaksha-at-the-lake (9 calls),1.68,computed from API usage
+2026-12-24,check,yaksha-at-the-lake (3 calls),0.65,computed from API usage
+2026-12-24,voice,yaksha-at-the-lake (10 calls),1.91,computed from API usage
+2026-12-24,check,yaksha-at-the-lake (5 calls),1.28,computed from API usage
+2026-12-24,voice,yaksha-at-the-lake (1 calls),0.25,computed from API usage
+2026-12-24,check,ashwatthama-is-dead (9 calls),1.92,computed from API usage
+2026-12-24,voice,ashwatthama-is-dead (1 calls),0.16,computed from API usage
+2026-12-24,voice,ashwatthama-is-dead (10 calls),1.87,computed from API usage
+2026-12-24,voice,name samples (6 calls),0.50,computed from API usage
+2026-12-24,voice,draupadis-question (2 calls),0.49,computed from API usage
+2026-12-24,voice,yaksha-at-the-lake (2 calls),0.43,computed from API usage
+2026-12-24,voice,karna-refuses-krishna (4 calls),1.04,computed from API usage
+2026-12-24,voice,ashwatthama-is-dead (4 calls),0.73,computed from API usage
+2026-12-24,check,karnas-wheel (10 calls),2.10,computed from API usage
+2026-12-24,check,karnas-wheel (6 calls),1.27,computed from API usage
+2026-12-24,voice,karnas-wheel (10 calls),1.89,computed from API usage
+2026-12-24,check,yudhishthira-dog (11 calls),2.51,computed from API usage
+2026-12-24,voice,yudhishthira-dog (10 calls),1.88,computed from API usage
+2026-12-24,check,ekalavya-thumb Hindi (10 calls),0.84,computed from API usage
+2026-12-24,check,draupadis-question Hindi (10 calls),0.95,computed from API usage
+2026-12-24,check,yaksha-at-the-lake Hindi (10 calls),0.91,computed from API usage
+2026-12-24,check,karna-refuses-krishna Hindi (10 calls),0.98,computed from API usage
+2026-12-24,check,ashwatthama-is-dead Hindi (10 calls),0.92,computed from API usage
+2026-12-24,check,karnas-wheel Hindi (10 calls),0.92,computed from API usage
+2026-12-24,check,yudhishthira-dog Hindi (10 calls),0.89,computed from API usage
+2026-12-24,voice,yudhishthira-dog Hindi samples (12 calls),2.03,computed from API usage
+2026-12-24,check,draupadis-question Hindi (1 calls),0.34,computed from API usage
+2026-12-24,check,yaksha-at-the-lake Hindi (1 calls),0.22,computed from API usage
+2026-12-24,check,ashwatthama-is-dead Hindi (1 calls),0.24,computed from API usage
+2026-12-24,check,karnas-wheel Hindi (1 calls),0.31,computed from API usage
+2026-12-24,check,yudhishthira-dog Hindi (1 calls),0.26,computed from API usage
+2026-12-24,check,ekalavya-thumb Hindi (1 calls),0.27,computed from API usage
+2026-12-24,check,draupadis-question Hindi (0 calls),0.00,computed from API usage
+2026-12-24,check,yaksha-at-the-lake Hindi (1 calls),0.14,computed from API usage
+2026-12-24,check,karna-refuses-krishna Hindi (1 calls),0.33,computed from API usage
+2026-12-24,check,ashwatthama-is-dead Hindi (1 calls),0.22,computed from API usage
+2026-12-24,check,karnas-wheel Hindi (1 calls),0.22,computed from API usage
+2026-12-24,check,yudhishthira-dog Hindi (1 calls),0.10,computed from API usage
+2026-12-24,check,ekalavya-thumb Hindi (1 calls),0.28,computed from API usage
+2026-12-24,check,yaksha-at-the-lake Hindi (1 calls),0.06,computed from API usage
+2026-12-24,check,karna-refuses-krishna Hindi (1 calls),0.09,computed from API usage
+2026-12-24,voice,yudhishthira-dog Hindi (10 calls),1.99,computed from API usage
+2026-12-24,voice,ekalavya-thumb Hindi (10 calls),2.00,computed from API usage
+2026-12-24,voice,draupadis-question Hindi (10 calls),1.95,computed from API usage
+2026-12-24,voice,yaksha-at-the-lake Hindi (10 calls),1.89,computed from API usage
+2026-12-24,voice,karna-refuses-krishna Hindi (10 calls),2.00,computed from API usage
+2026-12-24,voice,ashwatthama-is-dead Hindi (10 calls),1.96,computed from API usage
+2026-12-24,voice,karnas-wheel Hindi (10 calls),2.00,computed from API usage
+2026-12-24,check,rama-accepts-exile (9 calls),1.81,computed from API usage
+2026-12-24,check,rama-accepts-exile (2 calls),0.39,computed from API usage
+2026-12-24,check,rama-accepts-exile Hindi (1 calls),0.25,computed from API usage
+2026-12-24,check,rama-accepts-exile Hindi (1 calls),0.16,computed from API usage
+2026-12-24,voice,rama-accepts-exile (10 calls),1.80,computed from API usage
+2026-12-24,voice,rama-accepts-exile Hindi (10 calls),1.75,computed from API usage
+2026-12-24,check,rama-shoots-vali (9 calls),1.81,computed from API usage
+2026-12-24,check,rama-shoots-vali (4 calls),0.92,computed from API usage
+2026-12-24,check,rama-shoots-vali Hindi (1 calls),0.31,computed from API usage
+2026-12-24,check,rama-shoots-vali Hindi (1 calls),0.19,computed from API usage
+2026-12-24,voice,rama-shoots-vali (10 calls),1.89,computed from API usage
+2026-12-24,voice,rama-shoots-vali Hindi (10 calls),1.99,computed from API usage
+2026-12-24,check,vibhishana-leaves (9 calls),1.90,computed from API usage
+2026-12-24,check,vibhishana-leaves Hindi (1 calls),0.30,computed from API usage
+2026-12-24,check,vibhishana-leaves (3 calls),0.77,computed from API usage
+2026-12-24,check,vibhishana-leaves Hindi (1 calls),0.18,computed from API usage
+2026-12-25,voice,vibhishana-leaves (10 calls),1.89,computed from API usage
+2026-12-25,voice,vibhishana-leaves Hindi (10 calls),1.99,computed from API usage
+2026-12-25,check,ekalavya-thumb Telugu (1 calls),0.33,computed from API usage
+2026-12-25,check,ekalavya-thumb Tamil (1 calls),0.36,computed from API usage
+2026-12-25,voice,ekalavya-thumb Telugu samples (12 calls),2.26,computed from API usage
+2026-12-25,voice,ekalavya-thumb Tamil samples (12 calls),2.34,computed from API usage
+2026-12-25,check,ekalavya-thumb Telugu (1 calls),0.26,computed from API usage
+2026-12-25,check,ekalavya-thumb Tamil (1 calls),0.27,computed from API usage
+2026-12-25,check,ekalavya-thumb Telugu (1 calls),0.23,computed from API usage
+2026-12-25,check,ekalavya-thumb Tamil (1 calls),0.20,computed from API usage
+2026-12-25,voice,ekalavya-thumb Telugu (10 calls),1.99,computed from API usage
+2026-12-25,voice,ekalavya-thumb Tamil (10 calls),2.20,computed from API usage
+2026-12-25,check,draupadis-question Telugu (1 calls),0.32,computed from API usage
+2026-12-25,check,yaksha-at-the-lake Telugu (1 calls),0.31,computed from API usage
+2026-12-25,check,karna-refuses-krishna Telugu (1 calls),0.36,computed from API usage
+2026-12-25,check,ashwatthama-is-dead Telugu (1 calls),0.34,computed from API usage
+2026-12-25,check,karnas-wheel Telugu (1 calls),0.38,computed from API usage
+2026-12-25,check,yudhishthira-dog Telugu (1 calls),0.31,computed from API usage
+2026-12-25,check,rama-accepts-exile Telugu (1 calls),0.25,computed from API usage
+2026-12-25,check,rama-shoots-vali Telugu (1 calls),0.33,computed from API usage
+2026-12-25,check,vibhishana-leaves Telugu (1 calls),0.29,computed from API usage
+2026-12-25,check,draupadis-question Tamil (1 calls),0.30,computed from API usage
+2026-12-25,check,yaksha-at-the-lake Tamil (1 calls),0.19,computed from API usage
+2026-12-25,check,karna-refuses-krishna Tamil (1 calls),0.30,computed from API usage
+2026-12-25,check,ashwatthama-is-dead Tamil (1 calls),0.29,computed from API usage
+2026-12-25,check,karnas-wheel Tamil (1 calls),0.27,computed from API usage
+2026-12-25,check,yudhishthira-dog Tamil (1 calls),0.36,computed from API usage
+2026-12-25,check,rama-accepts-exile Tamil (1 calls),0.23,computed from API usage
+2026-12-25,check,rama-shoots-vali Tamil (1 calls),0.37,computed from API usage
+2026-12-25,check,vibhishana-leaves Tamil (1 calls),0.37,computed from API usage
+2026-12-25,check,draupadis-question Telugu (1 calls),0.09,computed from API usage
+2026-12-25,check,ashwatthama-is-dead Telugu (1 calls),0.11,computed from API usage
+2026-12-25,check,ashwatthama-is-dead Tamil (1 calls),0.09,computed from API usage
+2026-12-25,check,rama-accepts-exile Telugu (1 calls),0.07,computed from API usage
+2026-12-25,check,rama-accepts-exile Tamil (1 calls),0.10,computed from API usage
+2026-12-25,check,yaksha-at-the-lake Tamil (1 calls),0.19,computed from API usage
+2026-12-25,check,yudhishthira-dog Tamil (1 calls),0.18,computed from API usage
+2026-12-25,check,rama-shoots-vali Tamil (1 calls),0.15,computed from API usage
+2026-12-25,voice,draupadis-question Telugu (10 calls),1.98,computed from API usage
+2026-12-25,voice,draupadis-question Tamil (10 calls),2.27,computed from API usage
+2026-12-25,voice,yaksha-at-the-lake Telugu (10 calls),2.03,computed from API usage
+2026-12-25,voice,yaksha-at-the-lake Tamil (10 calls),2.30,computed from API usage
+2026-12-25,voice,karna-refuses-krishna Telugu (10 calls),2.03,computed from API usage
+2026-12-25,voice,karna-refuses-krishna Tamil (10 calls),2.30,computed from API usage
+2026-12-25,voice,ashwatthama-is-dead Telugu (10 calls),1.96,computed from API usage
+2026-12-25,voice,ashwatthama-is-dead Tamil (10 calls),2.21,computed from API usage
+2026-12-25,voice,karnas-wheel Telugu (10 calls),2.02,computed from API usage
+2026-12-25,voice,karnas-wheel Tamil (10 calls),2.27,computed from API usage
+2026-12-25,voice,yudhishthira-dog Telugu (10 calls),2.00,computed from API usage
+2026-12-25,voice,yudhishthira-dog Tamil (10 calls),2.30,computed from API usage
+2026-12-25,voice,rama-accepts-exile Telugu (10 calls),1.84,computed from API usage
+2026-12-25,voice,rama-accepts-exile Tamil (10 calls),2.18,computed from API usage
+2026-12-25,voice,rama-shoots-vali Telugu (10 calls),2.02,computed from API usage
+2026-12-25,voice,rama-shoots-vali Tamil (10 calls),2.29,computed from API usage
+2026-12-25,voice,vibhishana-leaves Telugu (10 calls),2.02,computed from API usage
+2026-12-25,voice,vibhishana-leaves Tamil (10 calls),2.30,computed from API usage
+2026-12-25,check,yudhishthira-dog Tamil (1 calls),0.11,computed from API usage
+2026-12-25,voice,yudhishthira-dog Tamil (1 calls),0.20,computed from API usage
+2026-12-25,check,bhishmas-vow (10 calls),2.09,computed from API usage
+2026-12-25,check,bhishmas-vow (5 calls),1.09,computed from API usage
+2026-12-25,check,bhishmas-vow (3 calls),0.56,computed from API usage
+2026-12-25,check,bhishmas-vow Hindi (1 calls),0.25,computed from API usage
+2026-12-25,check,bhishmas-vow Telugu (1 calls),0.31,computed from API usage
+2026-12-25,check,bhishmas-vow Tamil (1 calls),0.20,computed from API usage
+2026-12-25,check,bhishmas-vow (2 calls),0.50,computed from API usage
+2026-12-25,check,bhishmas-vow Hindi (1 calls),0.09,computed from API usage
+2026-12-25,check,bhishmas-vow Telugu (1 calls),0.07,computed from API usage
+2026-12-25,check,bhishmas-vow Tamil (1 calls),0.04,computed from API usage
+2026-12-25,voice,bhishmas-vow (11 calls),1.88,computed from API usage
+2026-12-25,voice,bhishmas-vow Hindi (11 calls),1.94,computed from API usage
+2026-12-25,voice,bhishmas-vow Telugu (11 calls),1.99,computed from API usage
+2026-12-25,voice,bhishmas-vow Tamil (11 calls),2.22,computed from API usage
+2026-12-25,check,amba (11 calls),2.50,computed from API usage
+2026-12-25,check,amba (2 calls),0.49,computed from API usage
+2026-12-25,check,amba Hindi (1 calls),0.23,computed from API usage
+2026-12-25,check,amba Telugu (1 calls),0.30,computed from API usage
+2026-12-25,check,amba Tamil (1 calls),0.30,computed from API usage
+2026-12-25,check,amba Hindi (1 calls),0.22,computed from API usage
+2026-12-25,check,amba Telugu (1 calls),0.19,computed from API usage
+2026-12-25,check,amba Tamil (1 calls),0.14,computed from API usage
+2026-12-25,voice,amba (11 calls),1.88,computed from API usage
+2026-12-25,voice,amba Hindi (11 calls),1.94,computed from API usage
+2026-12-25,voice,amba Telugu (11 calls),2.01,computed from API usage
+2026-12-25,voice,amba Tamil (11 calls),2.29,computed from API usage
+2026-12-25,check,amba Hindi (1 calls),0.20,computed from API usage
+2026-12-25,voice,amba Hindi (2 calls),0.38,computed from API usage
+2026-12-25,check,shalyas-promise (10 calls),1.92,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.36,computed from API usage
+2026-12-25,check,shalyas-promise Telugu (1 calls),0.27,computed from API usage
+2026-12-25,check,shalyas-promise (2 calls),0.50,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.29,computed from API usage
+2026-12-25,check,shalyas-promise Telugu (1 calls),0.25,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.34,computed from API usage
+2026-12-25,check,shalyas-promise Telugu (1 calls),0.09,computed from API usage
+2026-12-25,check,shalyas-promise Tamil (1 calls),0.32,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.18,computed from API usage
+2026-12-25,check,shalyas-promise Tamil (1 calls),0.18,computed from API usage
+2026-12-25,check,shalyas-promise Hindi (1 calls),0.27,computed from API usage
+2026-12-25,voice,shalyas-promise (11 calls),1.85,computed from API usage
+2026-12-25,voice,shalyas-promise Hindi (11 calls),1.89,computed from API usage
+2026-12-25,voice,shalyas-promise Telugu (11 calls),2.01,computed from API usage
+2026-12-25,voice,shalyas-promise Tamil (11 calls),2.28,computed from API usage
+2026-12-25,check,bhishmas-secret (10 calls),1.99,computed from API usage
+2026-12-25,check,bhishmas-secret Hindi (1 calls),0.35,computed from API usage
+2026-12-25,check,bhishmas-secret Telugu (1 calls),0.32,computed from API usage
+2026-12-25,check,bhishmas-secret Tamil (1 calls),0.36,computed from API usage
+2026-12-25,check,bhishmas-secret (5 calls),1.07,computed from API usage
+2026-12-25,check,bhishmas-secret Hindi (1 calls),0.30,computed from API usage
+2026-12-25,check,bhishmas-secret Telugu (1 calls),0.27,computed from API usage
+2026-12-25,check,bhishmas-secret Tamil (1 calls),0.21,computed from API usage
+2026-12-25,check,bhishmas-secret Hindi (1 calls),0.30,computed from API usage
+2026-12-25,check,bhishmas-secret Telugu (1 calls),0.11,computed from API usage
+2026-12-25,voice,bhishmas-secret (11 calls),1.85,computed from API usage
+2026-12-25,check,truth-that-killed (6 calls),1.69,computed from API usage
+2026-12-25,check,bhimas-foul-blow (10 calls),1.87,computed from API usage
+2026-12-25,check,night-attack (11 calls),2.63,computed from API usage
+2026-12-25,check,arrow-in-the-dark (12 calls),2.72,computed from API usage
+2026-12-25,check,marichas-choice (11 calls),2.80,computed from API usage
+2026-12-25,check,kumbhakarna-fights (10 calls),2.60,computed from API usage
+2026-12-25,check,truth-that-killed (11 calls),2.65,computed from API usage
+2026-12-25,check,bhimas-foul-blow (5 calls),1.11,computed from API usage
+2026-12-25,check,night-attack (4 calls),0.99,computed from API usage
+2026-12-25,check,arrow-in-the-dark (7 calls),1.70,computed from API usage
+2026-12-25,check,marichas-choice (10 calls),2.64,computed from API usage
+2026-12-25,check,kumbhakarna-fights (8 calls),2.19,computed from API usage
+2026-12-25,check,truth-that-killed (6 calls),1.73,computed from API usage
+2026-12-25,check,bhimas-foul-blow (1 calls),0.16,computed from API usage
+2026-12-25,check,marichas-choice (2 calls),0.41,computed from API usage
+2026-12-25,check,kumbhakarna-fights (5 calls),1.40,computed from API usage
+2026-12-25,check,truth-that-killed (5 calls),1.26,computed from API usage
+2026-12-25,check,arrow-in-the-dark (7 calls),2.00,computed from API usage
+2026-12-25,check,marichas-choice (1 calls),0.24,computed from API usage
+2026-12-25,check,kumbhakarna-fights (4 calls),1.20,computed from API usage
+2026-12-25,check,truth-that-killed Hindi (1 calls),0.35,computed from API usage
+2026-12-25,check,truth-that-killed Telugu (1 calls),0.29,computed from API usage
+2026-12-25,check,truth-that-killed Tamil (1 calls),0.29,computed from API usage
+2026-12-25,check,bhimas-foul-blow Hindi (1 calls),0.37,computed from API usage
+2026-12-25,check,bhimas-foul-blow Telugu (1 calls),0.31,computed from API usage
+2026-12-25,check,bhimas-foul-blow Tamil (1 calls),0.25,computed from API usage
+2026-12-25,check,night-attack Hindi (1 calls),0.33,computed from API usage
+2026-12-25,check,night-attack Telugu (1 calls),0.34,computed from API usage
+2026-12-25,check,night-attack Tamil (1 calls),0.31,computed from API usage
+2026-12-25,check,arrow-in-the-dark Hindi (1 calls),0.35,computed from API usage
+2026-12-25,check,arrow-in-the-dark Telugu (1 calls),0.41,computed from API usage
+2026-12-25,check,arrow-in-the-dark Tamil (1 calls),0.24,computed from API usage
+2026-12-25,check,marichas-choice Hindi (1 calls),0.26,computed from API usage
+2026-12-25,check,marichas-choice Telugu (1 calls),0.32,computed from API usage
+2026-12-25,check,marichas-choice Tamil (1 calls),0.40,computed from API usage
+2026-12-25,check,kumbhakarna-fights Hindi (1 calls),0.38,computed from API usage
+2026-12-25,check,kumbhakarna-fights Telugu (1 calls),0.29,computed from API usage
+2026-12-25,check,kumbhakarna-fights Tamil (1 calls),0.30,computed from API usage
+2026-12-25,check,truth-that-killed (2 calls),0.52,computed from API usage
+2026-12-25,check,truth-that-killed Hindi (0 calls),0.00,computed from API usage
+2026-12-25,check,truth-that-killed Telugu (1 calls),0.10,computed from API usage
+2026-12-25,check,truth-that-killed Tamil (1 calls),0.25,computed from API usage
+2026-12-25,check,bhimas-foul-blow (1 calls),0.15,computed from API usage
+2026-12-25,check,bhimas-foul-blow Hindi (0 calls),0.00,computed from API usage
+2026-12-25,check,bhimas-foul-blow Telugu (0 calls),0.00,computed from API usage
+2026-12-25,check,bhimas-foul-blow Tamil (1 calls),0.26,computed from API usage
+2026-12-25,check,night-attack (1 calls),0.19,computed from API usage
+2026-12-25,check,night-attack Hindi (1 calls),0.08,computed from API usage
+2026-12-25,check,night-attack Telugu (1 calls),0.19,computed from API usage
+2026-12-25,check,night-attack Tamil (1 calls),0.19,computed from API usage
+2026-12-25,check,arrow-in-the-dark (3 calls),0.51,computed from API usage
+2026-12-25,check,arrow-in-the-dark Hindi (1 calls),0.21,computed from API usage
+2026-12-25,check,arrow-in-the-dark Telugu (1 calls),0.17,computed from API usage
+2026-12-25,check,arrow-in-the-dark Tamil (1 calls),0.17,computed from API usage
+2026-12-25,check,marichas-choice (2 calls),0.62,computed from API usage
+2026-12-25,check,marichas-choice Hindi (0 calls),0.00,computed from API usage
+2026-12-25,check,marichas-choice Telugu (0 calls),0.00,computed from API usage
+2026-12-25,check,marichas-choice Tamil (1 calls),0.05,computed from API usage
+2026-12-25,check,kumbhakarna-fights (3 calls),0.90,computed from API usage
+2026-12-25,check,kumbhakarna-fights Hindi (1 calls),0.09,computed from API usage
+2026-12-25,check,kumbhakarna-fights Telugu (0 calls),0.00,computed from API usage
+2026-12-25,check,kumbhakarna-fights Tamil (1 calls),0.12,computed from API usage
+2026-12-25,check,kumbhakarna-fights (1 calls),0.28,computed from API usage
+2026-12-26,voice,truth-that-killed (11 calls),1.78,computed from API usage
+2026-12-26,voice,bhimas-foul-blow (11 calls),1.87,computed from API usage
+2026-12-26,voice,night-attack (11 calls),1.75,computed from API usage
+2026-12-26,voice,arrow-in-the-dark (11 calls),1.80,computed from API usage
+2026-12-26,voice,marichas-choice (11 calls),1.77,computed from API usage
+2026-12-26,voice,kumbhakarna-fights (10 calls),1.82,computed from API usage
+2026-12-26,check,kumbhakarna-fights (4 calls),0.94,computed from API usage
+2026-12-26,check,bharatas-refusal (11 calls),2.49,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita (11 calls),2.58,computed from API usage
+2026-12-26,check,the-middle-son (10 calls),2.02,computed from API usage
+2026-12-26,check,karnas-lie (11 calls),2.34,computed from API usage
+2026-12-26,check,karnas-armour (12 calls),2.56,computed from API usage
+2026-12-26,check,kunti-and-karna (11 calls),2.30,computed from API usage
+2026-12-26,check,krishna-dances (11 calls),2.29,computed from API usage
+2026-12-26,check,kumbhakarna-fights (1 calls),0.29,computed from API usage
+2026-12-26,check,karnas-armour Hindi (1 calls),0.34,computed from API usage
+2026-12-26,check,karnas-armour Telugu (1 calls),0.38,computed from API usage
+2026-12-26,check,bharatas-refusal (9 calls),1.99,computed from API usage
+2026-12-26,check,karnas-armour Tamil (1 calls),0.30,computed from API usage
+2026-12-26,check,kunti-and-karna Hindi (1 calls),0.34,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita (3 calls),0.82,computed from API usage
+2026-12-26,check,kunti-and-karna Telugu (1 calls),0.22,computed from API usage
+2026-12-26,check,the-middle-son (5 calls),0.87,computed from API usage
+2026-12-26,check,kunti-and-karna Tamil (1 calls),0.27,computed from API usage
+2026-12-26,check,krishna-dances Hindi (1 calls),0.28,computed from API usage
+2026-12-26,check,karnas-lie (4 calls),0.88,computed from API usage
+2026-12-26,check,krishna-dances Telugu (1 calls),0.31,computed from API usage
+2026-12-26,check,kumbhakarna-fights Hindi (1 calls),0.17,computed from API usage
+2026-12-26,check,krishna-dances Tamil (1 calls),0.29,computed from API usage
+2026-12-26,check,kumbhakarna-fights Telugu (1 calls),0.15,computed from API usage
+2026-12-26,check,kumbhakarna-fights Tamil (1 calls),0.13,computed from API usage
+2026-12-26,check,bharatas-refusal Hindi (2 calls),0.73,computed from API usage
+2026-12-26,check,bharatas-refusal Telugu (1 calls),0.25,computed from API usage
+2026-12-26,check,bharatas-refusal Tamil (1 calls),0.34,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita Hindi (1 calls),0.36,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita Telugu (1 calls),0.32,computed from API usage
+2026-12-26,check,lakshmana-leaves-sita Tamil (1 calls),0.31,computed from API usage
+2026-12-26,check,the-middle-son Hindi (1 calls),0.32,computed from API usage
+2026-12-26,check,the-middle-son Telugu (1 calls),0.27,computed from API usage
+2026-12-26,check,the-middle-son Tamil (1 calls),0.35,computed from API usage
+2026-12-26,check,karnas-lie Hindi (1 calls),0.32,computed from API usage
+2026-12-26,check,karnas-lie Telugu (1 calls),0.29,computed from API usage
+2026-12-26,check,karnas-lie Tamil (1 calls),0.20,computed from API usage
+2026-12-26,check,kumbhakarna-fights Hindi (1 calls),0.17,computed from API usage
+2026-12-26,check,kumbhakarna-fights Telugu (1 calls),0.12,computed from API usage
+2026-12-26,check,kumbhakarna-fights Tamil (1 calls),0.14,computed from API usage
+2026-12-26,check,bharatas-refusal Telugu (1 calls),0.15,computed from API usage
+2026-12-26,check,the-middle-son Hindi (1 calls),0.20,computed from API usage
+2026-12-26,check,the-middle-son Telugu (1 calls),0.10,computed from API usage
+2026-12-26,check,karnas-armour Hindi (1 calls),0.12,computed from API usage
+2026-12-26,check,karnas-armour Tamil (1 calls),0.12,computed from API usage
+2026-12-26,check,kunti-and-karna Hindi (1 calls),0.10,computed from API usage
+2026-12-26,check,kunti-and-karna Tamil (1 calls),0.13,computed from API usage
+2026-12-26,check,krishna-dances Hindi (1 calls),0.18,computed from API usage
+2026-12-26,check,krishna-dances Telugu (1 calls),0.16,computed from API usage
+2026-12-26,check,krishna-dances Tamil (1 calls),0.27,computed from API usage
+2026-12-26,check,the-middle-son Telugu (1 calls),0.12,computed from API usage
+2026-12-26,check,krishna-dances Hindi (1 calls),0.09,computed from API usage
+2026-12-26,check,krishna-dances Tamil (1 calls),0.10,computed from API usage
+2026-12-26,check,bharatas-refusal (3 calls),0.58,computed from API usage
+2026-12-26,check,bharatas-refusal Hindi (1 calls),0.14,computed from API usage
+2026-12-26,check,bharatas-refusal Telugu (1 calls),0.12,computed from API usage
+2026-12-26,check,bharatas-refusal Tamil (1 calls),0.10,computed from API usage
+2026-12-27,check,kumbhakarna-fights (12 calls),2.47,computed from API usage
+2026-12-27,check,kumbhakarna-fights (3 calls),0.68,computed from API usage
+2026-12-27,check,kumbhakarna-fights (3 calls),0.82,computed from API usage
+2026-12-28,voice,kumbhakarna-fights (12 calls),1.61,computed from API usage
+2026-12-28,check,kumbhakarna-fights (6 calls),1.23,computed from API usage
+2026-12-28,voice,kumbhakarna-fights (4 calls),0.50,computed from API usage
+2026-12-29,check,kumbhakarna-fights Hindi (1 calls),0.29,computed from API usage
+2026-12-29,check,kumbhakarna-fights Telugu (1 calls),0.25,computed from API usage
+2026-12-29,check,kumbhakarna-fights Tamil (1 calls),0.30,computed from API usage
+2026-12-29,check,kumbhakarna-fights Tamil (1 calls),0.12,computed from API usage
+2026-12-29,check,bharatas-refusal (10 calls),2.49,computed from API usage
+2026-12-29,check,bharatas-refusal (8 calls),1.82,computed from API usage
+2026-12-29,voice,bharatas-refusal (12 calls),1.55,computed from API usage
+2026-12-29,check,lakshmana-leaves-sita (9 calls),2.09,computed from API usage
+2026-12-29,check,the-middle-son (10 calls),1.97,computed from API usage
+2026-12-29,check,karnas-lie (13 calls),2.72,computed from API usage
+2026-12-29,check,karnas-armour (10 calls),2.38,computed from API usage
+2026-12-29,check,kunti-and-karna (10 calls),2.31,computed from API usage
+2026-12-29,check,krishna-dances (11 calls),2.34,computed from API usage
+2026-12-29,check,draupadis-justice (10 calls),2.23,computed from API usage
+2026-12-29,check,gandharis-curse (10 calls),1.81,computed from API usage
+2026-12-29,check,heaven-without-them (10 calls),1.60,computed from API usage
+2026-12-29,check,heaven-without-them (4 calls),0.64,computed from API usage
+2026-12-29,check,kunti-and-karna (3 calls),0.73,computed from API usage
+2026-12-29,check,the-middle-son (4 calls),0.89,computed from API usage
+2026-12-29,check,gandharis-curse (5 calls),0.90,computed from API usage
+2026-12-29,check,draupadis-justice (7 calls),1.56,computed from API usage
+2026-12-29,check,krishna-dances (6 calls),1.36,computed from API usage
+2026-12-29,check,karnas-lie (7 calls),1.70,computed from API usage
+2026-12-29,check,lakshmana-leaves-sita (4 calls),1.08,computed from API usage
+2026-12-29,check,karnas-armour (7 calls),1.95,computed from API usage
+2026-12-29,check,gandharis-curse (2 calls),0.32,computed from API usage
+2026-12-29,check,karnas-lie (3 calls),0.68,computed from API usage
+2026-12-29,check,karnas-armour (2 calls),0.51,computed from API usage
+2026-12-29,check,draupadis-justice (3 calls),0.89,computed from API usage
+2026-12-29,check,draupadis-justice (2 calls),0.55,computed from API usage
+2026-12-29,voice,lakshmana-leaves-sita (11 calls),1.36,computed from API usage
+2026-12-29,voice,the-middle-son (12 calls),1.43,computed from API usage
+2026-12-29,voice,karnas-lie (12 calls),1.50,computed from API usage
+2026-12-29,voice,karnas-armour (11 calls),1.45,computed from API usage
+2026-12-29,voice,kunti-and-karna (11 calls),1.42,computed from API usage
+2026-12-29,voice,krishna-dances (11 calls),1.53,computed from API usage
+2026-12-29,voice,draupadis-justice (12 calls),1.42,computed from API usage
+2026-12-29,voice,gandharis-curse (11 calls),1.39,computed from API usage
+2026-12-29,voice,heaven-without-them (11 calls),1.44,computed from API usage
+2026-12-29,check,karna-refuses-krishna Kannada (1 calls),0.28,computed from API usage
+2026-12-29,voice,karna-refuses-krishna Kannada samples (6 calls),1.07,computed from API usage
+2026-12-29,check,amba (1 calls),0.19,computed from API usage
+2026-12-29,check,shalyas-promise (1 calls),0.25,computed from API usage
+2026-12-29,check,bhishmas-secret (1 calls),0.23,computed from API usage
+2026-12-29,check,arrow-in-the-dark (3 calls),0.56,computed from API usage
+2026-12-29,check,truth-that-killed (2 calls),0.45,computed from API usage
+2026-12-29,check,yudhishthira-dog (3 calls),0.64,computed from API usage
+2026-12-29,check,bhishmas-vow (3 calls),0.65,computed from API usage
+2026-12-29,check,karnas-wheel (2 calls),0.35,computed from API usage
+2026-12-29,check,night-attack (2 calls),0.50,computed from API usage
+2026-12-29,check,rama-shoots-vali (3 calls),0.80,computed from API usage
+2026-12-29,check,vibhishana-leaves (3 calls),0.83,computed from API usage
+2026-12-29,check,marichas-choice (2 calls),0.53,computed from API usage
+2026-12-29,check,rama-accepts-exile (3 calls),0.80,computed from API usage
+2026-12-29,check,bhimas-foul-blow (2 calls),0.52,computed from API usage
+2026-12-29,check,rama-accepts-exile (2 calls),0.33,computed from API usage
+2026-12-29,check,arrow-in-the-dark (4 calls),0.90,computed from API usage
+2026-12-29,check,night-attack (2 calls),0.30,computed from API usage
+2026-12-29,check,shalyas-promise (2 calls),0.65,computed from API usage
+2026-12-29,check,yudhishthira-dog (3 calls),0.71,computed from API usage
+2026-12-29,check,vibhishana-leaves (2 calls),0.57,computed from API usage
+2026-12-29,check,rama-shoots-vali (3 calls),0.91,computed from API usage
+2026-12-29,check,shalyas-promise (1 calls),0.26,computed from API usage
+2026-12-29,voice,karnas-wheel (1 calls),0.07,computed from API usage
+2026-12-29,voice,yudhishthira-dog (1 calls),0.08,computed from API usage
+2026-12-29,voice,rama-accepts-exile (1 calls),0.10,computed from API usage
+2026-12-29,voice,rama-shoots-vali (1 calls),0.08,computed from API usage
+2026-12-29,voice,vibhishana-leaves (1 calls),0.09,computed from API usage
+2026-12-29,voice,bhishmas-vow (1 calls),0.07,computed from API usage
+2026-12-29,voice,amba (1 calls),0.08,computed from API usage
+2026-12-29,voice,shalyas-promise (1 calls),0.08,computed from API usage
+2026-12-29,voice,bhishmas-secret (1 calls),0.06,computed from API usage
+2026-12-29,voice,truth-that-killed (1 calls),0.09,computed from API usage
+2026-12-29,voice,bhimas-foul-blow (1 calls),0.06,computed from API usage
+2026-12-29,voice,night-attack (1 calls),0.08,computed from API usage
+2026-12-29,voice,arrow-in-the-dark (1 calls),0.07,computed from API usage
+2026-12-29,voice,marichas-choice (1 calls),0.08,computed from API usage
+2026-12-29,check,marichas-choice Hindi (1 calls),0.07,computed from API usage
+2026-12-29,check,bhishmas-secret Hindi (1 calls),0.06,computed from API usage
+2026-12-29,check,amba Hindi (1 calls),0.08,computed from API usage
+2026-12-29,check,karnas-wheel Hindi (1 calls),0.08,computed from API usage
+2026-12-29,check,bhishmas-vow Hindi (1 calls),0.09,computed from API usage
+2026-12-29,check,yudhishthira-dog Hindi (1 calls),0.07,computed from API usage
+2026-12-29,check,arrow-in-the-dark Hindi (1 calls),0.09,computed from API usage
+2026-12-29,check,bhimas-foul-blow Hindi (1 calls),0.08,computed from API usage
+2026-12-29,check,rama-shoots-vali Hindi (1 calls),0.10,computed from API usage
+2026-12-29,check,rama-accepts-exile Hindi (1 calls),0.10,computed from API usage
+2026-12-29,check,vibhishana-leaves Hindi (1 calls),0.08,computed from API usage
+2026-12-29,check,truth-that-killed Hindi (1 calls),0.09,computed from API usage
+2026-12-29,check,shalyas-promise Hindi (1 calls),0.09,computed from API usage
+2026-12-29,check,night-attack Hindi (1 calls),0.11,computed from API usage
+2026-12-29,check,bhishmas-secret Telugu (1 calls),0.05,computed from API usage
+2026-12-29,check,arrow-in-the-dark Telugu (1 calls),0.06,computed from API usage
+2026-12-29,check,bhishmas-vow Telugu (1 calls),0.08,computed from API usage
+2026-12-29,check,rama-shoots-vali Telugu (1 calls),0.08,computed from API usage
+2026-12-29,check,shalyas-promise Telugu (1 calls),0.08,computed from API usage
+2026-12-29,check,yudhishthira-dog Telugu (1 calls),0.10,computed from API usage
+2026-12-29,check,karnas-wheel Telugu (1 calls),0.09,computed from API usage
+2026-12-29,check,truth-that-killed Telugu (1 calls),0.11,computed from API usage
+2026-12-29,check,marichas-choice Telugu (1 calls),0.11,computed from API usage
+2026-12-29,check,night-attack Telugu (1 calls),0.08,computed from API usage
+2026-12-29,check,vibhishana-leaves Telugu (1 calls),0.09,computed from API usage
+2026-12-29,check,rama-accepts-exile Telugu (1 calls),0.09,computed from API usage
+2026-12-29,check,amba Telugu (1 calls),0.11,computed from API usage
+2026-12-29,check,bhimas-foul-blow Telugu (1 calls),0.13,computed from API usage
+2026-12-29,check,bhishmas-secret Tamil (1 calls),0.04,computed from API usage
+2026-12-29,check,rama-shoots-vali Tamil (1 calls),0.05,computed from API usage
+2026-12-29,check,bhishmas-vow Tamil (1 calls),0.06,computed from API usage
+2026-12-29,check,yudhishthira-dog Tamil (1 calls),0.07,computed from API usage
+2026-12-29,check,night-attack Tamil (1 calls),0.07,computed from API usage
+2026-12-29,check,arrow-in-the-dark Tamil (1 calls),0.07,computed from API usage
+2026-12-29,check,vibhishana-leaves Tamil (1 calls),0.08,computed from API usage
+2026-12-29,check,rama-accepts-exile Tamil (1 calls),0.09,computed from API usage
+2026-12-29,check,bhimas-foul-blow Tamil (1 calls),0.08,computed from API usage
+2026-12-29,check,marichas-choice Tamil (1 calls),0.09,computed from API usage
+2026-12-29,check,shalyas-promise Tamil (1 calls),0.10,computed from API usage
+2026-12-29,check,amba Tamil (1 calls),0.10,computed from API usage
+2026-12-29,check,truth-that-killed Tamil (1 calls),0.11,computed from API usage
+2026-12-29,check,karnas-wheel Tamil (1 calls),0.14,computed from API usage
+2026-12-29,check,vibhishana-leaves Telugu (1 calls),0.07,computed from API usage
+2026-12-29,check,amba Telugu (1 calls),0.10,computed from API usage
+2026-12-29,check,bhishmas-vow Tamil (1 calls),0.10,computed from API usage
+2026-12-29,voice,karnas-wheel Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,karnas-wheel Telugu (1 calls),0.10,computed from API usage
+2026-12-29,voice,karnas-wheel Tamil (1 calls),0.12,computed from API usage
+2026-12-29,voice,yudhishthira-dog Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,yudhishthira-dog Telugu (1 calls),0.07,computed from API usage
+2026-12-29,voice,yudhishthira-dog Tamil (1 calls),0.09,computed from API usage
+2026-12-29,voice,rama-accepts-exile Hindi (1 calls),0.10,computed from API usage
+2026-12-29,voice,rama-accepts-exile Telugu (1 calls),0.11,computed from API usage
+2026-12-29,voice,rama-accepts-exile Tamil (1 calls),0.14,computed from API usage
+2026-12-29,voice,rama-shoots-vali Hindi (1 calls),0.08,computed from API usage
+2026-12-29,voice,rama-shoots-vali Telugu (1 calls),0.09,computed from API usage
+2026-12-29,voice,rama-shoots-vali Tamil (1 calls),0.09,computed from API usage
+2026-12-29,voice,vibhishana-leaves Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,vibhishana-leaves Telugu (1 calls),0.11,computed from API usage
+2026-12-29,voice,vibhishana-leaves Tamil (1 calls),0.13,computed from API usage
+2026-12-29,voice,bhishmas-vow Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,bhishmas-vow Telugu (1 calls),0.10,computed from API usage
+2026-12-29,voice,bhishmas-vow Tamil (1 calls),0.13,computed from API usage
+2026-12-29,voice,amba Hindi (1 calls),0.10,computed from API usage
+2026-12-29,voice,amba Telugu (1 calls),0.11,computed from API usage
+2026-12-29,voice,amba Tamil (1 calls),0.12,computed from API usage
+2026-12-29,voice,shalyas-promise Hindi (1 calls),0.09,computed from API usage
+2026-12-29,voice,shalyas-promise Telugu (1 calls),0.10,computed from API usage
+2026-12-29,voice,shalyas-promise Tamil (1 calls),0.14,computed from API usage
+2026-12-30,voice,bhishmas-secret Hindi (11 calls),1.79,computed from API usage
+2026-12-30,voice,bhishmas-secret Telugu (11 calls),1.87,computed from API usage
+2026-12-30,voice,bhishmas-secret Tamil (11 calls),2.11,computed from API usage
+2026-12-30,check,elephant-at-the-pit (11 calls),1.86,computed from API usage
+2026-12-30,voice,truth-that-killed Hindi (11 calls),1.78,computed from API usage
+2026-12-30,check,vishvamitra-starts-again (11 calls),2.30,computed from API usage
+2026-12-30,check,elephant-at-the-pit (3 calls),0.52,computed from API usage
+2026-12-30,voice,truth-that-killed Telugu (11 calls),1.84,computed from API usage
+2026-12-30,check,vishvamitra-starts-again (6 calls),0.92,computed from API usage
+2026-12-30,voice,truth-that-killed Tamil (11 calls),2.22,computed from API usage
+2026-12-30,voice,bhimas-foul-blow Hindi (11 calls),1.87,computed from API usage
+2026-12-30,voice,bhimas-foul-blow Telugu (11 calls),1.98,computed from API usage
+2026-12-30,voice,bhimas-foul-blow Tamil (11 calls),2.23,computed from API usage
+2026-12-30,voice,night-attack Hindi (11 calls),1.79,computed from API usage
+2026-12-30,check,vishvamitra-starts-again (2 calls),0.45,computed from API usage
+2026-12-30,check,yayatis-youth (11 calls),2.11,computed from API usage
+2026-12-30,voice,night-attack Telugu (11 calls),1.91,computed from API usage
+2026-12-30,check,yayatis-youth (3 calls),0.52,computed from API usage
+2026-12-30,voice,night-attack Tamil (11 calls),2.17,computed from API usage
+2026-12-30,voice,elephant-at-the-pit (12 calls),1.46,computed from API usage
+2026-12-30,voice,arrow-in-the-dark Hindi (11 calls),1.82,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again (12 calls),1.42,computed from API usage
+2026-12-30,voice,arrow-in-the-dark Telugu (11 calls),1.82,computed from API usage
+2026-12-30,voice,arrow-in-the-dark Tamil (11 calls),2.11,computed from API usage
+2026-12-30,voice,marichas-choice Hindi (11 calls),1.84,computed from API usage
+2026-12-30,voice,marichas-choice Telugu (11 calls),1.85,computed from API usage
+2026-12-30,voice,marichas-choice Tamil (11 calls),2.13,computed from API usage
+2026-12-30,voice,yayatis-youth (12 calls),1.43,computed from API usage
+2026-12-30,check,yayatis-youth Hindi (1 calls),0.30,computed from API usage
+2026-12-30,check,yayatis-youth Telugu (1 calls),0.23,computed from API usage
+2026-12-30,check,yayatis-youth Tamil (1 calls),0.27,computed from API usage
+2026-12-30,check,elephant-at-the-pit Hindi (1 calls),0.34,computed from API usage
+2026-12-30,check,elephant-at-the-pit Telugu (1 calls),0.33,computed from API usage
+2026-12-30,check,elephant-at-the-pit Tamil (1 calls),0.26,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Hindi (1 calls),0.31,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Telugu (1 calls),0.21,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Tamil (1 calls),0.29,computed from API usage
+2026-12-30,check,yayatis-youth Tamil (1 calls),0.10,computed from API usage
+2026-12-30,check,elephant-at-the-pit Hindi (1 calls),0.13,computed from API usage
+2026-12-30,check,elephant-at-the-pit Telugu (1 calls),0.20,computed from API usage
+2026-12-30,check,elephant-at-the-pit Tamil (1 calls),0.15,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Telugu (1 calls),0.09,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Tamil (1 calls),0.08,computed from API usage
+2026-12-30,voice,yayatis-youth Hindi (12 calls),1.61,computed from API usage
+2026-12-30,voice,yayatis-youth Telugu (2 calls),0.26,computed from API usage
+2026-12-30,voice,yayatis-youth Tamil (1 calls),0.06,worst case: stopped before a reply
+2026-12-30,voice,yayatis-youth Telugu (11 calls),1.49,computed from API usage
+2026-12-30,voice,yayatis-youth Tamil (12 calls),1.78,computed from API usage
+2026-12-30,voice,elephant-at-the-pit Hindi (12 calls),1.39,computed from API usage
+2026-12-30,voice,elephant-at-the-pit Telugu (12 calls),1.53,computed from API usage
+2026-12-30,voice,elephant-at-the-pit Tamil (12 calls),1.82,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again Hindi (12 calls),1.64,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again Telugu (12 calls),1.63,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again Tamil (12 calls),1.88,computed from API usage
+2026-12-30,check,ekalavya-thumb Kannada (2 calls),0.82,computed from API usage
+2026-12-30,check,draupadis-question Kannada (1 calls),0.29,computed from API usage
+2026-12-30,check,yaksha-at-the-lake Kannada (1 calls),0.25,computed from API usage
+2026-12-30,check,karna-refuses-krishna Kannada (1 calls),0.30,computed from API usage
+2026-12-30,check,ashwatthama-is-dead Kannada (1 calls),0.38,computed from API usage
+2026-12-30,check,karnas-wheel Kannada (1 calls),0.22,computed from API usage
+2026-12-30,check,yudhishthira-dog Kannada (1 calls),0.31,computed from API usage
+2026-12-30,check,yayatis-youth Kannada (1 calls),0.27,computed from API usage
+2026-12-30,check,elephant-at-the-pit Kannada (1 calls),0.31,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Kannada (1 calls),0.31,computed from API usage
+2026-12-30,check,draupadis-question Kannada (1 calls),0.26,computed from API usage
+2026-12-30,check,karna-refuses-krishna Kannada (1 calls),0.26,computed from API usage
+2026-12-30,check,vishvamitra-starts-again Kannada (1 calls),0.07,computed from API usage
+2026-12-30,check,ekalavya-thumb Kannada (1 calls),0.31,computed from API usage
+2026-12-30,check,karna-refuses-krishna Kannada (1 calls),0.15,computed from API usage
+2026-12-30,check,ashwatthama-is-dead Kannada (1 calls),0.17,computed from API usage
+2026-12-30,voice,yayatis-youth Kannada (12 calls),1.59,computed from API usage
+2026-12-30,voice,elephant-at-the-pit Kannada (12 calls),1.61,computed from API usage
+2026-12-30,voice,vishvamitra-starts-again Kannada (12 calls),1.67,computed from API usage
+2026-12-30,voice,ekalavya-thumb Kannada (10 calls),1.95,computed from API usage
+2026-12-30,voice,draupadis-question Kannada (10 calls),1.94,computed from API usage
+2026-12-30,voice,yaksha-at-the-lake Kannada (10 calls),1.95,computed from API usage
+2026-12-30,voice,karna-refuses-krishna Kannada (10 calls),1.95,computed from API usage
+2026-12-30,voice,ashwatthama-is-dead Kannada (10 calls),1.95,computed from API usage
+2026-12-30,voice,karnas-wheel Kannada (10 calls),1.94,computed from API usage
+2026-12-30,voice,yudhishthira-dog Kannada (10 calls),1.91,computed from API usage
+2026-12-30,check,rama-accepts-exile Kannada (1 calls),0.32,computed from API usage
+2026-12-30,check,rama-shoots-vali Kannada (1 calls),0.30,computed from API usage
+2026-12-30,check,vibhishana-leaves Kannada (2 calls),0.77,computed from API usage
+2026-12-30,check,amba Kannada (2 calls),0.82,computed from API usage
+2026-12-30,check,amba Kannada (1 calls),0.26,computed from API usage
+2026-12-30,check,bhishmas-secret Kannada (2 calls),0.68,computed from API usage
+2026-12-30,check,bhishmas-vow Kannada (1 calls),0.32,computed from API usage
+2026-12-30,check,truth-that-killed Kannada (2 calls),0.66,computed from API usage
+2026-12-30,voice,rama-accepts-exile Kannada (10 calls),1.74,computed from API usage
+2026-12-30,check,bhimas-foul-blow Kannada (1 calls),0.30,computed from API usage
+2026-12-30,check,shalyas-promise Kannada (2 calls),0.74,computed from API usage
+2026-12-30,check,channel kit Hindi (1 calls),0.26,computed from API usage
+2026-12-30,check,channel kit Telugu (1 calls),0.31,computed from API usage
+2026-12-30,voice,rama-shoots-vali Kannada (10 calls),1.95,computed from API usage
+2026-12-30,check,night-attack Kannada (2 calls),0.65,computed from API usage
+2026-12-30,check,channel kit Tamil (1 calls),0.25,computed from API usage
+2026-12-30,check,channel kit Kannada (1 calls),0.21,computed from API usage
+2026-12-30,voice,vibhishana-leaves Kannada (10 calls),1.94,computed from API usage
+2026-12-30,check,arrow-in-the-dark Kannada (2 calls),0.71,computed from API usage
+2026-12-30,check,marichas-choice Kannada (1 calls),0.33,computed from API usage
+2026-12-30,voice,bhishmas-vow Kannada (11 calls),1.94,computed from API usage
+2026-12-30,check,rama-accepts-exile Kannada (1 calls),0.09,computed from API usage
+2026-12-30,voice,amba Kannada (11 calls),1.95,computed from API usage
+2026-12-30,check,rama-shoots-vali Kannada (1 calls),0.21,computed from API usage
+2026-12-30,check,vibhishana-leaves Kannada (1 calls),0.25,computed from API usage
+2026-12-30,voice,bhishmas-secret Kannada (11 calls),1.90,computed from API usage
+2026-12-30,check,bhishmas-vow Kannada (1 calls),0.13,computed from API usage
+2026-12-30,check,amba Kannada (1 calls),0.09,computed from API usage
+2026-12-30,check,bhishmas-secret Kannada (1 calls),0.14,computed from API usage
+2026-12-30,check,truth-that-killed Kannada (1 calls),0.19,computed from API usage
+2026-12-30,voice,shalyas-promise Kannada (11 calls),1.95,computed from API usage
+2026-12-30,check,bhimas-foul-blow Kannada (1 calls),0.11,computed from API usage
+2026-12-30,voice,truth-that-killed Kannada (11 calls),1.93,computed from API usage
+2026-12-30,voice,bhimas-foul-blow Kannada (11 calls),1.94,computed from API usage
+2026-12-30,voice,night-attack Kannada (11 calls),1.81,computed from API usage
+2026-12-30,voice,arrow-in-the-dark Kannada (11 calls),1.74,computed from API usage
+2026-12-30,voice,marichas-choice Kannada (11 calls),1.86,computed from API usage
+2026-12-31,check,kumbhakarna-fights Kannada (1 calls),0.26,computed from API usage
+2026-12-31,check,bharatas-refusal Hindi (1 calls),0.27,computed from API usage
+2026-12-31,check,bharatas-refusal Telugu (1 calls),0.39,computed from API usage
+2026-12-31,check,bharatas-refusal Tamil (1 calls),0.34,computed from API usage
+2026-12-31,check,bharatas-refusal Kannada (1 calls),0.31,computed from API usage
+2026-12-31,check,lakshmana-leaves-sita Hindi (1 calls),0.28,computed from API usage
+2026-12-31,check,lakshmana-leaves-sita Telugu (1 calls),0.29,computed from API usage
+2026-12-31,check,lakshmana-leaves-sita Tamil (1 calls),0.31,computed from API usage
+2026-12-31,check,lakshmana-leaves-sita Kannada (1 calls),0.29,computed from API usage
+2026-12-31,check,the-middle-son Hindi (1 calls),0.31,computed from API usage
+2026-12-31,check,the-middle-son Telugu (1 calls),0.26,computed from API usage
+2026-12-31,check,the-middle-son Tamil (1 calls),0.24,computed from API usage
+2026-12-31,check,the-middle-son Kannada (1 calls),0.34,computed from API usage
+2026-12-31,check,karnas-lie Hindi (1 calls),0.26,computed from API usage
+2026-12-31,check,karnas-lie Telugu (1 calls),0.30,computed from API usage
+2026-12-31,check,karnas-lie Tamil (1 calls),0.37,computed from API usage
+2026-12-31,check,karnas-lie Kannada (1 calls),0.29,computed from API usage
+2026-12-31,check,karnas-armour Hindi (1 calls),0.36,computed from API usage
+2026-12-31,check,karnas-armour Telugu (1 calls),0.33,computed from API usage
+2026-12-31,check,karnas-armour Tamil (1 calls),0.25,computed from API usage
+2026-12-31,check,karnas-armour Kannada (1 calls),0.29,computed from API usage
+2026-12-31,check,kunti-and-karna Hindi (1 calls),0.19,computed from API usage
+2026-12-31,check,kunti-and-karna Telugu (1 calls),0.29,computed from API usage
+2026-12-31,check,kunti-and-karna Tamil (1 calls),0.28,computed from API usage
+2026-12-31,check,kunti-and-karna Kannada (1 calls),0.28,computed from API usage
+2026-12-31,check,krishna-dances Hindi (1 calls),0.28,computed from API usage
+2026-12-31,check,krishna-dances Telugu (1 calls),0.20,computed from API usage
+2026-12-31,check,krishna-dances Tamil (1 calls),0.28,computed from API usage
+2026-12-31,check,krishna-dances Kannada (1 calls),0.28,computed from API usage
+2026-12-31,check,draupadis-justice Hindi (1 calls),0.38,computed from API usage
+2026-12-31,check,draupadis-justice Telugu (1 calls),0.24,computed from API usage
+2026-12-31,check,draupadis-justice Tamil (1 calls),0.29,computed from API usage
+2026-12-31,check,draupadis-justice Kannada (1 calls),0.32,computed from API usage
+2026-12-31,check,gandharis-curse Hindi (1 calls),0.32,computed from API usage
+2026-12-31,check,gandharis-curse Telugu (1 calls),0.26,computed from API usage
+2026-12-31,check,gandharis-curse Tamil (1 calls),0.28,computed from API usage
+2026-12-31,check,gandharis-curse Kannada (1 calls),0.33,computed from API usage
+2026-12-31,check,heaven-without-them Hindi (1 calls),0.29,computed from API usage
+2026-12-31,check,heaven-without-them Telugu (1 calls),0.31,computed from API usage
+2026-12-31,check,heaven-without-them Tamil (1 calls),0.21,computed from API usage
+2026-12-31,check,heaven-without-them Kannada (1 calls),0.21,computed from API usage
+2026-12-31,check,kumbhakarna-fights Kannada (1 calls),0.14,computed from API usage
+2026-12-31,check,bharatas-refusal Hindi (0 calls),0.00,computed from API usage
+2026-12-31,check,bharatas-refusal Telugu (1 calls),0.06,computed from API usage
+2026-12-31,check,bharatas-refusal Tamil (0 calls),0.00,computed from API usage
+2026-12-31,check,bharatas-refusal Kannada (1 calls),0.14,computed from API usage
+2026-12-31,check,lakshmana-leaves-sita Hindi (1 calls),0.15,computed from API usage
+2026-12-31,check,lakshmana-leaves-sita Telugu (1 calls),0.14,computed from API usage
+2026-12-31,check,lakshmana-leaves-sita Tamil (1 calls),0.13,computed from API usage
+2026-12-31,check,lakshmana-leaves-sita Kannada (1 calls),0.12,computed from API usage
+2026-12-31,check,the-middle-son Hindi (1 calls),0.14,computed from API usage
+2026-12-31,check,the-middle-son Telugu (1 calls),0.10,computed from API usage
+2026-12-31,check,the-middle-son Tamil (1 calls),0.16,computed from API usage
+2026-12-31,check,the-middle-son Kannada (1 calls),0.08,computed from API usage
+2026-12-31,check,karnas-lie Hindi (0 calls),0.00,computed from API usage
+2026-12-31,check,karnas-lie Telugu (0 calls),0.00,computed from API usage
+2026-12-31,check,karnas-lie Tamil (1 calls),0.13,computed from API usage
+2026-12-31,check,karnas-lie Kannada (0 calls),0.00,computed from API usage
+2026-12-31,check,karnas-armour Hindi (1 calls),0.13,computed from API usage
+2026-12-31,check,karnas-armour Telugu (1 calls),0.08,computed from API usage
+2026-12-31,check,karnas-armour Tamil (0 calls),0.00,computed from API usage
+2026-12-31,check,karnas-armour Kannada (1 calls),0.31,computed from API usage
+2026-12-31,check,kunti-and-karna Hindi (0 calls),0.00,computed from API usage
+2026-12-31,check,kunti-and-karna Telugu (0 calls),0.00,computed from API usage
+2026-12-31,check,kunti-and-karna Tamil (0 calls),0.00,computed from API usage
+2026-12-31,check,kunti-and-karna Kannada (1 calls),0.17,computed from API usage
+2026-12-31,check,krishna-dances Hindi (0 calls),0.00,computed from API usage
+2026-12-31,check,krishna-dances Telugu (0 calls),0.00,computed from API usage
+2026-12-31,check,krishna-dances Tamil (0 calls),0.00,computed from API usage
+2026-12-31,check,krishna-dances Kannada (1 calls),0.17,computed from API usage
+2026-12-31,check,draupadis-justice Hindi (1 calls),0.16,computed from API usage
+2026-12-31,check,draupadis-justice Telugu (0 calls),0.00,computed from API usage
+2026-12-31,check,draupadis-justice Tamil (1 calls),0.10,computed from API usage
+2026-12-31,check,draupadis-justice Kannada (1 calls),0.17,computed from API usage
+2026-12-31,check,gandharis-curse Hindi (0 calls),0.00,computed from API usage
+2026-12-31,check,gandharis-curse Telugu (1 calls),0.13,computed from API usage
+2026-12-31,check,gandharis-curse Tamil (0 calls),0.00,computed from API usage
+2026-12-31,check,gandharis-curse Kannada (1 calls),0.19,computed from API usage
+2026-12-31,check,heaven-without-them Hindi (1 calls),0.08,computed from API usage
+2026-12-31,check,heaven-without-them Telugu (0 calls),0.00,computed from API usage
+2026-12-31,check,heaven-without-them Tamil (1 calls),0.15,computed from API usage
+2026-12-31,check,heaven-without-them Kannada (1 calls),0.13,computed from API usage
+2026-12-31,check,karnas-armour Kannada (1 calls),0.13,computed from API usage
+2026-12-31,check,krishna-dances Kannada (1 calls),0.07,computed from API usage
+2027-01-01,voice,kumbhakarna-fights Telugu (12 calls),1.68,computed from API usage
+2027-01-01,voice,kumbhakarna-fights Hindi (12 calls),1.61,computed from API usage
+2027-01-01,voice,kumbhakarna-fights Tamil (12 calls),1.95,computed from API usage
+2027-01-01,voice,kumbhakarna-fights Kannada (12 calls),1.74,computed from API usage
+2027-01-01,voice,bharatas-refusal Telugu (12 calls),1.72,computed from API usage
+2027-01-01,voice,bharatas-refusal Hindi (12 calls),1.66,computed from API usage
+2027-01-01,voice,bharatas-refusal Tamil (12 calls),2.01,computed from API usage
+2027-01-01,voice,bharatas-refusal Kannada (12 calls),1.73,computed from API usage
+2027-01-01,voice,lakshmana-leaves-sita Telugu (11 calls),1.56,computed from API usage
+2027-01-01,voice,lakshmana-leaves-sita Hindi (11 calls),1.56,computed from API usage
+2027-01-01,voice,lakshmana-leaves-sita Tamil (11 calls),1.82,computed from API usage
+2027-01-01,voice,lakshmana-leaves-sita Kannada (11 calls),1.60,computed from API usage
+2027-01-01,voice,the-middle-son Telugu (12 calls),1.68,computed from API usage
+2027-01-01,voice,the-middle-son Hindi (12 calls),1.60,computed from API usage
+2027-01-01,voice,the-middle-son Tamil (12 calls),1.92,computed from API usage
+2027-01-01,voice,the-middle-son Kannada (12 calls),1.68,computed from API usage
+2027-01-01,voice,karnas-lie Telugu (12 calls),1.75,computed from API usage
+2027-01-01,voice,karnas-lie Hindi (12 calls),1.71,computed from API usage
+2027-01-01,voice,karnas-lie Tamil (12 calls),1.93,computed from API usage
+2027-01-01,voice,karnas-lie Kannada (12 calls),1.66,computed from API usage
+2027-01-01,voice,karnas-armour Telugu (11 calls),1.64,computed from API usage
+2027-01-01,voice,karnas-armour Hindi (11 calls),1.60,computed from API usage
+2027-01-01,voice,karnas-armour Tamil (11 calls),1.90,computed from API usage
+2027-01-01,voice,karnas-armour Kannada (11 calls),1.67,computed from API usage
+2027-01-01,voice,kunti-and-karna Telugu (11 calls),1.68,computed from API usage
+2027-01-01,voice,kunti-and-karna Hindi (11 calls),1.60,computed from API usage
+2027-01-01,voice,kunti-and-karna Tamil (11 calls),1.87,computed from API usage
+2027-01-01,voice,kunti-and-karna Kannada (11 calls),1.61,computed from API usage
+2027-01-01,voice,krishna-dances Telugu (11 calls),1.75,computed from API usage
+2027-01-01,voice,krishna-dances Hindi (11 calls),1.70,computed from API usage
+2027-01-01,voice,krishna-dances Tamil (11 calls),1.99,computed from API usage
+2027-01-01,voice,krishna-dances Kannada (11 calls),1.64,computed from API usage
+2027-01-01,voice,draupadis-justice Telugu (12 calls),1.47,computed from API usage
+2027-01-01,voice,draupadis-justice Hindi (12 calls),1.51,computed from API usage
+2027-01-01,voice,draupadis-justice Tamil (12 calls),1.75,computed from API usage
+2027-01-01,voice,draupadis-justice Kannada (12 calls),1.53,computed from API usage
+2027-01-01,voice,gandharis-curse Telugu (11 calls),1.47,computed from API usage
+2027-01-01,voice,gandharis-curse Hindi (11 calls),1.47,computed from API usage
+2027-01-01,voice,gandharis-curse Tamil (11 calls),1.72,computed from API usage
+2027-01-01,voice,gandharis-curse Kannada (11 calls),1.45,computed from API usage
+2027-01-01,voice,heaven-without-them Telugu (11 calls),1.63,computed from API usage
+2027-01-01,voice,heaven-without-them Hindi (11 calls),1.59,computed from API usage
+2027-01-01,voice,heaven-without-them Tamil (11 calls),1.84,computed from API usage
+2027-01-01,voice,heaven-without-them Kannada (11 calls),1.61,computed from API usage
+2027-01-01,check,krishna-or-his-army (11 calls),2.05,computed from API usage
+2027-01-01,check,abhimanyu-in-the-ring (11 calls),1.99,computed from API usage
+2027-01-01,check,savitri-follows-death (11 calls),2.00,computed from API usage
+2027-01-01,check,nala-leaves-damayanti (12 calls),2.55,computed from API usage
+2027-01-01,check,gangas-children (11 calls),2.23,computed from API usage
+2027-01-01,check,arjuna-fights-his-son (11 calls),2.24,computed from API usage
+2027-01-01,check,jatayu-fights-ravana (12 calls),2.38,computed from API usage
+2027-01-01,check,hawk-and-the-pigeon (12 calls),2.22,computed from API usage
+2027-01-01,check,kacha-refuses-devayani (12 calls),2.58,computed from API usage
+2027-01-01,check,sitas-fire (11 calls),2.22,computed from API usage
+2027-01-01,check,krishna-or-his-army (3 calls),0.70,computed from API usage
+2027-01-01,check,abhimanyu-in-the-ring (3 calls),0.55,computed from API usage
+2027-01-01,check,savitri-follows-death (3 calls),0.56,computed from API usage
+2027-01-01,check,nala-leaves-damayanti (4 calls),0.74,computed from API usage
+2027-01-01,check,gangas-children (4 calls),0.81,computed from API usage
+2027-01-01,check,arjuna-fights-his-son (4 calls),0.81,computed from API usage
+2027-01-01,check,jatayu-fights-ravana (4 calls),0.85,computed from API usage
+2027-01-01,check,hawk-and-the-pigeon (6 calls),1.31,computed from API usage
+2027-01-01,check,kacha-refuses-devayani (4 calls),1.08,computed from API usage
+2027-01-01,check,sitas-fire (4 calls),0.79,computed from API usage
+2027-01-01,check,kacha-refuses-devayani (2 calls),0.63,computed from API usage
+2027-01-01,check,hawk-and-the-pigeon (4 calls),0.93,computed from API usage

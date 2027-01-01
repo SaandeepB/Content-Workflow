@@ -1,0 +1,120 @@
+[
+  {
+    "line": "hook",
+    "english": "Break your promise, or fight your nephews?",
+    "text": "ಕೊಟ್ಟ ಮಾತು ಮುರಿಯುತ್ತೀರಾ, ಅಥವಾ ನಿಮ್ಮ ಸೋದರಳಿಯರ ಜೊತೆ ಹೋರಾಡುತ್ತೀರಾ?",
+    "back": "Will you break the given word, or will you fight with your nephews?",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Shalya is bringing a huge army to the Pandavas. Two of them are his sister's sons.",
+    "text": "ರಾಜ ಶಲ್ಯ ಪಾಂಡವರಿಗಾಗಿ ದೊಡ್ಡ ಸೈನ್ಯ ತರುತ್ತಿದ್ದಾನೆ. ಅವರಲ್ಲಿ ಇಬ್ಬರು ಅವನ ಸೋದರಿಯ ಮಕ್ಕಳು.",
+    "back": "King Shalya is bringing a big army for the Pandavas. Among them two are his sister's children.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅವನ ಸೋದರಿಯ ಮಕ್ಕಳು",
+        "issue": "English says 'his sister's sons', but Kannada says 'his sister's children' which is gender-neutral and weaker."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "At stop after stop, he finds splendid rest houses. The servants treat him like a god.",
+    "text": "ತಂಗಿದಲ್ಲೆಲ್ಲ ಭವ್ಯ ವಿಶ್ರಾಂತಿ ಗೃಹಗಳು. ಸೇವಕರು ಅವನನ್ನು ದೇವರಂತೆ ನೋಡಿಕೊಳ್ಳುತ್ತಾರೆ.",
+    "back": "Wherever he stayed, there were grand rest houses. Servants treat him like a god.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ತಂಗಿದಲ್ಲೆಲ್ಲ ಭವ್ಯ ವಿಶ್ರಾಂತಿ ಗೃಹಗಳು",
+        "issue": "English says 'he finds splendid rest houses', but Kannada just states 'wherever he stayed, grand rest houses' without the verb 'finds'."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Which of Yudhishthira's men built these, he asks. I must reward them.",
+    "text": "ಇವನ್ನು ಕಟ್ಟಿದ ಯುಧಿಷ್ಠಿರನ ಜನ ಯಾರು, ಎಂದು ಕೇಳುತ್ತಾನೆ. ಅವರಿಗೆ ಬಹುಮಾನ ಕೊಡಬೇಕು.",
+    "back": "Who are Yudhishthira's people who built these, he asks. They must be given a reward.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅವರಿಗೆ ಬಹುಮಾನ ಕೊಡಬೇಕು",
+        "issue": "English says 'I must reward them', but Kannada uses an impersonal passive 'must be given a reward' without specifying the speaker."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Duryodhana steps out of hiding. The Pandavas' enemy built it all. Shalya hugs him. Ask for anything, he says.",
+    "text": "ಅಡಗಿದ್ದ ದುರ್ಯೋಧನ ಹೊರಬರುತ್ತಾನೆ. ಎಲ್ಲವನ್ನೂ ಕಟ್ಟಿಸಿದ್ದು ಪಾಂಡವರ ಶತ್ರುವೇ. ಶಲ್ಯ ಅವನನ್ನು ಅಪ್ಪಿಕೊಳ್ಳುತ್ತಾನೆ. ಏನು ಬೇಕಾದರೂ ಕೇಳು, ಎನ್ನುತ್ತಾನೆ.",
+    "back": "Duryodhana who was hiding comes out. The Pandavas' enemy had everything built. Shalya hugs him. Ask for anything, he says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಎಲ್ಲವನ್ನೂ ಕಟ್ಟಿಸಿದ್ದು ಪಾಂಡವರ ಶತ್ರುವೇ",
+        "issue": "English says 'built it all', but Kannada uses causative 'had it built' which changes the action slightly."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Lead my whole army, says Duryodhana. So be it, says Shalya.",
+    "text": "ನನ್ನ ಇಡೀ ಸೈನ್ಯವನ್ನು ನೀವೇ ಮುನ್ನಡೆಸಿ, ಎನ್ನುತ್ತಾನೆ ದುರ್ಯೋಧನ. ಹಾಗೇ ಆಗಲಿ, ಎನ್ನುತ್ತಾನೆ ಶಲ್ಯ.",
+    "back": "Lead my whole army, you yourself, says Duryodhana. Let it be so, says Shalya.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ನೀವೇ",
+        "issue": "English does not include 'you yourself', but Kannada adds 'ನೀವೇ' for emphasis."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "Then he tells Yudhishthira everything. You did well to give your word, says Yudhishthira.",
+    "text": "ನಂತರ ಯುಧಿಷ್ಠಿರನಿಗೆ ಎಲ್ಲವನ್ನೂ ಹೇಳುತ್ತಾನೆ. ಮಾತು ಕೊಟ್ಟು ಒಳ್ಳೆಯದು ಮಾಡಿದಿರಿ, ಎನ್ನುತ್ತಾನೆ ಯುಧಿಷ್ಠಿರ.",
+    "back": "Then he tells everything to Yudhishthira. Having given word, you did good, says Yudhishthira.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "But do one thing for me, even if it is wrong. You will drive Karna's chariot. Break his spirit. Shalya promises that too.",
+    "text": "ಆದರೆ ನನಗಾಗಿ ಒಂದು ಕೆಲಸ ಮಾಡಿ, ತಪ್ಪಾದರೂ ಸರಿ. ನೀವು ಕರ್ಣನ ರಥ ನಡೆಸುತ್ತೀರಿ. ಅವನ ಧೈರ್ಯ ಕುಗ್ಗಿಸಿ. ಅದಕ್ಕೂ ಶಲ್ಯ ಮಾತು ಕೊಡುತ್ತಾನೆ.",
+    "back": "But do one work for me, even if it is a mistake. You will drive Karna's chariot. Reduce his courage. For that too Shalya gives word.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "And he does both. He mocks Karna in battle. Then he leads Duryodhana's army. And Yudhishthira kills him.",
+    "text": "ಎರಡನ್ನೂ ಮಾಡುತ್ತಾನೆ. ಯುದ್ಧದಲ್ಲಿ ಕರ್ಣನನ್ನು ಅಣಕಿಸುತ್ತಾನೆ. ನಂತರ ದುರ್ಯೋಧನನ ಸೈನ್ಯವನ್ನು ಮುನ್ನಡೆಸುತ್ತಾನೆ. ಯುಧಿಷ್ಠಿರ ಅವನನ್ನು ಕೊಲ್ಲುತ್ತಾನೆ.",
+    "back": "He does both. He mocks Karna in battle. Then he leads Duryodhana's army. Yudhishthira kills him.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does a promise won by a trick still bind you?",
+    "text": "ಮೋಸದಿಂದ ಪಡೆದ ಮಾತಿಗೆ ನೀವು ಬದ್ಧರೇ?",
+    "back": "For a word obtained by deceit, are you bound?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the Pandavas ask Bhishma how to kill him. And he tells them.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ನಿಮ್ಮನ್ನು ಹೇಗೆ ಕೊಲ್ಲಬೇಕು ಎಂದು ಪಾಂಡವರು ಭೀಷ್ಮನನ್ನೇ ಕೇಳುತ್ತಾರೆ. ಅವನು ಹೇಳಿಬಿಡುತ್ತಾನೆ.",
+    "back": "Next story: How to kill you, the Pandavas ask Bhishma himself. He tells it.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ನಿಮ್ಮನ್ನು ಹೇಗೆ ಕೊಲ್ಲಬೇಕು",
+        "issue": "English says 'how to kill him' referring to Bhishma, but Kannada uses 'ನೀವು' (you), changing the person."
+      },
+      {
+        "kind": "meaning",
+        "words": "ಭೀಷ್ಮನನ್ನೇ",
+        "issue": "English says 'Bhishma', but Kannada adds the emphatic suffix 'ನೇ' meaning 'himself'."
+      }
+    ]
+  }
+]

@@ -1,0 +1,290 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "She saved him three times. He refuses her.",
+      "passage_ids": [
+        "MB-01-076-006",
+        "MB-01-076-008",
+        "MB-01-076-009a",
+        "MB-01-077-004"
+      ],
+      "claims": [
+        {
+          "claim": "Devayani saved Kacha three times",
+          "evidence": "the maiden again represented the matter unto her father",
+          "verdict": "supported",
+          "reason": "The passage shows Devayani (the maiden) petitioning her father to revive Kacha after he was slain, and the same passage later mentions the third slaying and Devayani again speaking to her father, indicating three such revivals."
+        },
+        {
+          "claim": "Kacha refuses Devayani",
+          "evidence": "I have refused thy request only because thou art the daughter of my preceptor",
+          "verdict": "supported",
+          "reason": "Kacha explicitly states in the passage that he refused her request because she is the daughter of his preceptor."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "The gods send Kacha to their enemies' priest, to learn his secret: how to raise the dead.",
+      "passage_ids": [
+        "MB-01-076-003a",
+        "MB-01-076-003b"
+      ],
+      "claims": [
+        {
+          "claim": "The gods send Kacha.",
+          "evidence": "The son of Vrihaspati, thus solicited by the gods, said 'So be it, and went to where Vrishaparvan was.",
+          "verdict": "supported",
+          "reason": "The passage states the gods solicited Kacha and he went to Vrishaparvan, indicating they sent him."
+        },
+        {
+          "claim": "Kacha is sent to their enemies' priest.",
+          "evidence": "Thou shalt find the Brahmana in the court of Vrishaparvan.",
+          "verdict": "supported",
+          "reason": "The passage directs Kacha to the court of Vrishaparvan where the priest (Usanas/Sukra) resides."
+        },
+        {
+          "claim": "The purpose is to learn the priest's secret.",
+          "evidence": "That knowledge which resides in Sukra, that Brahmana of immeasurable prowess, make thy own as soon as thou canst.",
+          "verdict": "supported",
+          "reason": "The gods ask Kacha to obtain the knowledge residing in Sukra."
+        },
+        {
+          "claim": "The secret is how to raise the dead.",
+          "evidence": "he knew not the science called Sanjivani (re-vivification)",
+          "verdict": "supported",
+          "reason": "The passage identifies the secret as the science of Sanjivani, re-vivification."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "The priest's daughter, Devayani, grows fond of him.",
+      "passage_ids": [
+        "MB-01-076-005a",
+        "MB-01-076-009b"
+      ],
+      "claims": [
+        {
+          "claim": "The priest's daughter is Devayani.",
+          "evidence": "his preceptor and (his daughter) Devayani",
+          "verdict": "supported",
+          "reason": "The passage explicitly names Devayani as the preceptor's daughter."
+        },
+        {
+          "claim": "Devayani grows fond of Kacha (him).",
+          "evidence": "And Devayani also with her songs and sweetness of manners used, while they were alone, to attend upon that youth carrying out his vow.",
+          "verdict": "supported",
+          "reason": "The passage describes Devayani attending upon Kacha with songs and sweetness, indicating her fondness."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "The demons find out, and kill him. She begs her father, and he brings Kacha back.",
+      "passage_ids": [
+        "MB-01-076-005a",
+        "MB-01-076-005b",
+        "MB-01-076-006",
+        "MB-01-076-007a"
+      ],
+      "claims": [
+        {
+          "claim": "The demons find out.",
+          "evidence": "the Danavas came to learn his intention",
+          "verdict": "supported",
+          "reason": "The passage states the Danavas came to learn his intention, which corresponds to the demons finding out."
+        },
+        {
+          "claim": "The demons kill him.",
+          "evidence": "They then slew Kacha from their hatred of Vrihaspati",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the Danavas slew Kacha."
+        },
+        {
+          "claim": "She begs her father.",
+          "evidence": "Truly do I say, O father, that without him I will not live",
+          "verdict": "supported",
+          "reason": "Devayani tells her father she will not live without Kacha, which is a plea or beg."
+        },
+        {
+          "claim": "He brings Kacha back.",
+          "evidence": "Then having recourse to the science of reviving the dead, Sukra summoned Kacha",
+          "verdict": "supported",
+          "reason": "Sukra uses the science of reviving the dead to summon Kacha, bringing him back."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "They kill him again. Again, she gets him back.",
+      "passage_ids": [
+        "MB-01-076-008"
+      ],
+      "claims": [
+        {
+          "claim": "The Danavas kill Kacha again.",
+          "evidence": "They again slew him",
+          "verdict": "supported",
+          "reason": "The passage states the Danavas again slew Kacha."
+        },
+        {
+          "claim": "The maiden gets Kacha back again.",
+          "evidence": "Kacha appearing before his preceptor and his daughter told everything as it had happened",
+          "verdict": "supported",
+          "reason": "The passage shows Kacha reappearing before his preceptor and his daughter after being summoned, indicating he was revived."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "The third time, they burn him, and mix the ashes into her father's wine.",
+      "passage_ids": [
+        "MB-01-076-008"
+      ],
+      "claims": [
+        {
+          "claim": "The Asuras burn Kacha the third time.",
+          "evidence": "Then slaying him for the third time and burning him and reducing him to ashes, the Asuras",
+          "verdict": "supported",
+          "reason": "The passage states the Asuras slew, burned, and reduced him to ashes for the third time."
+        },
+        {
+          "claim": "The Asuras mix the ashes into her father's wine.",
+          "evidence": "the Asuras gave those ashes to the preceptor himself, mixing them with his wine.",
+          "verdict": "supported",
+          "reason": "The passage states the Asuras gave the ashes to the preceptor and mixed them with his wine, and earlier refers to the preceptor as her father."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Now he is inside her father. To get out, he must kill him.",
+      "passage_ids": [
+        "MB-01-076-012a"
+      ],
+      "claims": [
+        {
+          "claim": "He is inside her father.",
+          "evidence": "Kacha is even within me.",
+          "verdict": "supported",
+          "reason": "The passage states Kacha is within Sukra, who is Devayani's father."
+        },
+        {
+          "claim": "To get out, he must kill him.",
+          "evidence": "There is no other way of his coming out except by ripping open my stomach.",
+          "verdict": "supported",
+          "reason": "The passage states the only way for Kacha to exit is by ripping open the stomach, which would cause the father's death."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "So her father teaches him the secret. Kacha comes out, then revives him.",
+      "passage_ids": [
+        "MB-01-076-012a",
+        "MB-01-076-013"
+      ],
+      "claims": [
+        {
+          "claim": "Her father teaches Kacha the secret",
+          "evidence": "Accept the science that I will today impart to thee",
+          "verdict": "supported",
+          "reason": "Sukra, her father, tells Kacha to accept the science he will impart."
+        },
+        {
+          "claim": "Kacha comes out of his father's stomach",
+          "evidence": "ripped open his stomach, came out like the moon at evening on the fifteenth day of the bright fort-night.",
+          "verdict": "supported",
+          "reason": "The passage describes Kacha coming out after the stomach is opened."
+        },
+        {
+          "claim": "Kacha revives his father",
+          "evidence": "Kacha revived him, aided by the science he had learned",
+          "verdict": "supported",
+          "reason": "The passage explicitly states Kacha revived his preceptor after coming out."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Now marry me, says Devayani. I cannot, he says. We both came from your father. You are my sister.",
+      "passage_ids": [
+        "MB-01-077-001",
+        "MB-01-077-003"
+      ],
+      "claims": [
+        {
+          "claim": "Devayani proposes marriage to Kacha",
+          "evidence": "O accept my hand duly with ordained mantras.",
+          "verdict": "supported",
+          "reason": "Devayani directly proposes marriage by asking Kacha to accept her hand with ordained mantras."
+        },
+        {
+          "claim": "Kacha refuses the proposal",
+          "evidence": "do not urge me into such a sinful course.",
+          "verdict": "supported",
+          "reason": "Kacha explicitly refuses the marriage proposal by telling Devayani not to urge him into a sinful course."
+        },
+        {
+          "claim": "Kacha states they both came from her father",
+          "evidence": "the place where thou hadst resided, viz., the body of Kavya, hath also been my abode.",
+          "verdict": "supported",
+          "reason": "Kacha states that the place where Devayani resided (her father's body) has also been his abode, indicating they both came from her father."
+        },
+        {
+          "claim": "Kacha states Devayani is his sister",
+          "evidence": "Thou art truly my sister.",
+          "verdict": "supported",
+          "reason": "Kacha directly calls Devayani his sister."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "Then your secret will never work, she says.",
+      "passage_ids": [
+        "MB-01-077-003"
+      ],
+      "claims": [
+        {
+          "claim": "Devayani states that Kacha's knowledge will not bear fruit.",
+          "evidence": "this thy knowledge shall not bear fruit",
+          "verdict": "supported",
+          "reason": "The passage records Devayani saying that Kacha's knowledge shall not bear fruit in response to his refusal."
+        },
+        {
+          "claim": "The statement is made because Kacha refused to make Devayani his wife.",
+          "evidence": "if, indeed, thou truly refusest to make me thy wife, then, O Kacha, this thy knowledge shall not bear fruit",
+          "verdict": "supported",
+          "reason": "The passage includes the condition that Kacha's refusal to marry her triggers the knowledge not bearing fruit."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Rama wins Sita back, and tells her to go.",
+      "passage_ids": [
+        "RM-06-117-001a",
+        "RM-06-117-001d",
+        "RM-06-117-001e"
+      ],
+      "claims": [
+        {
+          "claim": "Rama wins Sita back",
+          "evidence": "thou, the prize of war, art won",
+          "verdict": "supported",
+          "reason": "The passage describes the man winning the woman as the prize of war, which corresponds to winning her back."
+        },
+        {
+          "claim": "Rama tells her to go",
+          "evidence": "The world is all before thee: flee: Go where thou wilt, but not with me.",
+          "verdict": "supported",
+          "reason": "The passage contains the speaker instructing the woman to flee and go elsewhere, not with him."
+        }
+      ]
+    }
+  ]
+}

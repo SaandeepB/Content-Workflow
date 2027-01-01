@@ -1,0 +1,98 @@
+[
+  {
+    "line": "hook",
+    "english": "Your brother is banished. Now take his throne.",
+    "text": "तुम्हारे भाई को वनवास मिला है। अब उसकी राजगद्दी ले लो।",
+    "back": "Your brother has been given exile. Now take his throne.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "She is Bharata's mother. She had his elder brother Rama sent away, to make him king.",
+    "text": "यह भरत की माँ है। भरत को राजा बनाने के लिए, इसने उसके बड़े भाई राम को वन भिजवा दिया।",
+    "back": "This is Bharata's mother. To make Bharata king, she had his elder brother Rama sent to the forest.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Their father has died of grief. The priests are ready to crown Bharata.",
+    "text": "उनके पिता दुख से चल बसे हैं। पुरोहित भरत का राजतिलक करने को तैयार हैं।",
+    "back": "Their father has passed away from grief. The priests are ready to perform Bharata's coronation.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Bharata calls out his army, and marches into the forest after Rama.",
+    "text": "भरत अपनी सेना बुलाता है, और राम के पीछे जंगल में चल पड़ता है।",
+    "back": "Bharata calls his army, and sets out into the forest after Rama.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "From a treetop, another brother, Lakshmana, sees them coming.",
+    "text": "एक पेड़ के ऊपर से, दूसरा भाई लक्ष्मण उन्हें आते देखता है।",
+    "back": "From on top of a tree, the other brother Lakshmana sees them coming.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Bharata has taken the throne, he says. He has come to kill us.",
+    "text": "भरत ने राजगद्दी ले ली है, वह कहता है। वह हमें मारने आया है।",
+    "back": "Bharata has taken the throne, he says. He has come to kill us.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "No throne is worth a brother's life, says Rama.",
+    "text": "कोई राजगद्दी भाई की जान से बढ़कर नहीं, राम कहते हैं।",
+    "back": "No throne is greater than a brother's life, Rama says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "भाई की जान से बढ़कर",
+        "issue": "The Hindi says 'greater than a brother's life' while the English says 'worth a brother's life', changing the meaning from value to comparison."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.",
+    "text": "तब भरत रोते हुए राम के पैरों पर सिर रख देता है। राजगद्दी आपकी है, वह कहता है।",
+    "back": "Then Bharata, weeping, places his head on Rama's feet. The throne is yours, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Rama says no. He promised their father fourteen years in the forest.",
+    "text": "राम मना कर देते हैं। उन्होंने पिता को चौदह साल वन में रहने का वचन दिया है।",
+    "back": "Rama says no. He has given a promise to the father to live in the forest for fourteen years.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.",
+    "text": "इसलिए भरत राम की खड़ाऊँ ले जाता है। वह उन्हें राजगद्दी पर रखता है, और उन्हीं के नाम पर राज करता है।",
+    "back": "Therefore Bharata takes Rama's sandals. He places them on the throne, and rules in their name.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Would you give back a throne you never asked for?",
+    "text": "जो राजगद्दी आपने कभी माँगी ही नहीं, क्या आप उसे लौटा देते?",
+    "back": "The throne which you never asked for, would you return it?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a man must guard Sita. Then she orders him to go.",
+    "text": "अगली कहानी: एक आदमी को सीता की रक्षा करनी है। फिर सीता ही उसे जाने का हुक्म देती हैं।",
+    "back": "Next story: a man has to protect Sita. Then Sita herself orders him to go.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "सीता ही",
+        "issue": "The Hindi adds 'herself' (ही) which is not in the English, making the statement stronger than the original."
+      }
+    ]
+  }
+]

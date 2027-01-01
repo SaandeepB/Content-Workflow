@@ -1,0 +1,92 @@
+[
+  {
+    "line": "hook",
+    "english": "You will break your resolution. So did he.",
+    "text": "మీ సంకల్పం నిలవదు. అతనిదీ నిలవలేదు.",
+    "back": "Your resolution will not stand. His also did not stand.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Vishvamitra attacks a holy man, and loses. He vows to become a great saint too.",
+    "text": "విశ్వామిత్ర మహారాజు ఒక మునిపై దాడి చేసి, ఓడిపోతాడు. తానూ గొప్ప మహర్షి కావాలని శపథం చేస్తాడు.",
+    "back": "King Vishvamitra attacks a sage and loses. He himself vows to become a great sage.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He fasts for a thousand years. Then he falls in love, and forgets his vow for ten.",
+    "text": "వెయ్యి సంవత్సరాలు ఉపవాసం ఉంటాడు. తర్వాత ప్రేమలో పడి, పదేళ్ళు తన శపథాన్ని మరిచిపోతాడు.",
+    "back": "He fasts for a thousand years. Then falling in love, he forgets his vow for ten years.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Ashamed, he starts again.",
+    "text": "సిగ్గుపడి, మళ్ళీ మొదలుపెడతాడు.",
+    "back": "Having become ashamed, he starts again.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Another thousand years. Enough? Not yet, says the god Brahma.",
+    "text": "ఇంకో వెయ్యి సంవత్సరాలు. ఇంతటితో సరిపోతుందా? ఇంకా లేదు, అంటాడు బ్రహ్మ.",
+    "back": "Another thousand years. Is this enough? Not yet, says Brahma.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "The gods fear him, and send a nymph to tempt him. In a rage, he turns her to stone.",
+    "text": "దేవతలు అతనికి భయపడి, అతన్ని మోహింపజేయడానికి ఒక అప్సరసను పంపుతారు. కోపంలో అతను ఆమెను రాయిగా మారుస్తాడు.",
+    "back": "The gods fearing him send a nymph to tempt him. In anger, he turns her into stone.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "That rage ruins all his work.",
+    "text": "ఆ కోపం అతని తపస్సు అంతటినీ నాశనం చేస్తుంది.",
+    "back": "That anger destroys all his penance.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "He starts again. A thousand years without food, without a word.",
+    "text": "అతను మళ్ళీ మొదలుపెడతాడు. వెయ్యి సంవత్సరాలు, తిండి లేకుండా, ఒక్క మాట లేకుండా.",
+    "back": "He starts again. A thousand years, without food, without a word.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "At last he sits down to eat. A god in disguise asks for his food. He gives it all, in silence.",
+    "text": "చివరికి భోజనానికి కూర్చుంటాడు. మారువేషంలో వచ్చిన ఒక దేవుడు ఆ అన్నం అడుగుతాడు. అతను మౌనంగా మొత్తం ఇచ్చేస్తాడు.",
+    "back": "Finally he sits down to eat. A god who came in disguise asks for that food. He silently gives all.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "The gods give him the title. The holy man he attacked now calls him friend.",
+    "text": "దేవతలు అతనికి ఆ పదవి ఇస్తారు. అతను దాడి చేసిన మునే ఇప్పుడు అతన్ని మిత్రమా అంటాడు.",
+    "back": "The gods give him that position. The sage he attacked now calls him friend.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "మునే",
+        "issue": "Should be 'మునిని' (accusative case) to mean 'the sage he attacked'; 'మునే' is not a standard form."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "What are you starting again this year?",
+    "text": "ఈ సంవత్సరం మీరు మళ్ళీ ఏం మొదలుపెడుతున్నారు?",
+    "back": "This year what are you starting again?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Rama shoots Vali from hiding.",
+    "text": "తర్వాతి కథ: రాముడు చాటు నుంచి వాలిపై బాణం వేస్తాడు.",
+    "back": "Next story: Rama shoots an arrow at Vali from hiding.",
+    "problems": []
+  }
+]

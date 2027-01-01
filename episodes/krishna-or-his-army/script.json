@@ -1,0 +1,79 @@
+{
+  "hook": {
+    "text": "Choose: a whole army, or one unarmed friend.",
+    "passage_ids": [
+      "MB-05-007-001c",
+      "MB-05-007-001d"
+    ]
+  },
+  "beats": [
+    {
+      "text": "War is coming. Arjuna and his enemy Duryodhana both want Krishna on their side.",
+      "passage_ids": [
+        "MB-05-007-001b",
+        "MB-05-007-003"
+      ]
+    },
+    {
+      "text": "They reach his house on the same day, and find him asleep.",
+      "passage_ids": [
+        "MB-05-007-001a"
+      ]
+    },
+    {
+      "text": "Duryodhana comes in first, and sits at his head. Arjuna stands behind the bed, hands joined.",
+      "passage_ids": [
+        "MB-05-007-001b"
+      ]
+    },
+    {
+      "text": "Krishna wakes, and sees Arjuna first. I will help you both, he says.",
+      "passage_ids": [
+        "MB-05-007-001b",
+        "MB-05-007-001c"
+      ]
+    },
+    {
+      "text": "One of you gets my army. The other gets me, but I will not fight.",
+      "passage_ids": [
+        "MB-05-007-001c"
+      ]
+    },
+    {
+      "text": "Arjuna may choose first. He chooses Krishna.",
+      "passage_ids": [
+        "MB-05-007-001d",
+        "MB-05-007-002a"
+      ]
+    },
+    {
+      "text": "Duryodhana is delighted. He has the army. He thinks Arjuna has already lost.",
+      "passage_ids": [
+        "MB-05-007-002a",
+        "MB-05-007-003"
+      ]
+    },
+    {
+      "text": "Why pick me, asks Krishna, if I will not fight?",
+      "passage_ids": [
+        "MB-05-007-003"
+      ]
+    },
+    {
+      "text": "I have always wanted you to drive my chariot, says Arjuna. And Krishna agrees.",
+      "passage_ids": [
+        "MB-05-007-004",
+        "MB-05-007-005"
+      ]
+    }
+  ],
+  "closing_question": "Honestly, would you have taken the army?",
+  "teaser": {
+    "text": "Next: a boy is sent into a trap, and may not get out.",
+    "passage_ids": [
+      "MB-07-033-001c",
+      "MB-07-033-002"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

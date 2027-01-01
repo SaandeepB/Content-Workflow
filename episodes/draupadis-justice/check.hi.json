@@ -1,0 +1,92 @@
+[
+  {
+    "line": "hook",
+    "english": "Draupadi will starve until her sons' killer dies.",
+    "text": "जब तक बेटों का क़ातिल नहीं मरता, द्रौपदी कुछ नहीं खाएगी।",
+    "back": "As long as the sons' killer does not die, Draupadi will not eat anything.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Ashwatthama. He killed them in their camp at night.",
+    "text": "वह क़ातिल अश्वत्थामा है। उसने रात को उनके शिविर में उन्हें मार डाला।",
+    "back": "He is the killer Ashwatthama. He killed them in their camp at night.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "वह क़ातिल अश्वत्थामा है",
+        "issue": "adds 'the killer' to the first sentence; English says 'He is Ashwatthama.'"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "He has gone to a far forest, says her husband, the king.",
+    "text": "वह एक दूर के जंगल में चला गया है, द्रौपदी के पति, राजा कहते हैं।",
+    "back": "He has gone to a far forest, says Draupadi's husband, the king.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He was born with a jewel on his head, she says. Kill him, and bring it to me.",
+    "text": "वह सिर पर एक मणि के साथ जन्मा था, द्रौपदी कहती है। उसे मारो, और मणि मेरे पास लाओ।",
+    "back": "He was born with a jewel on his head, Draupadi says. Kill him, and bring the jewel to me.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So the king's brother Bhima drives out to kill him.",
+    "text": "तो राजा का भाई भीम उसे मारने के लिए रथ पर निकलता है।",
+    "back": "So the king's brother Bhima sets out on a chariot to kill him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Bhima gives her the jewel. We beat him, he says, but we let him go.",
+    "text": "भीम उसे मणि देता है। हमने उसे हरा दिया, वह कहता है, पर उसे जाने दिया।",
+    "back": "Bhima gives him the jewel. We beat him, he says, but let him go.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "He is a Brahmin, and his father was our teacher.",
+    "text": "वह ब्राह्मण है, और उसके पिता हमारे गुरु थे।",
+    "back": "He is a Brahmin, and his father was our teacher.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "I only wanted the debt paid, says Draupadi. I honour him, as I honour his father.",
+    "text": "मैं बस हिसाब चुकता चाहती थी, द्रौपदी कहती है। मैं उसका सम्मान करती हूँ, जैसे उसके पिता का करती हूँ।",
+    "back": "I just wanted the account settled, Draupadi says. I honour him, as I honour his father.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The king puts on the jewel, and she ends her fast.",
+    "text": "राजा मणि पहन लेते हैं, और वह अपना उपवास तोड़ देती है।",
+    "back": "The king wears the jewel, and she breaks her fast.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "But Krishna has cursed the killer, to walk the earth alone for three thousand years.",
+    "text": "पर कृष्ण ने क़ातिल को शाप दिया है, कि वह तीन हज़ार साल तक धरती पर अकेला भटके।",
+    "back": "But Krishna has cursed the killer, that he wander alone on the earth for three thousand years.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was it mercy, or injustice?",
+    "text": "यह दया थी, या अन्याय?",
+    "back": "This was mercy, or injustice?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: another mother has lost her sons, and she blames Krishna.",
+    "text": "अगली कहानी: एक और माँ ने अपने बेटे खोए हैं, और वह कृष्ण को दोष देती है।",
+    "back": "Next story: another mother has lost her sons, and she blames Krishna.",
+    "problems": []
+  }
+]

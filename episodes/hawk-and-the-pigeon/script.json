@@ -1,0 +1,79 @@
+{
+  "hook": {
+    "text": "Give the hawk the pigeon, or your flesh.",
+    "passage_ids": [
+      "MB-03-131-002"
+    ]
+  },
+  "beats": [
+    {
+      "text": "A pigeon flies to King Ushinara, trembling with fear. A hawk is after it.",
+      "passage_ids": [
+        "MB-03-130-001d",
+        "MB-03-131-001a"
+      ]
+    },
+    {
+      "text": "It came to me for its life, he says. I will not give it up.",
+      "passage_ids": [
+        "MB-03-131-001a"
+      ]
+    },
+    {
+      "text": "Then I starve, says the hawk, and so do my children. You save one, and lose many.",
+      "passage_ids": [
+        "MB-03-131-001b"
+      ]
+    },
+    {
+      "text": "Take an ox, says the king. Take my land.",
+      "passage_ids": [
+        "MB-03-131-001d"
+      ]
+    },
+    {
+      "text": "No, says the hawk. I want its weight in your flesh.",
+      "passage_ids": [
+        "MB-03-131-001d",
+        "MB-03-131-002"
+      ]
+    },
+    {
+      "text": "The king agrees. He cuts, and puts it on the scales. The pigeon is heavier.",
+      "passage_ids": [
+        "MB-03-131-002",
+        "MB-03-131-003"
+      ]
+    },
+    {
+      "text": "He gives more. It is not enough.",
+      "passage_ids": [
+        "MB-03-131-003"
+      ]
+    },
+    {
+      "text": "So he climbs onto the scales himself.",
+      "passage_ids": [
+        "MB-03-131-003"
+      ]
+    },
+    {
+      "text": "I am the god Indra, says the hawk. The pigeon is the god of fire. We came to test you.",
+      "passage_ids": [
+        "MB-03-130-001d",
+        "MB-03-131-004"
+      ]
+    }
+  ],
+  "closing_question": "How much would you give for a stranger?",
+  "teaser": {
+    "text": "Next: she saves him three times, and he refuses her.",
+    "passage_ids": [
+      "MB-01-076-006",
+      "MB-01-076-008",
+      "MB-01-076-009a",
+      "MB-01-077-004"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

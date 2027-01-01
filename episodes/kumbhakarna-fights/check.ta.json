@@ -1,0 +1,120 @@
+[
+  {
+    "line": "hook",
+    "english": "They beat him with clubs. He sleeps on.",
+    "text": "அவனைத் தடிகளால் அடிக்கிறார்கள். அவன் தூங்கிக்கொண்டே இருக்கிறான்.",
+    "back": "They beat him with clubs. He is still sleeping.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "The city is surrounded, and the king needs this giant awake.",
+    "text": "நகரம் முற்றுகையில் இருக்கிறது, இந்த ராட்சதன் விழிப்பது மன்னனுக்கு அவசியம்.",
+    "back": "The city is under siege, this giant waking is necessary for the king.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He is Kumbhakarna, the king's brother, cursed to sleep for months.",
+    "text": "அவன் கும்பகர்ணன், மன்னனின் தம்பி, மாதக்கணக்கில் தூங்கும் சாபம் பெற்றவன்.",
+    "back": "He is Kumbhakarna, the king's younger brother, one who has received a curse to sleep for months.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "மன்னனின் தம்பி",
+        "issue": "The English says 'the king's brother' but the Tamil specifies 'younger brother' (தம்பி)."
+      },
+      {
+        "kind": "meaning",
+        "words": "மாதக்கணக்கில் தூங்கும் சாபம் பெற்றவன்",
+        "issue": "The English says 'cursed to sleep for months' but the Tamil says 'one who has received a curse to sleep for months', adding the idea of having received it."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "So they send in elephants. They walk on him, and he wakes. But will he fight?",
+    "text": "அதனால் யானைகளை அனுப்புகிறார்கள். அவை அவன்மீது நடக்கின்றன, அவன் விழித்துக்கொள்கிறான். ஆனால் அவன் போரிடுவானா?",
+    "back": "Therefore they send elephants. They walk on him, he wakes up. But will he fight?",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "King Ravana stole Rama's wife, Sita. That is Rama's army outside.",
+    "text": "மன்னன் ராவணன் ராமரின் மனைவி சீதையைக் கவர்ந்து வந்தான். வெளியே நிற்பது ராமரின் படை.",
+    "back": "King Ravana stole and brought Rama's wife Sita. What stands outside is Rama's army.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "The giant laughs. We warned you, he says. Give her back.",
+    "text": "கும்பகர்ணன் சிரிக்கிறான். நாங்கள் உன்னை எச்சரித்தோம், என்கிறான். அவளைத் திருப்பிக் கொடு.",
+    "back": "Kumbhakarna laughs. We warned you, he says. Give her back.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Another brother said the same, then left to join Rama.",
+    "text": "இன்னொரு தம்பியும் இதையே சொன்னான், பிறகு போய் ராமரோடு சேர்ந்தான்.",
+    "back": "Another younger brother also said the same thing, then went and joined with Rama.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "இன்னொரு தம்பியும்",
+        "issue": "The English says 'Another brother' but the Tamil specifies 'another younger brother' (தம்பி)."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Ravana is angry. Do not blame me now, he says. Help me.",
+    "text": "ராவணனுக்குக் கோபம் வருகிறது. இப்போது என்னைக் குறை சொல்லாதே, என்கிறான். எனக்கு உதவு.",
+    "back": "Anger comes to Ravana. Do not blame me now, he says. Help me.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Then the giant gives his answer. Forget the past. For you, I would fight the gods.",
+    "text": "பிறகு கும்பகர்ணன் தன் பதிலைச் சொல்கிறான். நடந்ததை மறந்துவிடு. உனக்காகத் தேவர்களையும் எதிர்த்துப் போரிடுவேன்.",
+    "back": "Then Kumbhakarna says his answer. Forget what happened. For you, I will fight against the gods too.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "போரிடுவேன்",
+        "issue": "The Tamil uses future tense 'I will fight' instead of the conditional 'I would fight' in the English."
+      },
+      {
+        "kind": "meaning",
+        "words": "தேவர்களையும்",
+        "issue": "The clitic 'உம்' adds the sense of 'too' or 'also', which is not present in the English 'the gods'."
+      }
+    ]
+  },
+  {
+    "line": "beat 9",
+    "english": "Rama's soldiers run in terror. He fights on, until Rama kills him.",
+    "text": "ராமரின் வீரர்கள் பயந்து ஓடுகிறார்கள். ராமர் அவனைக் கொல்லும்வரை அவன் போரிட்டுக்கொண்டே இருக்கிறான்.",
+    "back": "Rama's soldiers run in fear. Until Rama kills him, he keeps fighting.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Who is the better brother: the one who left, or the one who stayed?",
+    "text": "இருவரில் யார் சிறந்த சகோதரன்: விட்டுப் போனவனா, கூடவே இருந்தவனா?",
+    "back": "Among the two, who is the better brother: the one who left, or the one who stayed together?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a prince is handed the throne meant for his brother.",
+    "text": "அடுத்த கதை: அண்ணனுக்கு உரிய அரியணை ஓர் இளவரசனுக்குக் கொடுக்கப்படுகிறது.",
+    "back": "Next story: the throne meant for the elder brother is given to a prince.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அண்ணனுக்கு உரிய",
+        "issue": "The English says 'meant for his brother' but the Tamil specifies 'meant for the elder brother' (அண்ணன்)."
+      }
+    ]
+  }
+]

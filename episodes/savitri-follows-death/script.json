@@ -1,0 +1,79 @@
+{
+  "hook": {
+    "text": "Death takes her husband. She follows him.",
+    "passage_ids": [
+      "MB-03-295-002a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Savitri was warned. The man she chose would die within a year.",
+      "passage_ids": [
+        "MB-03-292-002d"
+      ]
+    },
+    {
+      "text": "Choose another, said her father. I choose only once, she said.",
+      "passage_ids": [
+        "MB-03-292-002d"
+      ]
+    },
+    {
+      "text": "Now that day has come. In the forest, he feels ill, and she takes his head in her lap.",
+      "passage_ids": [
+        "MB-03-294-001b",
+        "MB-03-295-001a"
+      ]
+    },
+    {
+      "text": "Yama, the lord of the dead, comes himself. He pulls out the man's life, and walks away.",
+      "passage_ids": [
+        "MB-03-295-001b",
+        "MB-03-295-002a"
+      ]
+    },
+    {
+      "text": "Go back, he tells her. She keeps walking, and talking.",
+      "passage_ids": [
+        "MB-03-295-002a",
+        "MB-03-295-002b"
+      ]
+    },
+    {
+      "text": "He likes her words. Ask for anything, he says, except his life.",
+      "passage_ids": [
+        "MB-03-295-002c"
+      ]
+    },
+    {
+      "text": "She asks for her blind father-in-law's sight. Still, she follows.",
+      "passage_ids": [
+        "MB-03-295-002c",
+        "MB-03-295-002d"
+      ]
+    },
+    {
+      "text": "Then she asks for a hundred sons, with her husband. Granted, says Yama.",
+      "passage_ids": [
+        "MB-03-295-002g",
+        "MB-03-295-002h"
+      ]
+    },
+    {
+      "text": "But you are taking him, she says. Make your words true. So Yama lets him go.",
+      "passage_ids": [
+        "MB-03-295-002j",
+        "MB-03-295-003a"
+      ]
+    }
+  ],
+  "closing_question": "What saved him: her love, or her cleverness?",
+  "teaser": {
+    "text": "Next: a ruined king thinks of leaving his sleeping wife.",
+    "passage_ids": [
+      "MB-03-062-002a",
+      "MB-03-062-002b"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

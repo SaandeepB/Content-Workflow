@@ -1,0 +1,87 @@
+{
+  "hook": {
+    "text": "Go where you like. Not with me.",
+    "passage_ids": [
+      "RM-06-117-001e"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Rama has crossed the sea, and killed Ravana, who stole his wife, Sita.",
+      "passage_ids": [
+        "RM-06-116-003a",
+        "RM-06-117-001a",
+        "RM-06-117-001b",
+        "RM-06-117-001c",
+        "RM-06-117-001f",
+        "RM-06-119-002c"
+      ]
+    },
+    {
+      "text": "She looks up at him, with joy and love.",
+      "passage_ids": [
+        "RM-06-116-004a",
+        "RM-06-116-004b"
+      ]
+    },
+    {
+      "text": "I did not fight for love of you, he says. I fought for my honour.",
+      "passage_ids": [
+        "RM-06-117-001c",
+        "RM-06-117-001d"
+      ]
+    },
+    {
+      "text": "You have lived in his house. How can I take you back?",
+      "passage_ids": [
+        "RM-06-117-001e",
+        "RM-06-117-001f"
+      ]
+    },
+    {
+      "text": "He took me by force, she says. What could I do? My heart was always yours.",
+      "passage_ids": [
+        "RM-06-118-001c"
+      ]
+    },
+    {
+      "text": "You sent a messenger to me in Lanka. Why did you not reject me then?",
+      "passage_ids": [
+        "RM-06-118-001c"
+      ]
+    },
+    {
+      "text": "She asks for a fire. And she walks into it.",
+      "passage_ids": [
+        "RM-06-118-002",
+        "RM-06-118-004",
+        "RM-06-118-005"
+      ]
+    },
+    {
+      "text": "The god of fire carries her out, unharmed. She was always faithful, he says.",
+      "passage_ids": [
+        "RM-06-120-001a",
+        "RM-06-120-001b",
+        "RM-06-120-001c"
+      ]
+    },
+    {
+      "text": "I never doubted it, says Rama. But people would have talked.",
+      "passage_ids": [
+        "RM-06-120-003a",
+        "RM-06-120-003b"
+      ]
+    }
+  ],
+  "closing_question": "Should love ever need proof?",
+  "teaser": {
+    "text": "Now watch episode eight, for the day Rama was sent away.",
+    "passage_ids": [
+      "RM-02-018-004c",
+      "RM-02-018-004d",
+      "RM-02-019-002a"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

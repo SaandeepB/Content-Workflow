@@ -1,0 +1,136 @@
+[
+  {
+    "line": "hook",
+    "english": "Four brothers lie dead beside a lake. The fifth may bring back only one.",
+    "text": "నలుగురు అన్నదమ్ములు ఒక సరస్సు పక్కన చనిపోయి పడి ఉన్నారు. ఐదోవాడు ఒక్కరినే బతికించుకోగలడు.",
+    "back": "Four brothers lie dead beside a lake. The fifth can save only one.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "బతికించుకోగలడు",
+        "issue": "the English says 'may bring back only one', but the Telugu says 'can save only one', which is weaker and does not imply bringing the dead back to life"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "The Pandavas are thirsty in the forest. Nakula finds a lake. A voice warns him: answer my questions first, then drink. He drinks, and drops dead.",
+    "text": "అడవిలో పాండవులకు దాహం వేస్తుంది. నకులుడికి ఒక సరస్సు కనిపిస్తుంది. ఒక గొంతు హెచ్చరిస్తుంది: ముందు నా ప్రశ్నలకు జవాబు చెప్పు, తర్వాత తాగు. అతను తాగి, పడి చనిపోతాడు.",
+    "back": "In the forest the Pandavas are thirsty. Nakula sees a lake. A voice warns: first answer my questions, then drink. He drinks, and falls dead.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "దాహం వేస్తుంది",
+        "issue": "a native speaker would not say 'thirst happens'; the natural phrasing would be 'దాహం వేస్తోంది' or 'దాహంగా ఉంది'"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "Sahadeva does the same. Arjuna shoots at the invisible voice, then drinks. Bhima drinks too. All of them die.",
+    "text": "సహదేవుడూ అలాగే చేస్తాడు. అర్జునుడు కనిపించని గొంతుపై బాణాలు వేసి, తర్వాత తాగుతాడు. భీముడూ తాగుతాడు. అందరూ చనిపోతారు.",
+    "back": "Sahadeva also does the same. Arjuna shoots arrows at the invisible voice, then drinks. Bhima also drinks. All die.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "బాణాలు వేసి",
+        "issue": "the English says 'shoots at the invisible voice' without mentioning arrows, but the Telugu adds 'arrows'"
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Yudhishthira comes last. He wants water too. But he stops, and agrees to answer the Yaksha.",
+    "text": "చివరగా యుధిష్ఠిరుడు వస్తాడు. అతనికీ నీళ్ళు కావాలి. కానీ ఆగి, యక్షుడికి జవాబు చెప్పడానికి ఒప్పుకుంటాడు.",
+    "back": "Finally Yudhishthira comes. He also wants water. But he stops, and agrees to answer the Yaksha.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "చివరగా",
+        "issue": "the English says he 'comes last' (emphasizing order), but the Telugu says 'finally he comes' (emphasizing time), which changes the meaning slightly"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "What is faster than the wind? The mind. What makes you happy once you give it up? Greed.",
+    "text": "గాలి కంటే వేగమైనది ఏది? మనసు. దేన్ని వదిలేస్తే మనిషి సుఖంగా ఉంటాడు? దురాశను.",
+    "back": "What is faster than the wind? The mind. What, if given up, makes a person live happily? Greed.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "దేన్ని వదిలేస్తే మనిషి సుఖంగా ఉంటాడు?",
+        "issue": "the English addresses the reader directly ('you'), but the Telugu uses a generic 'a person', so it is done by a different person"
+      },
+      {
+        "kind": "language",
+        "words": "దురాశను",
+        "issue": "the English answer is the noun 'Greed', but the Telugu uses the accusative form 'దురాశను', which is not the natural standalone answer form a native speaker would use"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "What is most wonderful? Every day people die, and those left behind believe they will live forever.",
+    "text": "అన్నింటికంటే పెద్ద ఆశ్చర్యం ఏది? రోజూ మనుషులు చనిపోతుంటారు, మిగిలినవాళ్ళు తాము ఎప్పటికీ బతుకుతామని నమ్ముతారు.",
+    "back": "What is the biggest wonder of all? Every day people die, and those left behind believe they will live forever.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "పెద్ద ఆశ్చర్యం",
+        "issue": "the English asks for the 'most wonderful' thing (adjective), but the Telugu asks for the 'biggest wonder' (noun), changing the grammatical category and meaning"
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "Now choose one brother, says the Yaksha. Yudhishthira passes over mighty Bhima and Arjuna. He picks Nakula, his stepbrother.",
+    "text": "ఇప్పుడు ఒక తమ్ముడిని ఎంచుకో, అంటాడు యక్షుడు. యుధిష్ఠిరుడు బలవంతులైన భీముడిని, అర్జునుడిని ఎంచుకోడు. తన సవతి తమ్ముడు నకులుడిని ఎంచుకుంటాడు.",
+    "back": "Now choose one younger brother, says the Yaksha. Yudhishthira does not choose the strong Bhima and Arjuna. He chooses his stepbrother Nakula.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఒక తమ్ముడిని",
+        "issue": "the English says 'one brother', but the Telugu specifies 'one younger brother', adding a relationship not present in the English"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Why? My father had two wives, he says. Let each mother have a living son. So the Yaksha gives back all four.",
+    "text": "ఎందుకు? మా నాన్నకు ఇద్దరు భార్యలు, అంటాడు. ప్రతి తల్లికీ ఒక కొడుకు బతికి ఉండాలి. దాంతో యక్షుడు నలుగురినీ తిరిగి ఇస్తాడు.",
+    "back": "Why? My father had two wives, he says. Each mother should have a son living. With that, the Yaksha gives back all four.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Which brother would you bring back?",
+    "text": "మీరైతే ఏ తమ్ముడిని తిరిగి తెచ్చుకుంటారు?",
+    "back": "Which younger brother would you bring back?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఏ తమ్ముడిని",
+        "issue": "the English says 'Which brother', but the Telugu specifies 'which younger brother', adding a relationship not present in the English"
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna is offered the whole earth, and refuses.",
+    "text": "తర్వాతి కథ: కర్ణుడికి భూమి మొత్తం ఇస్తామంటే, అతను వద్దంటాడు.",
+    "back": "Next story: if they offer the whole earth to Karna, he refuses.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "తర్వాతి కథ:",
+        "issue": "the English says 'Next:', but the Telugu adds 'story', which is an extra element not in the English"
+      },
+      {
+        "kind": "meaning",
+        "words": "ఇస్తామంటే",
+        "issue": "the English uses the passive 'is offered', but the Telugu uses the active conditional 'if they offer', changing the voice and implying a condition rather than a statement"
+      }
+    ]
+  }
+]

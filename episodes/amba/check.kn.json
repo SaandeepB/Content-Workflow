@@ -1,0 +1,79 @@
+[
+  {
+    "line": "hook",
+    "english": "Bhishma took you. I don't want you now.",
+    "text": "ಭೀಷ್ಮ ನಿನ್ನನ್ನು ಹೊತ್ತೊಯ್ದ. ಈಗ ನೀನು ನನಗೆ ಬೇಡ.",
+    "back": "Bhishma took you. Now you are not needed by me.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Princess Amba is about to choose a husband. Bhishma carries off her and her sisters, as brides for his brother.",
+    "text": "ರಾಜಕುಮಾರಿ ಅಂಬೆ ತನ್ನ ಗಂಡನನ್ನು ಆರಿಸಲಿದ್ದಾಳೆ. ಭೀಷ್ಮ ತನ್ನ ತಮ್ಮನ ಮದುವೆಗಾಗಿ ಅವಳನ್ನೂ, ಅವಳ ತಂಗಿಯರನ್ನೂ ಹೊತ್ತೊಯ್ಯುತ್ತಾನೆ.",
+    "back": "Princess Amba is about to choose her own husband. Bhishma carries away her and her sisters for his brother's wedding.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "But I have already chosen King Salwa, she says. So Bhishma lets her go.",
+    "text": "ಆದರೆ ನಾನು ಆಗಲೇ ರಾಜ ಸಾಲ್ವನನ್ನು ಆರಿಸಿದ್ದೇನೆ, ಎನ್ನುತ್ತಾಳೆ. ಆಗ ಭೀಷ್ಮ ಅವಳನ್ನು ಹೋಗಲು ಬಿಡುತ್ತಾನೆ.",
+    "back": "But I have already chosen King Salwa, she says. Then Bhishma lets her go.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Salwa laughs at her. I no longer want you, he says. Bhishma captured you.",
+    "text": "ಸಾಲ್ವ ಅವಳನ್ನು ನೋಡಿ ನಗುತ್ತಾನೆ. ಇನ್ನು ನೀನು ನನಗೆ ಬೇಡ, ಎನ್ನುತ್ತಾನೆ. ಭೀಷ್ಮ ನಿನ್ನನ್ನು ಸೆರೆಹಿಡಿದ.",
+    "back": "Salwa laughs looking at her. Now you are not needed to me, he says. Bhishma captured you.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "I wept the whole way, she tells him. I never wanted anyone but you. Go, he says. Go.",
+    "text": "ದಾರಿಯುದ್ದಕ್ಕೂ ಅಳುತ್ತಿದ್ದೆ, ಎನ್ನುತ್ತಾಳೆ. ನಿನ್ನನ್ನಲ್ಲದೆ ಯಾರನ್ನೂ ಬಯಸಲಿಲ್ಲ. ಹೋಗು, ಎನ್ನುತ್ತಾನೆ. ಹೋಗು.",
+    "back": "I wept the whole way, she says. I did not want anyone except you. Go, he says. Go.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "She is too ashamed to go home. Who is to blame? Her father, Salwa, even herself. But above all, Bhishma.",
+    "text": "ನಾಚಿಕೆಯಿಂದ ಅವಳು ಮನೆಗೆ ಹೋಗಲಾರಳು. ತಪ್ಪು ಯಾರದು? ತಂದೆಯದು, ಸಾಲ್ವನದು, ತನ್ನದೂ ಕೂಡ. ಆದರೆ ಎಲ್ಲರಿಗಿಂತ ಹೆಚ್ಚು, ಭೀಷ್ಮನದು.",
+    "back": "Due to shame she cannot go home. Whose is the fault? Father's, Salwa's, her own too. But more than all, Bhishma's.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Bhishma's old teacher orders him to marry her. He refuses: her heart belongs to another. They fight, and the teacher cannot win.",
+    "text": "ಅವಳನ್ನು ಮದುವೆಯಾಗು, ಎನ್ನುತ್ತಾನೆ ಭೀಷ್ಮನ ಗುರು. ಅವನು ಒಪ್ಪುವುದಿಲ್ಲ: ಅವಳ ಮನಸ್ಸು ಬೇರೊಬ್ಬನದು. ಇಬ್ಬರೂ ಹೋರಾಡುತ್ತಾರೆ, ಗುರು ಗೆಲ್ಲಲಾರ.",
+    "back": "Marry her, says Bhishma's teacher. He does not agree: her mind is of another. Both fight, the teacher cannot win.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then I will kill him myself, says Amba. She fasts and does penance for twelve years.",
+    "text": "ಹಾಗಾದರೆ ನಾನೇ ಅವನನ್ನು ಕೊಲ್ಲುತ್ತೇನೆ, ಎನ್ನುತ್ತಾಳೆ ಅಂಬೆ. ಹನ್ನೆರಡು ವರ್ಷ ಉಪವಾಸವಿದ್ದು ತಪಸ್ಸು ಮಾಡುತ್ತಾಳೆ.",
+    "back": "Then I myself will kill him, she says Amba. Having fasted for twelve years, she does penance.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "At last Shiva appears, with a promise. You will be born again, a fierce warrior. And you will kill Bhishma.",
+    "text": "ಕೊನೆಗೆ ಶಿವ ಪ್ರತ್ಯಕ್ಷನಾಗಿ, ಮಾತು ಕೊಡುತ್ತಾನೆ. ನೀನು ಮತ್ತೆ ಹುಟ್ಟುತ್ತೀಯ, ಉಗ್ರ ಯೋಧನಾಗಿ. ನೀನು ಭೀಷ್ಮನನ್ನು ಕೊಲ್ಲುತ್ತೀಯ.",
+    "back": "Finally Shiva appears and gives a promise. You will be born again, as a fierce warrior. You will kill Bhishma.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Who owes Amba justice?",
+    "text": "ಅಂಬೆಗೆ ನ್ಯಾಯ ಕೊಡಬೇಕಾದವರು ಯಾರು?",
+    "back": "Who are the people who must give justice to Amba?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: one feast tricks a king into leading the wrong army.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಒಂದು ಔತಣ ರಾಜನನ್ನು ಮೋಸಗೊಳಿಸಿ, ತಪ್ಪು ಸೈನ್ಯದ ನಾಯಕನನ್ನಾಗಿ ಮಾಡುತ್ತದೆ.",
+    "back": "Next story: one feast deceives the king and makes him the leader of the wrong army.",
+    "problems": []
+  }
+]

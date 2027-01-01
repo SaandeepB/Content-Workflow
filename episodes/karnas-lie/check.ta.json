@@ -1,0 +1,98 @@
+[
+  {
+    "line": "hook",
+    "english": "A worm bores into Karna. He won't move.",
+    "text": "ஒரு புழு கர்ணனின் உடலைத் துளைக்கிறது. அவன் அசைய மாட்டான்.",
+    "back": "A worm pierces Karna's body. He will not move.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He must not wake the man asleep on his lap. This is Parashurama, his teacher.",
+    "text": "தன் மடியில் தூங்கும் மனிதரை அவன் எழுப்பிவிடக் கூடாது. இவர் பரசுராமர், அவனுடைய குரு.",
+    "back": "He must not wake the man sleeping on his lap. This is Parashurama, his teacher.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Karna wants a forbidden weapon, to fight his great rival, Arjuna.",
+    "text": "தன் பெரும் போட்டியாளன் அர்ஜுனனோடு போரிட, கர்ணனுக்குத் தடைசெய்யப்பட்ட ஓர் அஸ்திரம் வேண்டும்.",
+    "back": "To fight with his great rival Arjuna, Karna needs a forbidden weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "His first teacher said no: only Brahmins, or warriors who had done hard penance, may learn it.",
+    "text": "அவனுடைய முதல் குரு மறுத்தார்: பிராமணர்களோ, கடும் தவம் செய்த வீரர்களோ மட்டுமே அதைக் கற்கலாம்.",
+    "back": "His first teacher refused: only Brahmins, or warriors who had done hard penance, may learn it.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So Karna came here, and lied. I am a Brahmin, he said.",
+    "text": "அதனால் கர்ணன் இங்கே வந்து, பொய் சொன்னான். நான் ஒரு பிராமணன், என்றான்.",
+    "back": "So Karna came here, and lied. I am a Brahmin, he said.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Parashurama grew fond of him, and taught him the weapon.",
+    "text": "பரசுராமருக்கு அவன்மீது அன்பு வளர்ந்தது, அந்த அஸ்திரத்தைக் கற்றுக்கொடுத்தார்.",
+    "back": "In Parashurama, love on him grew, and he taught that weapon.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Now Karna's blood touches him, and he wakes.",
+    "text": "இப்போது கர்ணனின் ரத்தம் அவர்மேல் படுகிறது, அவர் விழித்துக்கொள்கிறார்.",
+    "back": "Now Karna's blood falls on him, and he wakes up.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "No Brahmin could bear such pain, he says. Tell me the truth.",
+    "text": "எந்தப் பிராமணனாலும் இவ்வளவு வலியைத் தாங்க முடியாது, என்கிறார். என்னிடம் உண்மையைச் சொல்.",
+    "back": "No Brahmin can bear such pain, he says. Tell me the truth.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "பிராமணனாலும்",
+        "issue": "The correct form is பிராமணனால்; the double ன் is a spelling/grammar error."
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Karna lies on the ground, shaking. I did it to get the weapon, he says.",
+    "text": "கர்ணன் நடுங்கியபடி தரையில் கிடக்கிறான். அஸ்திரத்தைப் பெறவே இப்படிச் செய்தேன், என்கிறான்.",
+    "back": "Karna lies on the ground, shaking. I did it to get the weapon, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "Then you will forget it, says his teacher, when you fight your equal. Go. This is no place for liars.",
+    "text": "அப்படியென்றால் உனக்கு இணையானவனோடு போரிடும்போது, என்கிறார் குரு, அதை நீ மறந்துபோவாய். போ. பொய்யர்களுக்கு இங்கே இடமில்லை.",
+    "back": "Then if so, when you fight with your equal, says teacher, you will forget it. Go. There is no place for liars here.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does one lie cancel everything you earned?",
+    "text": "ஒரு பொய், நீங்கள் உழைத்துப் பெற்ற எல்லாவற்றையும் அழித்துவிடுமா?",
+    "back": "One lie, will it destroy everything you earned with effort?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அழித்துவிடுமா",
+        "issue": "The Tamil says 'destroy' instead of 'cancel', which is a stronger meaning."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a god in disguise asks for Karna's armour.",
+    "text": "அடுத்த கதை: மாறுவேடத்தில் வரும் ஒரு தேவன் கர்ணனின் கவசத்தைக் கேட்கிறான்.",
+    "back": "Next story: a god coming in disguise asks for Karna's armour.",
+    "problems": []
+  }
+]

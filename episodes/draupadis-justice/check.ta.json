@@ -1,0 +1,109 @@
+[
+  {
+    "line": "hook",
+    "english": "Draupadi will starve until her sons' killer dies.",
+    "text": "மகன்களைக் கொன்றவன் சாகும்வரை திரௌபதி பட்டினி கிடப்பாள்.",
+    "back": "Until the one who killed the sons dies, Draupadi will lie hungry.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "He is Ashwatthama. He killed them in their camp at night.",
+    "text": "அவன் அஸ்வத்தாமன். இரவில் அவர்களுடைய முகாமிலேயே அவர்களைக் கொன்றான்.",
+    "back": "He is Ashwatthama. In the night, in their camp itself, he killed them.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "முகாமிலேயே",
+        "issue": "in English the line does not include the emphasis 'itself'"
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "He has gone to a far forest, says her husband, the king.",
+    "text": "அவன் தொலைவில் உள்ள காட்டுக்குப் போய்விட்டான், என்கிறார் அவள் கணவரான அரசர்.",
+    "back": "He has gone to a far forest, says her husband the king.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "He was born with a jewel on his head, she says. Kill him, and bring it to me.",
+    "text": "அவன் தலையில் ஒரு மணியோடு பிறந்தவன், என்கிறாள். அவனைக் கொன்று, அதை என்னிடம் கொண்டுவாருங்கள்.",
+    "back": "He is one who was born with a jewel on his head, she says. Kill him, and bring it to me.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So the king's brother Bhima drives out to kill him.",
+    "text": "அதனால் அரசரின் தம்பி பீமன் அவனைக் கொல்லத் தேரில் புறப்படுகிறான்.",
+    "back": "Therefore the king's younger brother Bhima sets out in a chariot to kill him.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "தம்பி",
+        "issue": "in English the line says 'brother' but the Tamil specifies 'younger brother'"
+      },
+      {
+        "kind": "meaning",
+        "words": "தேரில் புறப்படுகிறான்",
+        "issue": "in English the line says 'drives out' but the Tamil adds 'in a chariot'"
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Bhima gives her the jewel. We beat him, he says, but we let him go.",
+    "text": "பீமன் அவளிடம் அந்த மணியைக் கொடுக்கிறான். அவனைத் தோற்கடித்தோம், என்கிறான், ஆனால் விட்டுவிட்டோம்.",
+    "back": "Bhima gives that jewel to her. We defeated him, he says, but we let him go.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "He is a Brahmin, and his father was our teacher.",
+    "text": "அவன் ஒரு பிராமணன், அவன் தந்தை எங்கள் குரு.",
+    "back": "He is a Brahmin, his father [is] our teacher.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "எங்கள் குரு",
+        "issue": "in English the line uses past tense 'was our teacher' but the Tamil uses present tense 'our teacher'"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "I only wanted the debt paid, says Draupadi. I honour him, as I honour his father.",
+    "text": "கடன் தீர வேண்டும் என்றுதான் விரும்பினேன், என்கிறாள் திரௌபதி. அவன் தந்தையை மதிப்பதுபோல், அவனையும் மதிக்கிறேன்.",
+    "back": "I only wanted the debt to be paid, says Draupadi. As I honour his father, I honour him.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The king puts on the jewel, and she ends her fast.",
+    "text": "அரசர் அந்த மணியை அணிகிறார், அவள் தன் உண்ணாவிரதத்தை முடிக்கிறாள்.",
+    "back": "The king puts on that jewel, she ends her fast.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "But Krishna has cursed the killer, to walk the earth alone for three thousand years.",
+    "text": "ஆனால் மூவாயிரம் ஆண்டுகள் பூமியில் தனியாக அலையும்படி, அந்தக் கொலையாளியைக் கிருஷ்ணர் சபித்திருக்கிறார்.",
+    "back": "But for three thousand years, to wander alone on the earth, Krishna has cursed that killer.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was it mercy, or injustice?",
+    "text": "அது கருணையா, அநீதியா?",
+    "back": "Was it mercy, or injustice?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: another mother has lost her sons, and she blames Krishna.",
+    "text": "அடுத்த கதை: இன்னொரு தாய் தன் மகன்களை இழந்திருக்கிறாள், அவள் கிருஷ்ணரைக் குற்றம் சாட்டுகிறாள்.",
+    "back": "Next story: another mother has lost her sons, she blames Krishna.",
+    "problems": []
+  }
+]

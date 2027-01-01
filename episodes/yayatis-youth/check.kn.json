@@ -1,0 +1,86 @@
+[
+  {
+    "line": "hook",
+    "english": "Son, give me your youth.",
+    "text": "ಮಗನೇ, ನಿನ್ನ ಯೌವನವನ್ನು ನನಗೆ ಕೊಡು.",
+    "back": "Son, give your youth to me.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Yayati has secret children with another woman. His wife's father curses him with old age.",
+    "text": "ರಾಜ ಯಯಾತಿಗೆ ಬೇರೊಬ್ಬ ಹೆಣ್ಣಿನಿಂದ ಗುಟ್ಟಾಗಿ ಮಕ್ಕಳಿದ್ದಾರೆ. ಅವನ ಹೆಂಡತಿಯ ತಂದೆ ಅವನಿಗೆ ಮುಪ್ಪಿನ ಶಾಪ ಕೊಡುತ್ತಾನೆ.",
+    "back": "King Yayati has secretly children from another woman. His wife's father gives him a curse of old age.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "At once, his hair turns white and his skin wrinkles.",
+    "text": "ಆ ಕ್ಷಣವೇ ಅವನ ಕೂದಲು ಬೆಳ್ಳಗಾಗುತ್ತದೆ, ಚರ್ಮ ಸುಕ್ಕುಗಟ್ಟುತ್ತದೆ.",
+    "back": "At that very moment his hair becomes white, skin wrinkles.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "But he can swap. His old age, for someone else's youth.",
+    "text": "ಆದರೆ ಅವನು ಅದಲು ಬದಲು ಮಾಡಿಕೊಳ್ಳಬಹುದು. ತನ್ನ ಮುಪ್ಪು ಕೊಟ್ಟು, ಬೇರೆಯವರ ಯೌವನ ಪಡೆಯಬಹುದು.",
+    "back": "But he can exchange. Giving his old age, he can obtain another's youth.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "He asks his sons. Just for a thousand years, he says.",
+    "text": "ಅವನು ತನ್ನ ಪುತ್ರರನ್ನು ಕೇಳುತ್ತಾನೆ. ಕೇವಲ ಸಾವಿರ ವರ್ಷಕ್ಕೆ, ಎನ್ನುತ್ತಾನೆ.",
+    "back": "He asks his sons. Only for a thousand years, he says.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Four sons refuse. He curses them all.",
+    "text": "ನಾಲ್ವರು ಪುತ್ರರು ಒಪ್ಪುವುದಿಲ್ಲ. ಅವರೆಲ್ಲರನ್ನೂ ಅವನು ಶಪಿಸುತ್ತಾನೆ.",
+    "back": "Four sons do not agree. He curses all of them.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "The youngest, Puru, says yes. He turns old, so that his father can be young.",
+    "text": "ಎಲ್ಲರಿಗಿಂತ ಕಿರಿಯನಾದ ಪುರು ಒಪ್ಪುತ್ತಾನೆ. ತಂದೆ ಯುವಕನಾಗಲಿ ಎಂದು, ಅವನು ಮುದುಕನಾಗುತ್ತಾನೆ.",
+    "back": "The youngest Puru agrees. So that father may become young, he becomes old.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "A thousand years of pleasure go by. Then the king calls his son back.",
+    "text": "ಸುಖದಲ್ಲಿ ಸಾವಿರ ವರ್ಷ ಕಳೆಯುತ್ತದೆ. ನಂತರ ರಾಜ ಮಗನನ್ನು ಮರಳಿ ಕರೆಯುತ್ತಾನೆ.",
+    "back": "A thousand years pass in pleasure. Then the king calls the son back.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "I enjoyed everything, and I still want more, he says. Desire grows like a fed fire.",
+    "text": "ಎಲ್ಲವನ್ನೂ ಅನುಭವಿಸಿದೆ, ಆದರೂ ಇನ್ನೂ ಬೇಕು, ಎನ್ನುತ್ತಾನೆ. ತುಪ್ಪ ಸುರಿದ ಬೆಂಕಿಯಂತೆ ಆಸೆ ಬೆಳೆಯುತ್ತದೆ.",
+    "back": "I have experienced everything, yet still more is needed, he says. Like a fire to which ghee is poured, desire grows.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "He gives the youth back, takes his old age, and leaves for the forest.",
+    "text": "ಅವನು ಯೌವನ ಮರಳಿ ಕೊಟ್ಟು, ತನ್ನ ಮುಪ್ಪನ್ನು ಪಡೆದು, ಕಾಡಿಗೆ ಹೊರಡುತ್ತಾನೆ.",
+    "back": "He gives youth back, having taken his old age, departs to the forest.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "The year is almost over. Would more time be enough?",
+    "text": "ವರ್ಷ ಮುಗಿಯುತ್ತಿದೆ. ಇನ್ನಷ್ಟು ಸಮಯ ಸಿಕ್ಕರೆ ಸಾಕಾಗುತ್ತದೆಯೇ?",
+    "back": "The year is ending. If more time is got, will it be enough?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: an elephant with six faces and twelve feet.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಆರು ಮುಖ ಮತ್ತು ಹನ್ನೆರಡು ಕಾಲುಗಳ ಆನೆ.",
+    "back": "Next story: an elephant with six faces and twelve feet.",
+    "problems": []
+  }
+]

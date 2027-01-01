@@ -1,0 +1,78 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince cheerfully cuts off his own thumb, because a teacher asks for it.",
+    "text": "గురువు అడిగాడని, ఒక రాకుమారుడు సంతోషంగా తన బొటనవేలిని కోసి ఇస్తాడు.",
+    "back": "Because the teacher asked, a prince happily cuts off his own thumb and gives it.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Drona trains the Kuru princes. He tells his favorite, Arjuna, that no archer in the world will be his equal.",
+    "text": "ద్రోణుడు కురు రాకుమారులకు శిక్షణ ఇస్తాడు. లోకంలో ఏ విలుకాడూ నీకు సాటి రాడని, తన ప్రియ శిష్యుడైన అర్జునుడితో అంటాడు.",
+    "back": "Drona trains the Kuru princes. He tells his dear disciple Arjuna that no archer in the world will be equal to you.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Then Ekalavya comes to learn. He is the Nishada king's son. Drona turns him away: he is a Nishada who might one day outshine the high-born students.",
+    "text": "అప్పుడు ఏకలవ్యుడు నేర్చుకోవడానికి వస్తాడు. అతను నిషాద రాజు కొడుకు. ద్రోణుడు అతన్ని తిప్పి పంపేస్తాడు: నిషాదుడైన ఇతను, ఒక రోజు గొప్ప వంశాల శిష్యులను మించిపోవచ్చు.",
+    "back": "Then Ekalavya comes to learn. He is the son of the Nishada king. Drona turns him away: this Nishada might one day surpass the great lineage students.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "So Ekalavya shapes a Drona out of clay in the forest, and trains before it until shooting comes easily.",
+    "text": "ఏకలవ్యుడు అడవిలో మట్టితో ద్రోణుడి విగ్రహం చేసి, బాణాలు వేయడం సులువయ్యే వరకు దాని ముందు సాధన చేస్తాడు.",
+    "back": "Ekalavya makes a statue of Drona out of clay in the forest, and practices in front of it until shooting becomes easy.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "One day a dog barks at him. He puts seven arrows in its mouth before it can close it. The princes are amazed.",
+    "text": "ఒక రోజు ఓ కుక్క అతన్ని చూసి మొరుగుతుంది. అది నోరు మూసేలోపే, నోట్లోకి ఏడు బాణాలు వేస్తాడు. రాకుమారులు ఆశ్చర్యపోతారు.",
+    "back": "One day a dog barks at him. Before it closes its mouth, he puts seven arrows into its mouth. The princes are surprised.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Arjuna goes to Drona alone. You said no student would be my equal. Why is this one better?",
+    "text": "అర్జునుడు ఒంటరిగా ద్రోణుడి దగ్గరకు వెళ్తాడు. ఏ శిష్యుడూ నాకు సాటి రాడని మీరన్నారు. ఇతను నాకంటే ఎందుకు మెరుగు?",
+    "back": "Arjuna goes to Drona alone. You said no disciple will be equal to me. Why is this one better than me?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Drona finds Ekalavya. If you are really my student, pay my fee. Ekalavya offers anything. Drona names his right thumb.",
+    "text": "ద్రోణుడు ఏకలవ్యుడిని కలుస్తాడు. నిజంగా నా శిష్యుడివైతే, గురుదక్షిణ ఇవ్వు. ఏదైనా ఇస్తానంటాడు ఏకలవ్యుడు. ద్రోణుడు అతని కుడి బొటనవేలు అడుగుతాడు.",
+    "back": "Drona meets Ekalavya. If you are really my student, give guru dakshina. Anything I will give, says Ekalavya. Drona asks for his right thumb.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Ekalavya cuts it off at once. When he shoots again, his old speed is gone. So is Arjuna's jealousy.",
+    "text": "ఏకలవ్యుడు వెంటనే దాన్ని కోసేస్తాడు. మళ్ళీ బాణాలు వేస్తే, మునుపటి వేగం లేదు. అర్జునుడి అసూయ కూడా లేదు.",
+    "back": "Ekalavya immediately cuts it off. When he shoots arrows again, there is no previous speed. Arjuna's jealousy is also gone.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was Drona's fee ever fair?",
+    "text": "ద్రోణుడు అడిగిన గురుదక్షిణ అసలు న్యాయమేనా?",
+    "back": "The guru dakshina asked by Drona, is it really fair?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king gambles away his wife.",
+    "text": "తర్వాతి కథ: ఒక రాజు జూదంలో భార్యను ఓడిపోతాడు.",
+    "back": "Next story: a king in gambling loses wife.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "భార్యను ఓడిపోతాడు",
+        "issue": "ఓడిపోతాడు is intransitive and cannot take a direct object; the sentence should use ఓడిస్తాడు or a construction like పందెం కాసి ఓడిపోతాడు"
+      }
+    ]
+  }
+]

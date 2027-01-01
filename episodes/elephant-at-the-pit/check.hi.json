@@ -1,0 +1,121 @@
+[
+  {
+    "line": "hook",
+    "english": "Twelve feet. Six faces. It's coming for you.",
+    "text": "बारह पैर। छह मुँह। वह आपके लिए ही आ रहा है।",
+    "back": "Twelve feet. Six faces. It is coming for you only.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "आपके लिए ही",
+        "issue": "The Hindi adds the emphatic particle 'ही' (only/indeed), which strengthens the statement beyond the English 'It's coming for you.'"
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "A man runs through a forest full of beasts. He falls into a hidden pit.",
+    "text": "एक आदमी जंगली जानवरों से भरे वन में भाग रहा है। वह एक छिपे हुए गड्ढे में गिर जाता है।",
+    "back": "A man is running in a forest full of wild animals. He falls into a hidden pit.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Creepers catch him. He hangs there, head down.",
+    "text": "बेलें उसे थाम लेती हैं। वह उल्टा लटक जाता है।",
+    "back": "Creepers hold him. He hangs upside down.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Below, a huge snake. Above, an elephant comes closer, with six faces and twelve feet.",
+    "text": "नीचे एक विशाल साँप है। ऊपर छह मुँह और बारह पैरों वाला एक हाथी पास आ रहा है।",
+    "back": "Below, there is a huge snake. Above, an elephant with six faces and twelve feet is coming closer.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Rats, black and white, gnaw the roots of the tree above him.",
+    "text": "काले और सफ़ेद चूहे उसके ऊपर खड़े पेड़ की जड़ें कुतर रहे हैं।",
+    "back": "Black and white rats are gnawing the roots of the tree standing above him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Honey falls from a comb. He drinks, and always wants more.",
+    "text": "छत्ते से शहद टपकता है। वह पीता है, और उसे हमेशा और चाहिए।",
+    "back": "Honey drips from a beehive. He drinks, and he always wants more.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "छत्ते से",
+        "issue": "The English says 'from a comb' but the Hindi says 'from a beehive' (छत्ते से)."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "That is what life is like, Vidura tells his king.",
+    "text": "जीवन ऐसा ही है, विदुर अपने राजा से कहते हैं।",
+    "back": "Life is like this, Vidura says to his king.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "The pit is your body. The snake is time.",
+    "text": "गड्ढा आपका शरीर है। साँप समय है।",
+    "back": "The pit is your body. The snake is time.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The rats are days and nights, eating your life away. The honey is pleasure.",
+    "text": "चूहे दिन और रात हैं, जो आपकी उम्र कुतर रहे हैं। शहद सुख है।",
+    "back": "The rats are days and nights, which are gnawing your age. Honey is pleasure.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "जो आपकी उम्र कुतर रहे हैं",
+        "issue": "The English says 'eating your life away' but the Hindi says 'gnawing your age' (उम्र), which is a different concept."
+      }
+    ]
+  },
+  {
+    "line": "beat 9",
+    "english": "And the elephant is the year. Six faces for the seasons. Twelve feet for the months.",
+    "text": "और वह हाथी साल है। छह मुँह, छह ऋतुएँ। बारह पैर, बारह महीने।",
+    "back": "And that elephant is the year. Six faces, six seasons. Twelve feet, twelve months.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "छह मुँह, छह ऋतुएँ",
+        "issue": "The English says 'Six faces for the seasons' but the Hindi just lists 'six faces, six seasons' without the 'for' relationship."
+      },
+      {
+        "kind": "meaning",
+        "words": "बारह पैर, बारह महीने",
+        "issue": "The English says 'Twelve feet for the months' but the Hindi just lists 'twelve feet, twelve months' without the 'for' relationship."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Tonight, a new one sets out. What was your honey this year?",
+    "text": "आज रात एक नया हाथी चल पड़ा है। इस साल आपका शहद क्या था?",
+    "back": "Tonight a new elephant has set out. What was your honey this year?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king vows to become a saint, fails, and starts again.",
+    "text": "अगली कहानी: एक राजा ऋषि बनने का प्रण लेता है, असफल होता है, और फिर से शुरू करता है।",
+    "back": "Next story: a king takes a vow to become a sage, fails, and starts again.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ऋषि",
+        "issue": "The English says 'saint' but the Hindi says 'sage' (ऋषि)."
+      }
+    ]
+  }
+]

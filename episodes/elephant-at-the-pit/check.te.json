@@ -1,0 +1,149 @@
+[
+  {
+    "line": "hook",
+    "english": "Twelve feet. Six faces. It's coming for you.",
+    "text": "పన్నెండు కాళ్ళు. ఆరు ముఖాలు. అది మీ కోసమే వస్తోంది.",
+    "back": "Twelve feet. Six faces. It is coming for you.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "A man runs through a forest full of beasts. He falls into a hidden pit.",
+    "text": "ఒక మనిషి క్రూర మృగాలున్న అడవిలో పరుగెడుతున్నాడు. కనిపించని గోతిలో పడిపోతాడు.",
+    "back": "A man is running in a forest full of cruel beasts. He falls into an invisible pit.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "క్రూర మృగాలున్న",
+        "issue": "Added 'cruel' which is not in the English 'beasts'."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "Creepers catch him. He hangs there, head down.",
+    "text": "తీగలు అతన్ని పట్టుకుంటాయి. అతను తలకిందులుగా వేలాడతాడు.",
+    "back": "Creepers will catch him. He hangs head-downwards.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "తీగలు అతన్ని పట్టుకుంటాయి",
+        "issue": "Uses future tense 'will catch' instead of present 'catch'."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "Below, a huge snake. Above, an elephant comes closer, with six faces and twelve feet.",
+    "text": "కింద ఒక పెద్ద పాము. పైన ఆరు ముఖాలు, పన్నెండు కాళ్ళు ఉన్న ఏనుగు దగ్గరికి వస్తోంది.",
+    "back": "Below, a big snake. Above, an elephant with six faces and twelve feet is coming closer.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "పెద్ద పాము",
+        "issue": "Uses 'big' instead of 'huge', weaker intensity."
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "Rats, black and white, gnaw the roots of the tree above him.",
+    "text": "నల్ల, తెల్ల ఎలుకలు పైనున్న చెట్టు వేళ్ళను కొరుకుతున్నాయి.",
+    "back": "Black, white rats are gnawing the roots of the tree above him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Honey falls from a comb. He drinks, and always wants more.",
+    "text": "తేనెపట్టు నుంచి తేనె కారుతుంది. అతను తాగుతాడు, ఎప్పుడూ ఇంకా కావాలనుకుంటాడు.",
+    "back": "Honey falls from a honeycomb. He drinks, and always wants more.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "That is what life is like, Vidura tells his king.",
+    "text": "జీవితం ఇలాగే ఉంటుంది, అని విదురుడు తన రాజుకు చెబుతాడు.",
+    "back": "Life will be like this, says Vidura to his king.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఇలాగే ఉంటుంది",
+        "issue": "Uses future 'will be like this' instead of present 'is like'."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "The pit is your body. The snake is time.",
+    "text": "ఆ గొయ్యి మీ శరీరం. ఆ పాము కాలం.",
+    "back": "That pit is your body. That snake is time.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The rats are days and nights, eating your life away. The honey is pleasure.",
+    "text": "ఎలుకలు పగలూ రాత్రీ, అవి మీ ఆయుష్షును కొరికేస్తున్నాయి. తేనె అంటే సుఖం.",
+    "back": "Rats day and night, they are gnawing your lifespan. Honey means pleasure.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఎలుకలు పగలూ రాత్రీ",
+        "issue": "Drops the equation 'are days and nights', just lists 'day and night'."
+      },
+      {
+        "kind": "meaning",
+        "words": "తేనె అంటే సుఖం",
+        "issue": "Uses 'means' instead of 'is'."
+      }
+    ]
+  },
+  {
+    "line": "beat 9",
+    "english": "And the elephant is the year. Six faces for the seasons. Twelve feet for the months.",
+    "text": "ఇక ఆ ఏనుగు సంవత్సరం. ఆరు ముఖాలు ఆరు ఋతువులు. పన్నెండు కాళ్ళు పన్నెండు నెలలు.",
+    "back": "Now that elephant is the year. Six faces are six seasons. Twelve feet are twelve months.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ఆరు ముఖాలు ఆరు ఋతువులు",
+        "issue": "Drops 'for the seasons', just juxtaposes 'six faces six seasons'."
+      },
+      {
+        "kind": "meaning",
+        "words": "పన్నెండు కాళ్ళు పన్నెండు నెలలు",
+        "issue": "Drops 'for the months', just juxtaposes 'twelve feet twelve months'."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Tonight, a new one sets out. What was your honey this year?",
+    "text": "ఈ రాత్రి మరో కొత్త ఏనుగు బయలుదేరుతోంది. గడిచిన ఏడాదిలో మీ తేనె ఏమిటి?",
+    "back": "This night another new elephant sets out. In the past year what is your honey?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మరో కొత్త ఏనుగు",
+        "issue": "The English says 'a new one' but the Telugu adds 'another' (మరో) and explicitly names the animal as 'elephant' (ఏనుగు). While naming an animal for a pronoun is allowed, 'another' implies an additional one not present in the English."
+      },
+      {
+        "kind": "meaning",
+        "words": "గడిచిన ఏడాదిలో",
+        "issue": "The English asks about 'this year' but the Telugu uses 'గడిచిన ఏడాదిలో' meaning 'in the past year', which refers to a different time period."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king vows to become a saint, fails, and starts again.",
+    "text": "తర్వాతి కథ: ఒక రాజు మహర్షి కావాలని శపథం చేసి, విఫలమై, మళ్ళీ మొదలుపెడతాడు.",
+    "back": "Next story: a king having vowed to become a sage, having failed, starts again.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "మహర్షి",
+        "issue": "Translates 'saint' as 'sage', a different role."
+      }
+    ]
+  }
+]

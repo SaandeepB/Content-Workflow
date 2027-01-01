@@ -1,0 +1,90 @@
+{
+  "hook": {
+    "text": "Your brother is banished. Now take his throne.",
+    "passage_ids": [
+      "RM-02-072-009",
+      "RM-02-072-011b",
+      "RM-02-072-011c"
+    ]
+  },
+  "beats": [
+    {
+      "text": "She is Bharata's mother. She had his elder brother Rama sent away, to make him king.",
+      "passage_ids": [
+        "RM-02-072-011b",
+        "RM-02-079-002b"
+      ]
+    },
+    {
+      "text": "Their father has died of grief. The priests are ready to crown Bharata.",
+      "passage_ids": [
+        "RM-02-072-011c",
+        "RM-02-079-001b",
+        "RM-02-079-001c"
+      ]
+    },
+    {
+      "text": "Bharata calls out his army, and marches into the forest after Rama.",
+      "passage_ids": [
+        "RM-02-079-002b",
+        "RM-02-083-001b",
+        "RM-02-093-001a"
+      ]
+    },
+    {
+      "text": "From a treetop, another brother, Lakshmana, sees them coming.",
+      "passage_ids": [
+        "RM-02-097-002",
+        "RM-02-097-003b",
+        "RM-02-098-003"
+      ]
+    },
+    {
+      "text": "Bharata has taken the throne, he says. He has come to kill us.",
+      "passage_ids": [
+        "RM-02-097-003a"
+      ]
+    },
+    {
+      "text": "No throne is worth a brother's life, says Rama.",
+      "passage_ids": [
+        "RM-02-098-001a",
+        "RM-02-098-001b"
+      ]
+    },
+    {
+      "text": "Then Bharata lays his head at Rama's feet, weeping. The throne is yours, he says.",
+      "passage_ids": [
+        "RM-02-101-002c",
+        "RM-02-101-003a",
+        "RM-02-105-001a"
+      ]
+    },
+    {
+      "text": "Rama says no. He promised their father fourteen years in the forest.",
+      "passage_ids": [
+        "RM-02-098-001a",
+        "RM-02-101-003f",
+        "RM-02-112-005b"
+      ]
+    },
+    {
+      "text": "So Bharata takes Rama's sandals. He puts them on the throne, and rules in their name.",
+      "passage_ids": [
+        "RM-02-112-006",
+        "RM-02-113-001a",
+        "RM-02-115-004a"
+      ]
+    }
+  ],
+  "closing_question": "Would you give back a throne you never asked for?",
+  "teaser": {
+    "text": "Next: a man must guard Sita. Then she orders him to go.",
+    "passage_ids": [
+      "RM-03-043-005k",
+      "RM-03-045-001a",
+      "RM-03-045-001b"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

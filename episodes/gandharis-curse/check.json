@@ -1,0 +1,278 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: The great war is over. The passages describe the death of her sons but do not state that the great war is over."
+    },
+    {
+      "line": "beat 6",
+      "problem": "missing: The actor is Krishna.. The passage refers to the high-souled Vasudeva, not Krishna."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Krishna, you could have stopped this war.",
+      "passage_ids": [
+        "MB-11-025-003a"
+      ],
+      "claims": [
+        {
+          "claim": "The addressee is Krishna.",
+          "evidence": "The Pandavas and the Dhartarashtras, O Krishna, have both been burnt.",
+          "verdict": "supported",
+          "reason": "The passage directly addresses Krishna."
+        },
+        {
+          "claim": "The speaker is Gandhari.",
+          "evidence": "Gandhari, with agitated heart, ascribed every fault to Keshava.",
+          "verdict": "supported",
+          "reason": "The passage identifies Gandhari as the one ascribing fault to Keshava."
+        },
+        {
+          "claim": "The addressee is accused of being able to prevent the slaughter.",
+          "evidence": "Thou wert competent to prevent the slaughter, for thou hast a large number of followers and a vast force.",
+          "verdict": "supported",
+          "reason": "The passage states Krishna was competent to prevent the slaughter."
+        },
+        {
+          "claim": "The conflict is described as a universal carnage.",
+          "evidence": "Since deliberately, O slayer of Madhu, thou wert indifferent to this universal carnage",
+          "verdict": "supported",
+          "reason": "The passage refers to the event as universal carnage."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "She is Gandhari. The great war is over, and her sons are dead.",
+      "passage_ids": [
+        "MB-11-025-001f",
+        "MB-11-025-002",
+        "MB-11-025-003a"
+      ],
+      "claims": [
+        {
+          "claim": "She is Gandhari",
+          "evidence": "Gandhari, deprived of her senses by grief, fell down on the earth!",
+          "verdict": "supported",
+          "reason": "The passage names Gandhari as the subject."
+        },
+        {
+          "claim": "The great war is over",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages describe the death of her sons but do not state that the great war is over."
+        },
+        {
+          "claim": "her sons are dead",
+          "evidence": "at the death of her sons",
+          "verdict": "supported",
+          "reason": "The passage explicitly mentions the death of her sons."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Krishna had tried to make peace, and failed.",
+      "passage_ids": [
+        "MB-11-025-001f",
+        "MB-10-016-008"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna tried to make peace",
+          "evidence": "when Vasudeva was about to set out (from Upaplavya) on his mission of peace",
+          "verdict": "supported",
+          "reason": "The passage states Vasudeva was about to set out on his mission of peace."
+        },
+        {
+          "claim": "The attempt to make peace failed",
+          "evidence": "when thou returnedst unsuccessfully to Upaplavya",
+          "verdict": "supported",
+          "reason": "The passage states he returned unsuccessfully to Upaplavya."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "But you had an army, she says. You had the words. You had the power. And you let them kill each other.",
+      "passage_ids": [
+        "MB-11-025-003a"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna had an army (a large number of followers and a vast force).",
+          "evidence": "Thou hast a large number of followers and a vast force.",
+          "verdict": "supported",
+          "reason": "The passage states that Krishna had a large number of followers and a vast force."
+        },
+        {
+          "claim": "Krishna had the words (eloquence).",
+          "evidence": "Thou hadst eloquence, and thou hadst the power (for bringing about peace).",
+          "verdict": "supported",
+          "reason": "The passage states that Krishna had eloquence."
+        },
+        {
+          "claim": "Krishna had the power (for bringing about peace).",
+          "evidence": "thou hadst the power (for bringing about peace)",
+          "verdict": "supported",
+          "reason": "The passage states that Krishna had the power for bringing about peace."
+        },
+        {
+          "claim": "Krishna let the Kurus and Pandavas kill each other (or was indifferent while they slew each other).",
+          "evidence": "thou wert indifferent to the Kurus and the Pandavas whilst they slew each other",
+          "verdict": "supported",
+          "reason": "The passage states that Krishna was indifferent to the Kurus and the Pandavas whilst they slew each other, which supports the claim that he let them kill each other."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "So she curses him, with the merit she has earned as a faithful wife.",
+      "passage_ids": [
+        "MB-11-025-003a"
+      ],
+      "claims": [
+        {
+          "claim": "Gandhari curses Krishna.",
+          "evidence": "I shall curse thee, O wielder of the discus and the mace!",
+          "verdict": "supported",
+          "reason": "The passage records Gandhari stating she shall curse Krishna."
+        },
+        {
+          "claim": "She makes the curse with the merit she has earned as a faithful wife.",
+          "evidence": "By the little merit I have acquired through waiting dutifully on my husband, by that merit so difficult to attain, I shall curse thee",
+          "verdict": "supported",
+          "reason": "The passage explicitly states she uses the merit from waiting dutifully on her husband to curse him, which corresponds to the merit of a faithful wife."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "In thirty-six years, you will kill your own family. Then you will die in the wilderness. And your women will weep, as ours do now.",
+      "passage_ids": [
+        "MB-11-025-003a",
+        "MB-11-025-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Gandhari says that in the thirty-sixth year from this, Krishna will cause the slaughter of his kinsmen, friends, and sons",
+          "evidence": "In the thirty-sixth year from this, O slayer of Madhu, thou shalt, after causing the slaughter of thy kinsmen and friends and sons",
+          "verdict": "supported",
+          "reason": "The passage states that in the thirty-sixth year from this, Krishna will cause the slaughter of his kinsmen, friends, and sons."
+        },
+        {
+          "claim": "Gandhari says that Krishna will perish in the wilderness",
+          "evidence": "perish by disgusting means in the wilderness",
+          "verdict": "supported",
+          "reason": "The passage states that Krishna will perish by disgusting means in the wilderness."
+        },
+        {
+          "claim": "Gandhari says that the ladies of Krishna's race will weep and cry as the ladies of the Bharata race do now",
+          "evidence": "The ladies of thy race, deprived of sons, kinsmen, and friends, shall weep and cry even as these ladies of the Bharata race!",
+          "verdict": "supported",
+          "reason": "The passage states that the ladies of Krishna's race shall weep and cry even as the ladies of the Bharata race."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Krishna gives a faint smile.",
+      "passage_ids": [
+        "MB-11-025-004"
+      ],
+      "claims": [
+        {
+          "claim": "The actor is Krishna.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passage refers to the high-souled Vasudeva, not Krishna."
+        },
+        {
+          "claim": "The actor gives a faint smile.",
+          "evidence": "the high-souled Vasudeva, addressing the venerable Gandhari, said unto her these words, with a faint smile,",
+          "verdict": "supported",
+          "reason": "The passage states that Vasudeva said words with a faint smile."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "No one but me can destroy my people, he says. I was already bringing it about. You have helped me.",
+      "passage_ids": [
+        "MB-11-025-004"
+      ],
+      "claims": [
+        {
+          "claim": "No one but me can destroy my people",
+          "evidence": "There is none in the world, save myself, that is capable of exterminating the Vrishnis.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "I was already bringing it about",
+          "evidence": "I am endeavouring to bring it about.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "You have helped me",
+          "evidence": "thou hast aided me in the accomplishment of that task.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "They will die by each other's hands.",
+      "passage_ids": [
+        "MB-11-025-004"
+      ],
+      "claims": [
+        {
+          "claim": "The Yadavas will die.",
+          "evidence": "The Yadavas, therefore shall fall by one anothers hand.",
+          "verdict": "supported",
+          "reason": "The passage states the Yadavas shall fall, which paraphrases to dying."
+        },
+        {
+          "claim": "The Yadavas will be killed by each other.",
+          "evidence": "The Yadavas, therefore shall fall by one anothers hand.",
+          "verdict": "supported",
+          "reason": "The phrase 'by one anothers hand' indicates they will be slain by one another."
+        },
+        {
+          "claim": "The event is future.",
+          "evidence": "The Yadavas, therefore shall fall by one anothers hand.",
+          "verdict": "supported",
+          "reason": "The word 'shall' indicates a future event."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a king reaches heaven, and refuses to stay.",
+      "passage_ids": [
+        "MB-18-001-003",
+        "MB-18-001-004",
+        "MB-18-002-001b"
+      ],
+      "claims": [
+        {
+          "claim": "A king reaches heaven",
+          "evidence": "Arrived at Heaven, king Yudhishthira the just, beheld Duryodhana endued with prosperity and seated on an excellent seat.",
+          "verdict": "supported",
+          "reason": "The passage states that Yudhishthira arrived at Heaven."
+        },
+        {
+          "claim": "The king refuses to stay in heaven",
+          "evidence": "I wish not to stay here.",
+          "verdict": "supported",
+          "reason": "Yudhishthira explicitly states he does not wish to remain in Heaven."
+        }
+      ]
+    }
+  ]
+}

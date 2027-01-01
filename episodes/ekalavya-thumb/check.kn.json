@@ -1,0 +1,90 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince cheerfully cuts off his own thumb, because a teacher asks for it.",
+    "text": "ಗುರು ಕೇಳಿದರೆಂದು, ಒಬ್ಬ ರಾಜಕುಮಾರ ಸಂತೋಷದಿಂದ ತನ್ನ ಹೆಬ್ಬೆರಳನ್ನು ಕತ್ತರಿಸಿ ಕೊಡುತ್ತಾನೆ.",
+    "back": "Because the teacher asked, a prince cheerfully cuts off and gives his own thumb.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಕತ್ತರಿಸಿ ಕೊಡುತ್ತಾನೆ",
+        "issue": "Adds 'gives' which is not in the English; the English only says 'cuts off'."
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "Drona trains the Kuru princes. He tells his favorite, Arjuna, that no archer in the world will be his equal.",
+    "text": "ದ್ರೋಣ ಕುರು ರಾಜಕುಮಾರರಿಗೆ ಕಲಿಸುತ್ತಾನೆ. ಲೋಕದ ಯಾವ ಬಿಲ್ಲುಗಾರನೂ ನಿನಗೆ ಸಮನಾಗಲಾರ ಎಂದು ಪ್ರಿಯ ಶಿಷ್ಯ ಅರ್ಜುನನಿಗೆ ಹೇಳುತ್ತಾನೆ.",
+    "back": "Drona teaches the Kuru princes. No archer in the world will be equal to you, says to dear disciple Arjuna.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Then Ekalavya comes to learn. He is the Nishada king's son. Drona turns him away: he is a Nishada who might one day outshine the high-born students.",
+    "text": "ಏಕಲವ್ಯ ಕಲಿಯಲು ಬರುತ್ತಾನೆ. ಅವನು ನಿಷಾದ ರಾಜನ ಮಗ. ದ್ರೋಣ ಅವನನ್ನು ಹಿಂದೆ ಕಳುಹಿಸುತ್ತಾನೆ: ನಿಷಾದನಾದ ಇವನು ಮುಂದೆ ಉನ್ನತ ಕುಲದ ಶಿಷ್ಯರನ್ನು ಮೀರಿಸಬಹುದು.",
+    "back": "Ekalavya comes to learn. He is the Nishada king's son. Drona sends him back: this Nishada may in future outshine the high-born students.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "So Ekalavya shapes a Drona out of clay in the forest, and trains before it until shooting comes easily.",
+    "text": "ಏಕಲವ್ಯ ಕಾಡಿನಲ್ಲಿ ಮಣ್ಣಿನಿಂದ ದ್ರೋಣನ ಮೂರ್ತಿ ಮಾಡಿ, ಬಾಣ ಬಿಡುವುದು ಸುಲಭವಾಗುವವರೆಗೆ ಅದರ ಮುಂದೆ ಅಭ್ಯಾಸ ಮಾಡುತ್ತಾನೆ.",
+    "back": "Ekalavya in the forest makes a figure of Drona out of clay, and practices in front of it until shooting becomes easy.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "One day a dog barks at him. He puts seven arrows in its mouth before it can close it. The princes are amazed.",
+    "text": "ಒಂದು ದಿನ ನಾಯಿಯೊಂದು ಅವನಿಗೆ ಬೊಗಳುತ್ತದೆ. ಅದು ಬಾಯಿ ಮುಚ್ಚುವ ಮೊದಲೇ, ಅದರೊಳಗೆ ಏಳು ಬಾಣ ಬಿಡುತ್ತಾನೆ. ರಾಜಕುಮಾರರು ಬೆರಗಾಗುತ್ತಾರೆ.",
+    "back": "One day a dog barks at him. Before it closes its mouth, he releases seven arrows inside it. The princes are amazed.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅದರೊಳಗೆ ಏಳು ಬಾಣ ಬಿಡುತ್ತಾನೆ",
+        "issue": "Omits 'mouth' and uses 'releases' (ಬಿಡುತ್ತಾನೆ) instead of 'puts'; the English specifies the arrows go in the mouth, while the Kannada says inside the dog."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Arjuna goes to Drona alone. You said no student would be my equal. Why is this one better?",
+    "text": "ಅರ್ಜುನ ಒಬ್ಬನೇ ದ್ರೋಣನ ಬಳಿ ಹೋಗುತ್ತಾನೆ. ಯಾವ ಶಿಷ್ಯನೂ ನನಗೆ ಸಮನಾಗಲಾರ ಎಂದಿರಿ. ಇವನು ನನಗಿಂತ ಏಕೆ ಉತ್ತಮ?",
+    "back": "Arjuna goes alone to Drona. No student will be equal to me, you said. Why is this one better than me?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Drona finds Ekalavya. If you are really my student, pay my fee. Ekalavya offers anything. Drona names his right thumb.",
+    "text": "ದ್ರೋಣ ಏಕಲವ್ಯನನ್ನು ಕಾಣುತ್ತಾನೆ. ನಿಜವಾಗಿ ನನ್ನ ಶಿಷ್ಯನಾದರೆ, ಗುರುದಕ್ಷಿಣೆ ಕೊಡು. ಏನನ್ನಾದರೂ ಕೊಡುತ್ತೇನೆ ಎನ್ನುತ್ತಾನೆ ಏಕಲವ್ಯ. ದ್ರೋಣ ಬಲಗೈ ಹೆಬ್ಬೆರಳು ಕೇಳುತ್ತಾನೆ.",
+    "back": "Drona finds Ekalavya. If you are really my student, pay guru-dakshina. I will give anything, says Ekalavya. Drona asks for the right thumb.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಬಲಗೈ ಹೆಬ್ಬೆರಳು ಕೇಳುತ್ತಾನೆ",
+        "issue": "Uses 'asks for' (ಕೇಳುತ್ತಾನೆ) instead of 'names'; the English says Drona specifies the right thumb as the fee, while the Kannada says he asks for it."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Ekalavya cuts it off at once. When he shoots again, his old speed is gone. So is Arjuna's jealousy.",
+    "text": "ಏಕಲವ್ಯ ತಕ್ಷಣ ಅದನ್ನು ಕತ್ತರಿಸುತ್ತಾನೆ. ಮತ್ತೆ ಬಾಣ ಬಿಟ್ಟಾಗ, ಹಿಂದಿನ ವೇಗ ಇಲ್ಲ. ಅರ್ಜುನನ ಅಸೂಯೆಯೂ ಇಲ್ಲ.",
+    "back": "Ekalavya cuts it off at once. When he shoots again, there is no previous speed. Arjuna's jealousy also is not there.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was Drona's fee ever fair?",
+    "text": "ದ್ರೋಣ ಕೇಳಿದ ಗುರುದಕ್ಷಿಣೆ ನ್ಯಾಯವಾಗಿತ್ತೇ?",
+    "back": "Was the guru-dakshina asked by Drona fair?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king gambles away his wife.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಒಬ್ಬ ರಾಜ ಜೂಜಿನಲ್ಲಿ ಹೆಂಡತಿಯನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತಾನೆ.",
+    "back": "Next story: a king loses his wife in gambling.",
+    "problems": []
+  }
+]

@@ -1,0 +1,308 @@
+{
+  "flags": [
+    {
+      "line": "beat 6",
+      "problem": "changed: A voice says 'I am Bhima.'. The passage says 'I am Bhimasena!' not 'I am Bhima.'"
+    },
+    {
+      "line": "teaser",
+      "problem": "missing: The viewer is told to watch episode five.. The passages contain no instruction to watch an episode and do not mention episode numbers or a series of episodes."
+    },
+    {
+      "line": "teaser",
+      "problem": "missing: The episode is numbered five.. The passages do not mention any episode numbering or a sequence of episodes."
+    },
+    {
+      "line": "teaser",
+      "problem": "missing: The lie is the reason to watch the episode.. The passages discuss the lie and its consequences but do not state that it is the reason to watch a particular episode."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "He reaches heaven. His enemy is already there.",
+      "passage_ids": [
+        "MB-18-001-003"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira reaches heaven",
+          "evidence": "Arrived at Heaven, king Yudhishthira the just,",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Duryodhana is already in heaven",
+          "evidence": "beheld Duryodhana endued with prosperity and seated on an excellent seat.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "King Yudhishthira blames Duryodhana for the great war. Now Duryodhana shines like the sun.",
+      "passage_ids": [
+        "MB-18-001-003",
+        "MB-18-001-004"
+      ],
+      "claims": [
+        {
+          "claim": "King Yudhishthira blames Duryodhana for the great war",
+          "evidence": "It was for him that friends, and kinsmen, over the whole Earth were slaughtered by us whom he had afflicted greatly in the deep forest",
+          "verdict": "supported",
+          "reason": "The passage records Yudhishthira stating that the slaughter of friends and kinsmen was caused by Duryodhana."
+        },
+        {
+          "claim": "Duryodhana shines like the sun",
+          "evidence": "He blazed with effulgence like the sun and wore all those signs of glory which belong to heroes",
+          "verdict": "supported",
+          "reason": "The passage describes Duryodhana blazing with effulgence like the sun."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "There are no enemies in heaven, a sage tells him.",
+      "passage_ids": [
+        "MB-18-001-005",
+        "MB-18-001-006"
+      ],
+      "claims": [
+        {
+          "claim": "A sage tells him.",
+          "evidence": "Narada, smiling, told him, It should not be so, O king of kings.",
+          "verdict": "supported",
+          "reason": "The passage records Narada telling him."
+        },
+        {
+          "claim": "There are no enemies in heaven.",
+          "evidence": "While residing in Heaven, all enmities cease.",
+          "verdict": "supported",
+          "reason": "The passage states that all enmities cease while residing in Heaven."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Where are my brothers, he asks. Without them, this is not heaven.",
+      "passage_ids": [
+        "MB-18-001-004",
+        "MB-18-002-001a",
+        "MB-18-002-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira asks where his brothers are.",
+          "evidence": "Where are those great car-warriors that possessed the prowess of tigers?",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Yudhishthira states that without his brothers, this place is not heaven.",
+          "evidence": "This, in my opinion, is not Heaven.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "So a messenger leads him along a dark road, past the dead.",
+      "passage_ids": [
+        "MB-18-002-003a",
+        "MB-18-002-003b"
+      ],
+      "claims": [
+        {
+          "claim": "A messenger leads Yudhishthira (the king).",
+          "evidence": "The celestial messenger proceeded first, the king followed him behind.",
+          "verdict": "supported",
+          "reason": "The source states the celestial messenger proceeded first and the king followed behind, showing the messenger leads the king."
+        },
+        {
+          "claim": "The road is dark.",
+          "evidence": "It was enveloped in thick darkness,",
+          "verdict": "supported",
+          "reason": "The passage describes the path as enveloped in thick darkness."
+        },
+        {
+          "claim": "The road is past the dead.",
+          "evidence": "Rotting corpses lay here and there.",
+          "verdict": "supported",
+          "reason": "The passage mentions rotting corpses lying on the path."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "He turns back. Then voices cry out. Stay. When you are near, our pain stops.",
+      "passage_ids": [
+        "MB-18-002-007"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira turns back.",
+          "evidence": "Afflicted by sorrow and grief, the righteous-souled monarch turned back.",
+          "verdict": "supported",
+          "reason": "The passage states that the righteous-souled monarch turned back."
+        },
+        {
+          "claim": "Voices cry out after Yudhishthira turns back.",
+          "evidence": "Just at that moment he heard piteous lamentations all around",
+          "verdict": "supported",
+          "reason": "The passage says he heard piteous lamentations just at that moment when he turned back."
+        },
+        {
+          "claim": "The voices tell Yudhishthira to stay.",
+          "evidence": "do thou stay a moment for favouring us.",
+          "verdict": "supported",
+          "reason": "The passage includes the words 'do thou stay a moment for favouring us.'"
+        },
+        {
+          "claim": "The voices say that when he is near, their pain stops.",
+          "evidence": "As long as thou art here, O thou of Kurus race, torments cease to afflict us.",
+          "verdict": "supported",
+          "reason": "The passage states that torments cease to afflict us as long as he is there."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Who are you, he asks. I am Karna. I am Bhima. I am Arjuna. I am Draupadi.",
+      "passage_ids": [
+        "MB-18-002-009",
+        "MB-18-002-010"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira asks 'Who are you?'",
+          "evidence": "Unable to recognise voices, Dharmas son, Yudhishthira, enquired, saying, Who are you?",
+          "verdict": "supported",
+          "reason": "The passage states Yudhishthira enquired saying 'Who are you?'"
+        },
+        {
+          "claim": "A voice says 'I am Karna.'",
+          "evidence": "I am Karna!",
+          "verdict": "supported",
+          "reason": "The passage records a voice saying 'I am Karna!'"
+        },
+        {
+          "claim": "A voice says 'I am Bhima.'",
+          "evidence": "I am Bhimasena!",
+          "verdict": "changed",
+          "reason": "The passage says 'I am Bhimasena!' not 'I am Bhima.'"
+        },
+        {
+          "claim": "A voice says 'I am Arjuna.'",
+          "evidence": "I am Arjuna!",
+          "verdict": "supported",
+          "reason": "The passage records a voice saying 'I am Arjuna!'"
+        },
+        {
+          "claim": "A voice says 'I am Draupadi.'",
+          "evidence": "I am Draupadi!",
+          "verdict": "supported",
+          "reason": "The passage records a voice saying 'I am Draupadi!'"
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Tell your gods I am not coming back, he says. I am staying here.",
+      "passage_ids": [
+        "MB-18-002-012"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira tells the celestial messenger to tell the gods that he is not coming back.",
+          "evidence": "saying, Return to the presence of those whose messenger thou art. Tell them that I shall not go back to where they are",
+          "verdict": "supported",
+          "reason": "The passage records that he addressed the celestial messenger and instructed him to return to the presence of those whose messenger he is and to tell them that he shall not go back to where they are."
+        },
+        {
+          "claim": "Yudhishthira says he is staying here.",
+          "evidence": "but shall stay even here",
+          "verdict": "supported",
+          "reason": "The passage includes the phrase 'but shall stay even here' as part of Yudhishthira's statement to the messenger."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Then the gods come, and the darkness is gone. It was a test, and the price of one old lie. His family is in heaven.",
+      "passage_ids": [
+        "MB-18-003-001a",
+        "MB-18-003-002a",
+        "MB-18-003-003a",
+        "MB-18-003-004"
+      ],
+      "claims": [
+        {
+          "claim": "The gods come to the spot.",
+          "evidence": "all the gods with Indra at their head came to that spot",
+          "verdict": "supported",
+          "reason": "The passage states that all the gods with Indra came to that spot."
+        },
+        {
+          "claim": "The darkness is gone.",
+          "evidence": "the darkness that had overwhelmed that region immediately disappeared",
+          "verdict": "supported",
+          "reason": "The passage states the darkness immediately disappeared upon the advent of the deities."
+        },
+        {
+          "claim": "It was a test.",
+          "evidence": "This, indeed, is the third test, O king, to which I put thee",
+          "verdict": "supported",
+          "reason": "The deity of Righteousness explicitly calls it the third test."
+        },
+        {
+          "claim": "The test was the price of a lie.",
+          "evidence": "deceived Drona in the matter of his son. Thou hast, in consequence thereof, been shown Hell by an act of deception.",
+          "verdict": "supported",
+          "reason": "The passage mentions a pretence/deception regarding Drona's son and states that in consequence Yudhishthira was shown Hell."
+        },
+        {
+          "claim": "His family is in heaven.",
+          "evidence": "all those kings who had aided thee and who have been slain in battle, have all attained to Heaven",
+          "verdict": "supported",
+          "reason": "The passage states that his brothers and allied kings have attained to Heaven."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Now watch episode five, for the lie he told.",
+      "passage_ids": [
+        "MB-18-003-002a",
+        "MB-07-191-002b"
+      ],
+      "claims": [
+        {
+          "claim": "The viewer is told to watch episode five.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages contain no instruction to watch an episode and do not mention episode numbers or a series of episodes."
+        },
+        {
+          "claim": "The episode is numbered five.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not mention any episode numbering or a sequence of episodes."
+        },
+        {
+          "claim": "He told a lie.",
+          "evidence": "he had said that untruth",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Yudhishthira said an untruth."
+        },
+        {
+          "claim": "The lie is the reason to watch the episode.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages discuss the lie and its consequences but do not state that it is the reason to watch a particular episode."
+        }
+      ]
+    }
+  ]
+}

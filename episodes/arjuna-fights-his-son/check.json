@@ -1,0 +1,309 @@
+{
+  "flags": [
+    {
+      "line": "hook",
+      "problem": "changed: The speaker calls the addressee \"my son\".. The passage uses the address \"O son\", not the exact phrase \"my son\"."
+    },
+    {
+      "line": "hook",
+      "problem": "changed: The speaker says the son should be ashamed.. The passage says the son's conduct is \"not becoming\" and uses \"Fie on thee\", but does not contain the words \"be ashamed\"."
+    },
+    {
+      "line": "beat 1",
+      "problem": "changed: The horse has wandered into his own son's kingdom.. The passage states that Arjuna arrived within the son's dominions, not that the horse wandered there."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Fight me, my son, or be ashamed.",
+      "passage_ids": [
+        "MB-14-079-001a"
+      ],
+      "claims": [
+        {
+          "claim": "The speaker tells his son to fight him.",
+          "evidence": "Why, O son, wilt thou not fight me, seeing that I have come within thy dominions?",
+          "verdict": "supported",
+          "reason": "The passage records Arjuna asking his son why he will not fight him after arriving in his dominions."
+        },
+        {
+          "claim": "The speaker calls the addressee \"my son\".",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passage uses the address \"O son\", not the exact phrase \"my son\"."
+        },
+        {
+          "claim": "The speaker says the son should be ashamed.",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passage says the son's conduct is \"not becoming\" and uses \"Fie on thee\", but does not contain the words \"be ashamed\"."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Arjuna is guarding the king's sacred horse. It has wandered into his own son's kingdom.",
+      "passage_ids": [
+        "MB-14-079-001a",
+        "MB-14-081-001f"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna is guarding the king's sacred horse.",
+          "evidence": "protector of Yudhishthira's sacrificial horse",
+          "verdict": "supported",
+          "reason": "The passage states Arjuna is the protector of Yudhishthira's sacrificial horse."
+        },
+        {
+          "claim": "The horse has wandered into his own son's kingdom.",
+          "evidence": "his sire Arjuna had arrived within his dominions",
+          "verdict": "changed",
+          "reason": "The passage states that Arjuna arrived within the son's dominions, not that the horse wandered there."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "The son comes out humbly, with treasure. Arjuna is angry.",
+      "passage_ids": [
+        "MB-14-079-001a"
+      ],
+      "claims": [
+        {
+          "claim": "The son comes out humbly.",
+          "evidence": "went out with humility",
+          "verdict": "supported",
+          "reason": "The passage states the ruler of Manipura went out with humility."
+        },
+        {
+          "claim": "The son comes out with treasure.",
+          "evidence": "some treasure in his van",
+          "verdict": "supported",
+          "reason": "The passage mentions the son had some treasure in his van."
+        },
+        {
+          "claim": "Arjuna is angry.",
+          "evidence": "The righteous-souled Phalguna angrily said",
+          "verdict": "supported",
+          "reason": "The passage describes Phalguna (Arjuna) as angrily speaking."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "I came here to fight, he says. This is not how a warrior behaves.",
+      "passage_ids": [
+        "MB-14-079-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna came here to fight.",
+          "evidence": "I have come here for battling with thee.",
+          "verdict": "supported",
+          "reason": "The passage records Arjuna stating he has come here for battling with his son."
+        },
+        {
+          "claim": "The son's conduct is not becoming of a warrior.",
+          "evidence": "This conduct of thine is not becoming.",
+          "verdict": "supported",
+          "reason": "The passage directly states that the son's conduct is not becoming."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "The boy hangs his head. Then his stepmother, Ulupi, appears. Fight him, she says. It will please him.",
+      "passage_ids": [
+        "MB-14-079-001b"
+      ],
+      "claims": [
+        {
+          "claim": "The boy hangs his head.",
+          "evidence": "perfectly cheerless and with face hanging down",
+          "verdict": "supported",
+          "reason": "The passage describes the son as perfectly cheerless and with face hanging down."
+        },
+        {
+          "claim": "His stepmother Ulupi appears.",
+          "evidence": "pierced through the Earth and came up to that spot",
+          "verdict": "supported",
+          "reason": "The passage states that Ulupi pierced through the Earth and came up to that spot."
+        },
+        {
+          "claim": "She tells the boy to fight his father.",
+          "evidence": "Fight thy father, this foremost one of Kuru's race, this hero that is irresistible in battle",
+          "verdict": "supported",
+          "reason": "The passage records Ulupi saying to fight the father."
+        },
+        {
+          "claim": "It will please the father.",
+          "evidence": "Without doubt, he will then be gratified with thee",
+          "verdict": "supported",
+          "reason": "The passage says the father will be gratified with the son if he fights."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "So he fights. His arrow goes through Arjuna's shoulder. Excellent, says his father.",
+      "passage_ids": [
+        "MB-14-079-001d"
+      ],
+      "claims": [
+        {
+          "claim": "Vabhruvahana fights his father.",
+          "evidence": "Vabhruvahana proceeded against his sire for battle.",
+          "verdict": "supported",
+          "reason": "The passage states that Vabhruvahana proceeded against his sire for battle."
+        },
+        {
+          "claim": "Vabhruvahana's arrow goes through Arjuna's shoulder.",
+          "evidence": "Then Vabhruvahana, laughing, pierced the diadem-decked Arjuna, that foremost of men, in the shoulder with a straight shaft.",
+          "verdict": "supported",
+          "reason": "The passage describes the arrow piercing Arjuna in the shoulder and penetrating deep into the earth."
+        },
+        {
+          "claim": "His father says 'Excellent'.",
+          "evidence": "the son of Sakra said, 'Excellent, Excellent,",
+          "verdict": "supported",
+          "reason": "The passage records the speaker saying 'Excellent, Excellent' in response to the feat."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "The next strikes his chest. Arjuna falls. His son falls too, from grief.",
+      "passage_ids": [
+        "MB-14-079-001f"
+      ],
+      "claims": [
+        {
+          "claim": "The son strikes Arjuna in the chest.",
+          "evidence": "From a spirit of boyishness he then vigorously pierced his father in the breast with a whetted shaft equipt with excellent wings.",
+          "verdict": "supported",
+          "reason": "The passage describes the son piercing his father in the breast with a shaft."
+        },
+        {
+          "claim": "Arjuna falls down in a swoon on the Earth.",
+          "evidence": "The delighter of the Kurus, Dhananjaya, deeply pierced therewith by his son, then fell down in a swoon on the Earth, O king.",
+          "verdict": "supported",
+          "reason": "The passage states that Dhananjaya fell down in a swoon on the Earth after being pierced by his son."
+        },
+        {
+          "claim": "The son falls down from grief at seeing his sire slain.",
+          "evidence": "The latter's swoon was due to his exertions in battle as also to his grief at seeing his sire slain.",
+          "verdict": "supported",
+          "reason": "The passage attributes the son's swoon to grief at seeing his sire slain."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "But Ulupi has a gem that wakes the dead. Arjuna opens his eyes.",
+      "passage_ids": [
+        "MB-14-080-003a",
+        "MB-14-080-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Ulupi has a gem that revives the dead",
+          "evidence": "Ulupi then thought of the gem that has the virtue of reviving a dead man.",
+          "verdict": "supported",
+          "reason": "The passage states Ulupi thought of the gem with the virtue of reviving a dead man and later took it up."
+        },
+        {
+          "claim": "The son of Pandu opens his eyes after revival",
+          "evidence": "Opening his red eyes he rose up like one who had slept long.",
+          "verdict": "supported",
+          "reason": "The passage describes the son of Pandu opening his red eyes upon being revived."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "You killed Bhishma unfairly, she says, and you were cursed for it.",
+      "passage_ids": [
+        "MB-14-081-001b",
+        "MB-14-081-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna killed Bhishma unfairly",
+          "evidence": "thou hadst slain the royal son of Santanu by unrighteous ways",
+          "verdict": "supported",
+          "reason": "The passage states that Arjuna slew the royal son of Santanu by unrighteous ways and did not overthrow Bhishma while battling with him."
+        },
+        {
+          "claim": "Arjuna was cursed for killing Bhishma unfairly",
+          "evidence": "For this fault we shall today denounce a curse on Dhananjaya.",
+          "verdict": "supported",
+          "reason": "The passage states that the Vasus denounced a curse on Dhananjaya for the fault of slaying Bhishma while he was engaged with another."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "Only your son could free you, by striking you down.",
+      "passage_ids": [
+        "MB-14-081-001c",
+        "MB-14-081-001d"
+      ],
+      "claims": [
+        {
+          "claim": "Your son is the only one who can free you.",
+          "evidence": "The chief of the deities himself is incapable of vanquishing thee in battle.",
+          "verdict": "supported",
+          "reason": "The passage states that the chief of deities cannot vanquish him, implying only the son can effect the freeing from the curse."
+        },
+        {
+          "claim": "The son frees you by striking you down.",
+          "evidence": "He will, standing on the field of battle, cast Dhananjaya down on the Earth.",
+          "verdict": "supported",
+          "reason": "The passage says the son will cast Dhananjaya down on the Earth, which is the striking down that leads to his freedom."
+        },
+        {
+          "claim": "You (Arjuna) are the one who is freed.",
+          "evidence": "Arjuna will be freed from our curse.",
+          "verdict": "supported",
+          "reason": "The passage explicitly names Arjuna as the one who will be freed from the curse."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: one old bird tries to stop Ravana.",
+      "passage_ids": [
+        "RM-03-050-001a",
+        "RM-03-050-001i",
+        "RM-03-051-001k"
+      ],
+      "claims": [
+        {
+          "claim": "An old bird is the actor.",
+          "evidence": "I, worn by years, am older far",
+          "verdict": "supported",
+          "reason": "The speaker states he is worn by years and older far, establishing he is an old bird."
+        },
+        {
+          "claim": "The bird is one in number.",
+          "evidence": "The vulture from his slumber woke",
+          "verdict": "supported",
+          "reason": "The singular 'vulture' indicates a single bird."
+        },
+        {
+          "claim": "The old bird tries to stop Ravana.",
+          "evidence": "Hung in the way the fiend would take",
+          "verdict": "supported",
+          "reason": "The passage describes the old bird hanging in the way the fiend would take, indicating an attempt to stop him."
+        },
+        {
+          "claim": "Ravana is the one being stopped.",
+          "evidence": "And thus addressing Rávaṇ spake:",
+          "verdict": "supported",
+          "reason": "The passage explicitly names Rávaṇ as the one being addressed."
+        }
+      ]
+    }
+  ]
+}

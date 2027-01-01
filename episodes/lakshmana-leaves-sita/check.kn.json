@@ -1,0 +1,97 @@
+[
+  {
+    "line": "hook",
+    "english": "Save your brother, or obey him?",
+    "text": "ಅಣ್ಣನನ್ನು ಉಳಿಸುತ್ತೀಯಾ, ಅವನ ಮಾತು ಕೇಳುತ್ತೀಯಾ?",
+    "back": "Will you save the older brother, will you listen to his words?",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.",
+    "text": "ರಾಮ ಬೇಟೆಗೆ ಹೋಗಿದ್ದಾನೆ. ತನ್ನ ಹೆಂಡತಿ ಸೀತೆಯನ್ನು ಕಾಯಲು ತಮ್ಮ ಲಕ್ಷ್ಮಣನಿಗೆ ಹೇಳಿದ್ದಾನೆ.",
+    "back": "Rama has gone for a hunt. He has told his younger brother Lakshmana to guard his wife Sita.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Then a cry comes, in Rama's voice. Run, says Sita. Save him.",
+    "text": "ಆಗ ರಾಮನ ಧ್ವನಿಯಲ್ಲಿ ಒಂದು ಕೂಗು ಕೇಳುತ್ತದೆ. ಓಡು, ಎನ್ನುತ್ತಾಳೆ ಸೀತೆ. ಅವನನ್ನು ಉಳಿಸು.",
+    "back": "Then a cry is heard in Rama's voice. Run, says Sita. Save him.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
+    "text": "ಲಕ್ಷ್ಮಣ ಕದಲುವುದಿಲ್ಲ. ಈ ಲೋಕದಲ್ಲಿ ರಾಮನನ್ನು ಯಾರೂ ಸೋಲಿಸಲಾರರು, ಎನ್ನುತ್ತಾನೆ. ಅದು ಅವನ ಧ್ವನಿಯಲ್ಲ.",
+    "back": "Lakshmana does not move. In this world, no one can defeat Rama, he says. That is not his voice.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅದು ಅವನ ಧ್ವನಿಯಲ್ಲ",
+        "issue": "The English uses past tense 'was not his voice' but the Kannada uses present tense 'is not his voice'"
+      }
+    ]
+  },
+  {
+    "line": "beat 4",
+    "english": "It is a giant's trick. He left you in my care.",
+    "text": "ಇದು ರಾಕ್ಷಸನ ಮೋಸ. ಅವನು ನಿಮ್ಮನ್ನು ನನ್ನ ಕಾವಲಿನಲ್ಲಿ ಬಿಟ್ಟು ಹೋಗಿದ್ದಾನೆ.",
+    "back": "This is a demon's trick. He has left you in my protection.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ರಾಕ್ಷಸನ ಮೋಸ",
+        "issue": "The English says 'giant's trick' but the Kannada says 'demon's trick'."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "Sita is shaking with fear. You want him dead, she says, so that you can have me.",
+    "text": "ಸೀತೆ ಭಯದಿಂದ ನಡುಗುತ್ತಿದ್ದಾಳೆ. ಅವನು ಸಾಯಲಿ ಎಂದು ನಿನ್ನ ಆಸೆ, ಎನ್ನುತ್ತಾಳೆ, ಆಗ ನನ್ನನ್ನು ಪಡೆಯಬಹುದೆಂದು.",
+    "back": "Sita is trembling with fear. Your desire is that he should die, she says, so that you can get me.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Her words burn him like boiling water. He begs the gods of the forest to keep her safe.",
+    "text": "ಅವಳ ಮಾತುಗಳು ಕುದಿಯುವ ನೀರಿನಂತೆ ಅವನನ್ನು ಸುಡುತ್ತವೆ. ಅವಳನ್ನು ಕಾಪಾಡಲು ವನದೇವತೆಗಳನ್ನು ಬೇಡಿಕೊಳ್ಳುತ್ತಾನೆ.",
+    "back": "Her words burn him like boiling water. To protect her, he begs the forest gods.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Then he bows, and goes.",
+    "text": "ನಂತರ ನಮಸ್ಕರಿಸಿ, ಹೋಗುತ್ತಾನೆ.",
+    "back": "Then having bowed, he goes.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.",
+    "text": "ಆದರೆ ಅವನು ಹೇಳಿದ್ದೇ ಸರಿ. ಅದು ಮೋಸವೇ. ಈಗ ಒಬ್ಬ ಸನ್ಯಾಸಿ ಅವಳ ಬಳಿ ಬರುತ್ತಾನೆ. ಅವನು ವೇಷ ಮರೆಸಿದ ರಾಕ್ಷಸರ ರಾಜ ರಾವಣ.",
+    "back": "But what he said is right. It is a trick indeed. Now a monk comes near her. He is the demon king Ravana in disguised form.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ರಾಕ್ಷಸರ ರಾಜ",
+        "issue": "The English says 'king of the giants' but the Kannada says 'demon king'."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Would you have gone?",
+    "text": "ನೀವಾಗಿದ್ದರೆ ಹೋಗುತ್ತಿದ್ದಿರಾ?",
+    "back": "If you were (in that situation), would you have gone?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king wants to buy a boy. One son says, take me.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಒಬ್ಬ ರಾಜ ಒಬ್ಬ ಹುಡುಗನನ್ನು ಕೊಳ್ಳಲು ಬಯಸುತ್ತಾನೆ. ಒಬ್ಬ ಮಗ, ನನ್ನನ್ನು ಕರೆದೊಯ್ಯಿರಿ, ಎನ್ನುತ್ತಾನೆ.",
+    "back": "Next story: a king wants to buy a boy. One son, take me, says.",
+    "problems": []
+  }
+]

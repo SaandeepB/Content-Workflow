@@ -1,0 +1,323 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Twelve feet. Six faces. It's coming for you.",
+      "passage_ids": [
+        "MB-11-005-002b",
+        "MB-11-006-002b"
+      ],
+      "claims": [
+        {
+          "claim": "The elephant has twelve feet.",
+          "evidence": "That elephant, dark in complexion, had six faces and twelve feet.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the elephant had twelve feet."
+        },
+        {
+          "claim": "The elephant has six faces.",
+          "evidence": "That elephant, dark in complexion, had six faces and twelve feet.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the elephant had six faces."
+        },
+        {
+          "claim": "The elephant is approaching the pit.",
+          "evidence": "And the animal gradually approached that pit covered with creepers and trees.",
+          "verdict": "supported",
+          "reason": "The passage states the animal gradually approached the pit where the man is hanging."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "A man runs through a forest full of beasts. He falls into a hidden pit.",
+      "passage_ids": [
+        "MB-11-005-002a",
+        "MB-11-005-002b"
+      ],
+      "claims": [
+        {
+          "claim": "A man runs through a forest",
+          "evidence": "he began to run hither and thither, casting his eyes on every point of the compass for finding out somebody whose shelter he might seek",
+          "verdict": "supported",
+          "reason": "The passage describes the brahmana running in the forest to seek shelter."
+        },
+        {
+          "claim": "The forest is full of beasts",
+          "evidence": "teeming with beasts of prey",
+          "verdict": "supported",
+          "reason": "The passage states the forest is teeming with beasts of prey."
+        },
+        {
+          "claim": "He falls into a hidden pit",
+          "evidence": "The brahmana, in course of his wanderings, fell into that invisible pit",
+          "verdict": "supported",
+          "reason": "The passage states the brahmana fell into an invisible pit."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Creepers catch him. He hangs there, head down.",
+      "passage_ids": [
+        "MB-11-005-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Creepers catch the brahmana",
+          "evidence": "He became entangled in those clusters of creepers that were interwoven with one another",
+          "verdict": "supported",
+          "reason": "The passage states the brahmana became entangled in clusters of creepers, which means he was caught by them."
+        },
+        {
+          "claim": "He hangs there",
+          "evidence": "He continued to hang there",
+          "verdict": "supported",
+          "reason": "The passage explicitly says he continued to hang there."
+        },
+        {
+          "claim": "He is head down",
+          "evidence": "feet upwards and head downwards",
+          "verdict": "supported",
+          "reason": "The passage describes his posture as feet upwards and head downwards."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Below, a huge snake. Above, an elephant comes closer, with six faces and twelve feet.",
+      "passage_ids": [
+        "MB-11-005-002b"
+      ],
+      "claims": [
+        {
+          "claim": "A huge snake is within the pit.",
+          "evidence": "He beheld a large and mighty snake within the pit.",
+          "verdict": "supported",
+          "reason": "The passage states there is a large and mighty snake within the pit."
+        },
+        {
+          "claim": "An elephant is near the mouth of the pit.",
+          "evidence": "He also saw a gigantic elephant near its mouth.",
+          "verdict": "supported",
+          "reason": "The passage states the elephant is near the mouth of the pit."
+        },
+        {
+          "claim": "The elephant comes closer.",
+          "evidence": "And the animal gradually approached that pit covered with creepers and trees.",
+          "verdict": "supported",
+          "reason": "The passage states the animal gradually approached the pit."
+        },
+        {
+          "claim": "The elephant has six faces.",
+          "evidence": "That elephant, dark in complexion, had six faces and twelve feet.",
+          "verdict": "supported",
+          "reason": "The passage states the elephant had six faces."
+        },
+        {
+          "claim": "The elephant has twelve feet.",
+          "evidence": "had six faces and twelve feet.",
+          "verdict": "supported",
+          "reason": "The passage states the elephant had twelve feet."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Rats, black and white, gnaw the roots of the tree above him.",
+      "passage_ids": [
+        "MB-11-005-002c",
+        "MB-11-005-002d",
+        "MB-11-006-002b"
+      ],
+      "claims": [
+        {
+          "claim": "The rats are black and white.",
+          "evidence": "black and white rats",
+          "verdict": "supported",
+          "reason": "The passage explicitly describes the rats as black and white."
+        },
+        {
+          "claim": "The rats gnaw the roots of the tree.",
+          "evidence": "black and white rats were eating away the roots of that tree",
+          "verdict": "supported",
+          "reason": "The passage states the rats were eating away the roots of that tree, which corresponds to gnawing the roots."
+        },
+        {
+          "claim": "The tree is above him.",
+          "evidence": "the tree (that stood at the mouth of the pit)",
+          "verdict": "supported",
+          "reason": "The same passage states the tree stood at the mouth of the pit while the person was hanging in the pit, placing the tree above him."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Honey falls from a comb. He drinks, and always wants more.",
+      "passage_ids": [
+        "MB-11-005-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Honey falls from a comb.",
+          "evidence": "The honey (collected in the comb) fell in many jets below.",
+          "verdict": "supported",
+          "reason": "The passage states that honey collected in the comb fell in many jets below."
+        },
+        {
+          "claim": "He drinks the honey.",
+          "evidence": "The person who was hanging in the pit continually drank those jets.",
+          "verdict": "supported",
+          "reason": "The passage states the person hanging in the pit continually drank the jets of honey."
+        },
+        {
+          "claim": "He always wants more.",
+          "evidence": "Unsatiated with repeated draughts, the person desired for more.",
+          "verdict": "supported",
+          "reason": "The passage states the person was unsatiated and desired for more."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "That is what life is like, Vidura tells his king.",
+      "passage_ids": [
+        "MB-11-005-001",
+        "MB-11-005-002a",
+        "MB-11-006-001",
+        "MB-11-006-002a",
+        "MB-11-006-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Vidura tells his king",
+          "evidence": "Vidura said, They that are conversant, O monarch, with the religion of moksha cite this as a simile.",
+          "verdict": "supported",
+          "reason": "The passage records Vidura speaking directly to the monarch (king)."
+        },
+        {
+          "claim": "The king is the one being told",
+          "evidence": "The six-faced elephant, O king, which proceeds towards the tree standing at the mouth of the pit is spoken of as the year.",
+          "verdict": "supported",
+          "reason": "The passage directly addresses the king as the recipient of the explanation."
+        },
+        {
+          "claim": "The content of the telling is that life is like the described situation",
+          "evidence": "The wise know lifes course to be even such.",
+          "verdict": "supported",
+          "reason": "The passage states that life's course is like the described simile of the pit, snake, and elephant."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "The pit is your body. The snake is time.",
+      "passage_ids": [
+        "MB-11-006-002a"
+      ],
+      "claims": [
+        {
+          "claim": "The pit is the body",
+          "evidence": "That which has been spoken of as the pit is the body or physical frame of embodied creatures",
+          "verdict": "supported",
+          "reason": "The passage explicitly identifies the pit as the body or physical frame of embodied creatures."
+        },
+        {
+          "claim": "The snake is time",
+          "evidence": "The huge snake dwelling in the bottom of that pit is time, the destroyer of all embodied creatures",
+          "verdict": "supported",
+          "reason": "The passage explicitly identifies the huge snake dwelling in the bottom of that pit as time."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "The rats are days and nights, eating your life away. The honey is pleasure.",
+      "passage_ids": [
+        "MB-11-006-002b"
+      ],
+      "claims": [
+        {
+          "claim": "The rats are days and nights.",
+          "evidence": "The rats and the snakes that are cutting off the tree are said to be days and nights",
+          "verdict": "supported",
+          "reason": "The passage states the rats and snakes are said to be days and nights."
+        },
+        {
+          "claim": "The rats are eating your life away.",
+          "evidence": "that are continually lessening the periods of life of all creatures",
+          "verdict": "supported",
+          "reason": "The passage describes the days and nights as continually lessening the periods of life of all creatures."
+        },
+        {
+          "claim": "The honey is pleasure.",
+          "evidence": "The numerous jets that are dropping honey are the pleasures derived from the gratification of our desires",
+          "verdict": "supported",
+          "reason": "The passage identifies the honey as pleasures derived from the gratification of desires."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "And the elephant is the year. Six faces for the seasons. Twelve feet for the months.",
+      "passage_ids": [
+        "MB-11-006-002b"
+      ],
+      "claims": [
+        {
+          "claim": "The elephant is the year.",
+          "evidence": "is spoken of as the year",
+          "verdict": "supported",
+          "reason": "The passage states the six-faced elephant is spoken of as the year."
+        },
+        {
+          "claim": "The elephant has six faces for the seasons.",
+          "evidence": "Its six faces are the seasons",
+          "verdict": "supported",
+          "reason": "The passage explicitly says its six faces are the seasons."
+        },
+        {
+          "claim": "The elephant has twelve feet for the months.",
+          "evidence": "its twelve feet are the twelve months",
+          "verdict": "supported",
+          "reason": "The passage explicitly says its twelve feet are the twelve months."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a king vows to become a saint, fails, and starts again.",
+      "passage_ids": [
+        "RM-01-056-006a",
+        "RM-01-056-006b",
+        "RM-01-063-003a",
+        "RM-01-063-003b",
+        "RM-01-063-003d",
+        "RM-01-064-002c",
+        "RM-01-064-002d",
+        "RM-01-064-002e"
+      ],
+      "claims": [
+        {
+          "claim": "A king vows to become a saint.",
+          "evidence": "My task austere will I begin, And Bráhmanhood will strive to win.",
+          "verdict": "supported",
+          "reason": "The king explicitly states he will begin his task and strive to win Bráhmanhood."
+        },
+        {
+          "claim": "The king fails in that attempt.",
+          "evidence": "By thee has been discomfited.",
+          "verdict": "supported",
+          "reason": "The hermits state the king was discomfited by the sage, indicating he failed."
+        },
+        {
+          "claim": "The king starts again.",
+          "evidence": "Then sought the northern hills of snow.",
+          "verdict": "supported",
+          "reason": "After his failure, the king seeks the northern hills to begin penance anew."
+        }
+      ]
+    }
+  ]
+}

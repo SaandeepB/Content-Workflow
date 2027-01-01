@@ -1,0 +1,91 @@
+[
+  {
+    "line": "hook",
+    "english": "He reaches heaven. His enemy is already there.",
+    "text": "அவர் சொர்க்கத்தை அடைகிறார். அவருடைய எதிரி ஏற்கெனவே அங்கே இருக்கிறான்.",
+    "back": "He reaches heaven. His enemy is already there.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Yudhishthira blames Duryodhana for the great war. Now Duryodhana shines like the sun.",
+    "text": "பெரும் போருக்குத் துரியோதனனைக் குற்றம் சாட்டுகிறார் அரசர் யுதிஷ்டிரர். இப்போது துரியோதனன் சூரியனைப்போல் ஒளிர்கிறான்.",
+    "back": "King Yudhishthira blames Duryodhana for the great war. Now Duryodhana shines like the sun.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "There are no enemies in heaven, a sage tells him.",
+    "text": "சொர்க்கத்தில் எதிரிகள் இல்லை, என்று ஒரு முனிவர் அவரிடம் சொல்கிறார்.",
+    "back": "There are no enemies in heaven, a sage tells him.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Where are my brothers, he asks. Without them, this is not heaven.",
+    "text": "என் தம்பிகள் எங்கே, என்று கேட்கிறார். அவர்கள் இல்லாமல் இது சொர்க்கம் அல்ல.",
+    "back": "Where are my younger brothers, he asks. Without them, this is not heaven.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So a messenger leads him along a dark road, past the dead.",
+    "text": "அதனால் ஒரு தூதன் அவரை இருண்ட பாதையில், பிணங்களைக் கடந்து அழைத்துச் செல்கிறான்.",
+    "back": "Therefore a messenger leads him along a dark path, past the corpses.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "He turns back. Then voices cry out. Stay. When you are near, our pain stops.",
+    "text": "அவர் திரும்புகிறார். அப்போது குரல்கள் கதறுகின்றன. இருங்கள். நீங்கள் அருகில் இருந்தால், எங்கள் வலி நிற்கிறது.",
+    "back": "He turns back. Then voices cry out. Stay. When you are near, our pain stops.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Who are you, he asks. I am Karna. I am Bhima. I am Arjuna. I am Draupadi.",
+    "text": "நீங்கள் யார், என்று கேட்கிறார். நான் கர்ணன். நான் பீமன். நான் அர்ஜுனன். நான் திரௌபதி.",
+    "back": "Who are you, he asks. I am Karna. I am Bhima. I am Arjuna. I am Draupadi.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Tell your gods I am not coming back, he says. I am staying here.",
+    "text": "நான் திரும்பி வரமாட்டேன் என்று உன் தேவர்களிடம் சொல், என்கிறார். நான் இங்கேயே இருப்பேன்.",
+    "back": "Tell your gods I am not coming back, he says. I am staying here.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "உன்",
+        "issue": "in English the context requires a respectful form of 'your' when addressing a king, but the Tamil uses the informal singular 'உன்'"
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Then the gods come, and the darkness is gone. It was a test, and the price of one old lie. His family is in heaven.",
+    "text": "பிறகு தேவர்கள் வருகிறார்கள், இருள் மறைகிறது. அது ஒரு சோதனை, ஒரு பழைய பொய்யின் விலை. அவர் குடும்பம் சொர்க்கத்தில் இருக்கிறது.",
+    "back": "Then the gods come, and the darkness vanishes. It is a test, the price of an old lie. His family is in heaven.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Is it heaven without the people you love?",
+    "text": "நீங்கள் நேசிப்பவர்கள் இல்லாமல் அது சொர்க்கமா?",
+    "back": "Is it heaven without the people you love?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Now watch episode five, for the lie he told.",
+    "text": "அவர் சொன்ன அந்தப் பொய்யை அறிய, இப்போது ஐந்தாவது எபிசோடைப் பாருங்கள்.",
+    "back": "To know that lie he told, now watch the fifth episode.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அறிய",
+        "issue": "in English the phrase is 'for the lie he told', but the Tamil adds 'to know' (அறிய), changing the meaning to 'in order to know that lie'"
+      }
+    ]
+  }
+]

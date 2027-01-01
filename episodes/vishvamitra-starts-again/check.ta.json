@@ -1,0 +1,119 @@
+[
+  {
+    "line": "hook",
+    "english": "You will break your resolution. So did he.",
+    "text": "உங்கள் தீர்மானம் உடையும். அவருடையதும் உடைந்தது.",
+    "back": "Your resolution will break. His also broke.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "உங்கள் தீர்மானம் உடையும்",
+        "issue": "The English says you will break your resolution, but the Tamil says your resolution will break (intransitive)."
+      },
+      {
+        "kind": "meaning",
+        "words": "அவருடையதும் உடைந்தது",
+        "issue": "The English says 'So did he' (he broke his resolution), but the Tamil says 'His [resolution] also broke', referring to the resolution rather than the person."
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "King Vishvamitra attacks a holy man, and loses. He vows to become a great saint too.",
+    "text": "மன்னர் விசுவாமித்திரர் ஒரு முனிவரைத் தாக்கி, தோற்கிறார். தானும் ஒரு மகரிஷி ஆகச் சபதம் செய்கிறார்.",
+    "back": "King Vishvamitra attacks a sage, and loses. He vows to become a great sage too.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "He fasts for a thousand years. Then he falls in love, and forgets his vow for ten.",
+    "text": "ஆயிரம் ஆண்டுகள் உண்ணாநோன்பு இருக்கிறார். பிறகு காதலில் விழுந்து, பத்து ஆண்டுகள் தன் சபதத்தை மறக்கிறார்.",
+    "back": "He fasts for a thousand years. Then he falls in love, and forgets his vow for ten years.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Ashamed, he starts again.",
+    "text": "வெட்கப்பட்டு, மீண்டும் தொடங்குகிறார்.",
+    "back": "Ashamed, he starts again.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Another thousand years. Enough? Not yet, says the god Brahma.",
+    "text": "இன்னும் ஆயிரம் ஆண்டுகள். இது போதுமா? இன்னும் இல்லை, என்கிறார் பிரம்மா.",
+    "back": "Another thousand years. Is this enough? Not yet, says Brahma.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "The gods fear him, and send a nymph to tempt him. In a rage, he turns her to stone.",
+    "text": "தேவர்கள் அவருக்குப் பயந்து, அவரை மயக்க ஓர் அப்சரஸை அனுப்புகிறார்கள். கோபத்தில் அவர் அவளைக் கல்லாக மாற்றுகிறார்.",
+    "back": "The gods fear him, and send a nymph to tempt him. In anger, he turns her into stone.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "That rage ruins all his work.",
+    "text": "அந்தக் கோபம் அவர் தவம் முழுவதையும் அழிக்கிறது.",
+    "back": "That anger destroys all his penance.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அந்தக் கோபம்",
+        "issue": "The English says 'rage', which is stronger than the Tamil 'anger'."
+      },
+      {
+        "kind": "meaning",
+        "words": "அழிக்கிறது",
+        "issue": "The English says 'ruins', but the Tamil says 'destroys', which is stronger."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "He starts again. A thousand years without food, without a word.",
+    "text": "அவர் மீண்டும் தொடங்குகிறார். ஆயிரம் ஆண்டுகள், உணவில்லாமல், ஒரு வார்த்தை இல்லாமல்.",
+    "back": "He starts again. A thousand years, without food, without a word.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "At last he sits down to eat. A god in disguise asks for his food. He gives it all, in silence.",
+    "text": "கடைசியில் சாப்பிட உட்காருகிறார். மாறுவேடத்தில் வந்த ஒரு தேவர் அந்த உணவைக் கேட்கிறார். அவர் அமைதியாக எல்லாவற்றையும் கொடுத்துவிடுகிறார்.",
+    "back": "Finally he sits down to eat. A god in disguise comes and asks for that food. He silently gives everything.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "The gods give him the title. The holy man he attacked now calls him friend.",
+    "text": "தேவர்கள் அவருக்கு அந்தப் பட்டத்தைக் கொடுக்கிறார்கள். அவர் தாக்கிய முனிவரே இப்போது அவரை நண்பா என்கிறார்.",
+    "back": "The gods give him that title. The sage he attacked now calls him friend.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What are you starting again this year?",
+    "text": "இந்த ஆண்டு நீங்கள் மீண்டும் எதைத் தொடங்குகிறீர்கள்?",
+    "back": "This year what are you starting again?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Rama shoots Vali from hiding.",
+    "text": "அடுத்த கதை: ராமர் மறைந்திருந்து வாலி மீது அம்பு எய்கிறார்.",
+    "back": "Next story: Rama from hiding on Vali shoots arrow.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அடுத்த கதை:",
+        "issue": "The English says 'Next:', but the Tamil adds 'story'."
+      },
+      {
+        "kind": "meaning",
+        "words": "ராமர் மறைந்திருந்து வாலி மீது அம்பு எய்கிறார்",
+        "issue": "The English says 'Rama shoots Vali from hiding', but the Tamil says 'Rama from hiding on Vali shoots arrow', which is more literal and includes 'arrow'."
+      }
+    ]
+  }
+]

@@ -1,0 +1,269 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "A king gambles away his brothers, then himself, then his wife.",
+      "passage_ids": [
+        "MB-02-066-004"
+      ],
+      "claims": [
+        {
+          "claim": "A king gambles away his brothers",
+          "evidence": "The king had first staked his brothers",
+          "verdict": "supported",
+          "reason": "The passage states the king first staked his brothers in the dice game."
+        },
+        {
+          "claim": "A king gambles away himself",
+          "evidence": "then himself, and then thee, O princess.",
+          "verdict": "supported",
+          "reason": "The passage states the king then staked himself."
+        },
+        {
+          "claim": "A king gambles away his wife",
+          "evidence": "and then thee, O princess.",
+          "verdict": "supported",
+          "reason": "The passage states the king then staked her (thee), who is the wife."
+        },
+        {
+          "claim": "The order of staking is brothers first, then himself, then his wife",
+          "evidence": "first staked his brothers, then himself, and then thee",
+          "verdict": "supported",
+          "reason": "The passage explicitly gives this sequence of events."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Duryodhana has won, and he sends for Draupadi. She sends back a question. Whom did Yudhishthira lose first, himself or me?",
+      "passage_ids": [
+        "MB-02-066-001",
+        "MB-02-066-002",
+        "MB-02-066-005",
+        "MB-02-066-006"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana has won.",
+          "evidence": "Duryodhana, O Draupadi, hath won thee.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Duryodhana hath won Draupadi."
+        },
+        {
+          "claim": "Duryodhana sends for Draupadi.",
+          "evidence": "Go Pratikamin, and bring thou Draupadi hither.",
+          "verdict": "supported",
+          "reason": "The passage records Duryodhana commanding the Pratikamin to bring Draupadi."
+        },
+        {
+          "claim": "Draupadi sends back a question asking whether Yudhishthira lost himself or her first.",
+          "evidence": "whom he hath lost first, himself, or me.",
+          "verdict": "supported",
+          "reason": "The passage records Draupadi instructing the messenger to ask the gambler whom he lost first, himself or me."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Because if he had already lost himself, was she still his to stake? Yudhishthira gives no answer. The whole hall looks down.",
+      "passage_ids": [
+        "MB-02-066-004",
+        "MB-02-066-006",
+        "MB-02-066-010"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira had already lost himself before Draupadi was staked",
+          "evidence": "The king had first staked his brothers, then himself, and then thee, O princess.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the order of staking, showing he lost himself before her."
+        },
+        {
+          "claim": "Yudhishthira gives no answer",
+          "evidence": "Yudhishthira, however sat there like one demented and deprived of reason and gave no answer good or ill to the Suta.",
+          "verdict": "supported",
+          "reason": "The passage directly states that Yudhishthira gave no answer."
+        },
+        {
+          "claim": "The whole hall looks down",
+          "evidence": "But all sat with faces downwards, uttering not a word, knowing the eagerness and resolution of Dhritarashtra's son.",
+          "verdict": "supported",
+          "reason": "The passage states that all sat with faces downwards."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "So Dussasana drags her in by the hair. Karna laughs out loud.",
+      "passage_ids": [
+        "MB-02-066-012a",
+        "MB-02-066-012b",
+        "MB-02-066-014a"
+      ],
+      "claims": [
+        {
+          "claim": "Dussasana drags Draupadi in by the hair",
+          "evidence": "And Dussasana dragging Krishna of long long locks unto the presence of the assembly",
+          "verdict": "supported",
+          "reason": "The passage describes Dussasana dragging Krishna (Draupadi) by her locks to the assembly."
+        },
+        {
+          "claim": "Karna laughs out loud",
+          "evidence": "became very glad and approved of them by laughing aloud",
+          "verdict": "supported",
+          "reason": "The passage states that Karna became very glad and approved of the words by laughing aloud."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Bhishma says a man with nothing cannot stake what belongs to others. But a wife, he says, is under her husband's orders. He cannot decide.",
+      "passage_ids": [
+        "MB-02-066-014b"
+      ],
+      "claims": [
+        {
+          "claim": "Bhishma says a man with nothing cannot stake what belongs to others.",
+          "evidence": "one that hath no wealth cannot stake the wealth belonging to others",
+          "verdict": "supported",
+          "reason": "The passage records Bhishma stating that one with no wealth cannot stake wealth belonging to others."
+        },
+        {
+          "claim": "Bhishma says a wife is under her husband's orders.",
+          "evidence": "wives are always under the orders and at the disposal of their lords",
+          "verdict": "supported",
+          "reason": "The passage records Bhishma stating that wives are under the orders and at the disposal of their lords."
+        },
+        {
+          "claim": "Bhishma cannot decide.",
+          "evidence": "I therefore am unable to duly decide this point",
+          "verdict": "supported",
+          "reason": "The passage records Bhishma saying he is unable to decide the point."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "One young prince, Vikarna, says it plainly: she was not won. Karna calls him a fool.",
+      "passage_ids": [
+        "MB-02-066-020b",
+        "MB-02-066-021a"
+      ],
+      "claims": [
+        {
+          "claim": "Vikarna says that Draupadi was not won.",
+          "evidence": "I regard Draupadi as not won.",
+          "verdict": "supported",
+          "reason": "The passage records Vikarna stating he regards Draupadi as not won."
+        },
+        {
+          "claim": "The son of Radha calls Vikarna a fool.",
+          "evidence": "thou sayest like a fool that this Krishna who hath been (justly) won as not won at all.",
+          "verdict": "supported",
+          "reason": "The passage records the son of Radha saying Vikarna speaks like a fool."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Dussasana pulls at her robe. She cries out to Krishna. Another robe appears, and another, hundreds of them, until he sits down, tired and ashamed.",
+      "passage_ids": [
+        "MB-02-066-021c",
+        "MB-02-066-022a",
+        "MB-02-066-022b",
+        "MB-02-066-024a"
+      ],
+      "claims": [
+        {
+          "claim": "Dussasana pulls at her robe.",
+          "evidence": "Then Dussasana, O king, forcibly seizing Draupadi's attire before the eyes of all, began to drag it off her person.",
+          "verdict": "supported",
+          "reason": "The passage states Dussasana began to drag Draupadi's attire off her person."
+        },
+        {
+          "claim": "She cries out to Krishna.",
+          "evidence": "And she herself cried aloud, saying), 'O Govinda, O thou who dwellest in Dwaraka, O Krishna",
+          "verdict": "supported",
+          "reason": "The passage records her crying aloud to Krishna."
+        },
+        {
+          "claim": "Another robe appears.",
+          "evidence": "after one was taken off, another of the same kind, appeared covering her.",
+          "verdict": "supported",
+          "reason": "The passage states another robe of the same kind appeared covering her."
+        },
+        {
+          "claim": "Hundreds of them appear.",
+          "evidence": "hundreds upon hundreds of robes of many hues came off Draupadi's person.",
+          "verdict": "supported",
+          "reason": "The passage states hundreds upon hundreds of robes came off Draupadi's person."
+        },
+        {
+          "claim": "He sits down, tired and ashamed.",
+          "evidence": "all dragged from the person of Draupadi, Dussasana, tired and ashamed, sat down.",
+          "verdict": "supported",
+          "reason": "The passage states Dussasana sat down tired and ashamed after the clothes were gathered."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "The kings applaud her. But the Kauravas still do not answer her question.",
+      "passage_ids": [
+        "MB-02-066-022b",
+        "MB-02-066-024a"
+      ],
+      "claims": [
+        {
+          "claim": "The kings applaud her.",
+          "evidence": "the kings present in that assembly beholding that most extraordinary of all sights in the world, began to applaud Draupadi",
+          "verdict": "supported",
+          "reason": "The passage states that the kings present in the assembly began to applaud Draupadi."
+        },
+        {
+          "claim": "The Kauravas do not answer her question.",
+          "evidence": "the Kauravas answer not the question that hath been put to them by Draupadi",
+          "verdict": "supported",
+          "reason": "The passage reports that the honest men said the Kauravas answer not the question put to them by Draupadi."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: four brothers drink from a lake, and die.",
+      "passage_ids": [
+        "MB-03-310-002b",
+        "MB-03-310-002c",
+        "MB-03-310-002e",
+        "MB-03-310-003a"
+      ],
+      "claims": [
+        {
+          "claim": "Nakula drinks from a lake and dies.",
+          "evidence": "Nakula, however, who was exceedingly thirsty, disregarding these words, drank of the cool water, and having drunk of it, dropped down dead.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Sahadeva drinks from a lake and dies.",
+          "evidence": "Sahadeva, however, who was extremely thirsty, disregarding these words, drank of the water, and having drunk of it, dropped down dead.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Arjuna (Dhananjaya) drinks from a lake and dies.",
+          "evidence": "disregarding those words, drank of the water, and immediately after dropped down dead.",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Bhima drinks from a lake and dies.",
+          "evidence": "Bhima, without answering his questions, drank of the water. And as soon as he drank, he fell down dead on the spot.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

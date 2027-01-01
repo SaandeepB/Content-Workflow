@@ -1,0 +1,121 @@
+[
+  {
+    "line": "hook",
+    "english": "Twelve feet. Six faces. It's coming for you.",
+    "text": "பன்னிரண்டு கால்கள். ஆறு முகங்கள். அது உங்களுக்காகவே வருகிறது.",
+    "back": "Twelve legs. Six faces. It is coming for you.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "கால்கள்",
+        "issue": "The Tamil uses 'legs' instead of 'feet', changing the body part described."
+      },
+      {
+        "kind": "meaning",
+        "words": "உங்களுக்காகவே",
+        "issue": "The Tamil adds an emphatic 'only/indeed' to 'for you', making the intent stronger than the English."
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "A man runs through a forest full of beasts. He falls into a hidden pit.",
+    "text": "கொடிய விலங்குகள் நிறைந்த காட்டில் ஒரு மனிதன் ஓடுகிறான். மறைந்திருந்த குழியில் விழுகிறான்.",
+    "back": "In a forest full of fierce animals, a man runs. He falls into a hidden pit.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "கொடிய விலங்குகள் நிறைந்த காட்டில்",
+        "issue": "The English says 'beasts'; the Tamil adds 'fierce' (கொடிய), which is an addition not present in the English."
+      }
+    ]
+  },
+  {
+    "line": "beat 2",
+    "english": "Creepers catch him. He hangs there, head down.",
+    "text": "கொடிகள் அவனைப் பிடித்துக்கொள்கின்றன. அவன் தலைகீழாகத் தொங்குகிறான்.",
+    "back": "Creepers hold him. He hangs head-down.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Below, a huge snake. Above, an elephant comes closer, with six faces and twelve feet.",
+    "text": "கீழே ஒரு பெரிய பாம்பு. மேலே ஆறு முகங்களும் பன்னிரண்டு கால்களும் கொண்ட ஒரு யானை நெருங்குகிறது.",
+    "back": "Below, a big snake. Above, an elephant with six faces and twelve feet comes closer.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Rats, black and white, gnaw the roots of the tree above him.",
+    "text": "கறுப்பு வெள்ளை எலிகள் அவனுக்கு மேலே உள்ள மரத்தின் வேர்களைக் கொறிக்கின்றன.",
+    "back": "Black white rats gnaw the roots of the tree above him.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Honey falls from a comb. He drinks, and always wants more.",
+    "text": "தேன்கூட்டிலிருந்து தேன் சொட்டுகிறது. அவன் குடிக்கிறான், எப்போதும் இன்னும் வேண்டும் என்று ஏங்குகிறான்.",
+    "back": "Honey drips from the honeycomb. He drinks, and always wants more, yearning.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ஏங்குகிறான்",
+        "issue": "The Tamil adds the word 'yearning' which is not present in the English line."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "That is what life is like, Vidura tells his king.",
+    "text": "வாழ்க்கை இப்படித்தான், என்று விதுரர் தன் மன்னனிடம் சொல்கிறார்.",
+    "back": "Life is like this only, thus Vidura says to his king.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "The pit is your body. The snake is time.",
+    "text": "அந்தக் குழி உங்கள் உடல். அந்தப் பாம்பு காலம்.",
+    "back": "That pit is your body. That snake is time.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The rats are days and nights, eating your life away. The honey is pleasure.",
+    "text": "எலிகள் பகலும் இரவும், அவை உங்கள் ஆயுளைக் கொறிக்கின்றன. தேன் என்பது இன்பம்.",
+    "back": "Rats [are] day and night; they gnaw your life. Honey is pleasure.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "And the elephant is the year. Six faces for the seasons. Twelve feet for the months.",
+    "text": "அந்த யானைதான் ஆண்டு. ஆறு முகங்கள் ஆறு பருவங்கள். பன்னிரண்டு கால்கள் பன்னிரண்டு மாதங்கள்.",
+    "back": "And that elephant is the year. Six faces [are for] six seasons. Twelve feet [are for] twelve months.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ஆறு முகங்கள் ஆறு பருவங்கள். பன்னிரண்டு கால்கள் பன்னிரண்டு மாதங்கள்.",
+        "issue": "The English says 'Six faces for the seasons' and 'Twelve feet for the months,' explicitly mapping the features to the time units; the Tamil just lists them as appositions without the 'for' relationship, dropping the mapping."
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Tonight, a new one sets out. What was your honey this year?",
+    "text": "இன்று இரவு ஒரு புதிய யானை புறப்படுகிறது. இந்த ஆண்டு உங்கள் தேன் எதுவாக இருந்தது?",
+    "back": "Tonight, a new elephant sets out. What was your honey this year?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "யானை",
+        "issue": "The Tamil uses 'elephant' instead of the pronoun 'one', incorrectly identifying the subject."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king vows to become a saint, fails, and starts again.",
+    "text": "அடுத்த கதை: ஒரு மன்னன் மகரிஷியாகச் சபதம் செய்து, தோற்று, மீண்டும் தொடங்குகிறான்.",
+    "back": "Next story: a king made a vow to become a sage, failed, and starts again.",
+    "problems": []
+  }
+]

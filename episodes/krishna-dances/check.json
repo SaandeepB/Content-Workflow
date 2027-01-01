@@ -1,0 +1,272 @@
+{
+  "flags": [],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "His friends are weeping. Krishna is dancing.",
+      "passage_ids": [
+        "MB-07-180-001a"
+      ],
+      "claims": [
+        {
+          "claim": "His friends (the Pandavas) are weeping",
+          "evidence": "all the Pandavas became filled with grief and began to shed copious tears",
+          "verdict": "supported",
+          "reason": "The passage states the Pandavas shed copious tears upon seeing Ghatotkacha slain."
+        },
+        {
+          "claim": "Krishna is dancing",
+          "evidence": "he began to dance in a transport of joy, like a tree shaken by a tempest",
+          "verdict": "supported",
+          "reason": "The passage explicitly describes Krishna dancing in a transport of joy."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Bhima's son Ghatotkacha has just been killed. He was a giant, fighting for the Pandavas, his father's family.",
+      "passage_ids": [
+        "MB-07-179-004i",
+        "MB-07-173-002a",
+        "MB-07-180-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Ghatotkacha is the son of Bhima.",
+          "evidence": "he has been begotten by the mighty Bhima.",
+          "verdict": "supported",
+          "reason": "The passage states that Ghatotkacha has been begotten by the mighty Bhima."
+        },
+        {
+          "claim": "Ghatotkacha has just been killed.",
+          "evidence": "Ghatotkacha, then uttering diverse terrible roars, fell, deprived of life with that dart of Sakra.",
+          "verdict": "supported",
+          "reason": "The passage states that Ghatotkacha fell deprived of life with the dart of Sakra."
+        },
+        {
+          "claim": "He was a giant.",
+          "evidence": "assuming a body gigantic as the foot of the Vindhya mountains.",
+          "verdict": "supported",
+          "reason": "The passage describes the Rakshasa assuming a body gigantic as the foot of the Vindhya mountains."
+        },
+        {
+          "claim": "He was fighting for the Pandavas, his father's family.",
+          "evidence": "Be thou the raft in this battle to the sinking Pandavas.",
+          "verdict": "supported",
+          "reason": "The passage instructs Ghatotkacha to be a raft to the sinking Pandavas, and he is the son of Bhima, making them his father's family."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Their enemy Karna had a spear from the god Indra. It could kill one person. He was saving it for Arjuna.",
+      "passage_ids": [
+        "MB-07-173-002a",
+        "MB-03-308-004a"
+      ],
+      "claims": [
+        {
+          "claim": "Karna had a spear from the god Indra",
+          "evidence": "he approached Vasava, and intent upon obtaining a dart incapable of being baffled, he addressed Indra",
+          "verdict": "supported",
+          "reason": "The passage describes Karna obtaining a dart and addressing Indra (Vasava)."
+        },
+        {
+          "claim": "The spear could kill one person",
+          "evidence": "In thy hand, however, this dart, O son of Suta, will slay only one powerful enemy of thine",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the dart will slay only one powerful enemy in Karna's hand."
+        },
+        {
+          "claim": "Karna was saving it for Arjuna",
+          "evidence": "kept for thee with care",
+          "verdict": "supported",
+          "reason": "The passage states the dart is kept for thee (Arjuna) with care."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Krishna kept Arjuna away from him, and sent Ghatotkacha.",
+      "passage_ids": [
+        "MB-07-173-002a",
+        "MB-07-173-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna kept Arjuna away from Karna",
+          "evidence": "I do not, however, O sinless one, regard the time to have come, O mighty-armed one, for thee to encounter the Suta's son in battle",
+          "verdict": "supported",
+          "reason": "The passage shows Krishna stating that the time has not come for Arjuna to encounter the Suta's son, which means he is keeping Arjuna away from Karna."
+        },
+        {
+          "claim": "Krishna sent Ghatotkacha",
+          "evidence": "Let the mighty Ghatotkacha proceed against the son of Radha",
+          "verdict": "supported",
+          "reason": "The passage records Krishna commanding that Ghatotkacha should proceed against the son of Radha, which constitutes sending him to fight."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "In the dead of night, the giant broke Karna's army. Use the spear, they cried, or we all die.",
+      "passage_ids": [
+        "MB-07-179-004f"
+      ],
+      "claims": [
+        {
+          "claim": "The time is the dead of night.",
+          "evidence": "Slay this wretched Rakshasa at dead of night",
+          "verdict": "supported",
+          "reason": "The passage records the cry occurring at dead of night."
+        },
+        {
+          "claim": "The giant broke Karna's army.",
+          "evidence": "Then a Sataghni equipped with wheels, hurled by Ghatotkacha, slew the four steeds of Karna simultaneously.",
+          "verdict": "supported",
+          "reason": "The passage describes Ghatotkacha hurling a weapon that slew Karna's steeds, and the Kauravas fleeing, indicating the army was broken."
+        },
+        {
+          "claim": "They said to use the spear.",
+          "evidence": "slay the Rakshasa soon with thy dart",
+          "verdict": "supported",
+          "reason": "The passage records the group crying out to slay the Rakshasa with the dart, which corresponds to using the spear."
+        },
+        {
+          "claim": "They said they all would die.",
+          "evidence": "These Kauravas and the Dhartarashtras are on the point of being annihilated.",
+          "verdict": "supported",
+          "reason": "The passage states the group is on the point of being annihilated, matching the claim that they all would die."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "So Karna threw it. Ghatotkacha fell, and crushed part of their army as he died.",
+      "passage_ids": [
+        "MB-07-179-004g",
+        "MB-07-179-004h",
+        "MB-07-179-004i"
+      ],
+      "claims": [
+        {
+          "claim": "Karna threw the dart",
+          "evidence": "that terrible and effulgent dart, Naikartana, was now hurled at the Rakshasa",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Ghatotkacha fell",
+          "evidence": "Ghatotkacha, then uttering diverse terrible roars, fell, deprived of life with that dart of Sakra",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Ghatotkacha crushed part of their army as he died",
+          "evidence": "When dying, O king, he fell upon a portion of thy army and pressed those troops down by the weight of his own body",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Now Krishna shouts for joy, and hugs Arjuna. Why, asks Arjuna.",
+      "passage_ids": [
+        "MB-07-180-001a",
+        "MB-07-180-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna shouts for joy.",
+          "evidence": "Only Vasudeva filled with transports of delight, began to utter leonine shouts",
+          "verdict": "supported",
+          "reason": "The passage states Vasudeva began to utter leonine shouts while filled with transports of delight."
+        },
+        {
+          "claim": "Krishna hugs Arjuna.",
+          "evidence": "Indeed, uttering loud shouts he embraced Arjuna.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says he embraced Arjuna."
+        },
+        {
+          "claim": "Arjuna questions why Krishna shows such joy.",
+          "evidence": "Dhananjaya, O king, with heart in grief, addressed him, saying, 'O slayer of Madhu, thou showest great joy at a time scarcely fit for it",
+          "verdict": "supported",
+          "reason": "The passage records Arjuna addressing Krishna and questioning his display of joy at a time of sorrow."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "The spear is gone, says Krishna. Now Karna is only a man.",
+      "passage_ids": [
+        "MB-07-180-002a",
+        "MB-07-180-002c"
+      ],
+      "claims": [
+        {
+          "claim": "The spear is gone",
+          "evidence": "his infallible dart also is now baffled, through Ghatotkacha",
+          "verdict": "supported",
+          "reason": "The passage states the dart is baffled through Ghatotkacha, indicating it is no longer in Karna's possession or effective."
+        },
+        {
+          "claim": "Now Karna is only a man",
+          "evidence": "Karna is now like a man (and no longer like a god)",
+          "verdict": "supported",
+          "reason": "The passage states Karna is like a man and no longer like a god, directly supporting the claim."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "That was his plan. He sent the giant to use up the spear, and Arjuna lived.",
+      "passage_ids": [
+        "MB-07-182-002"
+      ],
+      "claims": [
+        {
+          "claim": "Vasudeva had a plan to cause Ghatotkacha to be slain by Karna for the good of the Pandavas",
+          "evidence": "for doing what was agreeable to and good for the Pandavas, caused Ghatotkacha to be slain by Karna in battle",
+          "verdict": "supported",
+          "reason": "The passage states that Vasudeva caused Ghatotkacha to be slain by Karna for the good of the Pandavas."
+        },
+        {
+          "claim": "Krishna sent the giant Ghatotkacha to engage Karna to render the fatal dart fruitless",
+          "evidence": "to engage in single combat with Karna for rendering, O monarch, the latter's fatal dart fruitless",
+          "verdict": "supported",
+          "reason": "The passage says Janardana commanded Ghatotkacha to engage Karna to render the fatal dart fruitless."
+        },
+        {
+          "claim": "Arjuna lived",
+          "evidence": "if that master, that lord of Yogins, viz., Janardana had not saved him",
+          "verdict": "supported",
+          "reason": "The passage states that Partha would have been destroyed if Janardana had not saved him, meaning he lived."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: Draupadi's sons are dead, and she wants justice.",
+      "passage_ids": [
+        "MB-10-011-002",
+        "MB-10-011-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Draupadi's sons are dead",
+          "evidence": "Having received that heartrending intelligence about the slaughter of all her sons",
+          "verdict": "supported",
+          "reason": "The passage states that all her sons were slaughtered, which means they are dead."
+        },
+        {
+          "claim": "She wants justice",
+          "evidence": "If Drona's son be not made to reap the fruit of that sinful deed of his",
+          "verdict": "supported",
+          "reason": "She demands that Drona's son be made to reap the fruit of his sinful deed and that Yudhishthira take his life, which is a direct call for justice."
+        }
+      ]
+    }
+  ]
+}

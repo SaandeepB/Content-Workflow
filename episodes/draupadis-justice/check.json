@@ -1,0 +1,304 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: The killing occurred at night.. The passages describe the victims as sleeping and the camp as being entered while they slept, but do not explicitly state the time as 'at night'."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Draupadi will starve until her sons' killer dies.",
+      "passage_ids": [
+        "MB-10-011-003b",
+        "MB-12-027-001e"
+      ],
+      "claims": [
+        {
+          "claim": "Draupadi will starve",
+          "evidence": "I shall sit here in praya!",
+          "verdict": "supported",
+          "reason": "The passage records her vow to sit in praya, a fast unto death."
+        },
+        {
+          "claim": "She will do so until her sons' killer dies",
+          "evidence": "thou dost not take the life of that wretch of sinful deeds",
+          "verdict": "supported",
+          "reason": "The passage states she will sit in praya if Drona's son is not made to take the life of the wretch, implying the fast continues until he is killed."
+        },
+        {
+          "claim": "She has sons",
+          "evidence": "recollect thy heroic sons slaughtered in the observance of kshatriya duties",
+          "verdict": "supported",
+          "reason": "She refers to her heroic sons who were slaughtered."
+        },
+        {
+          "claim": "Her sons were killed by Drona's son",
+          "evidence": "slaughter of those sleeping heroes by Drona's son of sinful deeds",
+          "verdict": "supported",
+          "reason": "The passage identifies Drona's son as the slayer of the sleeping heroes, who are her sons."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "He is Ashwatthama. He killed them in their camp at night.",
+      "passage_ids": [
+        "MB-10-011-003a",
+        "MB-10-008-002",
+        "MB-10-008-007a",
+        "MB-10-008-009b"
+      ],
+      "claims": [
+        {
+          "claim": "The person referred to as 'He' is Ashwatthama.",
+          "evidence": "Ashvatthama, O king, awoke with a kick the high-souled prince",
+          "verdict": "supported",
+          "reason": "The passage names Ashvatthama as the son of Drona who entered the camp and attacked the sleeping prince."
+        },
+        {
+          "claim": "He killed the sons of Draupadi.",
+          "evidence": "Ashvatthama struck Shrutakarma with his excellent sword on the face. Deprived of senses and his face disfigured, he fell down lifeless on the Earth.",
+          "verdict": "supported",
+          "reason": "The passage describes Ashvatthama killing Shrutakarma and other sons of Draupadi in the camp."
+        },
+        {
+          "claim": "The killing took place in their camp.",
+          "evidence": "he careered in the camp like Yama himself",
+          "verdict": "supported",
+          "reason": "The passage states that he careered in the camp, which is the Pandava camp where the sons were sleeping."
+        },
+        {
+          "claim": "The killing occurred at night.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages describe the victims as sleeping and the camp as being entered while they slept, but do not explicitly state the time as 'at night'."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "He has gone to a far forest, says her husband, the king.",
+      "passage_ids": [
+        "MB-10-011-004"
+      ],
+      "claims": [
+        {
+          "claim": "Drona's son has gone to a distant forest",
+          "evidence": "he hath gone to a distant forest",
+          "verdict": "supported",
+          "reason": "The passage states that Drona's son hath gone to a distant forest."
+        },
+        {
+          "claim": "The king (her husband) says this to Draupadi",
+          "evidence": "The royal sage, Yudhishthira, of righteous soul, seeing his dear queen sit in praya, addressed her, saying,",
+          "verdict": "supported",
+          "reason": "The passage shows Yudhishthira addressing her and saying the words about the forest."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "He was born with a jewel on his head, she says. Kill him, and bring it to me.",
+      "passage_ids": [
+        "MB-10-011-005",
+        "MB-10-011-006"
+      ],
+      "claims": [
+        {
+          "claim": "She says he was born with a jewel on his head",
+          "evidence": "Drona's son hath a gem on his head, born with him",
+          "verdict": "supported",
+          "reason": "The passage records Draupadi saying Drona's son was born with a gem on his head."
+        },
+        {
+          "claim": "She says to kill him",
+          "evidence": "after the slaughter of that wretch in battle",
+          "verdict": "supported",
+          "reason": "The passage has her speaking of the slaughter of that wretch, which means she says to kill him."
+        },
+        {
+          "claim": "She says to bring it to me",
+          "evidence": "that gem brought to me",
+          "verdict": "supported",
+          "reason": "The passage has her saying the gem will be brought to her."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "So the king's brother Bhima drives out to kill him.",
+      "passage_ids": [
+        "MB-10-011-006",
+        "MB-10-011-007",
+        "MB-10-012-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Bhima is the king's brother.",
+          "evidence": "this brother of thine, overwhelmed with grief at the slaughter of his sons, proceedeth alone to battle",
+          "verdict": "supported",
+          "reason": "The passage addresses Yudhishthira (the king) and refers to Bhima as 'this brother of thine'."
+        },
+        {
+          "claim": "Bhima drives out (sets out).",
+          "evidence": "Bhima set out from the Pandava camp and proceeded with great celerity along the track of Ashvatthama's vehicle",
+          "verdict": "supported",
+          "reason": "The passage states that Bhima set out and proceeded along the track of Ashvatthama."
+        },
+        {
+          "claim": "Bhima drives out to kill him (the son of Drona).",
+          "evidence": "resolved upon slaying the son of Drona",
+          "verdict": "supported",
+          "reason": "The passage states Bhima resolved upon slaying the son of Drona, which is Ashwatthama."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Bhima gives her the jewel. We beat him, he says, but we let him go.",
+      "passage_ids": [
+        "MB-10-016-006",
+        "MB-10-016-008",
+        "MB-10-016-009"
+      ],
+      "claims": [
+        {
+          "claim": "Bhima gives her the jewel",
+          "evidence": "Then the mighty Bhimasena, desired by the king, gave that celestial gem unto her",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "They beat him",
+          "evidence": "Having vanquished Drona's son",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "They let him go",
+          "evidence": "we have set him free for the sake of his being a brahmana and of the respect that should be shown to our deceased preceptor",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "He is a Brahmin, and his father was our teacher.",
+      "passage_ids": [
+        "MB-10-016-009"
+      ],
+      "claims": [
+        {
+          "claim": "He is a Brahmin",
+          "evidence": "his being a brahmana",
+          "verdict": "supported",
+          "reason": "The passage states he is a brahmana."
+        },
+        {
+          "claim": "His father was our teacher",
+          "evidence": "of the respect that should be shown to our deceased preceptor",
+          "verdict": "supported",
+          "reason": "The passage refers to Drona's son and our deceased preceptor, indicating the father was the preceptor."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "I only wanted the debt paid, says Draupadi. I honour him, as I honour his father.",
+      "passage_ids": [
+        "MB-10-016-010"
+      ],
+      "claims": [
+        {
+          "claim": "Draupadi states she only wanted the debt paid",
+          "evidence": "I desired to only pay off our debt for the injury we have sustained.",
+          "verdict": "supported",
+          "reason": "The passage records Draupadi saying she desired to only pay off the debt."
+        },
+        {
+          "claim": "Draupadi states she honours the preceptor's son as she honours his father",
+          "evidence": "The preceptor's son is worthy of my reverence as the preceptor himself.",
+          "verdict": "supported",
+          "reason": "The passage records that the preceptor's son is worthy of her reverence as the preceptor himself."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "The king puts on the jewel, and she ends her fast.",
+      "passage_ids": [
+        "MB-10-016-010"
+      ],
+      "claims": [
+        {
+          "claim": "The king puts on the jewel",
+          "evidence": "The king then, taking that gem, placed it on his head",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the king placed the gem on his head."
+        },
+        {
+          "claim": "She ends her fast",
+          "evidence": "the princess Draupadi, possessed of great mental strength, gave up her vow",
+          "verdict": "supported",
+          "reason": "The passage states she gave up her vow, which directly corresponds to ending her fast as established in the script."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "But Krishna has cursed the killer, to walk the earth alone for three thousand years.",
+      "passage_ids": [
+        "MB-10-016-002"
+      ],
+      "claims": [
+        {
+          "claim": "The actor who pronounces the punishment is Hrishikesha (Krishna).",
+          "evidence": "Hrishikesha, with a cheerful heart, said these words unto him",
+          "verdict": "supported",
+          "reason": "The passage identifies Hrishikesha as the one who spoke to Drona's son."
+        },
+        {
+          "claim": "The target of the punishment is Drona's son, the slayer of children.",
+          "evidence": "thou art the slayer of children",
+          "verdict": "supported",
+          "reason": "The passage addresses the killer as the slayer of children."
+        },
+        {
+          "claim": "The punishment is to wander over the earth for 3,000 years without a companion and without being able to talk with anyone.",
+          "evidence": "For 3,000 years thou shalt wander over this earth, without a companion and without being able to talk with anyone.",
+          "verdict": "supported",
+          "reason": "The passage states the exact duration and conditions of wandering."
+        },
+        {
+          "claim": "The killer is to be alone and without anybody by his side.",
+          "evidence": "Alone and without anybody by thy side, thou shalt wander through diverse countries",
+          "verdict": "supported",
+          "reason": "The passage adds that he is alone and without anybody by his side."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: another mother has lost her sons, and she blames Krishna.",
+      "passage_ids": [
+        "MB-11-025-002"
+      ],
+      "claims": [
+        {
+          "claim": "Another mother has lost her sons.",
+          "evidence": "at the death of her sons, Gandhari, with agitated heart",
+          "verdict": "supported",
+          "reason": "The passage states Gandhari is filled with sorrow at the death of her sons, indicating she has lost them."
+        },
+        {
+          "claim": "She blames Krishna.",
+          "evidence": "ascribed every fault to Keshava.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says she ascribed every fault to Keshava, who is identified as Krishna in the same section."
+        }
+      ]
+    }
+  ]
+}

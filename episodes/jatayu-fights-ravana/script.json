@@ -1,0 +1,84 @@
+{
+  "hook": {
+    "text": "One old bird stands in Ravana's way.",
+    "passage_ids": [
+      "RM-03-050-001a",
+      "RM-03-050-001i",
+      "RM-03-051-001k"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Ravana is carrying off Sita, Rama's wife. Jatayu, king of the vultures, wakes and hears her.",
+      "passage_ids": [
+        "RM-03-050-001a",
+        "RM-03-050-001b"
+      ]
+    },
+    {
+      "text": "Let her go, he says. No king may touch another man's wife.",
+      "passage_ids": [
+        "RM-03-050-001c",
+        "RM-03-050-001g"
+      ]
+    },
+    {
+      "text": "I am old. You are young, and armed. But you will not take her without a fight.",
+      "passage_ids": [
+        "RM-03-050-001i"
+      ]
+    },
+    {
+      "text": "Ravana's arrows pierce him. He breaks Ravana's bow. Then he breaks the chariot.",
+      "passage_ids": [
+        "RM-03-051-001d",
+        "RM-03-051-001e",
+        "RM-03-051-001f",
+        "RM-03-051-001h"
+      ]
+    },
+    {
+      "text": "But he is growing tired. Ravana rises into the air with Sita.",
+      "passage_ids": [
+        "RM-03-051-001j",
+        "RM-03-051-001k"
+      ]
+    },
+    {
+      "text": "The old bird flies up again, and blocks his path.",
+      "passage_ids": [
+        "RM-03-051-001k"
+      ]
+    },
+    {
+      "text": "So Ravana draws his sword, and strikes his wings. He falls.",
+      "passage_ids": [
+        "RM-03-051-002d",
+        "RM-03-051-002e"
+      ]
+    },
+    {
+      "text": "Sita puts her arms around him, and weeps.",
+      "passage_ids": [
+        "RM-03-051-002e",
+        "RM-03-051-002f"
+      ]
+    },
+    {
+      "text": "When Rama comes, he is still alive, just long enough to say who took her.",
+      "passage_ids": [
+        "RM-03-068-005",
+        "RM-03-068-006a",
+        "RM-03-068-008a"
+      ]
+    }
+  ],
+  "closing_question": "Would you fight a battle you could not win?",
+  "teaser": {
+    "text": "Next: a hawk wants a king's flesh, in place of a pigeon.",
+    "passage_ids": [
+      "MB-03-131-002"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

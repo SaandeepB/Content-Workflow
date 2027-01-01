@@ -1,0 +1,79 @@
+[
+  {
+    "line": "hook",
+    "english": "Karna, you are my son. Now change sides.",
+    "text": "கர்ணா, நீ என் மகன். இப்போது பக்கம் மாறிவிடு.",
+    "back": "Karna, you are my son. Now change side.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "She is Kunti, mother of the Pandavas. Karna is the enemy she fears most.",
+    "text": "அவள் குந்தி, பாண்டவர்களின் தாய். அவள் மிகவும் அஞ்சும் எதிரி கர்ணன்.",
+    "back": "She is Kunti, mother of the Pandavas. The enemy she fears most is Karna.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Before she was married, she had a child by the sun god. She gave him up.",
+    "text": "திருமணத்துக்கு முன், சூரியதேவனால் அவளுக்கு ஒரு குழந்தை பிறந்தது. அவள் அதைக் கைவிட்டாள்.",
+    "back": "Before marriage, by the sun god a child was born to her. She gave it up.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Now, before the great war, she tells him. The Pandavas are your brothers. Join them.",
+    "text": "இப்போது, பெரும் போருக்கு முன், அவள் கர்ணனிடம் சொல்கிறாள். பாண்டவர்கள் உன் தம்பிகள். அவர்களோடு சேர்ந்துகொள்.",
+    "back": "Now, before the great war, she tells Karna. The Pandavas are your younger brothers. Join with them.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "A voice comes from the sun. It is true, says his father. Do as she asks.",
+    "text": "சூரியனிலிருந்து ஒரு குரல் வருகிறது. இது உண்மை, என்கிறார் அவன் தந்தை. அவள் சொல்வதுபோல் செய்.",
+    "back": "A voice comes from the sun. This is true, says his father. Do as she says.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "You left me at birth, says Karna. What enemy has hurt me more?",
+    "text": "பிறந்தவுடன் என்னைக் கைவிட்டீர்கள், என்கிறான் கர்ணன். இதைவிட அதிகமாக எந்த எதிரி என்னைக் காயப்படுத்தினான்?",
+    "back": "As soon as born, you abandoned me, says Karna. What enemy has hurt me more than this?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Duryodhana's family honoured me. They are counting on me. I will fight for them.",
+    "text": "துரியோதனனின் குடும்பம் என்னை மதித்தது. அவர்கள் என்னை நம்பியிருக்கிறார்கள். அவர்களுக்காகப் போரிடுவேன்.",
+    "back": "Duryodhana's family honored me. They are relying on me. I will fight for them.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "But he makes her a promise. He will kill none of her sons, except Arjuna.",
+    "text": "ஆனால் அவளுக்கு ஒரு வாக்குக் கொடுக்கிறான். அர்ஜுனனைத் தவிர, அவள் மகன்களில் யாரையும் கொல்ல மாட்டான்.",
+    "back": "But he gives her a promise. Except Arjuna, he will not kill any of her sons.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "One of us will die, he says. You will still have five sons.",
+    "text": "எங்கள் இருவரில் ஒருவன் சாவான், என்கிறான். அப்போதும் உங்களுக்கு ஐந்து மகன்கள் இருப்பார்கள்.",
+    "back": "One of us two will die, says he. Even then you will have five sons.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "What do you owe a mother who left you?",
+    "text": "உங்களைக் கைவிட்ட தாய்க்கு நீங்கள் என்ன கடன்பட்டிருக்கிறீர்கள்?",
+    "back": "What are you indebted to a mother who abandoned you?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna has one spear, and he is saving it for Arjuna.",
+    "text": "அடுத்த கதை: கர்ணனிடம் ஒரே ஓர் ஈட்டி இருக்கிறது, அதை அர்ஜுனனுக்காக வைத்திருக்கிறான்.",
+    "back": "Next story: Karna has only one spear, and he has kept it for Arjuna.",
+    "problems": []
+  }
+]

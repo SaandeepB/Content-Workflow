@@ -1,0 +1,79 @@
+{
+  "hook": {
+    "text": "His wife drowns their babies. He says nothing.",
+    "passage_ids": [
+      "MB-01-098-001b",
+      "MB-01-098-001c"
+    ]
+  },
+  "beats": [
+    {
+      "text": "King Santanu met her by the river, and asked her to marry him.",
+      "passage_ids": [
+        "MB-01-097-004b",
+        "MB-01-097-004c"
+      ]
+    },
+    {
+      "text": "She set a rule. Never question what I do. Or I will leave.",
+      "passage_ids": [
+        "MB-01-098-001a"
+      ]
+    },
+    {
+      "text": "He agreed. He was so happy that years slipped by.",
+      "passage_ids": [
+        "MB-01-098-001a",
+        "MB-01-098-001b"
+      ]
+    },
+    {
+      "text": "Then a child was born. She threw it into the river. This is for your good, she said.",
+      "passage_ids": [
+        "MB-01-098-001b"
+      ]
+    },
+    {
+      "text": "Seven times, he hated it. But he feared she would leave.",
+      "passage_ids": [
+        "MB-01-098-001b",
+        "MB-01-098-001c"
+      ]
+    },
+    {
+      "text": "With the eighth, he breaks his word. Do not kill it, he says. Who are you?",
+      "passage_ids": [
+        "MB-01-098-001c"
+      ]
+    },
+    {
+      "text": "I am the goddess Ganga, she says. These children were gods, cursed to be born as men.",
+      "passage_ids": [
+        "MB-01-096-004",
+        "MB-01-098-001b",
+        "MB-01-098-001c"
+      ]
+    },
+    {
+      "text": "I promised to free them at birth.",
+      "passage_ids": [
+        "MB-01-098-001d"
+      ]
+    },
+    {
+      "text": "This one will live. But now I must leave you.",
+      "passage_ids": [
+        "MB-01-098-001c",
+        "MB-01-098-001d"
+      ]
+    }
+  ],
+  "closing_question": "When is it right to break a promise?",
+  "teaser": {
+    "text": "Next: a father orders his own son to fight him.",
+    "passage_ids": [
+      "MB-14-079-001a"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

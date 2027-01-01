@@ -1,0 +1,107 @@
+[
+  {
+    "line": "hook",
+    "english": "Win this duel, and you are king.",
+    "text": "ಈ ದ್ವಂದ್ವ ಯುದ್ಧ ಗೆಲ್ಲು, ನೀನೇ ರಾಜ.",
+    "back": "Win this duel war, you yourself are king.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ದ್ವಂದ್ವ ಯುದ್ಧ",
+        "issue": "The English says 'duel' but the Kannada adds 'war' (ಯುದ್ಧ)."
+      },
+      {
+        "kind": "meaning",
+        "words": "ನೀನೇ",
+        "issue": "The English says 'you are king' but the Kannada adds 'yourself' (ನೀನೇ)."
+      }
+    ]
+  },
+  {
+    "line": "beat 1",
+    "english": "Duryodhana has lost the war. His troops are dead, and he has fled into a lake.",
+    "text": "ದುರ್ಯೋಧನ ಯುದ್ಧದಲ್ಲಿ ಸೋತಿದ್ದಾನೆ. ಅವನ ಸೈನಿಕರು ಸತ್ತಿದ್ದಾರೆ, ಅವನು ಓಡಿಹೋಗಿ ಒಂದು ಸರೋವರ ಹೊಕ್ಕಿದ್ದಾನೆ.",
+    "back": "Duryodhana has lost in the war. His soldiers are dead, he has run and entered a lake.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Yudhishthira makes him an offer. Fight one of us, with any weapon. Win, and you are king.",
+    "text": "ಯುಧಿಷ್ಠಿರ ಅವನಿಗೆ ಒಂದು ಅವಕಾಶ ಕೊಡುತ್ತಾನೆ. ಯಾವ ಆಯುಧದಿಂದಾದರೂ ನಮ್ಮಲ್ಲಿ ಒಬ್ಬರ ಜೊತೆ ಹೋರಾಡು. ಗೆದ್ದರೆ, ನೀನೇ ರಾಜ.",
+    "back": "Yudhishthira gives him an opportunity. With whichever weapon, fight with one of us. If you win, you yourself are king.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅವಕಾಶ ಕೊಡುತ್ತಾನೆ",
+        "issue": "The English says 'makes him an offer' but the Kannada says 'gives him an opportunity'."
+      },
+      {
+        "kind": "meaning",
+        "words": "ಗೆದ್ದರೆ",
+        "issue": "The English says 'Win' (imperative) but the Kannada says 'if you win' (conditional)."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "He picks the mace and faces Bhima. Bhima is stronger, but Duryodhana has more skill, and thirteen years of practice.",
+    "text": "ಅವನು ಗದೆ ಆರಿಸಿ ಭೀಮನಿಗೆ ಎದುರಾಗುತ್ತಾನೆ. ಭೀಮನಿಗೆ ಬಲ ಹೆಚ್ಚು, ಆದರೆ ದುರ್ಯೋಧನನಿಗೆ ಕೌಶಲ ಹೆಚ್ಚು, ಹದಿಮೂರು ವರ್ಷಗಳ ಅಭ್ಯಾಸವೂ ಇದೆ.",
+    "back": "He picks the mace and faces Bhima. To Bhima there is more strength, but to Duryodhana there is more skill, thirteen years of practice also exists.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "In a fair fight, Bhima will lose, Krishna warns. So Arjuna strikes his own thigh, where Bhima can see.",
+    "text": "ನ್ಯಾಯವಾಗಿ ಹೋರಾಡಿದರೆ ಭೀಮ ಸೋಲುತ್ತಾನೆ, ಎಂದು ಕೃಷ್ಣ ಎಚ್ಚರಿಸುತ್ತಾನೆ. ಆಗ ಅರ್ಜುನ ಭೀಮನಿಗೆ ಕಾಣುವಂತೆ ತನ್ನ ತೊಡೆ ತಟ್ಟುತ್ತಾನೆ.",
+    "back": "If fought fairly, Bhima will lose, thus Krishna warns. Then Arjuna, so that it is visible to Bhima, thumps his thigh.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Bhima understands. Duryodhana once bared his thigh at their wife, Draupadi. Bhima swore to break it.",
+    "text": "ಭೀಮನಿಗೆ ಅರ್ಥವಾಗುತ್ತದೆ. ಹಿಂದೆ ದುರ್ಯೋಧನ ಅವರ ಹೆಂಡತಿ ದ್ರೌಪದಿಗೆ ತೊಡೆ ತೋರಿಸಿದ್ದ. ಅದನ್ನು ಮುರಿಯುವುದಾಗಿ ಭೀಮ ಶಪಥ ಮಾಡಿದ್ದ.",
+    "back": "To Bhima it is understood. Previously Duryodhana had shown thigh to their wife Draupadi. To break it, Bhima had sworn.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Duryodhana jumps. Bhima's mace breaks his thighs. But the rules forbid any blow below the navel.",
+    "text": "ದುರ್ಯೋಧನ ಮೇಲಕ್ಕೆ ಹಾರುತ್ತಾನೆ. ಭೀಮನ ಗದೆ ಅವನ ತೊಡೆಗಳನ್ನು ಮುರಿಯುತ್ತದೆ. ಆದರೆ ನಾಭಿಯ ಕೆಳಗೆ ಹೊಡೆಯುವುದು ನಿಯಮಬಾಹಿರ.",
+    "back": "Duryodhana jumps up. Bhima's mace breaks his thighs. But hitting below the navel is against the rules.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Krishna's brother Balarama runs at Bhima in fury. Krishna holds him back. Bhima only kept his vow, he says.",
+    "text": "ಕೃಷ್ಣನ ಅಣ್ಣ ಬಲರಾಮ ಕೋಪದಿಂದ ಭೀಮನ ಮೇಲೆ ನುಗ್ಗುತ್ತಾನೆ. ಕೃಷ್ಣ ತಡೆಯುತ್ತಾನೆ. ಭೀಮ ತನ್ನ ಶಪಥ ಉಳಿಸಿಕೊಂಡ, ಅಷ್ಟೇ, ಎನ್ನುತ್ತಾನೆ.",
+    "back": "Krishna's elder brother Balarama with anger on Bhima rushes. Krishna stops. Bhima his vow kept, that's all, says.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಎನ್ನುತ್ತಾನೆ",
+        "issue": "The English says 'he says' (Krishna) but the Kannada leaves the speaker ambiguous."
+      }
+    ]
+  },
+  {
+    "line": "beat 8",
+    "english": "Balarama is not convinced. The world will call Bhima a crooked fighter, he says, and leaves.",
+    "text": "ಬಲರಾಮ ಒಪ್ಪುವುದಿಲ್ಲ. ಲೋಕ ಭೀಮನನ್ನು ಕಪಟ ಯೋಧ ಎನ್ನುತ್ತದೆ, ಎಂದು ಹೇಳಿ ಹೊರಡುತ್ತಾನೆ.",
+    "back": "Balarama does not agree. The world calls Bhima a crooked warrior, saying thus he leaves.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Does a foul blow spoil a just win?",
+    "text": "ಒಂದು ಅಧರ್ಮದ ಏಟು ನ್ಯಾಯದ ಗೆಲುವನ್ನು ಕೆಡಿಸುತ್ತದೆಯೇ?",
+    "back": "Does one unrighteous blow destroy a just win?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: the winners fall asleep, and one man creeps into their camp.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಗೆದ್ದವರು ಮಲಗುತ್ತಾರೆ, ಒಬ್ಬ ಅವರ ಶಿಬಿರಕ್ಕೆ ನುಸುಳುತ್ತಾನೆ.",
+    "back": "Next story: the winners sleep, one into their camp sneaks.",
+    "problems": []
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "line": "hook",
+    "english": "Which of your children would you sell?",
+    "text": "உங்கள் பிள்ளைகளில் யாரை விற்பீர்கள்?",
+    "back": "Which of your children will you sell?",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "A god stole a king's sacrificial horse. Now a man must die in its place, says the priest.",
+    "text": "ஓர் அரசனின் யாகக் குதிரையை ஒரு தேவன் திருடிவிட்டான். இப்போது அதற்குப் பதிலாக ஒரு மனிதன் சாக வேண்டும், என்கிறார் புரோகிதர்.",
+    "back": "A god stole a king's sacrificial horse. Now in its place a man must die, says the priest.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "The king offers a hermit a hundred thousand cows for one son.",
+    "text": "ஒரு மகனுக்கு ஒரு லட்சம் பசுக்கள் தருவதாக அரசன் ஒரு முனிவரிடம் சொல்கிறான்.",
+    "back": "The king tells a sage that he will give a hundred thousand cows for one son.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Never my eldest, says the father. Not my youngest, says the mother.",
+    "text": "மூத்தவனை ஒருபோதும் தரமாட்டேன், என்கிறார் தந்தை. கடைசி மகனைத் தரமாட்டேன், என்கிறாள் தாய்.",
+    "back": "I will never give the eldest, says the father. I will not give the last son, says the mother.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "So the middle son speaks. Then I am the one you sell. Take me.",
+    "text": "அதனால் நடு மகன் பேசுகிறான். அப்படியென்றால் நீங்கள் விற்பது என்னைத்தான். என்னை அழைத்துச் செல்லுங்கள்.",
+    "back": "So the middle son speaks. Then you are selling me. Take me and go.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "என்னை அழைத்துச் செல்லுங்கள்",
+        "issue": "The English says 'Take me,' but the Tamil adds 'and go' (அழைத்துச் செல்லுங்கள்)."
+      },
+      {
+        "kind": "meaning",
+        "words": "அப்படியென்றால் நீங்கள் விற்பது என்னைத்தான்",
+        "issue": "The English says 'Then I am the one you sell,' but the Tamil says 'Then you are selling me,' which is a different construction with the same basic meaning."
+      }
+    ]
+  },
+  {
+    "line": "beat 5",
+    "english": "On the road, he sees his uncle, a sage, and runs to him, weeping.",
+    "text": "வழியில் முனிவரான தன் தாய்மாமனைப் பார்த்து, அழுதபடி அவரிடம் ஓடுகிறான்.",
+    "back": "On the road, seeing his uncle who is a sage, he runs to him weeping.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "I have no father, he says, and no mother. Save me.",
+    "text": "எனக்குத் தந்தை இல்லை, என்கிறான், தாயும் இல்லை. என்னைக் காப்பாற்றுங்கள்.",
+    "back": "I have no father, he says, and no mother. Save me.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "The sage tells his own sons to die in the boy's place. They mock him. He curses them.",
+    "text": "சிறுவனுக்குப் பதிலாகச் சாகும்படி முனிவர் தன் மகன்களிடம் சொல்கிறார். அவர்கள் அவரைக் கேலி செய்கிறார்கள். அவர் அவர்களைச் சபிக்கிறார்.",
+    "back": "The sage tells his own sons to die in place of the boy. They mock him. He curses them.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "Then he teaches the boy two hymns.",
+    "text": "பிறகு சிறுவனுக்கு இரண்டு துதிகளைக் கற்றுத் தருகிறார்.",
+    "back": "Then he teaches two hymns to the boy.",
+    "problems": []
+  },
+  {
+    "line": "beat 9",
+    "english": "Tied to the post, he sings. And the gods let him live.",
+    "text": "கம்பத்தில் கட்டப்பட்ட நிலையில், அவன் பாடுகிறான். தேவர்கள் அவனை வாழ விடுகிறார்கள்.",
+    "back": "In a state of being tied to the post, he sings. The gods let him live.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Who failed him more: his father, or his mother?",
+    "text": "அவனுக்கு அதிக அநீதி செய்தது யார்: தந்தையா, தாயா?",
+    "back": "Who did more injustice to him: father, or mother?",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "அதிக அநீதி செய்தது",
+        "issue": "The Tamil says 'did more injustice' but the approved English says 'failed him more'; 'injustice' is a stronger and more specific meaning than 'failed'."
+      }
+    ]
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Karna lies to his teacher, to learn a forbidden weapon.",
+    "text": "அடுத்த கதை: தடைசெய்யப்பட்ட ஓர் அஸ்திரத்தைக் கற்க, கர்ணன் தன் குருவிடம் பொய் சொல்கிறான்.",
+    "back": "Next story: To learn a forbidden weapon, Karna lies to his teacher.",
+    "problems": []
+  }
+]

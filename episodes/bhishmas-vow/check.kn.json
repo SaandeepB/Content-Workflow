@@ -1,0 +1,85 @@
+[
+  {
+    "line": "hook",
+    "english": "The king falls in love. His son pays.",
+    "text": "ರಾಜ ಪ್ರೀತಿಯಲ್ಲಿ ಬೀಳುತ್ತಾನೆ. ಬೆಲೆ ತೆರುವುದು ಅವನ ಮಗ.",
+    "back": "The king falls in love. His son is the one who pays.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "King Shantanu wants to marry a fisherman's daughter.",
+    "text": "ರಾಜ ಶಂತನು ಮೀನುಗಾರನ ಮಗಳನ್ನು ಮದುವೆಯಾಗಲು ಬಯಸುತ್ತಾನೆ.",
+    "back": "King Shantanu wants to marry a fisherman's daughter.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Her father has one condition. Her son must be king. But Shantanu already has an heir, Devavrata. He goes home miserable.",
+    "text": "ಅವಳ ತಂದೆಯದು ಒಂದೇ ಷರತ್ತು. ಅವಳ ಮಗನೇ ರಾಜನಾಗಬೇಕು. ಆದರೆ ಶಂತನುವಿಗೆ ಆಗಲೇ ಉತ್ತರಾಧಿಕಾರಿ ಇದ್ದಾನೆ, ದೇವವ್ರತ. ರಾಜ ದುಃಖದಿಂದ ಮನೆಗೆ ಮರಳುತ್ತಾನೆ.",
+    "back": "Her father has one condition. Her son must become king. But Shantanu already has an heir, Devavrata. The king returns home in sorrow.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "Devavrata asks what is wrong. I do not want another wife, says the king. But if you die, our line may end.",
+    "text": "ಏನಾಯಿತು ಎಂದು ದೇವವ್ರತ ಕೇಳುತ್ತಾನೆ. ನನಗೆ ಇನ್ನೊಬ್ಬ ಹೆಂಡತಿ ಬೇಡ, ಎನ್ನುತ್ತಾನೆ ರಾಜ. ಆದರೆ ನೀನು ಸತ್ತರೆ, ವಂಶ ನಿಲ್ಲಬಹುದು.",
+    "back": "Devavrata asks what happened. I do not want another wife, says the king. But if you die, the lineage may end.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "A minister tells him the truth. So the prince goes to the fisherman on his father's behalf.",
+    "text": "ಒಬ್ಬ ಮಂತ್ರಿ ಅವನಿಗೆ ನಿಜ ಹೇಳುತ್ತಾನೆ. ಆಗ ರಾಜಕುಮಾರ ತಂದೆಯ ಪರವಾಗಿ ಮೀನುಗಾರನ ಬಳಿ ಹೋಗುತ್ತಾನೆ.",
+    "back": "A minister tells him the truth. Then the prince goes to the fisherman on behalf of the father.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "No rival of yours is safe, says the fisherman. Then her son will be king, says the prince.",
+    "text": "ನಿನ್ನ ಯಾವ ಪ್ರತಿಸ್ಪರ್ಧಿಯೂ ಸುರಕ್ಷಿತನಲ್ಲ, ಎನ್ನುತ್ತಾನೆ ಮೀನುಗಾರ. ಹಾಗಾದರೆ ಅವಳ ಮಗನೇ ರಾಜನಾಗುತ್ತಾನೆ, ಎನ್ನುತ್ತಾನೆ ರಾಜಕುಮಾರ.",
+    "back": "No rival of yours is safe, says the fisherman. Then her son himself will become king, says the prince.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "words": "ಅವಳ ಮಗನೇ",
+        "issue": "The emphatic particle 'ನೇ' adds emphasis ('himself') not present in the English 'her son'."
+      }
+    ]
+  },
+  {
+    "line": "beat 6",
+    "english": "But what about your children? So the prince makes a second vow: from today, a life of celibacy.",
+    "text": "ಆದರೆ ನಿನ್ನ ಮಕ್ಕಳು? ಆಗ ರಾಜಕುಮಾರ ಎರಡನೇ ಪ್ರತಿಜ್ಞೆ ಮಾಡುತ್ತಾನೆ: ಇಂದಿನಿಂದ ಜೀವನಪೂರ್ತಿ ಬ್ರಹ್ಮಚರ್ಯ.",
+    "back": "But your children? Then the prince makes a second vow: from today, lifelong celibacy.",
+    "problems": []
+  },
+  {
+    "line": "beat 7",
+    "english": "Flowers fall from the sky. The gods name him Bhishma, the terrible. He calls the girl mother, and takes her home.",
+    "text": "ಆಕಾಶದಿಂದ ಹೂಗಳು ಸುರಿಯುತ್ತವೆ. ದೇವತೆಗಳು ಅವನಿಗೆ ಭೀಷ್ಮ, ಅಂದರೆ ಭಯಂಕರ, ಎಂದು ಹೆಸರಿಡುತ್ತಾರೆ. ಅವನು ಅವಳನ್ನು ಅಮ್ಮಾ ಎಂದು ಕರೆದು, ಮನೆಗೆ ಕರೆದೊಯ್ಯುತ್ತಾನೆ.",
+    "back": "Flowers fall from the sky. The gods name him Bhishma, that is terrible. He calls her mother, and takes her home.",
+    "problems": []
+  },
+  {
+    "line": "beat 8",
+    "english": "The delighted king gives him a gift: death will come only when Bhishma allows it.",
+    "text": "ಸಂತೋಷಗೊಂಡ ರಾಜ ಅವನಿಗೆ ಒಂದು ವರ ಕೊಡುತ್ತಾನೆ: ಭೀಷ್ಮ ಅನುಮತಿ ಕೊಟ್ಟಾಗ ಮಾತ್ರ ಸಾವು ಬರುತ್ತದೆ.",
+    "back": "The delighted king gives him a boon: death will come only when Bhishma gives permission.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Should a son pay for his father's happiness?",
+    "text": "ತಂದೆಯ ಸುಖಕ್ಕಾಗಿ ಮಗ ಬೆಲೆ ತೆರಬೇಕೇ?",
+    "back": "Should a son pay for the father's happiness?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: Bhishma carries off three princesses. One loves another king.",
+    "text": "ಮುಂದಿನ ಕಥೆ: ಭೀಷ್ಮ ಮೂವರು ರಾಜಕುಮಾರಿಯರನ್ನು ಹೊತ್ತೊಯ್ಯುತ್ತಾನೆ. ಒಬ್ಬಳು ಬೇರೊಬ್ಬ ರಾಜನನ್ನು ಪ್ರೀತಿಸುತ್ತಾಳೆ.",
+    "back": "Next story: Bhishma carries off three princesses. One loves another king.",
+    "problems": []
+  }
+]

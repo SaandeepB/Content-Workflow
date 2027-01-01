@@ -1,0 +1,84 @@
+[
+  {
+    "line": "hook",
+    "english": "A king gambles away his brothers, then himself, then his wife.",
+    "text": "ஒரு மன்னன் சூதாட்டத்தில் தன் தம்பிகளை, பிறகு தன்னையே, பிறகு தன் மனைவியை இழக்கிறான்.",
+    "back": "A king loses his younger brothers in gambling, then himself, then his wife.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Duryodhana has won, and he sends for Draupadi. She sends back a question. Whom did Yudhishthira lose first, himself or me?",
+    "text": "துரியோதனன் வென்றுவிட்டான், திரௌபதியை அழைத்துவரச் சொல்கிறான். அவள் ஒரு கேள்வியைத் திருப்பி அனுப்புகிறாள். யுதிஷ்டிரர் முதலில் யாரை இழந்தார், தன்னையா, என்னையா?",
+    "back": "Duryodhana has won, and tells them to bring Draupadi. She sends back a question. Yudhishthira first whom did he lose, himself or me?",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Because if he had already lost himself, was she still his to stake? Yudhishthira gives no answer. The whole hall looks down.",
+    "text": "ஏனென்றால் தன்னையே முதலில் இழந்திருந்தால், அவளைப் பணயம் வைக்க அவருக்கு உரிமை இருந்ததா? யுதிஷ்டிரர் பதில் சொல்லவில்லை. சபை முழுவதும் தலைகுனிகிறது.",
+    "back": "Because if he had already lost himself first, did he have the right to stake her? Yudhishthira did not answer. The whole assembly bows its head.",
+    "problems": []
+  },
+  {
+    "line": "beat 3",
+    "english": "So Dussasana drags her in by the hair. Karna laughs out loud.",
+    "text": "அதனால் துச்சாதனன் அவளைக் கூந்தலைப் பிடித்து உள்ளே இழுத்து வருகிறான். கர்ணன் உரக்கச் சிரிக்கிறான்.",
+    "back": "So Dushasana pulls her inside by the hair. Karna laughs loudly.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "Bhishma says a man with nothing cannot stake what belongs to others. But a wife, he says, is under her husband's orders. He cannot decide.",
+    "text": "ஒன்றுமில்லாதவன் பிறருடையதைப் பணயம் வைக்க முடியாது என்கிறார் பீஷ்மர். ஆனால் மனைவி கணவனின் கட்டளைக்கு உட்பட்டவள் என்றும் சொல்கிறார். அவரால் முடிவு செய்ய முடியவில்லை.",
+    "back": "A man with nothing cannot stake what belongs to others, says Bhishma. But a wife is under her husband's orders, he also says. He cannot make a decision.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "One young prince, Vikarna, says it plainly: she was not won. Karna calls him a fool.",
+    "text": "விகர்ணன் என்ற இளம் இளவரசன் தெளிவாகச் சொல்கிறான்: அவளை யாரும் வெல்லவில்லை. கர்ணன் அவனை முட்டாள் என்கிறான்.",
+    "back": "The young prince named Vikarna says clearly: no one has won her. Karna calls him a fool.",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Dussasana pulls at her robe. She cries out to Krishna. Another robe appears, and another, hundreds of them, until he sits down, tired and ashamed.",
+    "text": "துச்சாதனன் அவள் ஆடையை இழுக்கிறான். அவள் கிருஷ்ணரை அழைக்கிறாள். இன்னொரு ஆடை வருகிறது, மீண்டும் ஒன்று, நூற்றுக்கணக்கில், கடைசியில் அவன் களைத்து, வெட்கத்தோடு உட்காருகிறான்.",
+    "back": "Dushasana pulls her garment. She calls Krishna. Another garment comes, again one, in hundreds, finally he tired, with shame sits down.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "அவள் ஆடையை",
+        "issue": "should be genitive 'அவளது ஆடையை' to mean 'her garment'"
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "The kings applaud her. But the Kauravas still do not answer her question.",
+    "text": "மன்னர்கள் அவளைப் பாராட்டுகிறார்கள். ஆனால் கௌரவர்கள் இன்னும் அவள் கேள்விக்குப் பதில் சொல்லவில்லை.",
+    "back": "The kings praise her. But the Kauravas still have not answered her question.",
+    "problems": [
+      {
+        "kind": "language",
+        "words": "அவள் கேள்விக்குப்",
+        "issue": "should be genitive 'அவளது கேள்விக்குப்' to mean 'her question'"
+      }
+    ]
+  },
+  {
+    "line": "closing question",
+    "english": "Can a man who lost himself stake anyone else?",
+    "text": "தன்னையே இழந்தவன் வேறொருவரைப் பணயம் வைக்க முடியுமா?",
+    "back": "Can one who lost himself stake another person?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: four brothers drink from a lake, and die.",
+    "text": "அடுத்த கதை: நான்கு சகோதரர்கள் ஒரு ஏரியின் நீரைக் குடித்து, இறக்கிறார்கள்.",
+    "back": "Next story: four brothers drink a lake's water and die.",
+    "problems": []
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "line": "hook",
+    "english": "A prince cheerfully cuts off his own thumb, because a teacher asks for it.",
+    "hindi": "एक राजकुमार ख़ुशी से अपना अंगूठा काट देता है, क्योंकि गुरु ने उसे माँगा है।",
+    "back": "A prince cuts off his own thumb happily, because the teacher asked for it.",
+    "problems": []
+  },
+  {
+    "line": "beat 1",
+    "english": "Drona trains the Kuru princes. He tells his favorite, Arjuna, that no archer in the world will be his equal.",
+    "hindi": "द्रोण कुरु राजकुमारों को सिखाते हैं। वे प्रिय शिष्य अर्जुन से कहते हैं कि दुनिया में कोई धनुर्धर उसके बराबर नहीं होगा।",
+    "back": "Drona teaches the Kuru princes. He tells his dear disciple Arjuna that no archer in the world will be equal to him.",
+    "problems": []
+  },
+  {
+    "line": "beat 2",
+    "english": "Then Ekalavya comes to learn. He is the Nishada king's son. Drona turns him away: he is a Nishada who might one day outshine the high-born students.",
+    "hindi": "फिर एकलव्य सीखने आता है। वह निषादराज का बेटा है। द्रोण उसे लौटा देते हैं: वह निषाद है, और ऊँचे कुल के शिष्यों से आगे निकल सकता है।",
+    "back": "Then Ekalavya comes to learn. He is the son of the Nishada king. Drona turns him away: he is a Nishada, and can surpass the high-born students.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "और ऊँचे कुल के शिष्यों से आगे निकल सकता है",
+        "issue": "Drops 'one day' and renders 'outshine' as 'surpass'."
+      }
+    ]
+  },
+  {
+    "line": "beat 3",
+    "english": "So Ekalavya shapes a Drona out of clay in the forest, and trains before it until shooting comes easily.",
+    "hindi": "एकलव्य जंगल में मिट्टी से द्रोण की मूर्ति बनाता है, और उसके सामने अभ्यास करता है, जब तक बाण चलाना आसान न हो जाए।",
+    "back": "Ekalavya makes a statue of Drona out of clay in the forest, and practices in front of it until shooting becomes easy.",
+    "problems": []
+  },
+  {
+    "line": "beat 4",
+    "english": "One day a dog barks at him. He puts seven arrows in its mouth before it can close it. The princes are amazed.",
+    "hindi": "एक दिन एक कुत्ता उस पर भौंकता है। उसके मुँह बंद करने से पहले वह उसमें सात बाण मार देता है। राजकुमार दंग रह जाते हैं।",
+    "back": "One day a dog barks at him. Before it closes its mouth, he puts seven arrows in it. The princes are stunned.",
+    "problems": []
+  },
+  {
+    "line": "beat 5",
+    "english": "Arjuna goes to Drona alone. You said no student would be my equal. Why is this one better?",
+    "hindi": "अर्जुन अकेले द्रोण के पास जाता है। आपने कहा था कि कोई शिष्य मेरे बराबर नहीं होगा। फिर यह मुझसे बेहतर क्यों है?",
+    "back": "Arjuna goes to Drona alone. You had said that no student would be my equal. Then why is this one better than me?",
+    "problems": []
+  },
+  {
+    "line": "beat 6",
+    "english": "Drona finds Ekalavya. If you are really my student, pay my fee. Ekalavya offers anything. Drona names his right thumb.",
+    "hindi": "द्रोण एकलव्य से मिलते हैं। अगर तुम सच में मेरे शिष्य हो, तो गुरुदक्षिणा दो। एकलव्य कुछ भी देने को तैयार है। द्रोण उसका दाहिना अंगूठा माँगते हैं।",
+    "back": "Drona meets Ekalavya. If you are really my student, give guru dakshina. Ekalavya is ready to give anything. Drona asks for his right thumb.",
+    "problems": [
+      {
+        "kind": "meaning",
+        "hindi": "द्रोण उसका दाहिना अंगूठा माँगते हैं",
+        "issue": "The English says Drona 'names' his right thumb, but the Hindi says Drona 'asks for' his right thumb."
+      }
+    ]
+  },
+  {
+    "line": "beat 7",
+    "english": "Ekalavya cuts it off at once. When he shoots again, his old speed is gone. So is Arjuna's jealousy.",
+    "hindi": "एकलव्य उसी पल उसे काट देता है। अब उसके बाणों में पहले जैसी तेज़ी नहीं रही। और अर्जुन की जलन भी नहीं।",
+    "back": "Ekalavya cuts it off at that moment. Now there is no such speed in his arrows as before. And Arjuna's jealousy is also gone.",
+    "problems": []
+  },
+  {
+    "line": "closing question",
+    "english": "Was Drona's fee ever fair?",
+    "hindi": "क्या द्रोण की गुरुदक्षिणा कभी जायज़ थी?",
+    "back": "Was Drona's guru-dakshina ever fair?",
+    "problems": []
+  },
+  {
+    "line": "teaser",
+    "english": "Next: a king gambles away his wife.",
+    "hindi": "अगली कहानी: एक राजा जुए में अपनी पत्नी को हार जाता है।",
+    "back": "Next story: a king loses his wife in gambling.",
+    "problems": []
+  }
+]

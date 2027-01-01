@@ -1,0 +1,278 @@
+{
+  "flags": [
+    {
+      "line": "beat 4",
+      "problem": "changed: The actor is Krishna. The passage names the speaker as Govinda, not Krishna."
+    },
+    {
+      "line": "teaser",
+      "problem": "missing: This event is the next one in the story.. The passages describe the event but do not indicate it is the next event in the narrative sequence."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Yudhishthira is famous for telling the truth. Today, one lie could save his army.",
+      "passage_ids": [
+        "MB-07-191-001g",
+        "MB-07-191-002a",
+        "MB-07-191-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira is famous for telling the truth.",
+          "evidence": "Drona firmly believed that Yudhishthira would never speak an untruth even for the sake of the sovereignty of the three worlds.",
+          "verdict": "supported",
+          "reason": "The passage records Drona's belief in Yudhishthira's absolute truthfulness, which supports the claim of his reputation for telling the truth."
+        },
+        {
+          "claim": "One lie could save his army.",
+          "evidence": "Save us, then, from Drona. under such circumstances, falsehood is better than truth.",
+          "verdict": "supported",
+          "reason": "The passage states that falsehood is preferable to truth in order to save the army from Drona."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Drona is destroying the Pandava army, and nobody can beat him while he is armed. Krishna sees one way. Tell him his son, Ashwatthama, is dead.",
+      "passage_ids": [
+        "MB-07-191-001a",
+        "MB-07-191-001b",
+        "MB-07-191-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Drona is destroying the Pandava army",
+          "evidence": "The great car-warriors of the Pandava army, endued with might and energy, though slaughtered, O king, by Drona's weapons",
+          "verdict": "supported",
+          "reason": "The passage states that the great car-warriors of the Pandava army were slaughtered by Drona's weapons."
+        },
+        {
+          "claim": "Nobody can beat Drona while he is armed",
+          "evidence": "There is none competent to even look at him in battle",
+          "verdict": "supported",
+          "reason": "The passage says no one is competent to look at him in battle and he is incapable of being vanquished by force while armed."
+        },
+        {
+          "claim": "Krishna sees one way",
+          "evidence": "adopt now some contrivance for gaining the victory, so that Drona of the golden car may not slay us all in battle",
+          "verdict": "supported",
+          "reason": "The passage attributes this advice to Kesava (Krishna), showing he sees a contrivance to stop Drona."
+        },
+        {
+          "claim": "The way is to tell Drona that his son Ashwatthama is dead",
+          "evidence": "Let sonic man, therefore, tell him that Aswatthaman, hath been slain in battle",
+          "verdict": "supported",
+          "reason": "The passage explicitly advises telling Drona that his son Aswatthaman has been slain in battle."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Arjuna does not approve. But Bhima kills an elephant that is also named Ashwatthama. Then he shouts it: Ashwatthama is dead!",
+      "passage_ids": [
+        "MB-07-191-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna does not approve the plan to tell Drona his son is dead.",
+          "evidence": "This advice, however, O kin was not approved by Kunti's son, Dhananjaya.",
+          "verdict": "supported",
+          "reason": "The passage identifies Kunti's son, Dhananjaya, as Arjuna and states the advice was not approved by him."
+        },
+        {
+          "claim": "Bhima kills an elephant named Aswatthaman.",
+          "evidence": "slew with a mace a foe-crushing, terrible and huge elephant named Aswatthaman",
+          "verdict": "supported",
+          "reason": "The passage explicitly states Bhima slew an elephant named Aswatthaman."
+        },
+        {
+          "claim": "Bhima shouts that Aswatthaman is dead.",
+          "evidence": "Bhimasena began to exclaim aloud, 'Aswatthaman hath been slain.'",
+          "verdict": "supported",
+          "reason": "The passage states Bhima began to exclaim aloud that Aswatthaman hath been slain."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Drona goes weak. Then he remembers how strong his son is, and doubts it. So he asks the one man he trusts to be honest: Yudhishthira.",
+      "passage_ids": [
+        "MB-07-191-001c",
+        "MB-07-191-001d",
+        "MB-07-191-001g"
+      ],
+      "claims": [
+        {
+          "claim": "Drona goes weak",
+          "evidence": "Drona's limbs seemed to dissolve like sands in water",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Drona remembers how strong his son is",
+          "evidence": "Recollecting however, the prowess of his son",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Drona doubts the report of his son's death",
+          "evidence": "he soon came to regard that intelligence as false",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Drona asks Yudhishthira",
+          "evidence": "he enquired of Kunti's son Yudhishthira as to whether his son (Aswatthaman) had been slain or not",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "Yudhishthira is the one man Drona trusts to be honest",
+          "evidence": "Drona firmly believed that Yudhishthira would never speak an untruth even for the sake of the sovereignty of the three worlds",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Krishna tells Yudhishthira that a lie to save a life is no sin.",
+      "passage_ids": [
+        "MB-07-191-002a"
+      ],
+      "claims": [
+        {
+          "claim": "The actor is Krishna",
+          "evidence": "Govinda, knowing that Drona, that foremost of warriors,",
+          "verdict": "changed",
+          "reason": "The passage names the speaker as Govinda, not Krishna."
+        },
+        {
+          "claim": "The actor tells Yudhishthira something",
+          "evidence": "Addressing Yudhishthira he said",
+          "verdict": "supported",
+          "reason": "The passage states that the speaker addressed Yudhishthira and spoke to him."
+        },
+        {
+          "claim": "The content is that a lie to save a life is no sin",
+          "evidence": "By telling an untruth for saving a life, one is not touched by sin.",
+          "verdict": "supported",
+          "reason": "The passage includes this exact statement as part of what was said to Yudhishthira."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "So Yudhishthira says it clearly. Ashwatthama is dead. Then he mumbles one more word: elephant.",
+      "passage_ids": [
+        "MB-07-191-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira says clearly that Ashwatthama is dead",
+          "evidence": "Yudhishthira distinctly said that Aswatthaman was dead",
+          "verdict": "supported",
+          "reason": "The passage states Yudhishthira distinctly said that Aswatthaman was dead, which corresponds to saying clearly that Ashwatthama is dead."
+        },
+        {
+          "claim": "Yudhishthira mumbles one more word after that statement",
+          "evidence": "adding indistinctly the world elephant (after the name)",
+          "verdict": "supported",
+          "reason": "The passage says he added indistinctly the world elephant after the name, indicating a second word was mumbled."
+        },
+        {
+          "claim": "The mumbled word is elephant",
+          "evidence": "the world elephant (after the name)",
+          "verdict": "supported",
+          "reason": "The passage includes the term elephant as the added word after the name."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Until that moment, his chariot had floated four fingers above the ground. Now it touches the earth.",
+      "passage_ids": [
+        "MB-07-191-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Yudhishthira's chariot had been at a height of four fingers above the ground until that moment",
+          "evidence": "Yudhishthira's car had stayed at a height of four fingers' breadth from the surface of the earth",
+          "verdict": "supported",
+          "reason": "The passage states the car remained at a height of four fingers' breadth from the earth before he spoke the untruth, which corresponds to the claim about the height until that moment."
+        },
+        {
+          "claim": "Yudhishthira's chariot now touches the earth",
+          "evidence": "his (vehicle and) animals touched the earth",
+          "verdict": "supported",
+          "reason": "The passage states that after he said the untruth, his vehicle and animals touched the earth, which matches the claim that the chariot now touches the earth."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Drona is broken by grief. In the end he lays down his weapons, sits in his chariot, and closes his eyes. That is how he is killed.",
+      "passage_ids": [
+        "MB-07-191-002c",
+        "MB-07-193-001g",
+        "MB-07-193-001h",
+        "MB-07-193-001j"
+      ],
+      "claims": [
+        {
+          "claim": "Drona is broken by grief",
+          "evidence": "the mighty car-warrior Drona, afflicted with grief, for the (supposed) death of his son, yielded to the influence of despair",
+          "verdict": "supported",
+          "reason": "The passage states Drona was afflicted with grief and yielded to despair."
+        },
+        {
+          "claim": "In the end he lays down his weapons",
+          "evidence": "Laying aside his weapons then in that battle",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Drona laid aside his weapons."
+        },
+        {
+          "claim": "He sits in his chariot",
+          "evidence": "sitting down on the terrace of his car",
+          "verdict": "supported",
+          "reason": "The passage says he sat down on the terrace of his car."
+        },
+        {
+          "claim": "He closes his eyes",
+          "evidence": "and closing his eyes",
+          "verdict": "supported",
+          "reason": "The passage mentions Drona closed his eyes."
+        },
+        {
+          "claim": "That is how he is killed",
+          "evidence": "Thy troops beheld Drona slain even thus in that battle",
+          "verdict": "supported",
+          "reason": "The passage states Drona was slain in that battle after laying aside weapons and sitting in his car."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: the earth swallows Karna's chariot wheel.",
+      "passage_ids": [
+        "MB-08-090-002k"
+      ],
+      "claims": [
+        {
+          "claim": "The earth swallows a wheel of Karna's chariot.",
+          "evidence": "the earth swallowed up one of wheels of Karna's car",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that the earth swallowed a wheel of Karna's car."
+        },
+        {
+          "claim": "This event is the next one in the story.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages describe the event but do not indicate it is the next event in the narrative sequence."
+        }
+      ]
+    }
+  ]
+}

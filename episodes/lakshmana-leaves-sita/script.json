@@ -1,0 +1,83 @@
+{
+  "hook": {
+    "text": "Save your brother, or obey him?",
+    "passage_ids": [
+      "RM-03-043-005k",
+      "RM-03-045-001b",
+      "RM-03-045-005d"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Rama has gone hunting. He told his brother Lakshmana to guard his wife, Sita.",
+      "passage_ids": [
+        "RM-03-043-005k",
+        "RM-03-043-005l",
+        "RM-03-044-001a"
+      ]
+    },
+    {
+      "text": "Then a cry comes, in Rama's voice. Run, says Sita. Save him.",
+      "passage_ids": [
+        "RM-03-044-001h",
+        "RM-03-045-001a",
+        "RM-03-045-001b"
+      ]
+    },
+    {
+      "text": "Lakshmana does not move. No one alive can beat Rama, he says. That was not his voice.",
+      "passage_ids": [
+        "RM-03-045-002",
+        "RM-03-045-005a",
+        "RM-03-045-005c"
+      ]
+    },
+    {
+      "text": "It is a giant's trick. He left you in my care.",
+      "passage_ids": [
+        "RM-03-045-005c",
+        "RM-03-045-005d"
+      ]
+    },
+    {
+      "text": "Sita is shaking with fear. You want him dead, she says, so that you can have me.",
+      "passage_ids": [
+        "RM-03-045-003a",
+        "RM-03-045-004",
+        "RM-03-045-006a"
+      ]
+    },
+    {
+      "text": "Her words burn him like boiling water. He begs the gods of the forest to keep her safe.",
+      "passage_ids": [
+        "RM-03-045-008b",
+        "RM-03-045-008c"
+      ]
+    },
+    {
+      "text": "Then he bows, and goes.",
+      "passage_ids": [
+        "RM-03-045-010b"
+      ]
+    },
+    {
+      "text": "But he was right. It was a trick. And now a holy man walks up to her. He is Ravana, king of the giants, in disguise.",
+      "passage_ids": [
+        "RM-03-044-001g",
+        "RM-03-044-001h",
+        "RM-03-046-002a",
+        "RM-03-046-002d",
+        "RM-03-051-001k"
+      ]
+    }
+  ],
+  "closing_question": "Would you have gone?",
+  "teaser": {
+    "text": "Next: a king wants to buy a boy. One son says, take me.",
+    "passage_ids": [
+      "RM-01-061-005a",
+      "RM-01-061-007"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}

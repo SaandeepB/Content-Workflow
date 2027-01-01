@@ -1,0 +1,86 @@
+{
+  "hook": {
+    "text": "Which of your children would you sell?",
+    "passage_ids": [
+      "RM-01-061-005a",
+      "RM-01-061-005b",
+      "RM-01-061-006a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "A god stole a king's sacrificial horse. Now a man must die in its place, says the priest.",
+      "passage_ids": [
+        "RM-01-061-003a",
+        "RM-01-061-003b"
+      ]
+    },
+    {
+      "text": "The king offers a hermit a hundred thousand cows for one son.",
+      "passage_ids": [
+        "RM-01-061-004b",
+        "RM-01-061-005a",
+        "RM-01-061-005b"
+      ]
+    },
+    {
+      "text": "Never my eldest, says the father. Not my youngest, says the mother.",
+      "passage_ids": [
+        "RM-01-061-006a",
+        "RM-01-061-006b"
+      ]
+    },
+    {
+      "text": "So the middle son speaks. Then I am the one you sell. Take me.",
+      "passage_ids": [
+        "RM-01-061-007"
+      ]
+    },
+    {
+      "text": "On the road, he sees his uncle, a sage, and runs to him, weeping.",
+      "passage_ids": [
+        "RM-01-062-001",
+        "RM-01-062-002a",
+        "RM-01-062-003a"
+      ]
+    },
+    {
+      "text": "I have no father, he says, and no mother. Save me.",
+      "passage_ids": [
+        "RM-01-062-002a"
+      ]
+    },
+    {
+      "text": "The sage tells his own sons to die in the boy's place. They mock him. He curses them.",
+      "passage_ids": [
+        "RM-01-062-003a",
+        "RM-01-062-003b",
+        "RM-01-062-004",
+        "RM-01-062-005"
+      ]
+    },
+    {
+      "text": "Then he teaches the boy two hymns.",
+      "passage_ids": [
+        "RM-01-062-006"
+      ]
+    },
+    {
+      "text": "Tied to the post, he sings. And the gods let him live.",
+      "passage_ids": [
+        "RM-01-062-008a",
+        "RM-01-062-008b"
+      ]
+    }
+  ],
+  "closing_question": "Who failed him more: his father, or his mother?",
+  "teaser": {
+    "text": "Next: Karna lies to his teacher, to learn a forbidden weapon.",
+    "passage_ids": [
+      "MB-12-002-002b",
+      "MB-12-002-002c",
+      "MB-12-003-001e"
+    ]
+  },
+  "telling": "Valmiki's Ramayana"
+}
