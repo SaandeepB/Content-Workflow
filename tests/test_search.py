@@ -21,6 +21,12 @@ KEY = {
     "karnas-armour": ["MB-03-298-002c", "MB-03-308-005a"], "kunti-and-karna": ["MB-05-145-002a", "MB-05-146-002a"],
     "krishna-dances": ["MB-07-179-004h", "MB-07-180-001a"], "draupadis-justice": ["MB-10-011-003b", "MB-10-016-010"],
     "gandharis-curse": ["MB-11-025-003a", "MB-11-025-004"], "heaven-without-them": ["MB-18-002-010", "MB-18-003-002a"],
+    # Shortlist for 31-40, approved on 2027-01-01.
+    "krishna-or-his-army": ["MB-05-007-001c", "MB-05-007-002a"], "abhimanyu-in-the-ring": ["MB-07-033-002", "MB-07-041-001c", "MB-07-046-001f"],
+    "savitri-follows-death": ["MB-03-292-002d", "MB-03-295-002j"], "nala-leaves-damayanti": ["MB-03-061-001e", "MB-03-062-002d"],
+    "gangas-children": ["MB-01-098-001b", "MB-01-098-001c"], "arjuna-fights-his-son": ["MB-14-079-001a", "MB-14-081-001c"],
+    "jatayu-fights-ravana": ["RM-03-050-001i", "RM-03-051-002d"], "hawk-and-the-pigeon": ["MB-03-131-002", "MB-03-131-004"],
+    "kacha-refuses-devayani": ["MB-01-076-008", "MB-01-077-003"], "sitas-fire": ["RM-06-117-001e", "RM-06-118-005", "RM-06-120-003b"],
     "yayatis-youth": ["MB-01-084-007", "MB-01-085-001b"],
     "elephant-at-the-pit": ["MB-11-005-002b", "MB-11-006-002b"], "vishvamitra-starts-again": ["RM-01-063-003b", "RM-01-064-002d", "RM-01-065-001c"],
 }

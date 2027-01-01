@@ -1,0 +1,78 @@
+{
+  "hook": {
+    "text": "Fight me, my son, or be ashamed.",
+    "passage_ids": [
+      "MB-14-079-001a"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Arjuna is guarding the king's sacred horse. It has wandered into his own son's kingdom.",
+      "passage_ids": [
+        "MB-14-079-001a",
+        "MB-14-081-001f"
+      ]
+    },
+    {
+      "text": "The son comes out humbly, with treasure. Arjuna is angry.",
+      "passage_ids": [
+        "MB-14-079-001a"
+      ]
+    },
+    {
+      "text": "I came here to fight, he says. This is not how a warrior behaves.",
+      "passage_ids": [
+        "MB-14-079-001a"
+      ]
+    },
+    {
+      "text": "The boy hangs his head. Then his stepmother, Ulupi, appears. Fight him, she says. It will please him.",
+      "passage_ids": [
+        "MB-14-079-001b"
+      ]
+    },
+    {
+      "text": "So he fights. His arrow goes through Arjuna's shoulder. Excellent, says his father.",
+      "passage_ids": [
+        "MB-14-079-001d"
+      ]
+    },
+    {
+      "text": "The next strikes his chest. Arjuna falls. His son falls too, from grief.",
+      "passage_ids": [
+        "MB-14-079-001f"
+      ]
+    },
+    {
+      "text": "But Ulupi has a gem that wakes the dead. Arjuna opens his eyes.",
+      "passage_ids": [
+        "MB-14-080-003a",
+        "MB-14-080-003b"
+      ]
+    },
+    {
+      "text": "You killed Bhishma unfairly, she says, and you were cursed for it.",
+      "passage_ids": [
+        "MB-14-081-001b",
+        "MB-14-081-001c"
+      ]
+    },
+    {
+      "text": "Only your son could free you, by striking you down.",
+      "passage_ids": [
+        "MB-14-081-001c",
+        "MB-14-081-001d"
+      ]
+    }
+  ],
+  "closing_question": "If your father ordered you to fight him, would you?",
+  "teaser": {
+    "text": "Next: one old bird tries to stop Ravana.",
+    "passage_ids": [
+      "RM-03-050-001a",
+      "RM-03-050-001i",
+      "RM-03-051-001k"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

@@ -677,3 +677,69 @@ date,step,what,inr_before_gst,basis
 2026-12-31,check,heaven-without-them Kannada (1 calls),0.13,computed from API usage
 2026-12-31,check,karnas-armour Kannada (1 calls),0.13,computed from API usage
 2026-12-31,check,krishna-dances Kannada (1 calls),0.07,computed from API usage
+2027-01-01,voice,kumbhakarna-fights Telugu (12 calls),1.68,computed from API usage
+2027-01-01,voice,kumbhakarna-fights Hindi (12 calls),1.61,computed from API usage
+2027-01-01,voice,kumbhakarna-fights Tamil (12 calls),1.95,computed from API usage
+2027-01-01,voice,kumbhakarna-fights Kannada (12 calls),1.74,computed from API usage
+2027-01-01,voice,bharatas-refusal Telugu (12 calls),1.72,computed from API usage
+2027-01-01,voice,bharatas-refusal Hindi (12 calls),1.66,computed from API usage
+2027-01-01,voice,bharatas-refusal Tamil (12 calls),2.01,computed from API usage
+2027-01-01,voice,bharatas-refusal Kannada (12 calls),1.73,computed from API usage
+2027-01-01,voice,lakshmana-leaves-sita Telugu (11 calls),1.56,computed from API usage
+2027-01-01,voice,lakshmana-leaves-sita Hindi (11 calls),1.56,computed from API usage
+2027-01-01,voice,lakshmana-leaves-sita Tamil (11 calls),1.82,computed from API usage
+2027-01-01,voice,lakshmana-leaves-sita Kannada (11 calls),1.60,computed from API usage
+2027-01-01,voice,the-middle-son Telugu (12 calls),1.68,computed from API usage
+2027-01-01,voice,the-middle-son Hindi (12 calls),1.60,computed from API usage
+2027-01-01,voice,the-middle-son Tamil (12 calls),1.92,computed from API usage
+2027-01-01,voice,the-middle-son Kannada (12 calls),1.68,computed from API usage
+2027-01-01,voice,karnas-lie Telugu (12 calls),1.75,computed from API usage
+2027-01-01,voice,karnas-lie Hindi (12 calls),1.71,computed from API usage
+2027-01-01,voice,karnas-lie Tamil (12 calls),1.93,computed from API usage
+2027-01-01,voice,karnas-lie Kannada (12 calls),1.66,computed from API usage
+2027-01-01,voice,karnas-armour Telugu (11 calls),1.64,computed from API usage
+2027-01-01,voice,karnas-armour Hindi (11 calls),1.60,computed from API usage
+2027-01-01,voice,karnas-armour Tamil (11 calls),1.90,computed from API usage
+2027-01-01,voice,karnas-armour Kannada (11 calls),1.67,computed from API usage
+2027-01-01,voice,kunti-and-karna Telugu (11 calls),1.68,computed from API usage
+2027-01-01,voice,kunti-and-karna Hindi (11 calls),1.60,computed from API usage
+2027-01-01,voice,kunti-and-karna Tamil (11 calls),1.87,computed from API usage
+2027-01-01,voice,kunti-and-karna Kannada (11 calls),1.61,computed from API usage
+2027-01-01,voice,krishna-dances Telugu (11 calls),1.75,computed from API usage
+2027-01-01,voice,krishna-dances Hindi (11 calls),1.70,computed from API usage
+2027-01-01,voice,krishna-dances Tamil (11 calls),1.99,computed from API usage
+2027-01-01,voice,krishna-dances Kannada (11 calls),1.64,computed from API usage
+2027-01-01,voice,draupadis-justice Telugu (12 calls),1.47,computed from API usage
+2027-01-01,voice,draupadis-justice Hindi (12 calls),1.51,computed from API usage
+2027-01-01,voice,draupadis-justice Tamil (12 calls),1.75,computed from API usage
+2027-01-01,voice,draupadis-justice Kannada (12 calls),1.53,computed from API usage
+2027-01-01,voice,gandharis-curse Telugu (11 calls),1.47,computed from API usage
+2027-01-01,voice,gandharis-curse Hindi (11 calls),1.47,computed from API usage
+2027-01-01,voice,gandharis-curse Tamil (11 calls),1.72,computed from API usage
+2027-01-01,voice,gandharis-curse Kannada (11 calls),1.45,computed from API usage
+2027-01-01,voice,heaven-without-them Telugu (11 calls),1.63,computed from API usage
+2027-01-01,voice,heaven-without-them Hindi (11 calls),1.59,computed from API usage
+2027-01-01,voice,heaven-without-them Tamil (11 calls),1.84,computed from API usage
+2027-01-01,voice,heaven-without-them Kannada (11 calls),1.61,computed from API usage
+2027-01-01,check,krishna-or-his-army (11 calls),2.05,computed from API usage
+2027-01-01,check,abhimanyu-in-the-ring (11 calls),1.99,computed from API usage
+2027-01-01,check,savitri-follows-death (11 calls),2.00,computed from API usage
+2027-01-01,check,nala-leaves-damayanti (12 calls),2.55,computed from API usage
+2027-01-01,check,gangas-children (11 calls),2.23,computed from API usage
+2027-01-01,check,arjuna-fights-his-son (11 calls),2.24,computed from API usage
+2027-01-01,check,jatayu-fights-ravana (12 calls),2.38,computed from API usage
+2027-01-01,check,hawk-and-the-pigeon (12 calls),2.22,computed from API usage
+2027-01-01,check,kacha-refuses-devayani (12 calls),2.58,computed from API usage
+2027-01-01,check,sitas-fire (11 calls),2.22,computed from API usage
+2027-01-01,check,krishna-or-his-army (3 calls),0.70,computed from API usage
+2027-01-01,check,abhimanyu-in-the-ring (3 calls),0.55,computed from API usage
+2027-01-01,check,savitri-follows-death (3 calls),0.56,computed from API usage
+2027-01-01,check,nala-leaves-damayanti (4 calls),0.74,computed from API usage
+2027-01-01,check,gangas-children (4 calls),0.81,computed from API usage
+2027-01-01,check,arjuna-fights-his-son (4 calls),0.81,computed from API usage
+2027-01-01,check,jatayu-fights-ravana (4 calls),0.85,computed from API usage
+2027-01-01,check,hawk-and-the-pigeon (6 calls),1.31,computed from API usage
+2027-01-01,check,kacha-refuses-devayani (4 calls),1.08,computed from API usage
+2027-01-01,check,sitas-fire (4 calls),0.79,computed from API usage
+2027-01-01,check,kacha-refuses-devayani (2 calls),0.63,computed from API usage
+2027-01-01,check,hawk-and-the-pigeon (4 calls),0.93,computed from API usage

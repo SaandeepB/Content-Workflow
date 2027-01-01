@@ -1,0 +1,308 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: Duryodhana is Arjuna's enemy.. The passages refer to Duryodhana as the royal son of Dhritarashtra and mention he sent secret emissaries to the Pandavas, but never explicitly state that he is Arjuna's enemy."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Choose: a whole army, or one unarmed friend.",
+      "passage_ids": [
+        "MB-05-007-001c",
+        "MB-05-007-001d"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna offers a whole army to one of the two.",
+          "evidence": "These soldiers, irresistible in battle, shall be sent to one of you",
+          "verdict": "supported",
+          "reason": "The passage states that the soldiers shall be sent to one of the two, matching the offer of a whole army."
+        },
+        {
+          "claim": "The other option is a friend to both parties.",
+          "evidence": "Arjuna and myself are both equally your friends",
+          "verdict": "supported",
+          "reason": "The passage indicates that Krishna is a friend to both Arjuna and Duryodhana."
+        },
+        {
+          "claim": "The other option is unarmed, as the speaker will lay down arms.",
+          "evidence": "I alone, resolved not to fight on the field, and laying down my arms, will go to the other",
+          "verdict": "supported",
+          "reason": "The passage explicitly says the speaker will lay down his arms and not fight, making him unarmed."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "War is coming. Arjuna and his enemy Duryodhana both want Krishna on their side.",
+      "passage_ids": [
+        "MB-05-007-001b",
+        "MB-05-007-003"
+      ],
+      "claims": [
+        {
+          "claim": "War is coming.",
+          "evidence": "It behoveth you to lend me your help in the impending war.",
+          "verdict": "supported",
+          "reason": "The passage contains the phrase 'impending war', indicating that war is coming."
+        },
+        {
+          "claim": "Arjuna wants Krishna on his side.",
+          "evidence": "I, therefore, ask you to fulfil my desire cherished for a long time.",
+          "verdict": "supported",
+          "reason": "Arjuna states he asks Krishna to fulfil his long-held desire, showing he wants Krishna on his side."
+        },
+        {
+          "claim": "Duryodhana wants Krishna on his side.",
+          "evidence": "It behoveth you to lend me your help in the impending war.",
+          "verdict": "supported",
+          "reason": "Duryodhana explicitly asks Krishna to lend him his help in the impending war."
+        },
+        {
+          "claim": "Duryodhana is Arjuna's enemy.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages refer to Duryodhana as the royal son of Dhritarashtra and mention he sent secret emissaries to the Pandavas, but never explicitly state that he is Arjuna's enemy."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "They reach his house on the same day, and find him asleep.",
+      "passage_ids": [
+        "MB-05-007-001a"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna and Duryodhana reach Krishna's house",
+          "evidence": "the two scions of the Kuru race, those tigers among men, on arriving there saw that Krishna was asleep",
+          "verdict": "supported",
+          "reason": "The passage states the two scions arrived and saw Krishna asleep, confirming they reached his dwelling."
+        },
+        {
+          "claim": "They do so on the same day",
+          "evidence": "on that very day the son of Kunti and Pandu, Dhananjaya, also speedily arrived at the beautiful city of the Anarta land",
+          "verdict": "supported",
+          "reason": "The passage notes Dhananjaya arrived on that very day, and the prince had already gone to the city, indicating both arrived the same day."
+        },
+        {
+          "claim": "They find Krishna asleep",
+          "evidence": "saw that Krishna was asleep",
+          "verdict": "supported",
+          "reason": "The passage explicitly records that they saw Krishna was asleep."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Duryodhana comes in first, and sits at his head. Arjuna stands behind the bed, hands joined.",
+      "passage_ids": [
+        "MB-05-007-001b"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana comes in first",
+          "evidence": "And after him entered that wearer of the diadem the magnanimous Arjuna",
+          "verdict": "supported",
+          "reason": "The passage states that Arjuna entered after Duryodhana, establishing that Duryodhana came first."
+        },
+        {
+          "claim": "Duryodhana sits at his head",
+          "evidence": "Duryodhana entered the room, and sat down on a fine seat at the head of the bed",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Duryodhana sat at the head of the bed."
+        },
+        {
+          "claim": "Arjuna stands behind the bed",
+          "evidence": "And stood at the back of the bed",
+          "verdict": "supported",
+          "reason": "The passage says Arjuna stood at the back of the bed, which corresponds to behind the bed."
+        },
+        {
+          "claim": "Arjuna has hands joined",
+          "evidence": "bowing and joining his hands",
+          "verdict": "supported",
+          "reason": "The passage states that Arjuna was joining his hands."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Krishna wakes, and sees Arjuna first. I will help you both, he says.",
+      "passage_ids": [
+        "MB-05-007-001b",
+        "MB-05-007-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna wakes",
+          "evidence": "And when the descendant of Vrishni, Krishna awoke",
+          "verdict": "supported",
+          "reason": "The passage states that Krishna awoke."
+        },
+        {
+          "claim": "Krishna sees Arjuna first",
+          "evidence": "he first cast his eyes on Arjuna",
+          "verdict": "supported",
+          "reason": "The passage states that he first cast his eyes on Arjuna."
+        },
+        {
+          "claim": "Krishna says he will help both",
+          "evidence": "On account of my having beheld Arjuna first, I shall, no doubt, lend my assistance, O Suyodhana, to both.",
+          "verdict": "supported",
+          "reason": "The passage records Krishna stating that he will lend his assistance to both."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "One of you gets my army. The other gets me, but I will not fight.",
+      "passage_ids": [
+        "MB-05-007-001c"
+      ],
+      "claims": [
+        {
+          "claim": "One of the two is to receive the army of soldiers.",
+          "evidence": "These soldiers, irresistible in battle, shall be sent to one of you",
+          "verdict": "supported",
+          "reason": "The passage states the soldiers shall be sent to one of the two visitors."
+        },
+        {
+          "claim": "The other is to receive Krishna himself.",
+          "evidence": "and I alone, resolved not to fight on the field, and laying down my arms, will go to the other.",
+          "verdict": "supported",
+          "reason": "The passage says Krishna will go to the other, meaning the other receives him."
+        },
+        {
+          "claim": "Krishna will not fight.",
+          "evidence": "resolved not to fight on the field",
+          "verdict": "supported",
+          "reason": "The passage explicitly states Krishna is resolved not to fight on the field."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "Arjuna may choose first. He chooses Krishna.",
+      "passage_ids": [
+        "MB-05-007-001d",
+        "MB-05-007-002a"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna is entitled to first choice",
+          "evidence": "Therefore, Dhananjaya, the son of Kunti, is entitled to first choice.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Dhananjaya (Arjuna) is entitled to first choice."
+        },
+        {
+          "claim": "Arjuna chooses Krishna",
+          "evidence": "Dhananjaya the son of Kunti selected Kesava who was not to fight on the battle-field",
+          "verdict": "supported",
+          "reason": "The passage states that Dhananjaya selected Kesava, who is Krishna."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "Duryodhana is delighted. He has the army. He thinks Arjuna has already lost.",
+      "passage_ids": [
+        "MB-05-007-002a",
+        "MB-05-007-003"
+      ],
+      "claims": [
+        {
+          "claim": "Duryodhana is delighted.",
+          "evidence": "he was exceedingly delighted",
+          "verdict": "supported",
+          "reason": "The passage states that after obtaining the troops, Duryodhana was exceedingly delighted."
+        },
+        {
+          "claim": "He has the army.",
+          "evidence": "Duryodhana selected for himself that entire army (composed of the Narayanas)",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Duryodhana selected the entire army and obtained those troops."
+        },
+        {
+          "claim": "He thinks Arjuna has already lost.",
+          "evidence": "he yet regarded Arjuna as already vanquished",
+          "verdict": "supported",
+          "reason": "The passage states that he regarded Arjuna as already vanquished."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Why pick me, asks Krishna, if I will not fight?",
+      "passage_ids": [
+        "MB-05-007-003"
+      ],
+      "claims": [
+        {
+          "claim": "Krishna asks a question.",
+          "evidence": "addressed Kiritin, saying, 'For what reason is it that you have selected me who will not fight at all?'",
+          "verdict": "supported",
+          "reason": "The passage records Krishna addressing Kiritin and speaking a question."
+        },
+        {
+          "claim": "The question is why he (me) was picked.",
+          "evidence": "For what reason is it that you have selected me",
+          "verdict": "supported",
+          "reason": "The quoted words explicitly ask for the reason of being selected."
+        },
+        {
+          "claim": "The condition is that the speaker will not fight.",
+          "evidence": "who will not fight at all",
+          "verdict": "supported",
+          "reason": "The passage states the selected person will not fight at all."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "I have always wanted you to drive my chariot, says Arjuna. And Krishna agrees.",
+      "passage_ids": [
+        "MB-05-007-004",
+        "MB-05-007-005"
+      ],
+      "claims": [
+        {
+          "claim": "Arjuna states he has always wanted Krishna to drive his chariot",
+          "evidence": "It hath been always my desire to have you for driving my car",
+          "verdict": "supported",
+          "reason": "The passage records Arjuna saying he has always desired to have Krishna for driving his car."
+        },
+        {
+          "claim": "Krishna agrees to act as his charioteer",
+          "evidence": "I will act as thy charioteer; let thy wish be fulfilled",
+          "verdict": "supported",
+          "reason": "The passage records Krishna saying he will act as the charioteer and fulfill the wish."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a boy is sent into a trap, and may not get out.",
+      "passage_ids": [
+        "MB-07-033-001c",
+        "MB-07-033-002"
+      ],
+      "claims": [
+        {
+          "claim": "A boy (the son of Subhadra) is sent into a trap (Drona's array) by Yudhishthira.",
+          "evidence": "Yudhishthira placed that heavy and unbearable burden on the son of Subhadra.",
+          "verdict": "supported",
+          "reason": "The passage states Yudhishthira places the burden on the son of Subhadra to destroy Drona's array, which the line describes as a trap."
+        },
+        {
+          "claim": "Abhimanyu states that he may not be able to come out.",
+          "evidence": "I shall not be able, however, to come out if any kind of danger overtakes me.",
+          "verdict": "supported",
+          "reason": "Abhimanyu explicitly states he will not be able to come out if danger overtakes him."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "flags": [
+    {
+      "line": "beat 4",
+      "problem": "missing: Yama is the lord of the dead. The passages refer to him as Yama and the lord of Pitris, but do not use the phrase 'lord of the dead'."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Death takes her husband. She follows him.",
+      "passage_ids": [
+        "MB-03-295-002a"
+      ],
+      "claims": [
+        {
+          "claim": "Yama takes the life of Satyavan (her husband).",
+          "evidence": "Yama by main force pulled out of the body of Satyavan",
+          "verdict": "supported",
+          "reason": "The passage states Yama forcibly removed Satyavan's life from his body."
+        },
+        {
+          "claim": "Satyavan is dead / his life is taken out.",
+          "evidence": "the body, deprived of breath, and shorn of lustre, and destitute of motion, became unsightly to behold.",
+          "verdict": "supported",
+          "reason": "The passage describes the body as deprived of breath and motion after life was taken out."
+        },
+        {
+          "claim": "Savitri follows Yama.",
+          "evidence": "the exalted Savitri, ever devoted to her lord and crowned with success in respect of her vows, began to follow Yama.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says Savitri began to follow Yama."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Savitri was warned. The man she chose would die within a year.",
+      "passage_ids": [
+        "MB-03-292-002d"
+      ],
+      "claims": [
+        {
+          "claim": "Savitri was warned",
+          "evidence": "Come, O Savitri, go thou and choose another for thy lord, O beautiful damsel!",
+          "verdict": "supported",
+          "reason": "The king directly addresses Savitri and tells her to choose another, which constitutes a warning about the man she has chosen."
+        },
+        {
+          "claim": "The man she chose would die within a year",
+          "evidence": "Satyavan will have to cast off his body within a year, his days being numbered!",
+          "verdict": "supported",
+          "reason": "The passage states that Satyavan will cast off his body within a year, and the context shows he is the man Savitri selected as her husband."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Choose another, said her father. I choose only once, she said.",
+      "passage_ids": [
+        "MB-03-292-002d"
+      ],
+      "claims": [
+        {
+          "claim": "Her father says to choose another",
+          "evidence": "Come, O Savitri, go thou and choose another for thy lord, O beautiful damsel!",
+          "verdict": "supported",
+          "reason": "The passage records the king (her father) telling Savitri to choose another for her lord after learning of Satyavan's fate."
+        },
+        {
+          "claim": "She says she chooses only once",
+          "evidence": "I have, for once, selected my husband. Twice I shall not select.",
+          "verdict": "supported",
+          "reason": "The passage records Savitri stating she has selected her husband once and will not select again."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Now that day has come. In the forest, he feels ill, and she takes his head in her lap.",
+      "passage_ids": [
+        "MB-03-294-001b",
+        "MB-03-295-001a"
+      ],
+      "claims": [
+        {
+          "claim": "The appointed day of death has arrived.",
+          "evidence": "the hour that had been appointed for the death of Satyavan arrived",
+          "verdict": "supported",
+          "reason": "The passage states the appointed hour for Satyavan's death arrived."
+        },
+        {
+          "claim": "The location is a forest or woods.",
+          "evidence": "beholding picturesque and delightful woods inhabited by swarms of peacocks",
+          "verdict": "supported",
+          "reason": "The passage describes them in woods."
+        },
+        {
+          "claim": "He feels ill or unwell.",
+          "evidence": "my head acheth, and all my limbs and my heart also are afflicted sorely!",
+          "verdict": "supported",
+          "reason": "Satyavan describes his head ache and affliction."
+        },
+        {
+          "claim": "She takes his head in her lap.",
+          "evidence": "Savitri quickly advancing, approached her husband, and sat down upon the ground, placing his head upon her lap",
+          "verdict": "supported",
+          "reason": "The passage explicitly states she placed his head upon her lap."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Yama, the lord of the dead, comes himself. He pulls out the man's life, and walks away.",
+      "passage_ids": [
+        "MB-03-295-001b",
+        "MB-03-295-002a"
+      ],
+      "claims": [
+        {
+          "claim": "Yama is the lord of the dead",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages refer to him as Yama and the lord of Pitris, but do not use the phrase 'lord of the dead'."
+        },
+        {
+          "claim": "Yama comes himself",
+          "evidence": "Therefore is it that I have come personally.",
+          "verdict": "supported",
+          "reason": "Yama explicitly states that he has come personally because Satyavan deserveth not to be taken by emissaries."
+        },
+        {
+          "claim": "Yama pulls out the man's life",
+          "evidence": "Yama by main force pulled out of the body of Satyavan, a person of the measure of the thumb, bound in noose",
+          "verdict": "supported",
+          "reason": "The passage describes Yama pulling a thumb-sized person from Satyavan's body, representing the man's life."
+        },
+        {
+          "claim": "Yama walks away",
+          "evidence": "Yama proceeded in a southerly direction.",
+          "verdict": "supported",
+          "reason": "After taking the life, the passage states that Yama proceeded in a southerly direction."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Go back, he tells her. She keeps walking, and talking.",
+      "passage_ids": [
+        "MB-03-295-002a",
+        "MB-03-295-002b"
+      ],
+      "claims": [
+        {
+          "claim": "He tells her to go back.",
+          "evidence": "Desist, O Savitri! Go back, and perform the funeral obsequies of thy lord!",
+          "verdict": "supported",
+          "reason": "The passage records Yama saying this to Savitri."
+        },
+        {
+          "claim": "She keeps walking.",
+          "evidence": "the exalted Savitri, ever devoted to her lord and crowned with success in respect of her vows, began to follow Yama",
+          "verdict": "supported",
+          "reason": "The passage states she began to follow Yama, which is walking."
+        },
+        {
+          "claim": "She keeps talking.",
+          "evidence": "Whither my husband is being carried, or whither he goeth of his own accord, I will follow him thither",
+          "verdict": "supported",
+          "reason": "The passage records Savitri replying, which is talking."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "He likes her words. Ask for anything, he says, except his life.",
+      "passage_ids": [
+        "MB-03-295-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Yama is pleased with Savitri's words.",
+          "evidence": "I have been pleased with these words of thine couched in proper letters and accents, and based on reason",
+          "verdict": "supported",
+          "reason": "The passage states that Yama is pleased with her words."
+        },
+        {
+          "claim": "Yama tells Savitri to ask for a boon.",
+          "evidence": "Do thou ask for a boon!",
+          "verdict": "supported",
+          "reason": "The passage contains Yama's command to ask for a boon."
+        },
+        {
+          "claim": "The life of her husband is excluded from the offered boon.",
+          "evidence": "Except the life of thy husband, O thou of faultless features, I will bestow on thee any boon that thou mayst solicit",
+          "verdict": "supported",
+          "reason": "The passage explicitly excludes the life of her husband from the boon."
+        },
+        {
+          "claim": "The speaker is Yama.",
+          "evidence": "Yama said, 'Do thou desist! I have been pleased with these words of thine couched in proper letters and accents, and based on reason",
+          "verdict": "supported",
+          "reason": "The passage attributes the speech to Yama."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "She asks for her blind father-in-law's sight. Still, she follows.",
+      "passage_ids": [
+        "MB-03-295-002c",
+        "MB-03-295-002d"
+      ],
+      "claims": [
+        {
+          "claim": "Savitri asks for her father-in-law's sight",
+          "evidence": "Let that king through thy favour attain his eye-sight, and become strong 'like either fire or the Sun!'",
+          "verdict": "supported",
+          "reason": "The passage records Savitri requesting that the king attain his eye-sight."
+        },
+        {
+          "claim": "The father-in-law is blind (deprived of sight)",
+          "evidence": "Deprived of his kingdom and bereft also of sight, my father-in-law leadeth a life of retirement in our sylvan asylum.",
+          "verdict": "supported",
+          "reason": "The passage states the father-in-law is bereft of sight."
+        },
+        {
+          "claim": "She still follows her husband",
+          "evidence": "Whither thou carriest my husband, thither will I also repair!",
+          "verdict": "supported",
+          "reason": "The passage records Savitri declaring she will follow whither her husband is carried."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "Then she asks for a hundred sons, with her husband. Granted, says Yama.",
+      "passage_ids": [
+        "MB-03-295-002g",
+        "MB-03-295-002h"
+      ],
+      "claims": [
+        {
+          "claim": "Savitri requests a hundred sons to be begotten by both her and her husband.",
+          "evidence": "Both of me and Satyavan's loins, begotten by both of us, let there be a century of sons",
+          "verdict": "supported",
+          "reason": "The passage records Savitri requesting a century of sons begotten by both her and Satyavan."
+        },
+        {
+          "claim": "The number of sons is a hundred.",
+          "evidence": "let there be a century of sons",
+          "verdict": "supported",
+          "reason": "The passage uses the word 'century', which denotes a hundred."
+        },
+        {
+          "claim": "Yama grants the request for a hundred sons.",
+          "evidence": "Thou shalt, O lady, obtain a century of sons, possessed of strength and prowess, and causing thee great delight",
+          "verdict": "supported",
+          "reason": "Yama replies that she shall obtain a century of sons."
+        },
+        {
+          "claim": "Yama states the request is granted.",
+          "evidence": "Thou shalt, O lady, obtain a century of sons",
+          "verdict": "supported",
+          "reason": "Yama's statement that she shall obtain the sons functions as granting the request."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "But you are taking him, she says. Make your words true. So Yama lets him go.",
+      "passage_ids": [
+        "MB-03-295-002j",
+        "MB-03-295-003a"
+      ],
+      "claims": [
+        {
+          "claim": "She says that Yama is taking her husband.",
+          "evidence": "yet thou takest away my husband!",
+          "verdict": "supported",
+          "reason": "The passage records Savitri saying that Yama takest away her husband."
+        },
+        {
+          "claim": "She says to make his words true.",
+          "evidence": "for by that thy words will be made true.",
+          "verdict": "supported",
+          "reason": "The passage records her saying that his words will be made true by restoring her husband."
+        },
+        {
+          "claim": "Yama lets the husband go.",
+          "evidence": "is thy husband freed by me!",
+          "verdict": "supported",
+          "reason": "The passage states that Yama freed her husband and then departed for his abode."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a ruined king thinks of leaving his sleeping wife.",
+      "passage_ids": [
+        "MB-03-062-002a",
+        "MB-03-062-002b"
+      ],
+      "claims": [
+        {
+          "claim": "A king has lost his kingdom and is ruined.",
+          "evidence": "And reflecting on the loss of his kingdom, the desertion of his friends, and his distress in the woods",
+          "verdict": "supported",
+          "reason": "The passage states the king is reflecting on the loss of his kingdom, indicating he is ruined."
+        },
+        {
+          "claim": "The king thinks of leaving his wife.",
+          "evidence": "he concluded, O monarch, that the desertion of Damayanti was the best course for him",
+          "verdict": "supported",
+          "reason": "The passage states the king concluded that the desertion of Damayanti was the best course."
+        },
+        {
+          "claim": "The wife is sleeping.",
+          "evidence": "the innocent and delicate Damayanti with every mark of good fortune, fell into a profound slumber",
+          "verdict": "supported",
+          "reason": "The passage states Damayanti fell into a profound slumber."
+        }
+      ]
+    }
+  ]
+}

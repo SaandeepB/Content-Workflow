@@ -1,0 +1,310 @@
+{
+  "flags": [
+    {
+      "line": "beat 4",
+      "problem": "changed: One child was born.. The passage states eight children were born, not one."
+    },
+    {
+      "line": "beat 4",
+      "problem": "changed: She said \"This is for your good.\". The passage uses 'thy' instead of 'your'."
+    },
+    {
+      "line": "beat 7",
+      "problem": "changed: She identifies herself as the goddess Ganga.. The passage records her saying 'I am Ganga, the daughter of Jahnu' but does not include the word 'goddess' in her statement."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "His wife drowns their babies. He says nothing.",
+      "passage_ids": [
+        "MB-01-098-001b",
+        "MB-01-098-001c"
+      ],
+      "claims": [
+        {
+          "claim": "His wife is the one who drowns the children.",
+          "evidence": "were thrown into the river by Ganga who said, 'This is for thy good.'",
+          "verdict": "supported",
+          "reason": "The passage states the children were thrown into the river by Ganga."
+        },
+        {
+          "claim": "The children die as a result.",
+          "evidence": "the children sank to rise no more",
+          "verdict": "supported",
+          "reason": "The passage states the children sank to rise no more."
+        },
+        {
+          "claim": "He says nothing about the drowning.",
+          "evidence": "he spoke not a word about it lest his wife should leave him",
+          "verdict": "supported",
+          "reason": "The passage states he spoke not a word about it."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "King Santanu met her by the river, and asked her to marry him.",
+      "passage_ids": [
+        "MB-01-097-004b",
+        "MB-01-097-004c"
+      ],
+      "claims": [
+        {
+          "claim": "King Santanu met her by the river",
+          "evidence": "wandering along the bank of the Ganges, he came upon a region frequented by Siddhas and Charanas. And there he saw a lovely maiden",
+          "verdict": "supported",
+          "reason": "The passage states that King Santanu was wandering along the bank of the Ganges and saw a lovely maiden, which corresponds to meeting her by the river."
+        },
+        {
+          "claim": "King Santanu asked her to marry him",
+          "evidence": "I solicit thee to be my wife!",
+          "verdict": "supported",
+          "reason": "The passage records the monarch addressing the damsel and soliciting her to be his wife."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "She set a rule. Never question what I do. Or I will leave.",
+      "passage_ids": [
+        "MB-01-098-001a"
+      ],
+      "claims": [
+        {
+          "claim": "She set a rule for the king.",
+          "evidence": "thou must not interfere with me in anything I do, be it agreeable or disagreeable.",
+          "verdict": "supported",
+          "reason": "The passage records the maiden stating a condition that the king must not interfere with her in anything she does."
+        },
+        {
+          "claim": "The rule is that he must never question what she does.",
+          "evidence": "thou must not interfere with me in anything I do",
+          "verdict": "supported",
+          "reason": "The passage says he must not interfere with her in anything she does, which is paraphrased as never questioning what she does."
+        },
+        {
+          "claim": "The consequence of breaking the rule is that she will leave.",
+          "evidence": "I shall certainly leave thee the moment thou interferest with me or speakest to me an unkind word.",
+          "verdict": "supported",
+          "reason": "The passage states she will leave if he interferes or speaks unkindly."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "He agreed. He was so happy that years slipped by.",
+      "passage_ids": [
+        "MB-01-098-001a",
+        "MB-01-098-001b"
+      ],
+      "claims": [
+        {
+          "claim": "He agreed to her condition",
+          "evidence": "The king answered, 'Be it so.'",
+          "verdict": "supported",
+          "reason": "The passage records the king answering 'Be it so' to the maiden's condition that he must not interfere with her actions."
+        },
+        {
+          "claim": "He was so happy that years slipped by",
+          "evidence": "And the monarch was so enraptured with his beautiful wife that months, seasons, and years rolled on without his being conscious of them.",
+          "verdict": "supported",
+          "reason": "The passage states he was so enraptured that months, seasons, and years rolled on without his being conscious of them, matching the claim that years passed unnoticed due to his happiness."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Then a child was born. She threw it into the river. This is for your good, she said.",
+      "passage_ids": [
+        "MB-01-098-001b"
+      ],
+      "claims": [
+        {
+          "claim": "One child was born.",
+          "evidence": "had eight children born unto him who in beauty were like the very celestials themselves",
+          "verdict": "changed",
+          "reason": "The passage states eight children were born, not one."
+        },
+        {
+          "claim": "She threw it into the river.",
+          "evidence": "were thrown into the river by Ganga who said, 'This is for thy good.'",
+          "verdict": "supported",
+          "reason": "The passage states the children were thrown into the river by Ganga."
+        },
+        {
+          "claim": "She said \"This is for your good.\"",
+          "evidence": "who said, 'This is for thy good.'",
+          "verdict": "changed",
+          "reason": "The passage uses 'thy' instead of 'your'."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "Seven times, he hated it. But he feared she would leave.",
+      "passage_ids": [
+        "MB-01-098-001b",
+        "MB-01-098-001c"
+      ],
+      "claims": [
+        {
+          "claim": "The children were thrown into the river seven times before he intervened.",
+          "evidence": "when the eighth child was born",
+          "verdict": "supported",
+          "reason": "The mention of the eighth child implies seven prior events."
+        },
+        {
+          "claim": "He hated the act of throwing the children into the river.",
+          "evidence": "The king, however, could not be pleased with such conduct.",
+          "verdict": "supported",
+          "reason": "The passage states the king was not pleased with the conduct."
+        },
+        {
+          "claim": "He feared his wife would leave him.",
+          "evidence": "But he spoke not a word about it lest his wife should leave him.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states he remained silent lest his wife leave."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "With the eighth, he breaks his word. Do not kill it, he says. Who are you?",
+      "passage_ids": [
+        "MB-01-098-001c"
+      ],
+      "claims": [
+        {
+          "claim": "He breaks his word when the eighth child is born.",
+          "evidence": "the king with a sorrowful countenance and desirous of saving it from destruction, addressed her and said",
+          "verdict": "supported",
+          "reason": "The passage states the king previously spoke not a word but then addressed his wife when the eighth child was born, breaking his silence."
+        },
+        {
+          "claim": "He says 'Do not kill it'.",
+          "evidence": "Kill it not! Who art thou and whose?",
+          "verdict": "supported",
+          "reason": "The passage records the king saying 'Kill it not!', which is equivalent to 'Do not kill it'."
+        },
+        {
+          "claim": "He says 'Who are you?'",
+          "evidence": "Who art thou and whose?",
+          "verdict": "supported",
+          "reason": "The passage records the king asking 'Who art thou and whose?', which is equivalent to 'Who are you?'."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "I am the goddess Ganga, she says. These children were gods, cursed to be born as men.",
+      "passage_ids": [
+        "MB-01-096-004",
+        "MB-01-098-001b",
+        "MB-01-098-001c"
+      ],
+      "claims": [
+        {
+          "claim": "She identifies herself as the goddess Ganga.",
+          "evidence": "I am Ganga, the daughter of Jahnu.",
+          "verdict": "changed",
+          "reason": "The passage records her saying 'I am Ganga, the daughter of Jahnu' but does not include the word 'goddess' in her statement."
+        },
+        {
+          "claim": "The children were gods.",
+          "evidence": "The eight illustrious Vasus endued with great energy had, from Vasishtha's curse, to assume human forms.",
+          "verdict": "supported",
+          "reason": "The children are identified as the Vasus, who are celestials."
+        },
+        {
+          "claim": "The children were cursed to be born as men.",
+          "evidence": "The eight illustrious Vasus endued with great energy had, from Vasishtha's curse, to assume human forms.",
+          "verdict": "supported",
+          "reason": "The passage states the Vasus had to assume human forms due to Vasishtha's curse."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "I promised to free them at birth.",
+      "passage_ids": [
+        "MB-01-098-001d"
+      ],
+      "claims": [
+        {
+          "claim": "The wife (Ganga) promised to free the children.",
+          "evidence": "It was also agreed between myself and the Vasus that I should free them from their human forms as soon as they would be born.",
+          "verdict": "supported",
+          "reason": "The passage states that it was agreed between the wife and the Vasus that she should free them from their human forms as soon as they would be born."
+        },
+        {
+          "claim": "The freeing was to occur at birth.",
+          "evidence": "as soon as they would be born",
+          "verdict": "supported",
+          "reason": "The passage specifies the freeing was to occur as soon as they would be born."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "This one will live. But now I must leave you.",
+      "passage_ids": [
+        "MB-01-098-001c",
+        "MB-01-098-001d"
+      ],
+      "claims": [
+        {
+          "claim": "Ganga says that this one (the child) will live.",
+          "evidence": "I shall not destroy this child of thine.",
+          "verdict": "supported",
+          "reason": "The passage states she will not destroy the child, which means it will live."
+        },
+        {
+          "claim": "The child is the eighth child.",
+          "evidence": "when the eighth child was born",
+          "verdict": "supported",
+          "reason": "The passage identifies the child as the eighth."
+        },
+        {
+          "claim": "Ganga says that she must leave the king.",
+          "evidence": "I leave thee, O king!",
+          "verdict": "supported",
+          "reason": "The passage explicitly states she is leaving the king."
+        },
+        {
+          "claim": "The period of her stay with the king is at an end.",
+          "evidence": "the period of my stay with thee is at an end.",
+          "verdict": "supported",
+          "reason": "The passage gives this as the reason for her departure."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a father orders his own son to fight him.",
+      "passage_ids": [
+        "MB-14-079-001a"
+      ],
+      "claims": [
+        {
+          "claim": "A father orders his own son.",
+          "evidence": "Why, O son, wilt thou not fight me... I have come here for battling with thee.",
+          "verdict": "supported",
+          "reason": "The father (Arjuna) addresses Vabhruvahana as 'O son' and demands he fight him."
+        },
+        {
+          "claim": "The order is for the son to fight the father.",
+          "evidence": "Why, O son, wilt thou not fight me... I have come here for battling with thee.",
+          "verdict": "supported",
+          "reason": "The father states he has come for battling with the son, indicating the son must fight him."
+        },
+        {
+          "claim": "The son is the father's own son.",
+          "evidence": "his sire Arjuna had arrived within his dominions",
+          "verdict": "supported",
+          "reason": "The text identifies Vabhruvahana as the one whose sire is Arjuna."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "hook": {
+    "text": "He knows the way in. Not out.",
+    "passage_ids": [
+      "MB-07-033-002"
+    ]
+  },
+  "beats": [
+    {
+      "text": "Abhimanyu is Arjuna's son, and still a boy.",
+      "passage_ids": [
+        "MB-07-033-001a",
+        "MB-07-047-002a"
+      ]
+    },
+    {
+      "text": "The enemy army stands in a ring. Almost no one can break it, and his father is away.",
+      "passage_ids": [
+        "MB-07-033-001b",
+        "MB-07-033-001c"
+      ]
+    },
+    {
+      "text": "Break it once, says King Yudhishthira. We will follow you in.",
+      "passage_ids": [
+        "MB-07-033-003"
+      ]
+    },
+    {
+      "text": "My father taught me the way in, says the boy. If there is danger, I cannot get out.",
+      "passage_ids": [
+        "MB-07-033-002"
+      ]
+    },
+    {
+      "text": "He breaks through. But one enemy king fills the gap, and holds back everyone behind him.",
+      "passage_ids": [
+        "MB-07-041-001a",
+        "MB-07-041-001c"
+      ]
+    },
+    {
+      "text": "Alone, he fights so well that even Drona, who made the ring, praises him.",
+      "passage_ids": [
+        "MB-07-033-002",
+        "MB-07-041-001c",
+        "MB-07-046-001c",
+        "MB-07-046-001d"
+      ]
+    },
+    {
+      "text": "Then Drona tells them how to beat him. Cut his bow. Take his chariot.",
+      "passage_ids": [
+        "MB-07-046-001e"
+      ]
+    },
+    {
+      "text": "Six great warriors shoot at him together.",
+      "passage_ids": [
+        "MB-07-046-001f"
+      ]
+    },
+    {
+      "text": "He fights on with a sword, then with a chariot wheel. At last, he falls.",
+      "passage_ids": [
+        "MB-07-046-001f",
+        "MB-07-046-001g",
+        "MB-07-047-001b",
+        "MB-07-047-001c"
+      ]
+    }
+  ],
+  "closing_question": "Who failed him: his enemies, or his family?",
+  "teaser": {
+    "text": "Next: Death takes a man, and his wife follows.",
+    "passage_ids": [
+      "MB-03-295-002a"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

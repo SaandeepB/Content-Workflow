@@ -1,0 +1,312 @@
+{
+  "flags": [
+    {
+      "line": "beat 1",
+      "problem": "missing: Rama crossed the sea. The passages mention a bridge spanning a flood but do not state that Rama crossed the sea."
+    },
+    {
+      "line": "beat 1",
+      "problem": "missing: Rama killed Ravana. The passages refer to an 'insulting foe' and a 'tyrant' as slain, but do not explicitly name Ravana as the one killed by Rama."
+    },
+    {
+      "line": "teaser",
+      "problem": "missing: The episode number is eight.. The source passages do not mention any episode number or count."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Go where you like. Not with me.",
+      "passage_ids": [
+        "RM-06-117-001e"
+      ],
+      "claims": [
+        {
+          "claim": "The speaker tells the addressee to go where they like.",
+          "evidence": "Go where thou wilt, but not with me.",
+          "verdict": "supported",
+          "reason": "The passage contains the imperative 'Go where thou wilt', which corresponds to the line's 'Go where you like'."
+        },
+        {
+          "claim": "The speaker says the addressee should not go with him.",
+          "evidence": "but not with me.",
+          "verdict": "supported",
+          "reason": "The passage explicitly includes the phrase 'but not with me', matching the line."
+        },
+        {
+          "claim": "The addressee is addressed as 'you'.",
+          "evidence": "The world is all before thee: flee:",
+          "verdict": "supported",
+          "reason": "The passage uses 'thee' to address the addressee, equivalent to 'you' in the line."
+        },
+        {
+          "claim": "The speaker is the one who says this.",
+          "evidence": "How should my home receive again",
+          "verdict": "supported",
+          "reason": "The passage uses first-person pronouns 'my' and 'I', indicating the speaker is the one uttering the words."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "Rama has crossed the sea, and killed Ravana, who stole his wife, Sita.",
+      "passage_ids": [
+        "RM-06-116-003a",
+        "RM-06-117-001a",
+        "RM-06-117-001b",
+        "RM-06-117-001c",
+        "RM-06-117-001f",
+        "RM-06-119-002c"
+      ],
+      "claims": [
+        {
+          "claim": "Rama crossed the sea",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages mention a bridge spanning a flood but do not state that Rama crossed the sea."
+        },
+        {
+          "claim": "Rama killed Ravana",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages refer to an 'insulting foe' and a 'tyrant' as slain, but do not explicitly name Ravana as the one killed by Rama."
+        },
+        {
+          "claim": "Ravana stole Sita",
+          "evidence": "For Rávaṇ bore thee through the sky",
+          "verdict": "supported",
+          "reason": "The passage states that Rávaṇ bore Sita through the sky, indicating he took her by force."
+        },
+        {
+          "claim": "Sita is Rama's wife",
+          "evidence": "Queen Sítá of the lovely brows Is Lakshmí thy celestial spouse",
+          "verdict": "supported",
+          "reason": "The passage identifies Queen Sítá as Lakshmí, Rama's celestial spouse."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "She looks up at him, with joy and love.",
+      "passage_ids": [
+        "RM-06-116-004a",
+        "RM-06-116-004b"
+      ],
+      "claims": [
+        {
+          "claim": "She looks up at him.",
+          "evidence": "She raised to his her wistful eyes.",
+          "verdict": "supported",
+          "reason": "The passage states she raised her wistful eyes to his, which directly supports the action of looking up at him."
+        },
+        {
+          "claim": "She does so with joy.",
+          "evidence": "In joy and trusting love on him.",
+          "verdict": "supported",
+          "reason": "The passage explicitly includes the phrase 'In joy and trusting love on him', confirming the presence of joy."
+        },
+        {
+          "claim": "She does so with love.",
+          "evidence": "In joy and trusting love on him.",
+          "verdict": "supported",
+          "reason": "The passage includes the word 'love' within 'trusting love', which supports the claim of love."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "I did not fight for love of you, he says. I fought for my honour.",
+      "passage_ids": [
+        "RM-06-117-001c",
+        "RM-06-117-001d"
+      ],
+      "claims": [
+        {
+          "claim": "He did not fight for love of you.",
+          "evidence": "But, lady, ’twas not love for thee That led mine army o’er the sea.",
+          "verdict": "supported",
+          "reason": "The passage states that it was not love for thee that led the army over the sea."
+        },
+        {
+          "claim": "He fought for my honour.",
+          "evidence": "I battled to avenge the cause Of honour and insulted laws.",
+          "verdict": "supported",
+          "reason": "The passage states that he battled to avenge the cause of honour and insulted laws."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "You have lived in his house. How can I take you back?",
+      "passage_ids": [
+        "RM-06-117-001e",
+        "RM-06-117-001f"
+      ],
+      "claims": [
+        {
+          "claim": "She has lived in his house.",
+          "evidence": "An inmate of his ladies’ bower.”",
+          "verdict": "supported",
+          "reason": "The passage states she was kept as an inmate of his ladies' bower, which means she lived in his house."
+        },
+        {
+          "claim": "He asks how he can take her back.",
+          "evidence": "How should my home receive again\nA mistress soiled with deathless stain?",
+          "verdict": "supported",
+          "reason": "The passage contains the question of how his home should receive her again, which directly matches the claim that he asks how he can take her back."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "He took me by force, she says. What could I do? My heart was always yours.",
+      "passage_ids": [
+        "RM-06-118-001c"
+      ],
+      "claims": [
+        {
+          "claim": "The giant seized her as prey and she lay within his hated arms.",
+          "evidence": "the giant seized his prey, Within his hated arms I lay",
+          "verdict": "supported",
+          "reason": "The passage states the giant seized his prey and she lay within his hated arms."
+        },
+        {
+          "claim": "She was helpless and could not resist.",
+          "evidence": "What could a helpless woman do?",
+          "verdict": "supported",
+          "reason": "The passage describes her as helpless and questions what she could do."
+        },
+        {
+          "claim": "Her heart remained true to him.",
+          "evidence": "My heart was mine and still was true",
+          "verdict": "supported",
+          "reason": "The passage states her heart was still true, supporting faithfulness to him."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "You sent a messenger to me in Lanka. Why did you not reject me then?",
+      "passage_ids": [
+        "RM-06-118-001c"
+      ],
+      "claims": [
+        {
+          "claim": "The addressee sent a messenger to the speaker in Lanka.",
+          "evidence": "Why when Hanúmán sent by thee Sought Lanká’s town across the sea",
+          "verdict": "supported",
+          "reason": "The passage states Hanúmán was sent by the addressee and sought Lanká's town."
+        },
+        {
+          "claim": "The addressee did not reject the speaker at that time.",
+          "evidence": "Couldst thou not give, O lord of men, Thy sentence of rejection then?",
+          "verdict": "supported",
+          "reason": "The passage asks why the addressee could not give a sentence of rejection then, implying he did not reject her then."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "She asks for a fire. And she walks into it.",
+      "passage_ids": [
+        "RM-06-118-002",
+        "RM-06-118-004",
+        "RM-06-118-005"
+      ],
+      "claims": [
+        {
+          "claim": "She asks for a fire.",
+          "evidence": "Sumitrá’s son, a pile prepare,",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "She walks into it.",
+          "evidence": "Within the flame’s wild fury passed.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "The god of fire carries her out, unharmed. She was always faithful, he says.",
+      "passage_ids": [
+        "RM-06-120-001a",
+        "RM-06-120-001b",
+        "RM-06-120-001c"
+      ],
+      "claims": [
+        {
+          "claim": "The god of fire carries her out.",
+          "evidence": "Then swiftly from the blazing pyre The circling flames were backward rolled, And, raising in his gentle hold Alive unharmed the Maithil dame",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "She is carried out unharmed.",
+          "evidence": "Alive unharmed the Maithil dame",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "She was always faithful.",
+          "evidence": "But, nobly faithful to her lord",
+          "verdict": "supported",
+          "reason": ""
+        },
+        {
+          "claim": "The universal witness says she was always faithful.",
+          "evidence": "The universal witness cried: “From every blot and blemish free Thy faithful queen returns to thee.",
+          "verdict": "supported",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "I never doubted it, says Rama. But people would have talked.",
+      "passage_ids": [
+        "RM-06-120-003a",
+        "RM-06-120-003b"
+      ],
+      "claims": [
+        {
+          "claim": "Rama says he never doubted it.",
+          "evidence": "No doubt had I, but surely knew",
+          "verdict": "supported",
+          "reason": "The passage records Rama stating he had no doubt about Janak's child."
+        },
+        {
+          "claim": "Rama says people would have talked.",
+          "evidence": "For else had many a slanderous tongue Reproaches on mine honour flung,",
+          "verdict": "supported",
+          "reason": "The passage states that otherwise many a slanderous tongue would have reproached his honour."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Now watch episode eight, for the day Rama was sent away.",
+      "passage_ids": [
+        "RM-02-018-004c",
+        "RM-02-018-004d",
+        "RM-02-019-002a"
+      ],
+      "claims": [
+        {
+          "claim": "The episode number is eight.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The source passages do not mention any episode number or count."
+        },
+        {
+          "claim": "Rama was sent away on a day.",
+          "evidence": "And thou, O Ráma, go this day To Daṇḍak forest far away.",
+          "verdict": "supported",
+          "reason": "The passage commands Rama to go this day to the forest far away, which corresponds to the event of being sent away on a day."
+        }
+      ]
+    }
+  ]
+}

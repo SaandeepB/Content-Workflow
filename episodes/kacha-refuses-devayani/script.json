@@ -1,0 +1,84 @@
+{
+  "hook": {
+    "text": "She saved him three times. He refuses her.",
+    "passage_ids": [
+      "MB-01-076-006",
+      "MB-01-076-008",
+      "MB-01-076-009a",
+      "MB-01-077-004"
+    ]
+  },
+  "beats": [
+    {
+      "text": "The gods send Kacha to their enemies' priest, to learn his secret: how to raise the dead.",
+      "passage_ids": [
+        "MB-01-076-003a",
+        "MB-01-076-003b"
+      ]
+    },
+    {
+      "text": "The priest's daughter, Devayani, grows fond of him.",
+      "passage_ids": [
+        "MB-01-076-005a",
+        "MB-01-076-009b"
+      ]
+    },
+    {
+      "text": "The demons find out, and kill him. She begs her father, and he brings Kacha back.",
+      "passage_ids": [
+        "MB-01-076-005a",
+        "MB-01-076-005b",
+        "MB-01-076-006",
+        "MB-01-076-007a"
+      ]
+    },
+    {
+      "text": "They kill him again. Again, she gets him back.",
+      "passage_ids": [
+        "MB-01-076-008"
+      ]
+    },
+    {
+      "text": "The third time, they burn him, and mix the ashes into her father's wine.",
+      "passage_ids": [
+        "MB-01-076-008"
+      ]
+    },
+    {
+      "text": "Now he is inside her father. To get out, he must kill him.",
+      "passage_ids": [
+        "MB-01-076-012a"
+      ]
+    },
+    {
+      "text": "So her father teaches him the secret. Kacha comes out, then revives him.",
+      "passage_ids": [
+        "MB-01-076-012a",
+        "MB-01-076-013"
+      ]
+    },
+    {
+      "text": "Now marry me, says Devayani. I cannot, he says. We both came from your father. You are my sister.",
+      "passage_ids": [
+        "MB-01-077-001",
+        "MB-01-077-003"
+      ]
+    },
+    {
+      "text": "Then your secret will never work, she says.",
+      "passage_ids": [
+        "MB-01-077-003"
+      ]
+    }
+  ],
+  "closing_question": "Do you owe love to someone who saved you?",
+  "teaser": {
+    "text": "Next: Rama wins Sita back, and tells her to go.",
+    "passage_ids": [
+      "RM-06-117-001a",
+      "RM-06-117-001d",
+      "RM-06-117-001e"
+    ]
+  },
+  "telling": "Vyasa's Mahabharata"
+}

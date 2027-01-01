@@ -925,14 +925,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "shock",
     "hook_text": "They beat him with clubs. He sleeps on.",
     "look": "paper",
     "first_sound": "drum",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "bharatas-refusal",
@@ -1033,14 +1033,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "look": "paper",
     "hook_type": "cold-dialogue",
     "hook_text": "Your brother is banished. Now take his throne.",
     "first_sound": "bell",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "lakshmana-leaves-sita",
@@ -1093,14 +1093,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "impossible-choice",
     "hook_text": "Save your brother, or obey him?",
     "first_sound": "silence",
     "art": "lakshmana-leaves-sita",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "the-middle-son",
@@ -1141,14 +1141,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "you-dilemma",
     "hook_text": "Which of your children would you sell?",
     "first_sound": "bell",
     "art": "the-middle-son",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "karnas-lie",
@@ -1195,14 +1195,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "object-first",
     "hook_text": "A worm bores into Karna. He won't move.",
     "first_sound": "silence",
     "art": "karnas-lie",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "karnas-armour",
@@ -1255,14 +1255,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "high-stakes",
     "hook_text": "Give away this armour, Karna, and you die.",
     "first_sound": "drum",
     "art": "karnas-armour",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "kunti-and-karna",
@@ -1309,14 +1309,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "cold-dialogue",
     "hook_text": "Karna, you are my son. Now change sides.",
     "first_sound": "bell",
     "art": "kunti-and-karna",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "krishna-dances",
@@ -1369,14 +1369,14 @@
     "sloka": null,
     "cta_keyword": null,
     "status": "rendered",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "hook_type": "broken-expectation",
     "hook_text": "His friends are weeping. Krishna is dancing.",
     "first_sound": "drum",
     "art": "krishna-dances",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "draupadis-justice",
@@ -1432,11 +1432,11 @@
     "hook_type": "high-stakes",
     "hook_text": "Draupadi will starve until her sons' killer dies.",
     "first_sound": "silence",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "art": "draupadis-justice",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "gandharis-curse",
@@ -1480,11 +1480,11 @@
     "hook_type": "cold-dialogue",
     "hook_text": "Krishna, you could have stopped this war.",
     "first_sound": "bell",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "art": "gandharis-curse",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
   },
   {
     "id": "heaven-without-them",
@@ -1528,11 +1528,493 @@
     "hook_type": "broken-expectation",
     "hook_text": "He reaches heaven. His enemy is already there.",
     "first_sound": "silence",
-    "status_hi": "script_review",
-    "status_te": "script_review",
-    "status_ta": "script_review",
+    "status_hi": "rendered",
+    "status_te": "rendered",
+    "status_ta": "rendered",
     "art": "heaven-without-them",
-    "status_kn": "script_review"
+    "status_kn": "rendered"
+  },
+  {
+    "id": "krishna-or-his-army",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 31
+    },
+    "title": "Arjuna chooses Krishna",
+    "question": "Honestly, would you have taken the army?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 5,
+        "section": 7,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 33,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "Arjuna stands at the back of the bed, not at the feet (007-001b). Krishna gives first choice to the younger man and because he saw Arjuna first (001c). Do not say who wins the war.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "impossible-choice",
+    "hook_text": "Choose: a whole army, or one unarmed friend.",
+    "first_sound": "bell",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "abhimanyu-in-the-ring",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 32
+    },
+    "title": "Abhimanyu in the ring",
+    "question": "Who failed him: his enemies, or his family?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 295,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 33,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 41,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 46,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 7,
+        "section": 47,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "Yudhishthira and Bhima promise to follow (033-003, 033-004); Jayadratha stops them by a boon (041-001c). Six attack the boy after his bow and chariot are gone (046-001f). No blood in the pictures.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "high-stakes",
+    "hook_text": "He knows the way in. Not out.",
+    "first_sound": "drum",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "savitri-follows-death",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 33
+    },
+    "title": "Savitri follows Death",
+    "question": "What saved him: her love, or her cleverness?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 62,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 292,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 294,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 295,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "Yama is lord of the Pitris, the dead (295-002a). He grants four boons, each except her husband's life (002c to 002g); the script shows two. He frees the husband with a cheerful heart (003a).",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "broken-expectation",
+    "hook_text": "Death takes her husband. She follows him.",
+    "first_sound": "silence",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "nala-leaves-damayanti",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 34
+    },
+    "title": "Nala leaves Damayanti",
+    "question": "Can leaving someone be an act of love?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 98,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 59,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 61,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 62,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "Kali, a spirit, has taken hold of Nala's mind (059-001a, 062-002b, 062-002d); say so, or he looks only cruel. He cuts her one cloth in half (062-002c); this is left out. They meet again later (076).",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "impossible-choice",
+    "hook_text": "Leave her, or let her starve with you?",
+    "first_sound": "bell",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "gangas-children",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 35
+    },
+    "title": "Ganga's children",
+    "question": "When is it right to break a promise?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 96,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 97,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 98,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 14,
+        "section": 79,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "Eight children; he stops her at the eighth (098-001c), so seven went into the river. The eight are the Vasus, cursed by Vasishtha (001c). The eighth is Bhishma of episode 11, not named here. Pictures show only the river, never a child in the water.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "shock",
+    "hook_text": "His wife drowns their babies. He says nothing.",
+    "first_sound": "silence",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "arjuna-fights-his-son",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 36
+    },
+    "title": "Arjuna and his son",
+    "question": "If your father ordered you to fight him, would you?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 14,
+        "section": 79,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 14,
+        "section": 80,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 14,
+        "section": 81,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 50,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 51,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      }
+    ],
+    "canon_notes": "The son is Babhruvahana, king of Manipura; the name is left out because it is hard to follow by ear. Ulupi is his stepmother (079-001b). Arjuna's insult compares him to a woman; leave that out. How Bhishma fell is episode 14.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "cold-dialogue",
+    "hook_text": "Fight me, my son, or be ashamed.",
+    "first_sound": "drum",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "jatayu-fights-ravana",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 37
+    },
+    "title": "Jatayu fights Ravana",
+    "question": "Would you fight a battle you could not win?",
+    "source_refs": [
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 50,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 51,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 3,
+        "section": 68,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 131,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "Jatayu says he is sixty thousand years old (050-001i) and that he has no power to kill Ravana (050-001k). Ravana's ten arms are cut and grow again (051-002c); left out. No gore.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "high-stakes",
+    "hook_text": "One old bird stands in Ravana's way.",
+    "first_sound": "bell",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "hawk-and-the-pigeon",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 38
+    },
+    "title": "The king, the hawk and the pigeon",
+    "question": "How much would you give for a stranger?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 76,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 77,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 130,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 3,
+        "section": 131,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      }
+    ],
+    "canon_notes": "In this telling the king is Usinara (130-001d, 131-004); Vana Parva 196 tells it of his line, the Sivis. No blood or wound: show only the scales.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "you-dilemma",
+    "hook_text": "Give the hawk the pigeon, or your flesh.",
+    "first_sound": "silence",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "kacha-refuses-devayani",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 39
+    },
+    "title": "Kacha refuses Devayani",
+    "question": "Do you owe love to someone who saved you?",
+    "source_refs": [
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 76,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Mahabharata",
+        "book": 1,
+        "section": 77,
+        "url": "https://sacred-texts.com/hin/maha/mahatxt.zip"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 117,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      }
+    ],
+    "canon_notes": "Each time it is her father who revives him, because she begs (076-006, 008, 009a, 012a). Kacha curses her in return (077-004); left out. He gives two reasons: her father's daughter, and that he lived in her father's body (077-002, 003).",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "broken-expectation",
+    "hook_text": "She saved him three times. He refuses her.",
+    "first_sound": "drum",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
+  },
+  {
+    "id": "sitas-fire",
+    "pillar": "grey_dharma",
+    "series": {
+      "name": "The Price of Dharma",
+      "number": 40
+    },
+    "title": "Sita walks into the fire",
+    "question": "Should love ever need proof?",
+    "source_refs": [
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 18,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 2,
+        "section": 19,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 116,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 117,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 118,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 119,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      },
+      {
+        "work": "Ramayana",
+        "book": 6,
+        "section": 120,
+        "url": "https://www.gutenberg.org/ebooks/24869.txt.utf-8"
+      }
+    ],
+    "canon_notes": "Griffith VI.116 to 120. Rama weeps before and after (116-002, 119-001a, 120-002); show his tears, so he is not only cold. He says he never doubted her (120-003b). Show no burning: she stands unharmed in gold light. The most disputed scene in the epic; SB chose to include it on 2027-01-01.",
+    "sloka": null,
+    "cta_keyword": null,
+    "status": "script_review",
+    "hook_type": "cold-dialogue",
+    "hook_text": "Go where you like. Not with me.",
+    "first_sound": "silence",
+    "status_hi": "backlog",
+    "status_te": "backlog",
+    "status_ta": "backlog",
+    "status_kn": "backlog"
   },
   {
     "id": "yayatis-youth",

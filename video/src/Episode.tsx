@@ -84,7 +84,7 @@ const Picture: React.FC<{ id: string; scene: Scene; index: number; length: numbe
       {scene.image ? (
         <Img src={staticFile(scene.image)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
       ) : (
-        <Placeholder id={id} index={index} frame={artFrame(frame, index, fps, scene.clock)} length={length} />
+        <Placeholder id={id} index={index} frame={artFrame(frame, index, fps, scene.clock)} length={artFrame(length, index, fps, scene.clock)} />
       )}
     </AbsoluteFill>
   );

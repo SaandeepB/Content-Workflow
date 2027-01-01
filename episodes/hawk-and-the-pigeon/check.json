@@ -1,0 +1,322 @@
+{
+  "flags": [
+    {
+      "line": "hook",
+      "problem": "missing: The hawk is to be given the pigeon.. The passages describe the hawk pursuing the pigeon and demanding flesh to be weighed against it, but do not state that the pigeon is to be given to the hawk."
+    },
+    {
+      "line": "beat 1",
+      "problem": "changed: A pigeon flies to King Ushinara.. The passage states the pigeon 'came up to that king' and 'fell upon the king's thigh', and the king is named 'Usinara', not 'Ushinara'; it does not say the pigeon flies to him."
+    },
+    {
+      "line": "beat 1",
+      "problem": "changed: A hawk is after the pigeon.. The passage states the pigeon is 'in fear of the hawk', not that the hawk is pursuing the pigeon."
+    },
+    {
+      "line": "beat 5",
+      "problem": "missing: The hawk says the word 'No'. The provided passages do not contain the word 'No'."
+    },
+    {
+      "line": "teaser",
+      "problem": "missing: Devayani saves Kacha. The passages state that Sukra revives Kacha using the science of reviving the dead, not Devayani."
+    },
+    {
+      "line": "teaser",
+      "problem": "changed: The saving happens three times. The passages mention Kacha being slain three times and revived by Sukra, but do not state that Devayani saves him three times."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Give the hawk the pigeon, or your flesh.",
+      "passage_ids": [
+        "MB-03-131-002"
+      ],
+      "claims": [
+        {
+          "claim": "The hawk is to be given the pigeon.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages describe the hawk pursuing the pigeon and demanding flesh to be weighed against it, but do not state that the pigeon is to be given to the hawk."
+        },
+        {
+          "claim": "The person is to give their own flesh.",
+          "evidence": "I will give unto thee even my own flesh, after weighing it in a balance.",
+          "verdict": "supported",
+          "reason": "The king explicitly states he will give his own flesh after weighing it in a balance."
+        },
+        {
+          "claim": "The flesh is to be given to the hawk.",
+          "evidence": "then do thou give it unto me, and that will be to my satisfaction.",
+          "verdict": "supported",
+          "reason": "The hawk instructs the king to give the flesh unto him."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "A pigeon flies to King Ushinara, trembling with fear. A hawk is after it.",
+      "passage_ids": [
+        "MB-03-130-001d",
+        "MB-03-131-001a"
+      ],
+      "claims": [
+        {
+          "claim": "A pigeon flies to King Ushinara.",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passage states the pigeon 'came up to that king' and 'fell upon the king's thigh', and the king is named 'Usinara', not 'Ushinara'; it does not say the pigeon flies to him."
+        },
+        {
+          "claim": "The pigeon is trembling with fear.",
+          "evidence": "it is trembling with fear",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the pigeon 'is trembling with fear'."
+        },
+        {
+          "claim": "A hawk is after the pigeon.",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passage states the pigeon is 'in fear of the hawk', not that the hawk is pursuing the pigeon."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "It came to me for its life, he says. I will not give it up.",
+      "passage_ids": [
+        "MB-03-131-001a"
+      ],
+      "claims": [
+        {
+          "claim": "The pigeon came to the king for its life.",
+          "evidence": "this bird, all in a hurry, hath come up to me asking for life.",
+          "verdict": "supported",
+          "reason": "The source records the king stating the bird came up to him asking for life."
+        },
+        {
+          "claim": "The king will not give the pigeon up.",
+          "evidence": "my not surrendering it unto thee",
+          "verdict": "supported",
+          "reason": "The source records the king stating the highest merit is in his not surrendering it unto the hawk."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Then I starve, says the hawk, and so do my children. You save one, and lose many.",
+      "passage_ids": [
+        "MB-03-131-001b"
+      ],
+      "claims": [
+        {
+          "claim": "The hawk says that he will starve without the pigeon.",
+          "evidence": "Being deprived of food, my life, O ruler of men, will surely leave this body",
+          "verdict": "supported",
+          "reason": "The passage states the hawk will die from lack of food, which means he will starve."
+        },
+        {
+          "claim": "The hawk says that his children will also perish.",
+          "evidence": "But at my death, O pious king, my wife and children will surely perish",
+          "verdict": "supported",
+          "reason": "The passage states the hawk's children will perish at his death."
+        },
+        {
+          "claim": "The hawk says the king saves one (the pigeon).",
+          "evidence": "and by protecting this single pigeon",
+          "verdict": "supported",
+          "reason": "The passage refers to the king protecting a single pigeon."
+        },
+        {
+          "claim": "The hawk says the king loses many lives.",
+          "evidence": "O prince, thou dost not protect many lives",
+          "verdict": "supported",
+          "reason": "The passage states the king does not protect many lives."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "Take an ox, says the king. Take my land.",
+      "passage_ids": [
+        "MB-03-131-001d"
+      ],
+      "claims": [
+        {
+          "claim": "The king says to take an ox.",
+          "evidence": "I am perfectly willing to procure for thee any sort of food that to thee may seem most tasteful, even if it be an ox",
+          "verdict": "supported",
+          "reason": "The source records the king offering to procure an ox for the hawk."
+        },
+        {
+          "claim": "The king says to take his land.",
+          "evidence": "I am willing to bestow on thee this rich province of my race",
+          "verdict": "supported",
+          "reason": "The source records the king offering to bestow his rich province on the hawk."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "No, says the hawk. I want its weight in your flesh.",
+      "passage_ids": [
+        "MB-03-131-001d",
+        "MB-03-131-002"
+      ],
+      "claims": [
+        {
+          "claim": "The hawk says the word 'No'",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The provided passages do not contain the word 'No'."
+        },
+        {
+          "claim": "The hawk says 'I want its weight in your flesh'",
+          "evidence": "cut off a portion of thine own flesh, and weigh it in a balance, against this pigeon.",
+          "verdict": "supported",
+          "reason": "The passage records the hawk requesting that a portion of the king's flesh be weighed against the pigeon, which matches the claim."
+        },
+        {
+          "claim": "The hawk is the speaker of these words",
+          "evidence": "The hawk said, 'O great ruler of men",
+          "verdict": "supported",
+          "reason": "The passage explicitly attributes the speech to the hawk."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "The king agrees. He cuts, and puts it on the scales. The pigeon is heavier.",
+      "passage_ids": [
+        "MB-03-131-002",
+        "MB-03-131-003"
+      ],
+      "claims": [
+        {
+          "claim": "The king agrees.",
+          "evidence": "I will give unto thee even my own flesh, after weighing it in a balance.",
+          "verdict": "supported",
+          "reason": "The king states he will give his own flesh after weighing it, which directly shows agreement."
+        },
+        {
+          "claim": "The king cuts his flesh.",
+          "evidence": "the highly virtuous king cut off a portion of his own flesh",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the king cut off a portion of his own flesh."
+        },
+        {
+          "claim": "The king puts the flesh on the scales.",
+          "evidence": "and placed it in a balance, against the pigeon.",
+          "verdict": "supported",
+          "reason": "The passage states the king placed the flesh in a balance against the pigeon."
+        },
+        {
+          "claim": "The pigeon is heavier than the flesh.",
+          "evidence": "But when he found that pigeon exceeded his flesh in weight",
+          "verdict": "supported",
+          "reason": "The passage states the pigeon exceeded his flesh in weight."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "He gives more. It is not enough.",
+      "passage_ids": [
+        "MB-03-131-003"
+      ],
+      "claims": [
+        {
+          "claim": "The king gives more flesh.",
+          "evidence": "he once more cut off another portion of his flesh, and added it to the former",
+          "verdict": "supported",
+          "reason": "The passage states that after the pigeon exceeded the first portion in weight, the king cut off another portion of his flesh and added it to the former."
+        },
+        {
+          "claim": "The additional flesh is not enough to equal the pigeon's weight.",
+          "evidence": "no more flesh was left on his body, he mounted the scale himself",
+          "verdict": "supported",
+          "reason": "The passage indicates that after portions were repeatedly added, no more flesh remained and the king had to mount the scale himself, showing the flesh was still insufficient."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "So he climbs onto the scales himself.",
+      "passage_ids": [
+        "MB-03-131-003"
+      ],
+      "claims": [
+        {
+          "claim": "The king climbs onto the scales.",
+          "evidence": "he mounted the scale himself, utterly devoid of flesh",
+          "verdict": "supported",
+          "reason": "The passage states that the king mounted the scale himself after his flesh was insufficient to balance the pigeon."
+        },
+        {
+          "claim": "He does it himself.",
+          "evidence": "he mounted the scale himself, utterly devoid of flesh",
+          "verdict": "supported",
+          "reason": "The word 'himself' in the passage confirms the king is the one who mounted the scale."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "I am the god Indra, says the hawk. The pigeon is the god of fire. We came to test you.",
+      "passage_ids": [
+        "MB-03-130-001d",
+        "MB-03-131-004"
+      ],
+      "claims": [
+        {
+          "claim": "The hawk says he is the god Indra.",
+          "evidence": "I am Indra, O virtuous king",
+          "verdict": "supported",
+          "reason": "The passage records the hawk saying these words."
+        },
+        {
+          "claim": "The pigeon is the god of fire.",
+          "evidence": "this pigeon is Agni",
+          "verdict": "supported",
+          "reason": "The passage identifies the pigeon as Agni, the god of fire."
+        },
+        {
+          "claim": "We came to test you.",
+          "evidence": "desirous of testing thy merit",
+          "verdict": "supported",
+          "reason": "The passage states they came to test the king's merit."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: she saves him three times, and he refuses her.",
+      "passage_ids": [
+        "MB-01-076-006",
+        "MB-01-076-008",
+        "MB-01-076-009a",
+        "MB-01-077-004"
+      ],
+      "claims": [
+        {
+          "claim": "Devayani saves Kacha",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages state that Sukra revives Kacha using the science of reviving the dead, not Devayani."
+        },
+        {
+          "claim": "The saving happens three times",
+          "evidence": "",
+          "verdict": "changed",
+          "reason": "The passages mention Kacha being slain three times and revived by Sukra, but do not state that Devayani saves him three times."
+        },
+        {
+          "claim": "Kacha refuses Devayani",
+          "evidence": "I have refused thy request only because thou art the daughter of my preceptor",
+          "verdict": "supported",
+          "reason": "Kacha explicitly states in the passage that he has refused Devayani's request."
+        }
+      ]
+    }
+  ]
+}

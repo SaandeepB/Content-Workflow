@@ -1,0 +1,324 @@
+{
+  "flags": [
+    {
+      "line": "hook",
+      "problem": "missing: Someone is told to leave Damayanti.. The passages do not contain any statement telling someone to leave Damayanti."
+    },
+    {
+      "line": "hook",
+      "problem": "missing: Someone is told to let Damayanti starve with the addressee.. The passages do not contain any statement about letting Damayanti starve with the addressee."
+    },
+    {
+      "line": "hook",
+      "problem": "missing: Damayanti is starving or will starve.. While the passages mention hunger and famine, they do not state that Damayanti is starving or will starve in the context of this line."
+    },
+    {
+      "line": "beat 6",
+      "problem": "changed: They lie down on the bare ground. The passage states the king 'sat down on the bare earth' and that he 'fell asleep with Damayanti on the ground', but does not say they 'lie down'."
+    },
+    {
+      "line": "teaser",
+      "problem": "changed: The king says nothing.. The passage later records the king addressing his wife and speaking when the eighth child is born."
+    }
+  ],
+  "lines": [
+    {
+      "line": "hook",
+      "text": "Leave her, or let her starve with you?",
+      "passage_ids": [
+        "MB-03-061-001b",
+        "MB-03-062-002b"
+      ],
+      "claims": [
+        {
+          "claim": "Someone is told to leave Damayanti.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not contain any statement telling someone to leave Damayanti."
+        },
+        {
+          "claim": "Someone is told to let Damayanti starve with the addressee.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "The passages do not contain any statement about letting Damayanti starve with the addressee."
+        },
+        {
+          "claim": "Damayanti is starving or will starve.",
+          "evidence": "",
+          "verdict": "missing",
+          "reason": "While the passages mention hunger and famine, they do not state that Damayanti is starving or will starve in the context of this line."
+        }
+      ]
+    },
+    {
+      "line": "beat 1",
+      "text": "King Nala has lost his kingdom at dice. His wife, Damayanti, leaves the city with him.",
+      "passage_ids": [
+        "MB-03-059-001a",
+        "MB-03-059-001b",
+        "MB-03-061-001a"
+      ],
+      "claims": [
+        {
+          "claim": "King Nala has lost his kingdom at dice.",
+          "evidence": "defeating king Nala and acquiring his kingdom, do thou rule the Nishadhas.",
+          "verdict": "supported",
+          "reason": "The passage records Kali instructing Pushkara to play at dice with Nala and defeat him to acquire his kingdom."
+        },
+        {
+          "claim": "His wife, Damayanti, leaves the city with him.",
+          "evidence": "And Damayanti, clad in one piece of cloth, followed him behind as he was leaving the city.",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Damayanti followed Nala as he was leaving the city."
+        }
+      ]
+    },
+    {
+      "line": "beat 2",
+      "text": "Anyone who helps them will be put to death.",
+      "passage_ids": [
+        "MB-03-061-001b"
+      ],
+      "claims": [
+        {
+          "claim": "A death penalty has been proclaimed for those who show attention to Nala.",
+          "evidence": "But Pushkara, O king, proclaimed through the city that he that should show any attention to Nala, would be doomed to death.",
+          "verdict": "supported",
+          "reason": "The passage directly records Pushkara proclaiming a death penalty for showing attention to Nala."
+        },
+        {
+          "claim": "The proclamation was made through the city.",
+          "evidence": "proclaimed through the city",
+          "verdict": "supported",
+          "reason": "The passage explicitly states the proclamation was through the city."
+        },
+        {
+          "claim": "The consequence of the act is being put to death.",
+          "evidence": "would be doomed to death",
+          "verdict": "supported",
+          "reason": "The passage states the consequence is being doomed to death."
+        }
+      ]
+    },
+    {
+      "line": "beat 3",
+      "text": "Starving, he throws his only cloth over some birds. They fly away with it.",
+      "passage_ids": [
+        "MB-03-061-001b",
+        "MB-03-061-001c"
+      ],
+      "claims": [
+        {
+          "claim": "Nala is starving or afflicted with hunger",
+          "evidence": "And afflicted with hunger, the king went away in search of fruit and roots",
+          "verdict": "supported",
+          "reason": "The passage states Nala is afflicted with hunger and in agony of famine."
+        },
+        {
+          "claim": "Nala is wearing a single piece of cloth, his only cloth",
+          "evidence": "And attired in a single piece of cloth, his body uncovered",
+          "verdict": "supported",
+          "reason": "The passage describes Nala as attired in a single piece of cloth with his body uncovered."
+        },
+        {
+          "claim": "Nala covers some birds with his cloth",
+          "evidence": "he covered them with the cloth he had on",
+          "verdict": "supported",
+          "reason": "The passage states Nala covered the birds with the cloth he had on."
+        },
+        {
+          "claim": "The birds fly away with the cloth",
+          "evidence": "when bearing up that garment of his, the birds rose up to the sky",
+          "verdict": "supported",
+          "reason": "The passage says the birds rose up to the sky while bearing up his garment."
+        }
+      ]
+    },
+    {
+      "line": "beat 4",
+      "text": "He keeps showing her the road to her father's land. Do you mean to leave me, she asks.",
+      "passage_ids": [
+        "MB-03-061-001d",
+        "MB-03-061-001e"
+      ],
+      "claims": [
+        {
+          "claim": "Nala repeatedly points out the road to the country of the Vidarbhas to Damayanti",
+          "evidence": "he distressed king Nala spake those words unto Damayanti over and over again",
+          "verdict": "supported",
+          "reason": "The passage states Nala spoke those words to Damayanti repeatedly, referring to the road description that leads to the country of the Vidarbhas."
+        },
+        {
+          "claim": "Damayanti questions whether Nala intends to forsake her",
+          "evidence": "intend to forsake me, why then dost thou point out to me the way",
+          "verdict": "supported",
+          "reason": "The passage records Damayanti asking if Nala intends to forsake her."
+        }
+      ]
+    },
+    {
+      "line": "beat 5",
+      "text": "I could leave myself, he says, but never you.",
+      "passage_ids": [
+        "MB-03-061-001e"
+      ],
+      "claims": [
+        {
+          "claim": "Nala is the speaker referred to as he.",
+          "evidence": "Hearing those words of his queen, Nala replied",
+          "verdict": "supported",
+          "reason": "The passage identifies Nala as the one who replied to Damayanti."
+        },
+        {
+          "claim": "Nala says he can forsake himself.",
+          "evidence": "I can forsake myself",
+          "verdict": "supported",
+          "reason": "The passage records Nala saying he can forsake himself."
+        },
+        {
+          "claim": "Nala says he cannot forsake Damayanti.",
+          "evidence": "but thee I cannot forsake",
+          "verdict": "supported",
+          "reason": "The passage records Nala saying he cannot forsake her."
+        }
+      ]
+    },
+    {
+      "line": "beat 6",
+      "text": "They lie down on the bare ground. She sleeps. He cannot rest.",
+      "passage_ids": [
+        "MB-03-062-002a"
+      ],
+      "claims": [
+        {
+          "claim": "They lie down on the bare ground",
+          "evidence": "he fell asleep with Damayanti on the ground in weariness",
+          "verdict": "changed",
+          "reason": "The passage states the king 'sat down on the bare earth' and that he 'fell asleep with Damayanti on the ground', but does not say they 'lie down'."
+        },
+        {
+          "claim": "She sleeps",
+          "evidence": "the innocent and delicate Damayanti with every mark of good fortune, fell into a profound slumber",
+          "verdict": "supported",
+          "reason": "The passage explicitly states that Damayanti fell into a profound slumber."
+        },
+        {
+          "claim": "He cannot rest",
+          "evidence": "while she slept, Nala, with heart and mind distraught, could not slumber calmly as before",
+          "verdict": "supported",
+          "reason": "The passage states that Nala could not slumber calmly as before while she slept."
+        }
+      ]
+    },
+    {
+      "line": "beat 7",
+      "text": "With me, she will only suffer, he thinks. Alone, she may find her family.",
+      "passage_ids": [
+        "MB-03-062-002b"
+      ],
+      "claims": [
+        {
+          "claim": "He thinks that if she stays with him she will suffer.",
+          "evidence": "if she stayeth with me, distress will surely be hers",
+          "verdict": "supported",
+          "reason": "The passage records his internal thought that if she stays with him, distress will surely be hers, matching the claim that he thinks she will suffer with him."
+        },
+        {
+          "claim": "He thinks that if separated from him she may find her relatives.",
+          "evidence": "Separated from me, she may perchance wander to her relatives.",
+          "verdict": "supported",
+          "reason": "The passage records his internal thought that separated from him she may wander to her relatives, matching the claim that he thinks alone she may find her family."
+        }
+      ]
+    },
+    {
+      "line": "beat 8",
+      "text": "A dark spirit pulls him away. Love pulls him back. Again and again, he returns.",
+      "passage_ids": [
+        "MB-03-062-002b",
+        "MB-03-062-002d"
+      ],
+      "claims": [
+        {
+          "claim": "A dark spirit pulls him away.",
+          "evidence": "dragged away by Kali",
+          "verdict": "supported",
+          "reason": "The passage states Nala was dragged away by Kali, which is paraphrased as a dark spirit pulling him away."
+        },
+        {
+          "claim": "Love pulls him back.",
+          "evidence": "drawn back by love",
+          "verdict": "supported",
+          "reason": "The passage explicitly says he was drawn back by love."
+        },
+        {
+          "claim": "Again and again, he returns.",
+          "evidence": "king Nala returned again and again to that shed",
+          "verdict": "supported",
+          "reason": "The passage describes Nala returning repeatedly to the shed."
+        }
+      ]
+    },
+    {
+      "line": "beat 9",
+      "text": "Then he is gone, and she is alone in the forest.",
+      "passage_ids": [
+        "MB-03-062-002d"
+      ],
+      "claims": [
+        {
+          "claim": "Nala departs and is gone",
+          "evidence": "Nala stupefied and bereft of sense by Kali went away",
+          "verdict": "supported",
+          "reason": "The passage states that Nala went away after being bereft of sense by Kali."
+        },
+        {
+          "claim": "Damayanti is alone",
+          "evidence": "leaving his, wife alone in that solitary forest",
+          "verdict": "supported",
+          "reason": "The passage explicitly says he left his wife alone."
+        },
+        {
+          "claim": "Damayanti is in the forest",
+          "evidence": "in that solitary forest",
+          "verdict": "supported",
+          "reason": "The passage places her in a solitary forest."
+        },
+        {
+          "claim": "The departure occurs after he had previously returned and lamented",
+          "evidence": "At length after lamenting long and piteously, Nala stupefied and bereft of sense by Kali went away",
+          "verdict": "supported",
+          "reason": "The passage indicates the departure follows his earlier returns and lamenting."
+        }
+      ]
+    },
+    {
+      "line": "teaser",
+      "text": "Next: a queen drowns her babies, and the king says nothing.",
+      "passage_ids": [
+        "MB-01-098-001b",
+        "MB-01-098-001c"
+      ],
+      "claims": [
+        {
+          "claim": "A queen drowns her babies.",
+          "evidence": "were thrown into the river by Ganga who said, 'This is for thy good.' And the children sank to rise no more.",
+          "verdict": "supported",
+          "reason": "The passage states the children were thrown into the river by Ganga and sank to rise no more."
+        },
+        {
+          "claim": "The babies die.",
+          "evidence": "And the children sank to rise no more.",
+          "verdict": "supported",
+          "reason": "The passage explicitly says the children sank to rise no more."
+        },
+        {
+          "claim": "The king says nothing.",
+          "evidence": "But he spoke not a word about it lest his wife should leave him.",
+          "verdict": "changed",
+          "reason": "The passage later records the king addressing his wife and speaking when the eighth child is born."
+        }
+      ]
+    }
+  ]
+}
